@@ -1,5 +1,57 @@
 # Constraint Genes
 
+## CON-911 — Require an object to be within reach for examination and draft application
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A selectable world object must be within the controlled actor’s interaction reach before the player can examine it or apply the instrument’s phrase to it. An icon can identify the object before reach is satisfied.
+- Includes: Approach the egg until its name appears under its icon, then examine it and apply the draft while it is addressed.
+- Excludes: Hovering alone, global playback without a world target, an inventory-only combination and requiring the avatar to enter a timed safe window.
+- Parameters: Scene object, controlled actor, interaction reach, icon, arrived name display and addressed command.
+- Evidence: [Loom decomposition](../games/g-l/loom.md), LOOM-003. The manual describes the proximity requirement and the capture distinguishes bare icon from labelled target.
+- Novelty: first isolated for `GAME-0773`. See [TAXONOMY_CHANGE_515](../../research/taxonomy-changes/TAXONOMY_CHANGE_515.md). No external novelty claim.
+
+## CON-910 — End a single-stock run on combat defeat or a filled board
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The selected single-stock rule requires both a living controlled actor and sufficient playfield capacity. Combat defeat or a filled field ends the run and returns to the hub.
+- Includes: In the Single Stock adventure, either losing the knight in combat or letting the field fill ends the attempt.
+- Excludes: An infinite respawn rule, a reserve-life debit with another attempt, a full board that merely blocks one action and a score condition.
+- Parameters: Stock mode, controlled actor, combat defeat predicate, filled-field predicate and return destination.
+- Evidence: [Shovel Knight Pocket Dungeon decomposition](../games/s-z/shovel-knight-pocket-dungeon.md), SKPD-009. The published manual and selected Stock Mode panel state both independent loss conditions.
+- Novelty: first isolated for `GAME-0772`. See [TAXONOMY_CHANGE_514](../../research/taxonomy-changes/TAXONOMY_CHANGE_514.md). No external novelty claim.
+
+## CON-909 — Require sufficient energy of each priced component type
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Adding a design component is legal only when the remaining balance covers its declared cost separately for every required resource type. Spending one type can prevent a later component choice without substituting a surplus of a different type.
+- Includes: The Sphere, Arcane and Symbol screens display coloured costs. An unavailable element keeps a candidate disabled even if another element still has stock.
+- Excludes: An aggregate untyped budget, an aesthetic quality check, a fixed list of inventory ingredients and an extra cost for duplicating an image from an already selected set.
+- Parameters: Typed balance, component price, staged expenditure, affordability and disabled choice.
+- Evidence: [The Cosmic Wheel Sisterhood decomposition](../games/s-z/the-cosmic-wheel-sisterhood.md), CWS-002. The currency display and insufficient-energy state identify the component-level eligibility boundary.
+- Novelty: first isolated for `GAME-0766`. See [TAXONOMY_CHANGE_508](../../research/taxonomy-changes/TAXONOMY_CHANGE_508.md). No external novelty claim.
+
+## CON-908 — Accept remote rift transfer only while the addressed destination is locally accessible
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A destination rift must be an eligible authored marker and currently accessible from the player’s position and facing. Carrier motion and intermittent occlusion can open or close the transfer opportunity while the destination persists.
+- Includes: At the cranes in Megalopolis, take the first gold rift when the moving cargo approaches. From the next container, wait for the vertical obstruction to uncover the exit marker.
+- Excludes: Approaching an always-active portal through contact, a choice gated only by inventory, and an arbitrary generalisation to all scenery or a numerical line-of-sight threshold.
+- Parameters: Destination marker, avatar position, orientation, distance relation and intervening obstruction
+- Evidence: [Ratchet & Clank: Rift Apart decomposition](../games/m-r/ratchet-and-clank-rift-apart.md), RA-002, RA-004 and RA-005. The official release documentation and the attributed opening captures delimit this rule.
+- Novelty: first isolated for `GAME-0739`. See [TAXONOMY_CHANGE_485](../../research/taxonomy-changes/TAXONOMY_CHANGE_485.md). No external novelty claim.
+
 ## CON-907 — Restrict ordinary leap landings to reachable marked support
 
 - Lifecycle: `Active`

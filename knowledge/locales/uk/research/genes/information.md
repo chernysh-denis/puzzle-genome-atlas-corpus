@@ -49,9 +49,11 @@
 - [`GAME-0037` — Cosmic Express](../games/a-f/cosmic-express.md)
 - [`GAME-0021` — Cut the Rope](../games/a-f/cut-the-rope.md)
 - [`GAME-0088` — Day of the Tentacle](../games/a-f/day-of-the-tentacle.md)
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0073` — Dominosa](../games/a-f/dominosa.md)
 - [`GAME-0020` — Dorfromantik](../games/a-f/dorfromantik.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0126` — Dwarf Fortress](../games/a-f/dwarf-fortress.md)
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
@@ -81,6 +83,7 @@
 - [`GAME-0215` — It Takes Two](../games/g-l/it-takes-two.md)
 - [`GAME-0059` — KAMI](../games/g-l/kami.md)
 - [`GAME-0080` — Keen](../games/g-l/keen.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0025` — Lemmings](../games/g-l/lemmings.md)
 - [`GAME-0075` — Light Up](../games/g-l/light-up.md)
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
@@ -92,9 +95,11 @@
 - [`GAME-0095` — Manifold Garden](../games/m-r/manifold-garden.md)
 - [`GAME-0077` — Map](../games/m-r/map.md)
 - [`GAME-0096` — Maquette](../games/m-r/maquette.md)
+- [`GAME-0758` — "Meteos"](../games/m-r/meteos.md)
 - [`GAME-0129` — Minecraft](../games/m-r/minecraft.md)
 - [`GAME-0018` — Mini Metro](../games/m-r/mini-metro.md)
 - [`GAME-0051` — Mini Motorways](../games/m-r/mini-motorways.md)
+- [`GAME-0747` — "Monument Valley 3"](../games/m-r/monument-valley-3.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 - [`GAME-0111` — Myst](../games/m-r/myst.md)
 - [`GAME-0083` — Net](../games/m-r/net.md)
@@ -104,6 +109,7 @@
 - [`GAME-0022` — Opus Magnum](../games/m-r/opus-magnum.md)
 - [`GAME-0125` — Oxygen Not Included](../games/m-r/oxygen-not-included.md)
 - [`GAME-0342` — "PAC-MAN"](../games/m-r/pac-man.md)
+- [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
 - [`GAME-0103` — Papers, Please](../games/m-r/papers-please.md)
 - [`GAME-0036` — "Patrick’s Parabox"](../games/m-r/patricks-parabox.md)
 - [`GAME-0081` — Pearl](../games/m-r/pearl.md)
@@ -124,6 +130,7 @@
 - [`GAME-0064` — SET](../games/s-z/set.md)
 - [`GAME-0122` — shapez 2 - Factory](../games/s-z/shapez-2.md)
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
 - [`GAME-0082` — Signpost](../games/s-z/signpost.md)
 - [`GAME-0071` — Slant](../games/s-z/slant.md)
 - [`GAME-0045` — Snakebird](../games/s-z/snakebird.md)
@@ -154,6 +161,7 @@
 - [`GAME-0721` — "The Shape of Things"](../games/s-z/the-shape-of-things.md)
 - [`GAME-0116` — The Stanley Parable: Ultra Deluxe](../games/s-z/the-stanley-parable-ultra-deluxe.md)
 - [`GAME-0038` — The Swapper](../games/s-z/the-swapper.md)
+- [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 - [`GAME-0039` — The Witness](../games/s-z/the-witness.md)
 - [`GAME-0015` — Threes](../games/s-z/threes.md)
@@ -164,6 +172,7 @@
 - [`GAME-0115` — Unpacking](../games/s-z/unpacking.md)
 - [`GAME-0041` — Viewfinder](../games/s-z/viewfinder.md)
 - [`GAME-0693` — "Void Stranger"](../games/s-z/void-stranger.md)
+- [`GAME-0744` — "WarioWare: Twisted!"](../games/s-z/warioware-twisted.md)
 - [`GAME-0010` — Water Sort](../games/s-z/water-sort.md)
 - [`GAME-0493` — Where's My Water?](../games/s-z/wheres-my-water.md)
 - [`GAME-0134` — "Workers & Resources: Soviet Republic"](../games/s-z/workers-resources-soviet-republic.md)
@@ -219,6 +228,7 @@
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0164` — "The Binding of Isaac: Rebirth"](../games/s-z/the-binding-of-isaac-rebirth.md)
+- [`GAME-0766` — "The Cosmic Wheel Sisterhood"](../games/s-z/the-cosmic-wheel-sisterhood.md)
 - [`GAME-0183` — Vampire Survivors](../games/s-z/vampire-survivors.md)
 
 ## INF-003
@@ -264,7 +274,9 @@
 - [`GAME-0156` — Strands](../games/s-z/strands.md)
 - [`GAME-0617` — Strange Antiquities](../games/s-z/strange-antiquities.md)
 - [`GAME-0554` — Strange Horticulture](../games/s-z/strange-horticulture.md)
+- [`GAME-0761` — "The Room: Old Sins"](../games/s-z/the-room-old-sins.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
+- [`GAME-0748` — "UFO 50"](../games/s-z/ufo-50.md)
 - [`GAME-0068` — Wordle](../games/s-z/wordle.md)
 - [`GAME-0206` — "Yu-Gi-Oh! Master Duel"](../games/s-z/yu-gi-oh-master-duel.md)
 
@@ -310,6 +322,7 @@
 ### Ігри-носії
 
 - [`GAME-0020` — Dorfromantik](../games/a-f/dorfromantik.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
@@ -1133,7 +1146,9 @@ Echochrome показує, коли віддалені кінці доріжки
 
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
+- [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
+- [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 
 ## INF-044
 
@@ -1548,6 +1563,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 
 ### Ігри-носії
 
+- [`GAME-0765` — "Arco"](../games/a-f/arco.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -3022,6 +3038,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0165` — Red Dead Redemption 2](../games/m-r/red-dead-redemption-2.md)
 - [`GAME-0307` — Slime Rancher](../games/s-z/slime-rancher.md)
 - [`GAME-0502` — South of Midnight](../games/s-z/south-of-midnight.md)
+- [`GAME-0766` — "The Cosmic Wheel Sisterhood"](../games/s-z/the-cosmic-wheel-sisterhood.md)
 - [`GAME-0343` — The Secret of Monkey Island](../games/s-z/the-secret-of-monkey-island.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
@@ -3124,6 +3141,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0188` — FINAL FANTASY XIV Online](../games/a-f/final-fantasy-xiv-online.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0713` — "Firestriker"](../games/a-f/firestriker.md)
 - [`GAME-0321` — Gears of War](../games/g-l/gears-of-war.md)
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
@@ -3192,6 +3210,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0160` — "Pokémon Legends: Z-A"](../games/m-r/pokemon-legends-z-a.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
 - [`GAME-0258` — "Prey (2017)"](../games/m-r/prey-2017.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0344` — "Prince of Persia: The Sands of Time"](../games/m-r/prince-of-persia-the-sands-of-time.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
 - [`GAME-0358` — Psychonauts](../games/m-r/psychonauts.md)
@@ -3924,6 +3943,7 @@ Palbox, Monitoring Stand, сховища й екрани стану бази в 
 - [`GAME-0162` — Path of Exile 2](../games/m-r/path-of-exile-2.md)
 - [`GAME-0577` — People of Note](../games/m-r/people-of-note.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0447` — Punch-Out!!](../games/m-r/punch-out.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
@@ -4750,14 +4770,17 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0592` — Dungeons of Hinterberg](../games/a-f/dungeons-of-hinterberg.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0533` — "Ghost Trick: Phantom Detective"](../games/g-l/ghost-trick-phantom-detective.md)
+- [`GAME-0742` — "Guardian Heroes"](../games/g-l/guardian-heroes.md)
 - [`GAME-0532` — Hades II](../games/g-l/hades-ii.md)
 - [`GAME-0251` — Hades](../games/g-l/hades.md)
 - [`GAME-0399` — Ico](../games/g-l/ico.md)
 - [`GAME-0484` — Impossible Mission](../games/g-l/impossible-mission.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
+- [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0627` — "Killer7"](../games/g-l/killer7.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0757` — "Mina the Hollower"](../games/m-r/mina-the-hollower.md)
 - [`GAME-0614` — "Mole Mania"](../games/m-r/mole-mania.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 - [`GAME-0625` — "Ninja Gaiden Dragon Sword"](../games/m-r/ninja-gaiden-dragon-sword.md)
@@ -4774,6 +4797,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
 - [`GAME-0615` — "Skate Story"](../games/s-z/skate-story.md)
 - [`GAME-0733` — "Solomon's Key"](../games/s-z/solomons-key.md)
+- [`GAME-0743` — "Still Wakes the Deep"](../games/s-z/still-wakes-the-deep.md)
 - [`GAME-0387` — Super Bomberman](../games/s-z/super-bomberman.md)
 - [`GAME-0460` — Super Mario 64](../games/s-z/super-mario-64.md)
 - [`GAME-0599` — "Sword of the Sea"](../games/s-z/sword-of-the-sea.md)
@@ -5075,6 +5099,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0719` — "Alisia Dragoon"](../games/a-f/alisia-dragoon.md)
 - [`GAME-0312` — ASTRO BOT](../games/a-f/astro-bot.md)
 - [`GAME-0318` — Battletoads](../games/a-f/battletoads.md)
+- [`GAME-0746` — "Bonk's Adventure"](../games/a-f/bonks-adventure.md)
 - [`GAME-0490` — Comix Zone](../games/a-f/comix-zone.md)
 - [`GAME-0324` — Contra Force](../games/a-f/contra-force.md)
 - [`GAME-0167` — Geometry Dash](../games/g-l/geometry-dash.md)
@@ -5089,14 +5114,17 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0479` — Pitfall!](../games/m-r/pitfall.md)
 - [`GAME-0640` — "Pizza Tower"](../games/m-r/pizza-tower.md)
 - [`GAME-0722` — "QuackShot Starring Donald Duck"](../games/m-r/quackshot-starring-donald-duck.md)
+- [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
 - [`GAME-0690` — "Sonic Advance"](../games/s-z/sonic-advance.md)
 - [`GAME-0333` — "Sonic the Hedgehog"](../games/s-z/sonic-the-hedgehog.md)
 - [`GAME-0466` — Streets of Rage 2](../games/s-z/streets-of-rage-2.md)
 - [`GAME-0311` — Super Mario Bros.](../games/s-z/super-mario-bros.md)
 - [`GAME-0428` — Super Mario Maker](../games/s-z/super-mario-maker.md)
 - [`GAME-0354` — Super Mario World](../games/s-z/super-mario-world.md)
+- [`GAME-0755` — "The Messenger"](../games/s-z/the-messenger.md)
 - [`GAME-0467` — Vib-Ribbon](../games/s-z/vib-ribbon.md)
 - [`GAME-0645` — Wario Land 3](../games/s-z/wario-land-3.md)
+- [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
 
 ## INF-193
 
@@ -5357,6 +5385,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
@@ -5400,6 +5429,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0384` — F-Zero GX](../games/a-f/f-zero-gx.md)
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0655` — "Kirby Air Riders"](../games/g-l/kirby-air-riders.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
@@ -5867,6 +5897,7 @@ Match Overview, xG і поради тренерського штабу у Footba
 ### Ігри-носії
 
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0397` — 'Command & Conquer: Red Alert 2'](../games/a-f/command-and-conquer-red-alert-2.md)
 - [`GAME-0275` — Command & Conquer Remastered Collection](../games/a-f/command-and-conquer-remastered-collection.md)
@@ -6466,6 +6497,7 @@ Tevea, три позначені загони нападників і підго
 ### Ігри-носії
 
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0609` — "Kuru Kuru Kururin"](../games/g-l/kuru-kuru-kururin.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
@@ -6621,8 +6653,10 @@ Burst Nitrous, рівень уваги, погоня, пошук і стан г�
 - [`GAME-0709` — "Baby Steps"](../games/a-f/baby-steps.md)
 - [`GAME-0646` — Cairn](../games/a-f/cairn.md)
 - [`GAME-0310` — "DEATH STRANDING DIRECTOR’S CUT"](../games/a-f/death-stranding-directors-cut.md)
+- [`GAME-0760` — "Heart of Darkness"](../games/g-l/heart-of-darkness.md)
 - [`GAME-0552` — Jusant](../games/g-l/jusant.md)
 - [`GAME-0203` — "PEAK"](../games/m-r/peak.md)
+- [`GAME-0764` — "Prince of Persia"](../games/m-r/prince-of-persia.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
 
@@ -7980,6 +8014,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 - [`GAME-0580` — Viewtiful Joe](../games/s-z/viewtiful-joe.md)
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
@@ -9334,6 +9369,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 ### Ігри-носії
 
 - [`GAME-0376` — Katamari Damacy REROLL](../games/g-l/katamari-damacy-reroll.md)
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
 
 ## INF-384
 
@@ -9544,6 +9580,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
@@ -9864,6 +9901,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0751` — "Crazy Taxi 2"](../games/a-f/crazy-taxi-2.md)
 - [`GAME-0415` — Crazy Taxi](../games/a-f/crazy-taxi.md)
 
 ## INF-409
@@ -9886,6 +9924,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 ### Ігри-носії
 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 
 ## INF-410
 
@@ -11830,6 +11869,7 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 ### Ігри-носії
 
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
+- [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
 
 ## INF-502
 
@@ -14435,6 +14475,7 @@ Dome Keeper розкриває близькі ознаки твердості п
 
 ### Ігри-носії
 
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 
 ## INF-626
@@ -15297,3 +15338,234 @@ Dome Keeper розкриває близькі ознаки твердості п
 ### Ігри-носії
 
 - [`GAME-0738` — "Dandara: Trials of Fear Edition"](../games/a-f/dandara-trials-of-fear-edition.md)
+
+## INF-667
+
+- Назва: Передпоказ відбитої траєкторії під час прицілювання
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+До пострілу з відповідної зброї лінія від її поточного положення показує передбачену точку дотику з поверхнею відскоку й змінений напрям після неї. Лінія оновлюється разом із наведенням і показує шлях, яким снаряд може дістатися цілі з іншого боку.
+
+### Включає
+
+На верфі лінія прицілу снайперки доходить до похилої стелі й завертає вниз до вартового за бочкою. Гравець може змінити цей відскок перед пострілом.
+
+### Виключає
+
+Промінь, що обривається до першого контакту, покажчик лише напрямку ствола, імовірність влучання без геометрії та видимий відскок лише після пострілу.
+
+### Ігри-носії
+
+- [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
+
+## INF-668
+
+- Назва: Показати напрямок і силу підготовленого удару
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Поки триває жест прицілювання, видимий покажчик змінюється відповідно до обраного напрямку й довжини відтягування. Він показує підготовлене керування до відпускання.
+
+### Включає
+
+У WHAT THE GOLF? покажчик біля гольфіста змінює напрямок і довжину перед ударом.
+
+### Виключає
+
+Точний прогноз місця приземлення, показ траєкторії зіткнення, позначка допустимого місця приземлення або індикатор лише після удару.
+
+### Ігри-носії
+
+- [`GAME-0752` — "WHAT THE GOLF?"](../games/s-z/what-the-golf.md)
+
+## INF-669
+
+- Назва: Показати назву й дію для предмета поруч окремо від вибраного в інвентарі
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Коли персонаж дістається до об’єкта, з яким можна взаємодіяти, гра разом показує його назву й значок доступної дії. Вибраний предмет інвентарю показано окремо, і його значок не позначає цю дію.
+
+### Включає
+
+На нижньому уступі Flashback показує назву голокуба й значок руки для підбирання. Угорі праворуч окремо видно вибраний предмет.
+
+### Виключає
+
+Постійна навчальна підказка, назва об’єкта лише під курсором, гарантія прихованого результату або тільки значок вибраного предмета без підказки про дію у світі.
+
+### Ігри-носії
+
+- [`GAME-0756` — "Flashback"](../games/a-f/flashback.md)
+
+## INF-670
+
+- Назва: З’єднати персонажа з доступною ціллю лінією й показати команду
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Коли обране вміння можна негайно застосувати до придатної близької цілі, ще до дії гра показує лінію до неї та доступну команду. Підказка залежить від поточного взаємного розташування і показує, на яку ціль подіє ця команда.
+
+### Включає
+
+На Xbox лінія і команда ривка крізь простір з’являються біля позначеного вартового, коли Афія досить близько підходить нижнім берегом.
+
+### Виключає
+
+Постійне вікно пояснення, числове значення найбільшої дальності, підсвічування лише курсором без окремої команди або гарантія результату ще не виконаної дії.
+
+### Ігри-носії
+
+- [`GAME-0759` — "Shadow Gambit: The Cursed Crew"](../games/s-z/shadow-gambit-the-cursed-crew.md)
+
+## INF-671
+
+- Назва: Показувати дії з предметом і нагоду звернутися до супутника
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+У режимі огляду видно доступні дії з предметом, який тримає персонаж. Якщо цей предмет у поточному стані дає нову тему для розмови, у тому ж режимі з’являється команда звернутися до супутника поруч.
+
+### Включає
+
+Утримуючи фото чи листівку з валізи, поглянь на доступні дії огляду й команду покликати Опал.
+
+### Виключає
+
+Незмінний список загальних дій, стороння фонова розмова, репліки після початку діалогу й постійний запис підказки в переліку доказів.
+
+### Ігри-носії
+
+- [`GAME-0770` — "Open Roads"](../games/m-r/open-roads.md)
+
+## INF-672
+
+- Назва: Показувати послідовність команд вивченого перетворення в меню
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+У меню на паузі поряд із вивченим перетворенням показано точну послідовність команд для виконання. Невивчені записи можуть лишатися порожніми. Після перегляду підказки перетворення треба окремо виконати в активному режимі.
+
+### Включає
+
+У меню танців біля значка мавпочки з’являються дві стрілки: вниз і праворуч.
+
+### Виключає
+
+Список, що одразу вмикає обрану подобу, зовнішня підказка, доріжка нот у реальному часі й загальний значок без послідовності команд.
+
+### Ігри-носії
+
+- [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
+
+## INF-673
+
+- Назва: Показувати здоров’я й наслідки дотику до сусідньої цілі
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Панелі гравця й вибраної сусідньої цілі показують поточні значення здоров’я, шкоди або відновлення для можливого дотику. Позначки здоров’я й ефекти удару показують негайну зміну.
+
+### Включає
+
+Звір здоров’я й силу удару лицаря, здоров’я й шкоду жука та два очки відновлення від звичайного зілля.
+
+### Виключає
+
+Повний прогноз усіх майбутніх появ і ланцюгів, мінімапа без показників здоров’я чи наслідків і сам підсумок очок після раунду.
+
+### Ігри-носії
+
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
+
+## INF-674
+
+- Назва: Показувати й повторювати запис чотирьох нот
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Режим вправи додає віконце, де почуті або зіграні ноти з’являються в порядку звучання. У записі поміщається до чотирьох нот. Натискання на запис відтворює їх як відповідь гравця.
+
+### Включає
+
+Яйце подає мі, до, мі, ре. Натисни на запис, щоб гра зіграла ці ноти в тому самому порядку.
+
+### Виключає
+
+Саме коротке підсвічування окремої ноти, постійний перелік мелодій, підказка без повтору й зміна стану предмета без видимого запису нот.
+
+### Ігри-носії
+
+- [`GAME-0773` — "Loom"](../games/g-l/loom.md)
+
+## INF-675
+
+- Назва: Показати час досягнення цілі окремо від кінцевого розміру
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+У підсумку спроби зберігається час, за який куля досягла заданого діаметра. Його показують окремо від кінцевого розміру кулі. Після досягнення цілі відлік і котіння тривають.
+
+### Включає
+
+В одному записі кінцевий розмір 28 см 2 мм, а цілі досягнуто за 1 хв 54 с. В іншому кінцевий розмір 21 см 3 мм, а цілі досягнуто за 1 хв 35 с.
+
+### Виключає
+
+Самі показники діаметра й часу під час гри, час завершення усієї спроби, спроба на швидкість із зупинкою на цільовому розмірі та припущення про поріг додаткової винагороди.
+
+### Ігри-носії
+
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
+
+## INF-676
+
+- Назва: Показувати поточні міркування слідчого після окремої команди
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Окрема команда показує, як слідчий осмислює почуте на цьому етапі розмови. Він може помітити суперечність або вирішити ще послухати співрозмовника. Наступну дію обирає гравець.
+
+### Включає
+
+На початку команда «Подумати» підказує вислухати Уцуґі. Пізніше герой зіставляє загиблого з жертвами давніх справ.
+
+### Виключає
+
+Незмінний покажчик зачіпок, стороннє проходження, уже озвучена співрозмовнику відповідь і автоматичне розкриття справи.
+
+### Ігри-носії
+
+- [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
+
+## INF-677
+
+- Назва: Показувати час роботи стаціонарного джерела на переносному приладі
+- Переглянуто: `2026-11-28`
+
+### Операційне визначення
+
+Біля стаціонарного джерела видно його запас. Окремий переносний прилад показує, скільки ще працюватиме те саме джерело із цим запасом, коли гравець відійде від нього.
+
+### Включає
+
+Звір запас на приладі генератора, а в іншому приміщенні — час його роботи на підібраному кишеньковому годиннику.
+
+### Виключає
+
+Прилад, який видно лише біля джерела, заряд самого переносного приладу, звичайний годинник, обмеження на весь рівень і припущення про точну швидкість витрати.
+
+### Ігри-носії
+
+- [`GAME-0776` — "Amnesia: The Bunker"](../games/a-f/amnesia-the-bunker.md)

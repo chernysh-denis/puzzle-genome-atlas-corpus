@@ -1,5 +1,31 @@
 # Time Genes
 
+## TIM-049 — Advance drops faster on movement while allowing slower idle progression
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In a running board, the next incoming pieces advance on a slower schedule while the player stands still. Moving the controlled actor advances the same drop schedule more quickly. Neither ordinary stance is a pause.
+- Includes: New Plains pieces continue to appear while the knight waits and arrive more quickly during movement.
+- Excludes: A purely turn-based spawn with no idle progress, a fixed real-time rate, one explicit pause and a manually chosen turbo rate as the only accelerator.
+- Parameters: Action-linked progression, idle progression, shared drop process and remaining board capacity.
+- Evidence: [Shovel Knight Pocket Dungeon decomposition](../games/s-z/shovel-knight-pocket-dungeon.md), SKPD-002. The developer describes both rates and the release captures show live arrivals between actions.
+- Novelty: first isolated for `GAME-0772`. See [TAXONOMY_CHANGE_514](../../research/taxonomy-changes/TAXONOMY_CHANGE_514.md). No external novelty claim.
+
+## TIM-048 — Resolve one committed command with opposing actions in the same interval
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Ordinary combat movement pauses for the player to choose one action. Committing it starts one bounded interval in which player and opponent execute their actions concurrently in continuous space. If the encounter continues, the next decision opens after the interval settles.
+- Includes: In Arco’s opening spar, a Move, Wait or aimed punch starts a shared execution window. Relative travel and contact can alter the result of the opposing action within that window.
+- Excludes: A multi-command allied phase followed by a hostile phase, a complete party batch resolved in initiative order, an exact public timeline and discretionary live input throughout execution.
+- Parameters: Planning state, command commitment, overlapping travel and effects, interval end and next planning state.
+- Evidence: [Arco decomposition](../games/a-f/arco.md), ARC-002. The developer account and the two released Act 1 traces distinguish freeze, overlap and return to planning.
+- Novelty: first isolated for `GAME-0765`. See [TAXONOMY_CHANGE_507](../../research/taxonomy-changes/TAXONOMY_CHANGE_507.md). No external novelty claim.
+
 ## TIM-047 — Alternate complete combat phases with a fresh opposing roll after handoff
 
 - Lifecycle: `Active`

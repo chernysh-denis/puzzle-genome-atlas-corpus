@@ -1,5 +1,135 @@
 # Objective Genes
 
+## OBJ-389 — Settle a scenario by completing its designated Age transition
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: a bounded scenario credits its objective after the player finishes paid research that changes the civilization to the designated Age. The prerequisites, paid start and partial research are intermediate states. The credited transition ends the scenario.
+- Includes: Age of Empires (1997), Ascent of Egypt lesson four. Completing the Tool Age transition credits victory and opens the aftermath.
+- Excludes: a normal age change that leaves the current objectives pending, meeting the material cost without finishing research, conquest victory and starting the scenario in the desired Age.
+- Parameters: scenario objective, initial Age, designated Age, completed requirements, research progress and victory settlement.
+- Evidence: [Age of Empires decomposition](../games/a-f/age-of-empires.md), AOE-004–AOE-006. The independent classic captures show Stone Age progress and Tool Age victory.
+- Novelty: first isolated for `GAME-0777`. See [TAXONOMY_CHANGE_519](../../research/taxonomy-changes/TAXONOMY_CHANGE_519.md). No external novelty claim.
+
+## OBJ-388 — Establish a temporary lit departure window from a fixed source
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: To reach a scoped departure state with temporary powered lighting, supply the fixed source and explicitly start it. Verify the powered passage while that supply is still available.
+- Includes: Start the bunker generator after supplying Fuel and see connected lights on the first route away from Administration.
+- Excludes: A mandatory permanent network repair, merely filling a reservoir, leaving after full depletion, finishing the campaign and automatically opening distant barred routes.
+- Parameters: Initial dark state, fixed machine, compatible resource, distinct start input, powered departure window and scoped visual success.
+- Evidence: [Amnesia: The Bunker decomposition](../games/a-f/amnesia-the-bunker.md), ABK-002 and ABK-003. The on-screen generator tutorial names both actions and the witnesses show the lit route after activation.
+- Novelty: first isolated for `GAME-0776`. See [TAXONOMY_CHANGE_518](../../research/taxonomy-changes/TAXONOMY_CHANGE_518.md). No external novelty claim.
+
+## OBJ-387 — Release an occupant by applying its container’s disclosed musical draft
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Acquire the required instrument, address the closed container that can demonstrate its own release phrase, then perform the phrase against that object. The local objective settles when the occupant emerges.
+- Includes: Acquire the distaff, get Opening from the swan’s egg and apply it to release Hetchel.
+- Excludes: Obtaining the instrument alone, revealing the notes alone, opening a route with a consumed key and the separate goal of leaving the island.
+- Parameters: Required instrument, closed container, disclosed phrase, addressed application and revealed occupant.
+- Evidence: [Loom decomposition](../games/g-l/loom.md), LOOM-002–LOOM-006. The original manual and both play traces put acquisition and response before the emergence.
+- Novelty: first isolated for `GAME-0773`. See [TAXONOMY_CHANGE_515](../../research/taxonomy-changes/TAXONOMY_CHANGE_515.md). No external novelty claim.
+
+## OBJ-386 — Earn a locked exit, spend a carried key and enter it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Advance the current stage to its exit threshold, carry an eligible key to open the arriving locked door and step into the opened exit while the attempt remains active. Settlement does not require eliminating every remaining entity.
+- Includes: Bring Plains to its exit phase, save a key for the door and step through it to Level Complete.
+- Excludes: Defeating the threshold enemy without leaving, opening the door without entering, completing the optional all-object clear and winning a separate boss fight.
+- Parameters: Exit threshold, carried key, locked door, opened exit, contact and settlement.
+- Evidence: [Shovel Knight Pocket Dungeon decomposition](../games/s-z/shovel-knight-pocket-dungeon.md), SKPD-006–SKPD-009. Both runs show exit availability followed by keyed departure with residual occupants.
+- Novelty: first isolated for `GAME-0772`. See [TAXONOMY_CHANGE_514](../../research/taxonomy-changes/TAXONOMY_CHANGE_514.md). No external novelty claim.
+
+## OBJ-385 — Learn a local alternate traversal form and use it to regain the approach route
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the local teaching encounter, activate the acquired form and use its distinctive locomotion to reach the designated return passage in the same area. Unlock alone leaves the route unsettled.
+- Includes: Learn the Monkey Dance in the guardian recess and climb back to the upper corridor as the monkey.
+- Excludes: Receiving a portable key and spending it on a fixture, reaching the teacher without making the return, defeating a dungeon boss and carrying an unrelated transformation through a later room.
+- Parameters: Lower teaching encounter, retained activation, alternate locomotion, existing passage and successor control.
+- Evidence: [Shantae decomposition](../games/s-z/shantae.md), SHA-002–SHA-006. The two witnesses show the teaching, local activation and first return. Alternative skips were not tested.
+- Novelty: first isolated for `GAME-0771`. See [TAXONOMY_CHANGE_513](../../research/taxonomy-changes/TAXONOMY_CHANGE_513.md). No external novelty claim.
+
+## OBJ-384 — Advance the episode by uncovering a find and discussing the next destination
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Expose the designated physical finding in the current episode, then complete the follow-up exchange it enables about the next destination. Settlement is reaching that authored successor scene after the exchange.
+- Includes: Expose the key inside the red diary and talk to Opal about the summer house until the road scene opens.
+- Excludes: Completing optional object commentary, physically opening the next area with the obtained object, choosing a destination on a route map and inferring that every offered response has a different outcome.
+- Parameters: Finding, reveal state, enabled companion exchange, proposed destination and successor scene.
+- Evidence: [Open Roads decomposition](../games/m-r/open-roads.md), OPR-004–OPR-006. Both routes converge on the same attic discussion and next scene after the diary reveal. Alternate prerequisites were not tested.
+- Novelty: first isolated for `GAME-0770`. See [TAXONOMY_CHANGE_512](../../research/taxonomy-changes/TAXONOMY_CHANGE_512.md). No external novelty claim.
+
+## OBJ-383 — Credit a teaching step when its named ability resolves on the marked target
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An authored teaching step asks for a specified ability on a marked target. Its successful application satisfies the local step and changes the next instruction while ordinary play continues.
+- Includes: The first Blink step gains completion when Afia uses Blink to strike the marked guard and the tower-ruin step becomes active.
+- Excludes: The result for a full tutorial or mission, dismissing the instruction panel by itself, and an unconstrained defeat objective indifferent to the selected ability.
+- Parameters: Named ability, marked target, accepted application, credited step and successor instruction.
+- Evidence: [Shadow Gambit decomposition](../games/s-z/shadow-gambit-the-cursed-crew.md), SGC-004. The evidence registers the positive first use rather than exact runtime thresholds.
+- Novelty: first isolated for `GAME-0759`. See [TAXONOMY_CHANGE_502](../../research/taxonomy-changes/TAXONOMY_CHANGE_502.md). No external novelty claim.
+
+## OBJ-382 — Deplete a round’s hostile set by defeat or the final survivor’s escape
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The round advances once no unresolved member of its finite hostile set remains. Defeats remove members directly. The final survivor can instead leave by its declared escape boundary and counts as settled without earning its defeat award.
+- Includes: Round 1 can end after bursting or crushing all monsters. The original rules also allow the last monster to escape through the upper-left surface exit.
+- Excludes: Mandatory defeat of every opponent, a level exit the player must reach, a fixed survival timer, or freely escaping with more required enemies still active.
+- Parameters: Finite hostile set, permitted removal and defeat, final-survivor escape, score and next-round handoff.
+- Evidence: [Dig Dug decomposition](../games/a-f/dig-dug.md), DIG-008. Original cabinet documentation and the recorded rule boundaries support this definition.
+- Novelty: first isolated for `GAME-0754`. See [TAXONOMY_CHANGE_497](../../research/taxonomy-changes/TAXONOMY_CHANGE_497.md). No external novelty claim.
+
+## OBJ-381 — Rendezvous with a named ally and clear the local skirmish to receive the next order
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reach the specified ally through the authored approach. That meeting adds the ally to the controlled team before the continuing room skirmish is cleared. Clear the remaining hostile set with the required crew alive to receive the next order in the same mission.
+- Includes: In Royal Navy Shipyard, Daisy meets Wesley and he becomes playable during the furnace-room fight. After the remaining guards fall, the captain issues the submarine objective while both crew are still in the area.
+- Excludes: Hiring between missions, capturing an enemy, completing an encounter solely by reaching an ally, releasing a stationary captive after clearing all guards, and ending the entire sortie by extracting.
+- Parameters: Named ally, roster admission, local hostile set, required surviving crew and next order.
+- Evidence: [SteamWorld Heist II decomposition](../games/s-z/steamworld-heist-ii.md), SWH2-005 to SWH2-007. The official gameplay description and the two attributed Switch recordings delimit this rule.
+- Novelty: first isolated for `GAME-0745`. See [TAXONOMY_CHANGE_490](../../research/taxonomy-changes/TAXONOMY_CHANGE_490.md). No external novelty claim.
+
+## OBJ-380 — Leave a live hostile scene through its scripted escape without clearing the roster
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reach the local escape approach alive and continue through the authored departure to a successor scene while surviving enemies may remain in the initial encounter.
+- Includes: Guardian Heroes allows the headquarters departure to begin with active enemy vitality still visible. The player reaches the right side and the departure takes the group to the street.
+- Excludes: Defeating every enemy before an exit opens, collecting a separately spawned exit token, a no-victory practice spar and a survival verdict that settles solely when a timer expires.
+- Parameters: Active hostile encounter, local escape approach, survivor condition, authored departure and successor scene.
+- Evidence: [Guardian Heroes decomposition](../games/g-l/guardian-heroes.md), GH-005 to GH-007. The official release documentation and the attributed room captures delimit this rule.
+- Novelty: first isolated for `GAME-0742`. See [TAXONOMY_CHANGE_487](../../research/taxonomy-changes/TAXONOMY_CHANGE_487.md). No external novelty claim.
+
 ## OBJ-379 — Complete an initial rival-owned mark to open a local encounter
 
 - Lifecycle: `Active`

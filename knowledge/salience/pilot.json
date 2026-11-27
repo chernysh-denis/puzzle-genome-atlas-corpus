@@ -17135,6 +17135,814 @@
       ],
       "noteEn": "Read the accepted landing, then use the new support to aim the next leap or shot. Destroy the target before making the separate doorway leap.",
       "noteUk": "Звір точку приземлення. З нової опори спрямуй наступний стрибок або постріл. Знищ мішень, перш ніж окремо стрибнути до дверей."
+    },
+    "GAME-0739": {
+      "reviewed": "2026-11-26",
+      "defining": [
+        "ACT-952",
+        "CON-908",
+        "SYS-2051"
+      ],
+      "structural": [
+        "SYS-1363",
+        "INF-043",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-003"
+      ],
+      "noteEn": "Board the first load when its rift becomes accessible, ride toward the second load and wait for the station opening from there.",
+      "noteUk": "Перемістися на перший вантаж, коли розлом стане доступним. Доїдь на ньому до другого вантажу, а звідти дочекайся, поки відкриється розлом до станції."
+    },
+    "GAME-0740": {
+      "reviewed": "2026-11-26",
+      "defining": [
+        "CON-647",
+        "SYS-914",
+        "SYS-711",
+        "OBJ-184"
+      ],
+      "structural": [
+        "ACT-290",
+        "SYS-320",
+        "INF-204"
+      ],
+      "supporting": [
+        "INF-205",
+        "INF-251",
+        "TIM-003"
+      ],
+      "noteEn": "Use the distance signs to choose the brake point. Stop entirely on the marked road, then read the time and grade separately.",
+      "noteUk": "Вибери момент гальмування за позначками відстані. Повністю зупини автомобіль на розміченій ділянці, а тоді окремо звір час і оцінку."
+    },
+    "GAME-0741": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-009",
+        "SYS-2052",
+        "ACT-049",
+        "OBJ-026"
+      ],
+      "structural": [
+        "ACT-008",
+        "CON-001"
+      ],
+      "supporting": [
+        "INF-179",
+        "TIM-002"
+      ],
+      "noteEn": "The block provides footing for the switch approach. The switch clears the red obstruction, and then you can walk out through the separate passage.",
+      "noteUk": "Блок у ямі дає змогу дістатися до перемикача. Перемикач прибирає червону перешкоду, і тоді можна вийти окремим проходом."
+    },
+    "GAME-0742": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-953",
+        "OBJ-380"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-295"
+      ],
+      "supporting": [
+        "INF-179",
+        "TIM-003"
+      ],
+      "noteEn": "Choose a lane for a strike or disengage to the right. The departure can happen while opponents still have vitality.",
+      "noteUk": "Займи потрібну смугу для удару або рушай до виходу праворуч. Штаб можна залишити, навіть якщо у ворогів ще є здоров’я."
+    },
+    "GAME-0743": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-954",
+        "SYS-2053",
+        "OBJ-026"
+      ],
+      "structural": [
+        "ACT-008"
+      ],
+      "supporting": [
+        "INF-179",
+        "TIM-003"
+      ],
+      "noteEn": "The held response puts Caz back on the same beam. Walking to the landing is a separate last step.",
+      "noteUk": "Утримання кнопки повертає Кеза на ту саму балку. Щоб завершити переправу, ще треба дійти до майданчика."
+    },
+    "GAME-0744": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-955",
+        "SYS-2054",
+        "OBJ-007"
+      ],
+      "structural": [
+        "SYS-1063",
+        "SYS-1061"
+      ],
+      "supporting": [
+        "INF-001",
+        "TIM-003"
+      ],
+      "noteEn": "Turning chooses where the razor goes. Local removal persists through a reversal. The smile marks success before the next task.",
+      "noteUk": "Поворот визначає, куди рухається бритва. Зміна напряму не повертає прибрану щетину. Усмішка підтверджує успіх перед наступним завданням."
+    },
+    "GAME-0745": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-956",
+        "SYS-1792",
+        "INF-667",
+        "OBJ-381"
+      ],
+      "structural": [
+        "ACT-014",
+        "ACT-019",
+        "CON-455",
+        "SYS-534"
+      ],
+      "supporting": [
+        "SYS-537",
+        "SYS-292",
+        "INF-043",
+        "TIM-005"
+      ],
+      "noteEn": "The stopping position creates the angle. The guide shows the bounce before Fire. Wesley joins before the room is clear.",
+      "noteUk": "Позиція дає потрібний кут. Лінія показує відскок до пострілу. Веслі приєднується ще до завершення бою в залі."
+    },
+    "GAME-0746": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-295",
+        "SYS-2055",
+        "OBJ-164"
+      ],
+      "structural": [
+        "ACT-008",
+        "SYS-036",
+        "SYS-902"
+      ],
+      "supporting": [
+        "SYS-037",
+        "INF-192",
+        "TIM-003"
+      ],
+      "noteEn": "The jump already exists when the attack starts. One input can turn it into a head-first descent. Repetition can extend the route.",
+      "noteUk": "Атака починається під час уже розпочатого стрибка. Одне натискання може спрямувати Бонка головою вниз. Повторні натискання можуть подовжити стрибок."
+    },
+    "GAME-0747": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-085",
+        "SYS-122",
+        "ACT-096"
+      ],
+      "structural": [
+        "SYS-123",
+        "CON-144",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "INF-001",
+        "TIM-002"
+      ],
+      "noteEn": "One wheel changes the bridge while the viewpoint stays fixed. The connected layout lets Noor walk to a tapped point.",
+      "noteUk": "Коліщатко повертає міст, а ракурс лишається незмінним. Коли стежки сполучаються, Нур може дійти до вибраної дотиком точки."
+    },
+    "GAME-0748": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2056",
+        "ACT-008"
+      ],
+      "structural": [
+        "SYS-911",
+        "SYS-036"
+      ],
+      "supporting": [
+        "INF-003",
+        "TIM-003"
+      ],
+      "noteEn": "The ground approach releases the ceiling and costs a life. The jump bypasses the same tile and preserves the six egg marks.",
+      "noteUk": "Якщо ступити на плиту, каміння впаде й забере життя. Стрибок над тією самою плитою дає зберегти всі шість позначок."
+    },
+    "GAME-0749": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-721",
+        "SYS-010",
+        "SYS-011",
+        "SYS-012"
+      ],
+      "structural": [
+        "ACT-011",
+        "CON-020",
+        "OBJ-007"
+      ],
+      "supporting": [
+        "CON-001",
+        "INF-001",
+        "TIM-001"
+      ],
+      "noteEn": "One swap spends the allowance. Removing the cyan support makes the green match fall into place and leaves the field empty.",
+      "noteUk": "Одна перестановка витрачає весь ліміт. Бірюзова опора зникає, зелена панель падає в ряд, і після його очищення поле порожнє."
+    },
+    "GAME-0750": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-223",
+        "SYS-799",
+        "SYS-2057",
+        "INF-319"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "SYS-215",
+        "CON-324",
+        "CON-617",
+        "OBJ-029"
+      ],
+      "supporting": [
+        "ACT-190",
+        "SYS-578",
+        "INF-119",
+        "INF-142",
+        "TIM-003"
+      ],
+      "noteEn": "The gold rush offers a counter. The accepted parry itself unseats the general, then the on-foot fight still has to be won.",
+      "noteUk": "Жовтий наскок відкриває можливість контратаки. Успішне парирування саме збиває генерала з коня, а піший двобій ще треба виграти."
+    },
+    "GAME-0751": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2058",
+        "SYS-2059",
+        "SYS-2060",
+        "ACT-308"
+      ],
+      "structural": [
+        "ACT-290",
+        "CON-700",
+        "CON-701",
+        "SYS-1103",
+        "SYS-1104",
+        "INF-408",
+        "OBJ-002"
+      ],
+      "supporting": [
+        "SYS-320",
+        "SYS-365",
+        "TIM-003"
+      ],
+      "noteEn": "Each drop-off keeps the unpaid fare alive until every rider reaches their required stop. How many are still aboard affects later tricks.",
+      "noteUk": "Після кожної висадки оплата лишається незарахованою, доки всі пасажири не дістануться своїх адрес. Кількість людей у салоні впливає на чайові за наступні трюки."
+    },
+    "GAME-0752": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-957",
+        "SYS-2061",
+        "OBJ-014",
+        "INF-668"
+      ],
+      "structural": [
+        "SYS-146",
+        "SYS-1490",
+        "SYS-369"
+      ],
+      "supporting": [
+        "TIM-001"
+      ],
+      "noteEn": "The opening stroke moves the golfer. Each next stroke starts at the latest safe rest, and the flagged arrival resolves the hole.",
+      "noteUk": "Перший удар запускає гольфіста. Наступний починається з місця останньої безпечної зупинки. Досягнення прапорця завершує лунку."
+    },
+    "GAME-0753": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2062",
+        "INF-625",
+        "SYS-1285",
+        "TIM-018"
+      ],
+      "structural": [
+        "ACT-014",
+        "ACT-019",
+        "CON-034",
+        "CON-767",
+        "OBJ-029",
+        "INF-409"
+      ],
+      "supporting": [
+        "INF-119",
+        "CON-001",
+        "CON-011",
+        "SYS-299"
+      ],
+      "noteEn": "The defender’s forecast matters only if that defender survives the opening hit and can still reach the initiator. Healing and tile choice determine which orders are safe.",
+      "noteUk": "Прогноз захисника має значення, якщо він переживе перший удар і зможе дістати ініціатора. Лікування й вибір клітинки впливають на те, які команди безпечні."
+    },
+    "GAME-0754": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2063",
+        "SYS-2064",
+        "SYS-2066",
+        "OBJ-382"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "SYS-2065",
+        "SYS-2067",
+        "CON-767",
+        "SYS-045",
+        "TIM-003"
+      ],
+      "supporting": [
+        "SYS-911",
+        "CON-183",
+        "INF-001",
+        "SYS-2068",
+        "SYS-037",
+        "OBJ-002"
+      ],
+      "noteEn": "Every new tunnel changes where the digger and monsters can meet. Use a pump to control one body, or route several under the same rock.",
+      "noteUk": "Кожен новий тунель змінює місця, де копач може зустріти ворогів. Стримай одного насосом або заманюй кількох під один камінь."
+    },
+    "GAME-0755": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2069",
+        "ACT-295",
+        "CON-767",
+        "ACT-008"
+      ],
+      "structural": [
+        "CON-854",
+        "SYS-036",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-192"
+      ],
+      "noteEn": "A hit gives the next jump. Using the jump changes whether you can reach the second lantern or the landing.",
+      "noteUk": "Влучання дає наступний стрибок. Від того, коли стрибнеш, залежить, чи дістанеш другого ліхтаря або уступу."
+    },
+    "GAME-0756": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-958",
+        "ACT-089",
+        "SYS-2070",
+        "INF-669"
+      ],
+      "structural": [
+        "SYS-036"
+      ],
+      "supporting": [
+        "ACT-008"
+      ],
+      "noteEn": "A deliberate descent brings Conrad to an addressed world item. The item grants a recording before play resumes on the same shelf.",
+      "noteUk": "Спуск приводить Конрада до предмета, який можна підібрати. Після запису керування повертається на тому самому уступі."
+    },
+    "GAME-0757": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2071",
+        "CON-855",
+        "ACT-815",
+        "TIM-003"
+      ],
+      "structural": [
+        "ACT-008"
+      ],
+      "supporting": [
+        "INF-179"
+      ],
+      "noteEn": "Burrow changes which part of the visible route is traversable. Release after passing the fence to reach supported ground again.",
+      "noteUk": "Під землею Міна може пройти під цілою огорожею. Відпускання кнопки за огорожею дає стрибок і повертає її на тверду опору."
+    },
+    "GAME-0758": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2072",
+        "SYS-2073",
+        "SYS-2074",
+        "ACT-011"
+      ],
+      "structural": [
+        "CON-001",
+        "OBJ-329",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-001"
+      ],
+      "noteEn": "A matching run supplies thrust. What leaves the field determines both cleared space and outbound pressure.",
+      "noteUk": "Ряд однакових блоків дає тягу. Блоки, які вилітають за верхню межу, звільняють місце й поповнюють запас атаки."
+    },
+    "GAME-0759": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2075",
+        "INF-670",
+        "OBJ-383"
+      ],
+      "structural": [
+        "ACT-161"
+      ],
+      "supporting": [
+        "ACT-008"
+      ],
+      "noteEn": "The line marks a command available from the bank. One accepted use changes Afia’s height, resolves a strike and advances the lesson.",
+      "noteUk": "Лінія показує, що команду вже можна виконати з берега. Один прийнятий ривок переносить Афію нагору, завдає удару й завершує крок уроку."
+    },
+    "GAME-0760": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2076",
+        "ACT-761",
+        "SYS-369",
+        "TIM-003"
+      ],
+      "structural": [
+        "ACT-008"
+      ],
+      "supporting": [
+        "INF-258"
+      ],
+      "noteEn": "The jaw is a foothold only during its opening. Reach the wall before it closes, or repeat the climb from the restored rib screen.",
+      "noteUk": "Щелепа слугує опорою, поки паща відкрита. Встигни зачепитися за стіну до змикання. У разі поразки повтори підйом із ділянки з ребрами."
+    },
+    "GAME-0761": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-959",
+        "SYS-2077",
+        "SYS-112",
+        "ACT-087"
+      ],
+      "structural": [
+        "ACT-085",
+        "CON-136"
+      ],
+      "supporting": [
+        "INF-003",
+        "TIM-002"
+      ],
+      "noteEn": "Keep the lower catch raised while sliding the second contact into it. Once both contacts stay seated on release, the spotlight reveals the dollhouse.",
+      "noteUk": "Тримай нижній затискач піднятим, поки підсуваєш до нього верхній контакт. Щойно контакти з’єднаються й залишаться на місці після відпускання, прожектор освітить ляльковий будинок."
+    },
+    "GAME-0762": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-010",
+        "SYS-1187",
+        "CON-729",
+        "SYS-012",
+        "OBJ-007"
+      ],
+      "structural": [
+        "ACT-005",
+        "SYS-007",
+        "SYS-011",
+        "INF-005",
+        "SYS-006"
+      ],
+      "supporting": [
+        "ACT-006",
+        "SYS-009",
+        "CON-001",
+        "CON-007",
+        "CON-008",
+        "INF-001",
+        "SYS-004",
+        "OBJ-002",
+        "TIM-003"
+      ],
+      "noteEn": "Set up a colour line around a fixed virus. The unmatched capsule half can fall, start another match and help empty the bottle of viruses.",
+      "noteUk": "Склади одноколірний ряд із нерухомим вірусом. Половинка, що вціліла, може впасти, утворити ще один ряд і допомогти прибрати решту вірусів."
+    },
+    "GAME-0763": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2078",
+        "ACT-960",
+        "SYS-061",
+        "OBJ-025"
+      ],
+      "structural": [
+        "SYS-192",
+        "ACT-048",
+        "CON-136",
+        "CON-233"
+      ],
+      "supporting": [
+        "INF-001",
+        "ACT-008",
+        "TIM-002"
+      ],
+      "noteEn": "One converter opens different routes depending on its two inputs. Move both cubes out, restore green and hold both plates to reach the scanner.",
+      "noteUk": "Той самий перетворювач відкриває різні проходи залежно від двох вхідних променів. Винеси обидва куби, віднови зелений промінь і притисни дві плити, щоб дістатися сканера."
+    },
+    "GAME-0764": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2079",
+        "SYS-2080",
+        "ACT-596"
+      ],
+      "structural": [
+        "ACT-008",
+        "CON-854",
+        "CON-113"
+      ],
+      "supporting": [
+        "INF-258",
+        "TIM-003"
+      ],
+      "noteEn": "Catch and climb the high lip first. Then build a run and jump from the right platform to a supported landing beyond the spikes.",
+      "noteUk": "Спершу ухопися за високий уступ і підтягнися. Далі розбіжися на правому майданчику й стрибни на тверду підлогу за шипами."
+    },
+    "GAME-0765": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "TIM-048",
+        "SYS-2082",
+        "SYS-2081"
+      ],
+      "structural": [
+        "ACT-019",
+        "ACT-189",
+        "SYS-1963"
+      ],
+      "supporting": [
+        "CON-351",
+        "INF-061"
+      ],
+      "noteEn": "The focused salience review follows each sparring choice through shared execution. Spacing and an early hit change what Father can finish.",
+      "noteUk": "У спарингу важливо, що станеться, коли обидві дії почнуться одночасно. Відстань допомагає вийти з-під удару, а раннє влучання може перервати атаку."
+    },
+    "GAME-0766": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-961",
+        "SYS-2083",
+        "SYS-2084"
+      ],
+      "structural": [
+        "CON-909",
+        "ACT-962",
+        "ACT-963",
+        "ACT-232"
+      ],
+      "supporting": [
+        "INF-002",
+        "INF-117",
+        "TIM-002"
+      ],
+      "noteEn": "The focused salience review follows one crafted card into the first interpretation choice. The typed return matters for later craft decisions.",
+      "noteUk": "Спершу збери карту. Після витягування карта й питання визначать доступні тлумачення. Енергію за вибрану відповідь можна витратити на наступні карти."
+    },
+    "GAME-0767": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "ACT-964",
+        "SYS-1925",
+        "SYS-2085",
+        "SYS-2086",
+        "OBJ-029"
+      ],
+      "structural": [
+        "ACT-008",
+        "SYS-036",
+        "SYS-045",
+        "SYS-2087"
+      ],
+      "supporting": [
+        "SYS-037",
+        "CON-183",
+        "TIM-003"
+      ],
+      "noteEn": "The focused review follows a free walker through capture, rise and separate defeat. Contact pickups change the score but do not open the next screen.",
+      "noteUk": "Простеж, як вільний ворог потрапляє в бульбашку, піднімається в ній і зазнає поразки після розриву. Збирання предметів додає очки. Для переходу треба здолати всіх ворогів."
+    },
+    "GAME-0768": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2089",
+        "SYS-2088",
+        "SYS-1963"
+      ],
+      "structural": [
+        "ACT-061",
+        "CON-094",
+        "CON-767",
+        "CON-011",
+        "OBJ-029"
+      ],
+      "supporting": [
+        "CON-001",
+        "INF-001",
+        "TIM-002"
+      ],
+      "noteEn": "The first attack extends the hand. Focus pays for the advance, which leaves the fighter in reach for the finishing Jab.",
+      "noteUk": "Перший удар додає карти. «Зосередження» дає імпульс на зближення, після якого ворог опиняється в межах дальності завершального удару."
+    },
+    "GAME-0769": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2090",
+        "ACT-965",
+        "SYS-2091",
+        "SYS-2092",
+        "OBJ-377"
+      ],
+      "structural": [
+        "SYS-2093",
+        "CON-068",
+        "SYS-1846",
+        "ACT-008",
+        "SYS-036"
+      ],
+      "supporting": [
+        "INF-192",
+        "SYS-037",
+        "TIM-003"
+      ],
+      "noteEn": "The clock starts with the grip. The shake frees the guide and changes the route. Launch and jump back to the original gate before the timer expires.",
+      "noteUk": "Відлік починається, коли Варіо схоплює клітку. Струшування звільняє мерфла й змінює маршрут. Скористайся розгоном і повернися до початкової брами вчасно."
+    },
+    "GAME-0770": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2094",
+        "SYS-2095",
+        "INF-671",
+        "OBJ-384"
+      ],
+      "structural": [
+        "ACT-341",
+        "ACT-232"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-002"
+      ],
+      "noteEn": "The suitcase covers conceal objects in layers. A postcard in the diary hides a key. Discussing the find with Opal starts the trip.",
+      "noteUk": "Під тканиною у валізі сховані окремі знахідки. Листівка в щоденнику ховає ключ. Після розмови про знахідку з Опал починається поїздка."
+    },
+    "GAME-0771": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-1475",
+        "INF-672",
+        "SYS-2096",
+        "SYS-2097",
+        "OBJ-385"
+      ],
+      "structural": [
+        "ACT-106",
+        "INF-501",
+        "ACT-761"
+      ],
+      "supporting": [
+        "ACT-008",
+        "SYS-036",
+        "INF-192",
+        "TIM-003"
+      ],
+      "noteEn": "The lesson gives you the moves. Their timing changes your form, and the transformed body can climb back to the upper passage.",
+      "noteUk": "Джинія навчає рухів. Виконай їх у такт, щоб перетворитися, а тоді видерися стіною до верхнього проходу."
+    },
+    "GAME-0772": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2098",
+        "SYS-2099",
+        "SYS-2100",
+        "OBJ-386",
+        "TIM-049"
+      ],
+      "structural": [
+        "SYS-2101",
+        "SYS-2102",
+        "SYS-063",
+        "CON-910",
+        "ACT-341",
+        "SYS-011",
+        "INF-673"
+      ],
+      "supporting": [
+        "ACT-008",
+        "CON-001",
+        "INF-001",
+        "TIM-003"
+      ],
+      "noteEn": "Plan connected hits and potion access while pieces fall. Defeats bring in the door. Spend one key and move through it before the board closes in.",
+      "noteUk": "Плануй удари по групах і шлях до зілля, поки падають об’єкти. Після достатньої кількості перемог на поле падають двері. Витрать один ключ і пройди крізь них, поки на полі є місце."
+    },
+    "GAME-0773": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2104",
+        "INF-674",
+        "OBJ-387"
+      ],
+      "structural": [
+        "ACT-532",
+        "SYS-2103",
+        "CON-911"
+      ],
+      "supporting": [
+        "ACT-341",
+        "TIM-002"
+      ],
+      "noteEn": "The egg gives a four-note cue. Once the distaff and the egg are ready, replay that cue to hatch Hetchel.",
+      "noteUk": "Яйце дає підказку з чотирьох нот. Підбери жезл, підійди до яйця й повтори ці ноти, щоб Гетчел вилупилася."
+    },
+    "GAME-0774": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-1022",
+        "CON-680",
+        "OBJ-218"
+      ],
+      "structural": [
+        "ACT-341",
+        "CON-068",
+        "INF-383",
+        "INF-675"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-003"
+      ],
+      "noteEn": "Use small pickups to grow the ball and open up larger pickups. Reach 15 cm within the clock, then keep rolling for a larger final result.",
+      "noteUk": "Збирай дрібні предмети, поки куля не зможе підхопити більші. Досягни 15 см до кінця відліку й коти далі, щоб збільшити кінцевий розмір."
+    },
+    "GAME-0775": {
+      "reviewed": "2026-11-27",
+      "defining": [
+        "SYS-2105",
+        "INF-676",
+        "INF-393"
+      ],
+      "structural": [
+        "ACT-107",
+        "SYS-1280",
+        "OBJ-335"
+      ],
+      "supporting": [
+        "TIM-002"
+      ],
+      "noteEn": "Revisit a question after thinking through the cases. Open the notebook to see which case facts were retained.",
+      "noteUk": "Зістав справи й повернися до запитання. Відкрий записник, щоб побачити, які відомості гра зберегла."
+    },
+    "GAME-0776": {
+      "reviewed": "2026-11-28",
+      "defining": [
+        "SYS-2106",
+        "INF-677"
+      ],
+      "structural": [
+        "ACT-087",
+        "ACT-341",
+        "OBJ-388"
+      ],
+      "supporting": [
+        "TIM-003"
+      ],
+      "noteEn": "Add fuel before starting. Check the watch to see how much of the powered lighting window remains.",
+      "noteUk": "Заправ генератор перед запуском. Звір годинник, щоб дізнатися, скільки ще працюватимуть лампи."
+    },
+    "GAME-0777": {
+      "reviewed": "2026-11-28",
+      "defining": [
+        "CON-468",
+        "OBJ-389"
+      ],
+      "structural": [
+        "ACT-318",
+        "SYS-549",
+        "ACT-139",
+        "SYS-550",
+        "ACT-121",
+        "SYS-552"
+      ],
+      "supporting": [
+        "ACT-316",
+        "SYS-551",
+        "SYS-553",
+        "CON-466",
+        "CON-467",
+        "CON-469",
+        "INF-224",
+        "TIM-003"
+      ],
+      "noteEn": "Spend wood to open gathering routes and reserve enough food to start the research. The scenario credits the finished age change.",
+      "noteUk": "Витрать деревину на споруди для збору ресурсів і відклади їжу для дослідження. Перемогу зарахують після переходу до нової доби."
     }
   }
 }

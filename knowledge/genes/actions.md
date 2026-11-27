@@ -1,5 +1,187 @@
 # Action Genes
 
+## ACT-965 — Shake a motion controller while gripping an eligible stage target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the character is already gripping a compatible subject, the player shakes the motion controller to apply the subject’s held-shake interaction. The grip provides the input context and does not itself apply the shake.
+- Includes: Grip a Merfle cage and shake the Wii Remote while the cage is held.
+- Excludes: Repeated directional button presses, shaking the controller to hit the ground from an unheld state, a release-to-throw command and assuming the gesture sensing threshold.
+- Parameters: Controller motion, eligible held subject, active grip, timing and resulting interaction.
+- Evidence: [Wario Land: The Shake Dimension decomposition](../games/s-z/wario-land-the-shake-dimension.md), WSD-003. The Nintendo booklet identifies the controller gesture. The release frames corroborate its object and resulting state.
+- Novelty: first isolated for `GAME-0769`. See [TAXONOMY_CHANGE_511](../../research/taxonomy-changes/TAXONOMY_CHANGE_511.md). No external novelty claim.
+
+## ACT-964 — Blow a short-range bubble to capture an eligible enemy
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player emits a bubble in the avatar’s facing direction. It can capture an eligible free enemy during its brief shot phase. Capture changes the enemy’s state without defeating it.
+- Includes: Fire toward a walker on the same tier and see it become enclosed in the bubble.
+- Excludes: A conventional damage shot, a lasting cage placed at a distant coordinate, leaving an object for another creature to enter voluntarily and bursting an already occupied bubble.
+- Parameters: Facing, shot origin, capture window, traversal, contact and enemy eligibility.
+- Evidence: [Bubble Bobble decomposition](../games/a-f/bubble-bobble.md), BB-002. The arcade operator instructions and the played opening identify the separate bubble shot and its result.
+- Novelty: first isolated for `GAME-0767`. See [TAXONOMY_CHANGE_509](../../research/taxonomy-changes/TAXONOMY_CHANGE_509.md). No external novelty claim.
+
+## ACT-963 — Assign a revealed deck card to the current reading question
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After an eligible deck card has been revealed, the player confirms that card for a declared question slot. The assignment supplies a card for interpretation and is separate from choosing or speaking an interpretation.
+- Includes: Assign the revealed Standing Ovation card to Desire, or the revealed Lethargy card to Past in the other opening run.
+- Excludes: Choosing an arbitrary identity from the deck, resolving the proposed answer immediately on draw, playing a combat effect and submitting a player-authored sentence.
+- Parameters: Revealed card, current question, assignment control, occupied slot and separate interpretation choice.
+- Evidence: [The Cosmic Wheel Sisterhood decomposition](../games/s-z/the-cosmic-wheel-sisterhood.md), CWS-004. The Switch account and both commercial recordings show separate draw, Assign and Read steps.
+- Novelty: first isolated for `GAME-0766`. See [TAXONOMY_CHANGE_508](../../research/taxonomy-changes/TAXONOMY_CHANGE_508.md). No external novelty claim.
+
+## ACT-962 — Transform supplied component images on a card before finishing it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before confirming the design, the player can place, move, rotate, scale, duplicate and reorder images provided by the already selected component sets. These edits change the pictured arrangement without selecting a new component identity.
+- Includes: Move a wing image in front of the figure, adjust its size and place another copy from the same Symbol set.
+- Excludes: Buying a new component, assigning an interpretation, fitting nonoverlapping tiles into prescribed cells and directly editing the rules written on the card.
+- Parameters: Image instance, authored source set, position, scale, rotation, layer depth and finish boundary.
+- Evidence: [The Cosmic Wheel Sisterhood decomposition](../games/s-z/the-cosmic-wheel-sisterhood.md), CWS-003. Released collage frames and the creators’ account distinguish available art pieces from authored component metadata.
+- Novelty: first isolated for `GAME-0766`. See [TAXONOMY_CHANGE_508](../../research/taxonomy-changes/TAXONOMY_CHANGE_508.md). No external novelty claim.
+
+## ACT-961 — Choose one authored component for each required card-design role
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player fills the new card’s separate design roles by successively choosing one eligible entry from each authored list. The chosen entries supply the image sets and meaning-bearing component identities for a single card.
+- Includes: Choose one Sphere, one Arcane and one Symbol set in the opening Cosmic Wheel Sisterhood creation sequence.
+- Excludes: Inheriting sampled combat statistics from defeated-run cards, selecting a complete known recipe, recolouring a cosmetic frame and editing the placement of already supplied images.
+- Parameters: Role order, role catalogue, selected entry, allowed cost and unfinished card.
+- Evidence: [The Cosmic Wheel Sisterhood decomposition](../games/s-z/the-cosmic-wheel-sisterhood.md), CWS-002 and CWS-003. Released-game traces and a firsthand Switch play account establish the three distinct role choices.
+- Novelty: first isolated for `GAME-0766`. See [TAXONOMY_CHANGE_508](../../research/taxonomy-changes/TAXONOMY_CHANGE_508.md). No external novelty claim.
+
+## ACT-960 — Assign source and receiver links before installing a carried relay
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While holding a reusable movable relay, the player individually selects or removes addressed input sources and output receivers. Placing the relay commits the selected connection set to the active scene.
+- Includes: Select two beam emitters and one receiver on the carried RGB converter, set it down to use those choices, then pick it up and revise them for the next barrier.
+- Excludes: Carrying without assigning links, connecting one stationary circuit while setting a threshold, and tracing a physical path manually.
+- Parameters: Held relay, selectable endpoints, removal or clear operation, placement commit and retained supported link state.
+- Evidence: [The Talos Principle 2 decomposition](../games/s-z/the-talos-principle-2.md), TTP2-002–TTP2-004. The repeated held configuration and placed outcomes distinguish selection from activation.
+- Novelty: first isolated for `GAME-0763`. See [TAXONOMY_CHANGE_505](../../research/taxonomy-changes/TAXONOMY_CHANGE_505.md). No external novelty claim.
+
+## ACT-959 — Hold one guided part while moving a second part independently
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Maintain a first input on one guided part at an intermediate position while directing a second concurrent input to move a different guided part into engagement.
+- Includes: Keep the lower spotlight catch raised with one touch while a second touch slides the upper contact into it.
+- Excludes: Alternating two separately completed moves, moving one part with two touches, and independent inputs that need only start together.
+- Parameters: Held part, maintained position, independent moving input, second guided part and engagement.
+- Evidence: [The Room: Old Sins decomposition](../games/s-z/the-room-old-sins.md), OSN-003–OSN-004. The photographed screen and overlapping touches distinguish the held and moving inputs.
+- Novelty: first isolated for `GAME-0761`. See [TAXONOMY_CHANGE_504](../../research/taxonomy-changes/TAXONOMY_CHANGE_504.md). No external novelty claim.
+
+## ACT-958 — Enter a hanging descent from the current supporting lip
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: From supported footing at an eligible lip, the player commands a downward transition into a hanging pose at the same edge. A release continues the descent toward lower support.
+- Includes: Descend from the upper branch lip in Flashback, hang at the edge in the screen below, then settle on the intermediate shelf by the first Holocube.
+- Excludes: Catching the far edge of a jump, continuously steering on a climbable wall, walking off into a free fall, or climbing by lowering a tether.
+- Parameters: Starting support, eligible lip, downward input, hanging phase, release and lower surface.
+- Evidence: [Flashback decomposition](../games/a-f/flashback.md), FLA-002. The original Genesis booklet and attributed footage delimit the rule.
+- Novelty: first isolated for `GAME-0756`. See [TAXONOMY_CHANGE_499](../../research/taxonomy-changes/TAXONOMY_CHANGE_499.md). No external novelty claim.
+
+## ACT-957 — Pull back and release a shot from the current lie
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before a shot, the player draws back to choose a direction and amount of force. Releasing the gesture applies one impulse from the designated body’s current playable position.
+- Includes: Draw back and release again from the position where the golfer stops on the green in WHAT THE GOLF?.
+- Excludes: A launcher with a fixed origin, a weapon shot with separately set force, a jump from a prescribed anchor, or a movement command held during travel.
+- Parameters: Current lie, designated body, pull direction, pull extent, release and one applied impulse.
+- Evidence: [WHAT THE GOLF? decomposition](../games/s-z/what-the-golf.md), WTG-002 and WTG-004.
+- Novelty: first isolated for `GAME-0752`. See [TAXONOMY_CHANGE_495](../../research/taxonomy-changes/TAXONOMY_CHANGE_495.md). No external novelty claim.
+
+## ACT-956 — Adjust and commit a free-aim shot from a stationed tactical actor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While an actor is available in the current tactical phase, rotate its equipped weapon through legal directions from its settled position. A separate fire input commits the chosen line into projectile resolution and uses the shot permission of that actor.
+- Includes: Daisy holds her elevated position, adjusts the rifle toward the sloping roof and confirms Fire during the Royal Navy Shipyard encounter.
+- Excludes: Selecting an enemy by name or tile and delegating aim, changing the launch position while aiming, steering the projectile after release, or setting a thrown tool’s release strength or fuse.
+- Parameters: Active actor, fixed aim origin for the command, available weapon angle, fire input and retained turn authority.
+- Evidence: [SteamWorld Heist II decomposition](../games/s-z/steamworld-heist-ii.md), SWH2-002 to SWH2-004. The official gameplay description and the two attributed Switch recordings delimit this rule.
+- Novelty: first isolated for `GAME-0745`. See [TAXONOMY_CHANGE_490](../../research/taxonomy-changes/TAXONOMY_CHANGE_490.md). No external novelty claim.
+
+## ACT-955 — Turn a physical controller to steer a tool along a bounded arc
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Turn the handheld or motion controller in its screen plane to steer a virtual tool along the current target’s anchored arc. Turning back drives it in the other direction within that sweep.
+- Includes: Rotate the Game Boy Advance like a steering wheel to sweep the electric razor up either side of the fixed jaw in Cutting It Close.
+- Excludes: Changing the stage slope, steering an automatically advancing avatar, resetting a neutral orientation, rotating a character with an attached tool, or moving an unconstrained screen pointer.
+- Parameters: Physical turn direction, controller calibration, virtual pivot and available arc.
+- Evidence: [WarioWare: Twisted! decomposition](../games/s-z/warioware-twisted.md), WWT-002 to WWT-004. The Nintendo manual and the two attributed gameplay traces delimit this rule.
+- Novelty: first isolated for `GAME-0744`. See [TAXONOMY_CHANGE_489](../../research/taxonomy-changes/TAXONOMY_CHANGE_489.md). No external novelty claim.
+
+## ACT-954 — Sustain the prompted recovery input after a traversal grip interruption
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the current traversal has already been interrupted into a distinct hanging or slipping state, hold the prompted control until the recovery commits. The action addresses the current grip incident without selecting a different anchor.
+- Includes: When Caz hangs on the Under Rig beam after a jolt, hold the indicated left trigger through the grip recovery.
+- Excludes: Initiating an ordinary ledge catch, selecting a new grip target, general climbing, a combat wake-up command or repeatedly tapping through a separate obstacle.
+- Parameters: Pending slip state, current support, mapped hold control and committed recovery.
+- Evidence: [Still Wakes the Deep decomposition](../games/s-z/still-wakes-the-deep.md), SWD-003 to SWD-005. The official release documentation and the attributed room captures delimit this rule.
+- Novelty: first isolated for `GAME-0743`. See [TAXONOMY_CHANGE_488](../../research/taxonomy-changes/TAXONOMY_CHANGE_488.md). No external novelty claim.
+
+## ACT-953 — Jump to another discrete fighting lane during live control
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use a dedicated depth command to jump from the current fighting lane to a separately occupiable lane while the encounter remains active. Ordinary movement and strikes can then resume at the resulting depth.
+- Includes: In Guardian Heroes, switch one lane toward the far or near side with the default shoulder controls during the opening headquarters fight.
+- Excludes: Continuously steering across belt-scroll depth, an ordinary jump within the same lane, a track transfer restricted to an authored portal, or moving between rows by taking a tactical turn.
+- Parameters: Origin lane, destination lane, depth command, adjacency rule, jump state and resumed control.
+- Evidence: [Guardian Heroes decomposition](../games/g-l/guardian-heroes.md), GH-002 to GH-004. The official release documentation and the attributed room captures delimit this rule.
+- Novelty: first isolated for `GAME-0742`. See [TAXONOMY_CHANGE_487](../../research/taxonomy-changes/TAXONOMY_CHANGE_487.md). No external novelty claim.
+
+## ACT-952 — Activate a selected eligible destination rift from a distance
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player directs attention to an eligible authored rift visible from the current position and uses a dedicated control to commit remote transfer to its arrival support.
+- Includes: In Megalopolis, face the gold Rift Tether marker next to the circulating cargo and press L1 from the station platform to board.
+- Excludes: Stepping into a source portal, extending a grappling line and choosing its release, placing a new portal and freely selecting unmarked coordinates.
+- Parameters: Addressed rift, current position, aim, control and arrival support
+- Evidence: [Ratchet & Clank: Rift Apart decomposition](../games/m-r/ratchet-and-clank-rift-apart.md), RA-002 to RA-005. The official release documentation and the attributed opening captures delimit this rule.
+- Novelty: first isolated for `GAME-0739`. See [TAXONOMY_CHANGE_485](../../research/taxonomy-changes/TAXONOMY_CHANGE_485.md). No external novelty claim.
+
 ## ACT-951 — Aim and release a leap from one eligible foothold to another
 
 - Lifecycle: `Active`

@@ -47,10 +47,13 @@
 - [`GAME-0411` — Bejeweled 3](../games/a-f/bejeweled-3.md)
 - [`GAME-0623` — "Blue Lightning"](../games/a-f/blue-lightning.md)
 - [`GAME-0369` — Carcassonne](../games/a-f/carcassonne.md)
+- [`GAME-0751` — "Crazy Taxi 2"](../games/a-f/crazy-taxi-2.md)
 - [`GAME-0415` — Crazy Taxi](../games/a-f/crazy-taxi.md)
 - [`GAME-0021` — Cut the Rope](../games/a-f/cut-the-rope.md)
 - [`GAME-0503` — Dance Central](../games/a-f/dance-central.md)
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0020` — Dorfromantik](../games/a-f/dorfromantik.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0345` — "Duck Hunt"](../games/a-f/duck-hunt.md)
 - [`GAME-0650` — Einhänder](../games/a-f/einhander.md)
@@ -244,11 +247,13 @@
 
 - [`GAME-0465` — Boom Blox](../games/a-f/boom-blox.md)
 - [`GAME-0109` — Candy Crush Saga](../games/a-f/candy-crush-saga.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0060` — HOOK](../games/g-l/hook.md)
 - [`GAME-0070` — Inertia](../games/g-l/inertia.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 - [`GAME-0342` — "PAC-MAN"](../games/m-r/pac-man.md)
+- [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
 - [`GAME-0114` — Peggle Deluxe](../games/m-r/peggle-deluxe.md)
 - [`GAME-0731` — "Pengo"](../games/m-r/pengo.md)
 - [`GAME-0009` — Royal Match](../games/m-r/royal-match.md)
@@ -256,6 +261,7 @@
 - [`GAME-0657` — "Spire Blast"](../games/s-z/spire-blast.md)
 - [`GAME-0387` — Super Bomberman](../games/s-z/super-bomberman.md)
 - [`GAME-0529` — Tetris Effect](../games/s-z/tetris-effect.md)
+- [`GAME-0744` — "WarioWare: Twisted!"](../games/s-z/warioware-twisted.md)
 
 ## OBJ-008
 
@@ -415,6 +421,7 @@
 - [`GAME-0726` — "Soul Bubbles"](../games/s-z/soul-bubbles.md)
 - [`GAME-0421` — The Incredible Machine](../games/s-z/the-incredible-machine.md)
 - [`GAME-0547` — Walkabout Mini Golf](../games/s-z/walkabout-mini-golf.md)
+- [`GAME-0752` — "WHAT THE GOLF?"](../games/s-z/what-the-golf.md)
 - [`GAME-0493` — Where's My Water?](../games/s-z/wheres-my-water.md)
 - [`GAME-0521` — Wii Sports Resort](../games/s-z/wii-sports-resort.md)
 
@@ -680,6 +687,7 @@
 - [`GAME-0111` — Myst](../games/m-r/myst.md)
 - [`GAME-0440` — Scribblenauts](../games/s-z/scribblenauts.md)
 - [`GAME-0038` — The Swapper](../games/s-z/the-swapper.md)
+- [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 
 ## OBJ-026
@@ -735,6 +743,7 @@
 - [`GAME-0212` — Half-Life 2](../games/g-l/half-life-2.md)
 - [`GAME-0112` — Human: Fall Flat](../games/g-l/human-fall-flat.md)
 - [`GAME-0098` — Hyperbolica](../games/g-l/hyperbolica.md)
+- [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
 - [`GAME-0436` — Journey](../games/g-l/journey.md)
 - [`GAME-0552` — Jusant](../games/g-l/jusant.md)
@@ -747,6 +756,7 @@
 - [`GAME-0575` — Metal Gear Acid](../games/m-r/metal-gear-acid.md)
 - [`GAME-0339` — Metal Gear Solid](../games/m-r/metal-gear-solid.md)
 - [`GAME-0614` — "Mole Mania"](../games/m-r/mole-mania.md)
+- [`GAME-0747` — "Monument Valley 3"](../games/m-r/monument-valley-3.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
@@ -759,6 +769,7 @@
 - [`GAME-0737` — "Pullblox"](../games/m-r/pullblox.md)
 - [`GAME-0722` — "QuackShot Starring Donald Duck"](../games/m-r/quackshot-starring-donald-duck.md)
 - [`GAME-0334` — Quake](../games/m-r/quake.md)
+- [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
 - [`GAME-0280` — Resident Evil 2 (2019 remake)](../games/m-r/resident-evil-2-2019.md)
 - [`GAME-0348` — "Resident Evil: Director’s Cut"](../games/m-r/resident-evil-directors-cut.md)
 - [`GAME-0512` — Resident Evil Requiem](../games/m-r/resident-evil-requiem.md)
@@ -772,6 +783,7 @@
 - [`GAME-0417` — Sly Cooper and the Thievius Raccoonus](../games/s-z/sly-cooper-and-the-thievius-raccoonus.md)
 - [`GAME-0548` — Space Station Silicon Valley](../games/s-z/space-station-silicon-valley.md)
 - [`GAME-0213` — "STAR WARS Jedi: Fallen Order"](../games/s-z/star-wars-jedi-fallen-order.md)
+- [`GAME-0743` — "Still Wakes the Deep"](../games/s-z/still-wakes-the-deep.md)
 - [`GAME-0599` — "Sword of the Sea"](../games/s-z/sword-of-the-sea.md)
 - [`GAME-0426` — Tearaway](../games/s-z/tearaway.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
@@ -834,6 +846,7 @@
 - [`GAME-0620` — Alien Soldier](../games/a-f/alien-soldier.md)
 - [`GAME-0719` — "Alisia Dragoon"](../games/a-f/alisia-dragoon.md)
 - [`GAME-0110` — Angry Birds Classic](../games/a-f/angry-birds-classic.md)
+- [`GAME-0767` — "Bubble Bobble"](../games/a-f/bubble-bobble.md)
 - [`GAME-0601` — "Cassette Beasts"](../games/a-f/cassette-beasts.md)
 - [`GAME-0144` — Clair Obscur: Expedition 33](../games/a-f/clair-obscur-expedition-33.md)
 - [`GAME-0277` — Cuphead](../games/a-f/cuphead.md)
@@ -844,6 +857,7 @@
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0626` — "Fuga: Melodies of Steel"](../games/a-f/fuga-melodies-of-steel.md)
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
 - [`GAME-0489` — Golden Sun](../games/g-l/golden-sun.md)
@@ -853,6 +867,7 @@
 - [`GAME-0517` — Homeworld](../games/g-l/homeworld.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 - [`GAME-0627` — "Killer7"](../games/g-l/killer7.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0688` — "Lunar: Silver Star Story Complete"](../games/g-l/lunar-silver-star-story-complete.md)
 - [`GAME-0652` — Mega Man Battle Network](../games/m-r/mega-man-battle-network.md)
@@ -862,6 +877,7 @@
 - [`GAME-0577` — People of Note](../games/m-r/people-of-note.md)
 - [`GAME-0670` — "Phantom Dust"](../games/m-r/phantom-dust.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0691` — "REPLACED"](../games/m-r/replaced.md)
 - [`GAME-0549` — Roto Force](../games/m-r/roto-force.md)
 - [`GAME-0618` — Shining Force III](../games/s-z/shining-force-iii.md)
@@ -3719,6 +3735,7 @@ Stage 1 West Coast у Need for Speed: The Run від 211-го місця чер�
 
 ### Ігри-носії
 
+- [`GAME-0746` — "Bonk's Adventure"](../games/a-f/bonks-adventure.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
 - [`GAME-0706` — "Kula World"](../games/g-l/kula-world.md)
 - [`GAME-0270` — Risk of Rain 2](../games/m-r/risk-of-rain-2.md)
@@ -4160,6 +4177,7 @@ Grounded від першого керування біля Kid Case до зав�
 
 ### Ігри-носії
 
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 
 ## OBJ-185
@@ -4881,6 +4899,7 @@ Surface Tension у Marvel’s Spider-Man 2 від першого керуван�
 ### Ігри-носії
 
 - [`GAME-0376` — Katamari Damacy REROLL](../games/g-l/katamari-damacy-reroll.md)
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
 
 ## OBJ-219
 
@@ -7106,6 +7125,7 @@ Heat 1 гри R4 через обидві гонки по два кола й пе
 ### Ігри-носії
 
 - [`GAME-0641` — "Bushido Blade"](../games/a-f/bushido-blade.md)
+- [`GAME-0758` — "Meteos"](../games/m-r/meteos.md)
 - [`GAME-0607` — "Mischief Makers"](../games/m-r/mischief-makers.md)
 - [`GAME-0643` — "Rocket Knight Adventures"](../games/m-r/rocket-knight-adventures.md)
 - [`GAME-0658` — "Unicorn Overlord"](../games/s-z/unicorn-overlord.md)
@@ -7234,6 +7254,7 @@ Heat 1 гри R4 через обидві гонки по два кола й пе
 
 ### Ігри-носії
 
+- [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
 - [`GAME-0624` — "Paradise Killer"](../games/m-r/paradise-killer.md)
 
 ## OBJ-336
@@ -8117,6 +8138,7 @@ Heat 1 гри R4 через обидві гонки по два кола й пе
 ### Ігри-носії
 
 - [`GAME-0728` — "Metal Warriors"](../games/m-r/metal-warriors.md)
+- [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
 
 ## OBJ-378
 
@@ -8159,3 +8181,213 @@ Heat 1 гри R4 через обидві гонки по два кола й пе
 ### Ігри-носії
 
 - [`GAME-0736` — "Bomb Rush Cyberfunk"](../games/a-f/bomb-rush-cyberfunk.md)
+
+## OBJ-380
+
+- Назва: Вихід із сутички через сюжетну втечу за живих ворогів
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Дістанься до місця виходу живим і пройди сюжетний перехід до наступної сцени. У початковій сутичці можуть залишитися живі вороги.
+
+### Включає
+
+У Guardian Heroes загін виходить зі штабу на вулицю після підходу праворуч. Безпосередньо перед переходом на екрані ще видно здоров’я ворогів.
+
+### Виключає
+
+Відкриття виходу лише після перемоги над усіма ворогами, збирання окремого жетона виходу, тренувальний бій без вимоги перемогти та підсумок виживання лише за завершенням таймера.
+
+### Ігри-носії
+
+- [`GAME-0742` — "Guardian Heroes"](../games/g-l/guardian-heroes.md)
+
+## OBJ-381
+
+- Назва: Зустріч із визначеним союзником і завершення бою для отримання нового наказу
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Дістанься визначеного союзника передбаченим підходом. Зустріч додає союзника до керованої команди, поки бій у приміщенні ще триває. Знешкодь решту ворогів і збережи потрібних членів екіпажу, щоб отримати новий наказ у тій самій місії.
+
+### Включає
+
+На верфі Королівського флоту Дейзі зустрічає Веслі, і ним можна керувати ще під час бою в ливарній залі. Після поразки решти вартових капітан ставить завдання повернути підводний човен, поки обидва члени екіпажу ще в залі.
+
+### Виключає
+
+Найм між місіями, захоплення ворога, завершення бою лише зустріччю із союзником, звільнення нерухомого полоненого після перемоги над усіма вартовими та завершення всієї місії евакуацією.
+
+### Ігри-носії
+
+- [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
+
+## OBJ-382
+
+- Назва: Завершити раунд перемогами або втечею останнього ворога
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Наступний раунд починається, коли на полі не лишається жодного невирішеного ворога з початкової скінченної групи. Переможені зникають із поля. Останній може натомість утекти через визначений вихід. Тоді він більше не заважає завершенню, але очок за перемогу над ним не дають.
+
+### Включає
+
+Перший раунд може завершитися після того, як усі вороги луснуть або їх придавить камінь. Оригінальні правила також дозволяють останньому ворогу втекти через лівий край поверхні.
+
+### Виключає
+
+Обов’язкова перемога над кожним ворогом, вихід, до якого мусить дістатися гравець, таймер виживання або довільна втеча, поки на полі ще є кілька обов’язкових ворогів.
+
+### Ігри-носії
+
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
+
+## OBJ-383
+
+- Назва: Зарахувати крок уроку після застосування заданого вміння до позначеної цілі
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Навчальний крок просить застосувати конкретне вміння до позначеної цілі. Успішне застосування зараховує цей крок і змінює наступну вказівку, а звичайна гра триває.
+
+### Включає
+
+Перший крок уроку завершується, коли Афія ривком крізь простір вражає позначеного вартового. Далі з’являється завдання дістатися руїн вежі.
+
+### Виключає
+
+Завершення всього навчання чи місії, саме лише закриття вікна підказки або завдання усунути супротивника, де спосіб дії не має значення.
+
+### Ігри-носії
+
+- [`GAME-0759` — "Shadow Gambit: The Cursed Crew"](../games/s-z/shadow-gambit-the-cursed-crew.md)
+
+## OBJ-384
+
+- Назва: Відкрити знахідку й обговорити наступне місце, щоб продовжити розділ
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Відкрий визначену знахідку в поточному епізоді й заверши розмову про наступне місце, яка стає доступною після огляду. Епізод завершується переходом до заданої наступної сцени після розмови.
+
+### Включає
+
+Знайди ключ у червоному щоденнику й поговори з Опал про літній будинок, доки не відкриється сцена в дорозі.
+
+### Виключає
+
+Додаткові коментарі про предмет, фізичне відкривання наступної локації отриманим предметом, вибір пункту на мапі й припущення, що кожна репліка має інший наслідок.
+
+### Ігри-носії
+
+- [`GAME-0770` — "Open Roads"](../games/m-r/open-roads.md)
+
+## OBJ-385
+
+- Назва: Вивчити нову подобу й скористатися нею, щоб повернутися до проходу
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Заверши навчання на місці, набудь вивченої подоби й дістанься визначеного проходу назад завдяки її особливому способу руху. Після самого навчання шлях іще треба пройти.
+
+### Включає
+
+Вивчи танець мавпочки в ніші джинії й у новій подобі видерися назад до верхнього коридору.
+
+### Виключає
+
+Отримання переносного ключа для замка, прибуття до наставниці без повернення, перемога над босом і застосування іншого перетворення в пізнішій кімнаті.
+
+### Ігри-носії
+
+- [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
+
+## OBJ-386
+
+- Назва: Дійти до появи виходу, витратити ключ і пройти крізь двері
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Просунь поточний рівень до появи виходу, відчини замкнені двері придатним ключем і пройди крізь них, поки триває спроба. Для завершення не потрібно прибирати усі інші об’єкти.
+
+### Включає
+
+Дійди до появи виходу з Рівнин, збережи ключ для дверей і пройди крізь них до підсумку рівня.
+
+### Виключає
+
+Перемога над ворогом, що заповнив шкалу, без виходу, відчинення дверей без входу, додаткове повне очищення поля й окремий бій із босом.
+
+### Ігри-носії
+
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
+
+## OBJ-387
+
+- Назва: Звільнити істоту мелодією, яку підказує її оболонка
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Підбери потрібний інструмент, вибери закритий предмет, який подає мелодію свого відкривання, і зіграй її для нього. Завдання виконано, коли істота виходить назовні.
+
+### Включає
+
+Підбери жезл, дізнайся «Відкривання» від лебединого яйця й зіграй мелодію, щоб звільнити Гетчел.
+
+### Виключає
+
+Саме підбирання інструмента, саме отримання підказки, відкривання проходу витратним ключем і окреме завдання залишити острів.
+
+### Ігри-носії
+
+- [`GAME-0773` — "Loom"](../games/g-l/loom.md)
+
+## OBJ-388
+
+- Назва: Запустити стаціонарне джерело для тимчасового освітлення проходу
+- Переглянуто: `2026-11-28`
+
+### Операційне визначення
+
+Щоб вийти до тимчасово освітленого проходу, заправ стаціонарне джерело й окремо запусти його. Переконайся, що лампи в проході світять, поки запас ще є.
+
+### Включає
+
+Заправ і запусти генератор, а тоді перевір лампи на першому відрізку шляху від адміністративної кімнати.
+
+### Виключає
+
+Обов’язковий постійний ремонт мережі, саме лише наповнення бака, вихід після вичерпання запасу, завершення кампанії та автоматичне відкриття віддалених заблокованих проходів.
+
+### Ігри-носії
+
+- [`GAME-0776` — "Amnesia: The Bunker"](../games/a-f/amnesia-the-bunker.md)
+
+## OBJ-389
+
+- Назва: Завершити сценарій переходом до заданої доби
+- Переглянуто: `2026-11-28`
+
+### Операційне визначення
+
+Сценарій зараховує ціль, коли гравець завершує оплачене дослідження й цивілізація переходить до заданої доби. Передумови, оплата та неповний поступ є проміжними станами. Зарахований перехід завершує сценарій.
+
+### Включає
+
+У четвертому завданні кампанії «Піднесення Єгипту» перехід до доби знарядь зараховує перемогу й відкриває підсумок.
+
+### Виключає
+
+Звичайна зміна доби, після якої ще лишаються цілі, накопичення потрібних ресурсів без завершення дослідження, перемога завоюванням і початок сценарію у вже потрібній добі.
+
+### Ігри-носії
+
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)

@@ -45,6 +45,7 @@
 - [`GAME-0059` — KAMI](../games/g-l/kami.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
 - [`GAME-0003` — Minesweeper](../games/m-r/minesweeper.md)
+- [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
 - [`GAME-0449` — Paper Mario](../games/m-r/paper-mario.md)
 - [`GAME-0019` — Peg Solitaire](../games/m-r/peg-solitaire.md)
 - [`GAME-0291` — Persona 5 Royal](../games/m-r/persona-5-royal.md)
@@ -60,6 +61,7 @@
 - [`GAME-0015` — Threes](../games/s-z/threes.md)
 - [`GAME-0268` — Undertale](../games/s-z/undertale.md)
 - [`GAME-0010` — Water Sort](../games/s-z/water-sort.md)
+- [`GAME-0752` — "WHAT THE GOLF?"](../games/s-z/what-the-golf.md)
 - [`GAME-0521` — Wii Sports Resort](../games/s-z/wii-sports-resort.md)
 
 ## TIM-002
@@ -97,6 +99,7 @@
 - [`GAME-0073` — Dominosa](../games/a-f/dominosa.md)
 - [`GAME-0269` — DREDGE](../games/a-f/dredge.md)
 - [`GAME-0597` — "Duck Detective: The Ghost of Glamping"](../games/a-f/duck-detective-the-ghost-of-glamping.md)
+- [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
 - [`GAME-0079` — Filling](../games/a-f/filling.md)
 - [`GAME-0574` — Florence](../games/a-f/florence.md)
 - [`GAME-0012` — Flow Free](../games/a-f/flow-free.md)
@@ -110,12 +113,15 @@
 - [`GAME-0654` — "Hotel Dusk: Room 215"](../games/g-l/hotel-dusk-room-215.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0579` — Is This Seat Taken?](../games/g-l/is-this-seat-taken.md)
+- [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0080` — Keen](../games/g-l/keen.md)
 - [`GAME-0267` — Kerbal Space Program](../games/g-l/kerbal-space-program.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0683` — "Last Window: The Secret of Cape West"](../games/g-l/last-window-the-secret-of-cape-west.md)
 - [`GAME-0075` — Light Up](../games/g-l/light-up.md)
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
+- [`GAME-0773` — "Loom"](../games/g-l/loom.md)
 - [`GAME-0076` — Loopy](../games/g-l/loopy.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
 - [`GAME-0061` — LYNE](../games/g-l/lyne.md)
@@ -123,12 +129,14 @@
 - [`GAME-0077` — Map](../games/m-r/map.md)
 - [`GAME-0065` — Mastermind](../games/m-r/mastermind.md)
 - [`GAME-0727` — "Miniatures"](../games/m-r/miniatures.md)
+- [`GAME-0747` — "Monument Valley 3"](../games/m-r/monument-valley-3.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 - [`GAME-0111` — Myst](../games/m-r/myst.md)
 - [`GAME-0083` — Net](../games/m-r/net.md)
 - [`GAME-0084` — Netslide](../games/m-r/netslide.md)
 - [`GAME-0008` — Nonogram](../games/m-r/nonogram.md)
 - [`GAME-0117` — OneShot](../games/m-r/oneshot.md)
+- [`GAME-0770` — "Open Roads"](../games/m-r/open-roads.md)
 - [`GAME-0624` — "Paradise Killer"](../games/m-r/paradise-killer.md)
 - [`GAME-0036` — "Patrick’s Parabox"](../games/m-r/patricks-parabox.md)
 - [`GAME-0081` — Pearl](../games/m-r/pearl.md)
@@ -156,6 +164,7 @@
 - [`GAME-0072` — Tents](../games/s-z/tents.md)
 - [`GAME-0716` — "Terra Nil"](../games/s-z/terra-nil.md)
 - [`GAME-0046` — The Case of the Golden Idol](../games/s-z/the-case-of-the-golden-idol.md)
+- [`GAME-0766` — "The Cosmic Wheel Sisterhood"](../games/s-z/the-cosmic-wheel-sisterhood.md)
 - [`GAME-0636` — "The Dig"](../games/s-z/the-dig.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
 - [`GAME-0541` — The Incident at Galley House](../games/s-z/the-incident-at-galley-house.md)
@@ -164,9 +173,11 @@
 - [`GAME-0102` — The Password Game](../games/s-z/the-password-game.md)
 - [`GAME-0107` — The Pedestrian](../games/s-z/the-pedestrian.md)
 - [`GAME-0538` — The Rise of the Golden Idol](../games/s-z/the-rise-of-the-golden-idol.md)
+- [`GAME-0761` — "The Room: Old Sins"](../games/s-z/the-room-old-sins.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
 - [`GAME-0660` — "The Roottrees are Dead"](../games/s-z/the-roottrees-are-dead.md)
 - [`GAME-0343` — The Secret of Monkey Island](../games/s-z/the-secret-of-monkey-island.md)
+- [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 - [`GAME-0039` — The Witness](../games/s-z/the-witness.md)
 - [`GAME-0637` — "Tiny Glade"](../games/s-z/tiny-glade.md)
@@ -203,6 +214,7 @@
 - [`GAME-0540` — Afterplace](../games/a-f/afterplace.md)
 - [`GAME-0124` — Against the Storm](../games/a-f/against-the-storm.md)
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0223` — Aion Classic](../games/a-f/aion-classic.md)
 - [`GAME-0427` — Alan Wake](../games/a-f/alan-wake.md)
@@ -212,6 +224,7 @@
 - [`GAME-0719` — "Alisia Dragoon"](../games/a-f/alisia-dragoon.md)
 - [`GAME-0456` — Alone in the Dark](../games/a-f/alone-in-the-dark.md)
 - [`GAME-0289` — American Truck Simulator](../games/a-f/american-truck-simulator.md)
+- [`GAME-0776` — "Amnesia: The Bunker"](../games/a-f/amnesia-the-bunker.md)
 - [`GAME-0110` — Angry Birds Classic](../games/a-f/angry-birds-classic.md)
 - [`GAME-0511` — Animal Crossing: New Leaf](../games/a-f/animal-crossing-new-leaf.md)
 - [`GAME-0520` — Animal Well](../games/a-f/animal-well.md)
@@ -249,9 +262,11 @@
 - [`GAME-0623` — "Blue Lightning"](../games/a-f/blue-lightning.md)
 - [`GAME-0557` — "Boktai: The Sun Is in Your Hand"](../games/a-f/boktai-the-sun-is-in-your-hand.md)
 - [`GAME-0736` — "Bomb Rush Cyberfunk"](../games/a-f/bomb-rush-cyberfunk.md)
+- [`GAME-0746` — "Bonk's Adventure"](../games/a-f/bonks-adventure.md)
 - [`GAME-0465` — Boom Blox](../games/a-f/boom-blox.md)
 - [`GAME-0034` — Braid, Anniversary Edition](../games/a-f/braid.md)
 - [`GAME-0198` — Brawlhalla](../games/a-f/brawlhalla.md)
+- [`GAME-0767` — "Bubble Bobble"](../games/a-f/bubble-bobble.md)
 - [`GAME-0546` — Burning Rangers](../games/a-f/burning-rangers.md)
 - [`GAME-0470` — "Burnout 3: Takedown"](../games/a-f/burnout-3-takedown.md)
 - [`GAME-0374` — Burnout Paradise](../games/a-f/burnout-paradise.md)
@@ -276,6 +291,7 @@
 - [`GAME-0137` — Counter-Strike 2](../games/a-f/counter-strike-2.md)
 - [`GAME-0218` — Counter-Strike](../games/a-f/counter-strike.md)
 - [`GAME-0326` — Crash Bandicoot](../games/a-f/crash-bandicoot.md)
+- [`GAME-0751` — "Crazy Taxi 2"](../games/a-f/crazy-taxi-2.md)
 - [`GAME-0415` — Crazy Taxi](../games/a-f/crazy-taxi.md)
 - [`GAME-0359` — "Crimson Skies: High Road to Revenge"](../games/a-f/crimson-skies-high-road-to-revenge.md)
 - [`GAME-0204` — "Crusader Kings III"](../games/a-f/crusader-kings-iii.md)
@@ -309,6 +325,7 @@
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
 - [`GAME-0672` — "Devil's Crush"](../games/a-f/devils-crush.md)
 - [`GAME-0322` — "Diablo II: Resurrected"](../games/a-f/diablo-ii-resurrected.md)
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0437` — Diner Dash](../games/a-f/diner-dash.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
@@ -322,6 +339,7 @@
 - [`GAME-0286` — DOOM Eternal](../games/a-f/doom-eternal.md)
 - [`GAME-0608` — "Dosa Divas"](../games/a-f/dosa-divas.md)
 - [`GAME-0138` — Dota 2](../games/a-f/dota-2.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0269` — DREDGE](../games/a-f/dredge.md)
 - [`GAME-0345` — "Duck Hunt"](../games/a-f/duck-hunt.md)
@@ -374,11 +392,13 @@
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0381` — GoldenEye 007](../games/g-l/goldeneye-007.md)
 - [`GAME-0024` — Gorogoa](../games/g-l/gorogoa.md)
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0357` — "Grand Theft Auto: San Andreas"](../games/g-l/grand-theft-auto-san-andreas.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
 - [`GAME-0468` — Gravity Rush](../games/g-l/gravity-rush.md)
 - [`GAME-0314` — Grounded](../games/g-l/grounded.md)
+- [`GAME-0742` — "Guardian Heroes"](../games/g-l/guardian-heroes.md)
 - [`GAME-0372` — "Guitar Hero III: Legends of Rock"](../games/g-l/guitar-hero-iii-legends-of-rock.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
 - [`GAME-0532` — Hades II](../games/g-l/hades-ii.md)
@@ -390,6 +410,7 @@
 - [`GAME-0410` — Halo Wars](../games/g-l/halo-wars.md)
 - [`GAME-0581` — "Hardspace: Shipbreaker"](../games/g-l/hardspace-shipbreaker.md)
 - [`GAME-0444` — "Harvest Moon: Back to Nature"](../games/g-l/harvest-moon-back-to-nature.md)
+- [`GAME-0760` — "Heart of Darkness"](../games/g-l/heart-of-darkness.md)
 - [`GAME-0182` — Hearts of Iron IV](../games/g-l/hearts-of-iron-iv.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
@@ -454,10 +475,12 @@
 - [`GAME-0339` — Metal Gear Solid](../games/m-r/metal-gear-solid.md)
 - [`GAME-0462` — Metal Slug 3](../games/m-r/metal-slug-3.md)
 - [`GAME-0728` — "Metal Warriors"](../games/m-r/metal-warriors.md)
+- [`GAME-0758` — "Meteos"](../games/m-r/meteos.md)
 - [`GAME-0260` — Metro Exodus](../games/m-r/metro-exodus.md)
 - [`GAME-0474` — Metroid Fusion](../games/m-r/metroid-fusion.md)
 - [`GAME-0355` — Metroid Prime](../games/m-r/metroid-prime.md)
 - [`GAME-0180` — Microsoft Flight Simulator 2024](../games/m-r/microsoft-flight-simulator-2024.md)
+- [`GAME-0757` — "Mina the Hollower"](../games/m-r/mina-the-hollower.md)
 - [`GAME-0129` — Minecraft](../games/m-r/minecraft.md)
 - [`GAME-0018` — Mini Metro](../games/m-r/mini-metro.md)
 - [`GAME-0051` — Mini Motorways](../games/m-r/mini-motorways.md)
@@ -541,7 +564,9 @@
 - [`GAME-0279` — PowerWash Simulator](../games/m-r/powerwash-simulator.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
 - [`GAME-0258` — "Prey (2017)"](../games/m-r/prey-2017.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0344` — "Prince of Persia: The Sands of Time"](../games/m-r/prince-of-persia-the-sands-of-time.md)
+- [`GAME-0764` — "Prince of Persia"](../games/m-r/prince-of-persia.md)
 - [`GAME-0420` — Project Gotham Racing 2](../games/m-r/project-gotham-racing-2.md)
 - [`GAME-0142` — Project Zomboid](../games/m-r/project-zomboid.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
@@ -556,6 +581,7 @@
 - [`GAME-0697` — "Radiant Silvergun"](../games/m-r/radiant-silvergun.md)
 - [`GAME-0446` — Railroad Tycoon II](../games/m-r/railroad-tycoon-ii.md)
 - [`GAME-0708` — "Rampart"](../games/m-r/rampart.md)
+- [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
 - [`GAME-0404` — Ratchet & Clank](../games/m-r/ratchet-and-clank.md)
 - [`GAME-0508` — Ready or Not](../games/m-r/ready-or-not.md)
 - [`GAME-0165` — Red Dead Redemption 2](../games/m-r/red-dead-redemption-2.md)
@@ -592,8 +618,10 @@
 - [`GAME-0272` — Serious Sam 4](../games/s-z/serious-sam-4.md)
 - [`GAME-0237` — "Serious Sam HD: The First Encounter"](../games/s-z/serious-sam-hd-the-first-encounter.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
+- [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
 - [`GAME-0122` — shapez 2 - Factory](../games/s-z/shapez-2.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
 - [`GAME-0487` — Sid Meier's Pirates!](../games/s-z/sid-meiers-pirates.md)
 - [`GAME-0303` — Sifu](../games/s-z/sifu.md)
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
@@ -631,6 +659,7 @@
 - [`GAME-0469` — StarCraft](../games/s-z/starcraft.md)
 - [`GAME-0331` — Starfield](../games/s-z/starfield.md)
 - [`GAME-0287` — Stellaris](../games/s-z/stellaris.md)
+- [`GAME-0743` — "Still Wakes the Deep"](../games/s-z/still-wakes-the-deep.md)
 - [`GAME-0554` — Strange Horticulture](../games/s-z/strange-horticulture.md)
 - [`GAME-0172` — Street Fighter 6](../games/s-z/street-fighter-6.md)
 - [`GAME-0351` — "Street Fighter II: The World Warrior"](../games/s-z/street-fighter-ii-the-world-warrior.md)
@@ -674,6 +703,7 @@
 - [`GAME-0285` — "The Long Dark"](../games/s-z/the-long-dark.md)
 - [`GAME-0087` — The Longest Journey](../games/s-z/the-longest-journey.md)
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
+- [`GAME-0755` — "The Messenger"](../games/s-z/the-messenger.md)
 - [`GAME-0531` — The Midnight Walk](../games/s-z/the-midnight-walk.md)
 - [`GAME-0528` — The Neverhood](../games/s-z/the-neverhood.md)
 - [`GAME-0383` — The Sims 2: Legacy Collection](../games/s-z/the-sims-2-legacy-collection.md)
@@ -700,6 +730,7 @@
 - [`GAME-0498` — Transport Fever 2](../games/s-z/transport-fever-2.md)
 - [`GAME-0471` — 'Trauma Center: Under the Knife'](../games/s-z/trauma-center-under-the-knife.md)
 - [`GAME-0409` — 'Twisted Metal: Black'](../games/s-z/twisted-metal-black.md)
+- [`GAME-0748` — "UFO 50"](../games/s-z/ufo-50.md)
 - [`GAME-0391` — "Uncharted 2: Among Thieves"](../games/s-z/uncharted-2-among-thieves.md)
 - [`GAME-0268` — Undertale](../games/s-z/undertale.md)
 - [`GAME-0658` — "Unicorn Overlord"](../games/s-z/unicorn-overlord.md)
@@ -720,9 +751,12 @@
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
 - [`GAME-0645` — Wario Land 3](../games/s-z/wario-land-3.md)
 - [`GAME-0497` — Wario Land 4](../games/s-z/wario-land-4.md)
+- [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
 - [`GAME-0398` — 'WarioWare, Inc.: Mega Microgame$!'](../games/s-z/warioware-inc-mega-microgame.md)
+- [`GAME-0744` — "WarioWare: Twisted!"](../games/s-z/warioware-twisted.md)
 - [`GAME-0524` — Wave Race 64](../games/s-z/wave-race-64.md)
 - [`GAME-0674` — "Wave Race: Blue Storm"](../games/s-z/wave-race-blue-storm.md)
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
 - [`GAME-0644` — "WHAT THE CAR?"](../games/s-z/what-the-car.md)
 - [`GAME-0603` — "Wheel World"](../games/s-z/wheel-world.md)
 - [`GAME-0493` — Where's My Water?](../games/s-z/wheres-my-water.md)
@@ -786,6 +820,7 @@
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
+- [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## TIM-006
@@ -1103,6 +1138,7 @@ Simon показує світлову послідовність, чекає н�
 ### Ігри-носії
 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0332` — "Heroes of Might and Magic III: Complete"](../games/g-l/heroes-of-might-and-magic-iii-complete.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 - [`GAME-0166` — Sid Meier’s Civilization VI](../games/s-z/sid-meiers-civilization-vi.md)
@@ -1730,3 +1766,45 @@ Simon показує світлову послідовність, чекає н�
 ### Ігри-носії
 
 - [`GAME-0664` — "Dicey Dungeons"](../games/a-f/dicey-dungeons.md)
+
+## TIM-048
+
+- Назва: Виконати підтверджену команду одночасно з дією суперника
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Рух у бою завмирає, поки гравець вибирає одну дію. Після підтвердження дії обох сторін виконуються одночасно протягом спільного відтинку, у просторі без поділу на клітинки. Якщо бій триває, наступний вибір відкривається після завершення цього відтинку.
+
+### Включає
+
+У вступному спарингу Arco рух, очікування або прицільний удар запускають спільне виконання. Рух учасників і момент влучання можуть змінити результат дії суперника.
+
+### Виключає
+
+Окремі фази союзників і ворогів, пакет команд усієї групи з виконанням за ініціативою, точний відкритий розклад подій і довільне керування протягом усього виконання.
+
+### Ігри-носії
+
+- [`GAME-0765` — "Arco"](../games/a-f/arco.md)
+
+## TIM-049
+
+- Назва: Прискорювати падіння під час руху й продовжувати його в спокої
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Коли гравець стоїть, нові об’єкти падають повільніше. Рух персонажа прискорює той самий потік. Звичайна зупинка персонажа не ставить гру на паузу.
+
+### Включає
+
+На Рівнинах нові об’єкти падають, поки лицар стоїть, і надходять швидше під час руху.
+
+### Виключає
+
+Суто покрокова поява без руху поля в спокої, одна незмінна швидкість, явна пауза й окрема кнопка прискорення як єдиний спосіб змінити швидкість.
+
+### Ігри-носії
+
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)

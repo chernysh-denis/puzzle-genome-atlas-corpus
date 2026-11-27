@@ -1,5 +1,148 @@
 # Information Genes
 
+## INF-677 — Expose a fixed source’s remaining operation on a portable readout
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The fixed source exposes current supply locally. A separately carried instrument exposes the remaining operating window associated with that same supply while the player is away from the source.
+- Includes: Read the bunker generator’s gauge at the machine and check the picked-up pocket watch elsewhere.
+- Excludes: A console readout only available beside the machine, charge of the portable instrument itself, wall-clock time, a whole-level deadline and an inferred numerical rate.
+- Parameters: Fixed source, local reserve gauge, carried readout, corresponding operating window and active elapsed time.
+- Evidence: [Amnesia: The Bunker decomposition](../games/a-f/amnesia-the-bunker.md), ABK-002–ABK-004. Xbox capture shows local gauge and raised watch. The played review and generator guide describe the relationship.
+- Novelty: first isolated for `GAME-0776`. See [TAXONOMY_CHANGE_518](../../research/taxonomy-changes/TAXONOMY_CHANGE_518.md). No external novelty claim.
+
+## INF-676 — Expose the investigator’s current reasoning through a reflection command
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A separately invoked reflection command presents the controlled investigator’s reasoning for the current inquiry state. It can make a known discrepancy explicit or direct attention to an unfinished exchange while leaving the next inquiry action to the player.
+- Includes: An early Think asks the player to keep listening. A later Think compares the current victim with the victims in the older cases.
+- Excludes: A static clue index, a captured external walkthrough, a selected reply already delivered to the interviewee and automatic resolution of the unresolved case.
+- Parameters: Invoked command, controlled investigator, prior testimony, current inquiry state, contextual reasoning and separate next input.
+- Evidence: [Emio decomposition](../games/a-f/emio-the-smiling-man-famicom-detective-club.md), EMT-004 and EMT-007. The two commercial-release captures expose distinct reasoning at identifiable points in the office exchange.
+- Novelty: first isolated for `GAME-0775`. See [TAXONOMY_CHANGE_517](../../research/taxonomy-changes/TAXONOMY_CHANGE_517.md). No external novelty claim.
+
+## INF-675 — Report time to the intermediate size objective separately from the final size
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An end-of-attempt readout retains the elapsed time when the declared size threshold was reached and shows it separately from the rolling body’s final measured size. Attaining the threshold does not automatically stop the scope’s timed play.
+- Includes: The same request can finish with 28 cm 2 mm and Objective Completed at 1:54, or 21 cm 3 mm and Objective Completed at 1:35.
+- Excludes: A live size-versus-time HUD alone, time elapsed until the whole run ends, a speed-only attempt that stops at the threshold and an inferred bonus cutoff.
+- Parameters: Declared threshold, elapsed time on reaching it, expiry, final diameter and result panel.
+- Evidence: [We Love Katamari decomposition](../games/s-z/we-love-katamari.md), WLK-005 and WLK-006. Both captures show rolling after the threshold and retain its elapsed time at expiry.
+- Novelty: first isolated for `GAME-0774`. See [TAXONOMY_CHANGE_516](../../research/taxonomy-changes/TAXONOMY_CHANGE_516.md). No external novelty claim.
+
+## INF-674 — Record four heard pitches in an actionable readout
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The selected assist mode adds an ordered visual record of the pitches as they are heard or played. The record holds up to four identities. Activating the record issues those pitches successively as the player’s response.
+- Includes: Practice displays E C E D as the egg supplies its cue. Clicking the record plays the currently stored sequence.
+- Excludes: Transient pitch flashes alone, a permanent recipe list, a reference whose display cannot replay the response and a successful world transformation without a readable sequence.
+- Parameters: Assist mode, ordered note slots, pitch identity, latest record, replay action and selected target.
+- Evidence: [Loom decomposition](../games/g-l/loom.md), LOOM-004 and LOOM-005. The manual identifies recording and replay. The English capture displays four letters and subsequent replay highlights.
+- Novelty: first isolated for `GAME-0773`. See [TAXONOMY_CHANGE_515](../../research/taxonomy-changes/TAXONOMY_CHANGE_515.md). No external novelty claim.
+
+## INF-673 — Expose the current adjacent contact’s health and damage context
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player panel and a focus readout expose the controlled actor’s and adjacent target’s effective health or damage values for a possible directional contact. Local pips and contact effects mark the immediate damage or recovery.
+- Includes: Read the knight’s HP and attack, the Beeto’s HP and damage, and the two-point recovery of an ordinary potion.
+- Excludes: A complete preview of all future spawns and contact chains, a minimap with no health or effect information and a retrospective score report alone.
+- Parameters: Current actor, adjacent entity, available HP, attack or recovery, displayed pips and feedback.
+- Evidence: [Shovel Knight Pocket Dungeon decomposition](../games/s-z/shovel-knight-pocket-dungeon.md), SKPD-003 and SKPD-005. The manual identifies the health indicators and Examine. The captured panels corroborate typed contact values.
+- Novelty: first isolated for `GAME-0772`. See [TAXONOMY_CHANGE_514](../../research/taxonomy-changes/TAXONOMY_CHANGE_514.md). No external novelty claim.
+
+## INF-672 — Show a learned transformation’s ordered commands in a reference menu
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The paused repertoire lists each acquired transformation with the exact ordered inputs needed for later execution. Unlearned entries can remain blank. Consulting the display leaves activation to the live input mode.
+- Includes: The Dance Menu shows Down then Right beside the newly taught monkey icon.
+- Excludes: An action list that directly activates the highlighted form, an external hint, a live note chart and a generic icon without the input recipe.
+- Parameters: Repertoire, learned status, form icon, ordered symbols and reference screen.
+- Evidence: [Shantae decomposition](../games/s-z/shantae.md), SHA-002 and SHA-003. The printed guide and both captured menus distinguish the learned recipe from the live beat.
+- Novelty: first isolated for `GAME-0771`. See [TAXONOMY_CHANGE_513](../../research/taxonomy-changes/TAXONOMY_CHANGE_513.md). No external novelty claim.
+
+## INF-671 — Show held-object handling and its contextual companion address
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A dedicated scene-object view lists currently available handling operations for the held item. If the item and its current state provide a new conversation subject, an additional command to address the nearby companion is visible in that view.
+- Includes: While holding a suitcase photograph or postcard, see its current inspection operations together with the command to call Opal.
+- Excludes: A fixed list of world verbs, unrelated ambient dialogue, responses after the conversation is already open and a clue permanently registered in an evidence ledger.
+- Parameters: Object, examination state, legal handling operations, indicated subject and companion address.
+- Evidence: [Open Roads decomposition](../games/m-r/open-roads.md), OPR-003–OPR-005. Item views display changing sets of operations and the contextual call. The dialogue options are presented in a later view.
+- Novelty: first isolated for `GAME-0770`. See [TAXONOMY_CHANGE_512](../../research/taxonomy-changes/TAXONOMY_CHANGE_512.md). No external novelty claim.
+
+## INF-670 — Connect the actor to an eligible target with a contextual shortcut cue
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the selected ability gains an eligible nearby target for direct activation, the view shows a spatial line to that target and the offered command before commitment. The cue depends on current relative position and identifies which target would receive the shortcut.
+- Includes: On Xbox, a line and the local Blink command appear when Afia approaches the marked guard sufficiently on the lower bank.
+- Excludes: A permanent explanatory panel, a numeric maximum range, a cursor-only highlight with no direct command, or a guarantee of the result of an uncommitted use.
+- Parameters: Selected ability, relative position, eligible target, world line and command cue.
+- Evidence: [Shadow Gambit decomposition](../games/s-z/shadow-gambit-the-cursed-crew.md), SGC-002. The evidence registers the positive first use rather than exact runtime thresholds.
+- Novelty: first isolated for `GAME-0759`. See [TAXONOMY_CHANGE_502](../../research/taxonomy-changes/TAXONOMY_CHANGE_502.md). No external novelty claim.
+
+## INF-669 — Show the reachable world entity and its offered operation apart from the held selection
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the controlled body reaches an addressed interactive entity, its name and the currently offered operation glyph appear together. The current carried selection is shown in a separate place and does not stand for that pending operation.
+- Includes: Flashback displays HOLOCUBE with the Take hand at the lower shelf. The top-right icon separately indicates the current carried selection.
+- Excludes: A permanent interaction tutorial, a cursor-only hotspot label, a hidden outcome guarantee, or only a carried item icon with no world action cue.
+- Parameters: Addressed entity, spatial eligibility, operation glyph, entity name and independent carried selection.
+- Evidence: [Flashback decomposition](../games/a-f/flashback.md), FLA-003. The original Genesis booklet and attributed footage delimit the rule.
+- Novelty: first isolated for `GAME-0756`. See [TAXONOMY_CHANGE_499](../../research/taxonomy-changes/TAXONOMY_CHANGE_499.md). No external novelty claim.
+
+## INF-668 — Show the prepared shot direction and strength before release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the aiming gesture is active, a visible guide changes with the chosen heading and amount of pull. It encodes the pending input before the shot is committed.
+- Includes: The guide beside the golfer in WHAT THE GOLF? changes direction and extent before release.
+- Excludes: An exact landing forecast, a previewed collision path, a valid landing marker, or an indicator shown only after the shot.
+- Parameters: Active aim gesture, current heading and strength, display geometry and release boundary.
+- Evidence: [WHAT THE GOLF? decomposition](../games/s-z/what-the-golf.md), WTG-002.
+- Novelty: first isolated for `GAME-0752`. See [TAXONOMY_CHANGE_495](../../research/taxonomy-changes/TAXONOMY_CHANGE_495.md). No external novelty claim.
+
+## INF-667 — Preview an aimed projectile path through a pending boundary reflection
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before firing an eligible weapon, a guide drawn from its current origin includes the visible projected contact at a reflecting surface and the redirected line beyond it. The guide changes with aim and exposes one route that can reach a target from a different direction.
+- Includes: The Shipyard sniper guide reaches the sloped roof and turns downward to a guard behind a barrel; the player can change that reflection before confirming Fire.
+- Excludes: An aim ray cut off before the first contact, a guide to the muzzle orientation only, a hit-percentage display without geometry, or a ricochet visualised only after firing.
+- Parameters: Aim origin, reflecting surface, updated direction, shown continuation and preview extent.
+- Evidence: [SteamWorld Heist II decomposition](../games/s-z/steamworld-heist-ii.md), SWH2-003, SWH2-004. The official gameplay description and the two attributed Switch recordings delimit this rule.
+- Novelty: first isolated for `GAME-0745`. See [TAXONOMY_CHANGE_490](../../research/taxonomy-changes/TAXONOMY_CHANGE_490.md). No external novelty claim.
+
 ## INF-666 — Preview the accepted surface landing separately from raw aim
 
 - Lifecycle: `Active`

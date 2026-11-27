@@ -1,16 +1,16 @@
 {
   "schemaVersion": "atlas-public-export-v3",
-  "corpusRevision": "r000027",
-  "contentSha256": "3e5ccb5f9154633458dc97431f0150645f137e63a0072e2376d4022161ea5c53",
-  "generatedAt": "2026-11-25T20:14:47+02:00",
+  "corpusRevision": "r000028",
+  "contentSha256": "d550a816b990bfd75be72a61e96eb71bf69844da9a98eb259775b38f20f438d6",
+  "generatedAt": "2026-11-28T01:21:46+02:00",
   "counts": {
-    "games": 738,
-    "genes": 4934,
+    "games": 777,
+    "genes": 5031,
     "combinations": 274
   },
   "sourceProvenance": {
-    "privateCommit": "fa09282f9cba6681ae0af243203fbc70ec4a2a71",
-    "projectionCommit": "fa09282f9cba6681ae0af243203fbc70ec4a2a71"
+    "privateCommit": "662d70c4b6d0d4a694e7c4f773350c9175eefef8",
+    "projectionCommit": "662d70c4b6d0d4a694e7c4f773350c9175eefef8"
   },
   "files": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "b310b9b011c3e6f009328aab1fa144e4fc279dab046a0d2d87e380be35d07754",
+      "sha256": "576c9e174a0d30415bac5b04910441599e446504f2b7cd26cd1b610e310d1ef8",
       "bytes": 1252
     },
     {
@@ -1445,8 +1445,8 @@
     },
     {
       "path": "knowledge/families/registry.json",
-      "sha256": "6969902bc3c3bebed21f6059340acacb272344fdf17cba87c3cb31ac057e755a",
-      "bytes": 45861
+      "sha256": "3c08a6995aecafd027bc522fc3288e4f6217c2e4532f8296483f327ab74308c3",
+      "bytes": 46963
     },
     {
       "path": "knowledge/games/0-9/1000xresist.md",
@@ -1470,13 +1470,13 @@
     },
     {
       "path": "knowledge/games/INDEX.md",
-      "sha256": "8bd83ac3db2cf447ad5566a022f726863cc2125bf459821857c21e56156608c4",
-      "bytes": 286763
+      "sha256": "3b06a0c5134de42066c95de3eafb3dfe1fcc95f56d6e08f553417ba6408f391e",
+      "bytes": 298868
     },
     {
       "path": "knowledge/games/README.md",
-      "sha256": "983fa0258dd05e99051ea3cba050772df7346c00fd0f6c75fde17e95194c7291",
-      "bytes": 46010
+      "sha256": "a2b2f0be9b5336c880cc9abfb347a9bd3c23088d6110017818aebec93b742f81",
+      "bytes": 48529
     },
     {
       "path": "knowledge/games/a-f/a-game-about-digging-a-hole.md",
@@ -1534,6 +1534,11 @@
       "bytes": 21878
     },
     {
+      "path": "knowledge/games/a-f/age-of-empires.md",
+      "sha256": "92061fd030e8047015e8876e4b0cdada7fbb64068b342d3922a73f156687f078",
+      "bytes": 15080
+    },
+    {
       "path": "knowledge/games/a-f/age-of-mythology.md",
       "sha256": "48bd343a7f6a063d64a943ebd6f6c6251e5fbf57119a054e71022f1e91f744f4",
       "bytes": 26326
@@ -1577,6 +1582,11 @@
       "path": "knowledge/games/a-f/american-truck-simulator.md",
       "sha256": "f7c446f7c27bf0e6b62cd9c1152b2590adaf4ccf639a81ccbe185cadd70fd466",
       "bytes": 21456
+    },
+    {
+      "path": "knowledge/games/a-f/amnesia-the-bunker.md",
+      "sha256": "cbc7599667b77ee25f52f6851ed6f4777bb688bbaa28675357f76e99bc544ebc",
+      "bytes": 12909
     },
     {
       "path": "knowledge/games/a-f/angry-birds-classic.md",
@@ -1627,6 +1637,11 @@
       "path": "knowledge/games/a-f/arc-raiders.md",
       "sha256": "1567aa55f6d192803c9ca8e2a94404277a18df28414ad325f3293b809c81385e",
       "bytes": 20656
+    },
+    {
+      "path": "knowledge/games/a-f/arco.md",
+      "sha256": "20be506e41cd18af04c33e0ef6cca17fc22485648488cfd158eaf5af625b502e",
+      "bytes": 13779
     },
     {
       "path": "knowledge/games/a-f/asphalt-legends.md",
@@ -1799,6 +1814,11 @@
       "bytes": 15653
     },
     {
+      "path": "knowledge/games/a-f/bonks-adventure.md",
+      "sha256": "073e0c263af388703832d30a1c020f060625db9660cabb3dd65093beeb9bcca6",
+      "bytes": 14035
+    },
+    {
       "path": "knowledge/games/a-f/boom-blox.md",
       "sha256": "211849d60cd2078913292af8c673b28c11d6d72a1e81a18e8c249ccb33dafa38",
       "bytes": 15242
@@ -1817,6 +1837,11 @@
       "path": "knowledge/games/a-f/bridges.md",
       "sha256": "6f3ae1241cb050ad082445a899de45aba40914a1f41c982e3f4fdf9ff4d0d52d",
       "bytes": 13176
+    },
+    {
+      "path": "knowledge/games/a-f/bubble-bobble.md",
+      "sha256": "eb37d787b4406a3345763bbd8a3c916baa2c28356dac2d4360d795f4aa49842f",
+      "bytes": 15662
     },
     {
       "path": "knowledge/games/a-f/burning-rangers.md",
@@ -2019,6 +2044,11 @@
       "bytes": 25206
     },
     {
+      "path": "knowledge/games/a-f/crazy-taxi-2.md",
+      "sha256": "a1b3f041b8fb4ed808de98dcf090ab7e7902b6a327b6bf8303a7112afc3eb237",
+      "bytes": 16005
+    },
+    {
       "path": "knowledge/games/a-f/crazy-taxi.md",
       "sha256": "c8e181b1571e1b95ae8671fe59845154ce5cfb4870ef07e5a7c654d9e5d434e8",
       "bytes": 18051
@@ -2209,6 +2239,11 @@
       "bytes": 21405
     },
     {
+      "path": "knowledge/games/a-f/dig-dug.md",
+      "sha256": "aa2eb1e4f631a7db890a00baf9ecb245521d4940c44f54af772d116b17004561",
+      "bytes": 17387
+    },
+    {
       "path": "knowledge/games/a-f/diner-dash.md",
       "sha256": "eff5efc9797ca5088e08d428b07b77a1853d9e8b83e3af2129aa65556a5cf4b7",
       "bytes": 17206
@@ -2297,6 +2332,11 @@
       "path": "knowledge/games/a-f/dota-2.md",
       "sha256": "122cb013c2a5b70c92744c3f143ebe7defd25aa5ced853acff5d719187feb51f",
       "bytes": 15773
+    },
+    {
+      "path": "knowledge/games/a-f/dr-mario-64.md",
+      "sha256": "5b0424e256e68a07b5ca50390fc53f28fcfc8a6de2cf1ca26d0eac216bea9f07",
+      "bytes": 16032
     },
     {
       "path": "knowledge/games/a-f/dr-mario.md",
@@ -2397,6 +2437,11 @@
       "path": "knowledge/games/a-f/eloh.md",
       "sha256": "7b5e0be2f40e02368faaaa8d7c2f31de1156ae453970936fe8d3e02e0d4bdb77",
       "bytes": 15344
+    },
+    {
+      "path": "knowledge/games/a-f/emio-the-smiling-man-famicom-detective-club.md",
+      "sha256": "1e68d1fdcc18f826506f65b30eca77010557fb00787793c1f8c19f7bd3701f1d",
+      "bytes": 14378
     },
     {
       "path": "knowledge/games/a-f/escaping-wonderland.md",
@@ -2504,9 +2549,19 @@
       "bytes": 23500
     },
     {
+      "path": "knowledge/games/a-f/fire-emblem-path-of-radiance.md",
+      "sha256": "165d1a5808c617ff9d53653f70b3a26895828b645153f81ab674cc8039c151c9",
+      "bytes": 16279
+    },
+    {
       "path": "knowledge/games/a-f/firestriker.md",
       "sha256": "5ba8f9ce4fca91cc20e1fbe9c536b60a19f9f3e339e3d8555dd511cbed413fee",
       "bytes": 15416
+    },
+    {
+      "path": "knowledge/games/a-f/flashback.md",
+      "sha256": "cfeab415372f777dde6b8be7a86529f7c8084b423308d8530380c6129cca6137",
+      "bytes": 13601
     },
     {
       "path": "knowledge/games/a-f/flock.md",
@@ -2654,6 +2709,11 @@
       "bytes": 18557
     },
     {
+      "path": "knowledge/games/g-l/gran-turismo-2.md",
+      "sha256": "501203233c3df6c953a85426a06537249ef3d2d991a7f2a558b130663b430c10",
+      "bytes": 13217
+    },
+    {
       "path": "knowledge/games/g-l/gran-turismo.md",
       "sha256": "1d4712170169d4db94fa187202e86df433f3ee1ef762f3c93b0280f7d7dc80c4",
       "bytes": 15931
@@ -2682,6 +2742,11 @@
       "path": "knowledge/games/g-l/grounded.md",
       "sha256": "791df3faaa9e55243b246e78f296af6c45349234d61ec51154896ff38a917d4e",
       "bytes": 26140
+    },
+    {
+      "path": "knowledge/games/g-l/guardian-heroes.md",
+      "sha256": "b237e77f81757541bcd3f219f0c46196996ee734bd4496998513f0090d90524a",
+      "bytes": 12401
     },
     {
       "path": "knowledge/games/g-l/guitar-hero-iii-legends-of-rock.md",
@@ -2737,6 +2802,11 @@
       "path": "knowledge/games/g-l/harvest-moon-back-to-nature.md",
       "sha256": "0493998acb7a5ce3069a08a95de7322672be00147bad71728021e119b3c020a9",
       "bytes": 18344
+    },
+    {
+      "path": "knowledge/games/g-l/heart-of-darkness.md",
+      "sha256": "d0cc985712f4f607a2cc670a323a51dc33ad99c0caf3e77820d8fa52346813aa",
+      "bytes": 13663
     },
     {
       "path": "knowledge/games/g-l/hearts-of-iron-iv.md",
@@ -2879,6 +2949,11 @@
       "bytes": 17162
     },
     {
+      "path": "knowledge/games/g-l/isles-of-sea-and-sky.md",
+      "sha256": "15cf84da49cb348428f8a2b725200ab674226fc3751aeb5b4bd484b4d34893d2",
+      "bytes": 11925
+    },
+    {
       "path": "knowledge/games/g-l/it-takes-two.md",
       "sha256": "83a8a0252cc9f39d7e3148ed0e3aa4a0e52958d9cb359482bdfecf84620c3fd6",
       "bytes": 19120
@@ -2989,6 +3064,11 @@
       "bytes": 14472
     },
     {
+      "path": "knowledge/games/g-l/knights-in-tight-spaces.md",
+      "sha256": "184f682fa3d036a6b7d838d6f87b92ca3230eab8e01870e792baeed6b555e6b6",
+      "bytes": 14499
+    },
+    {
       "path": "knowledge/games/g-l/kula-world.md",
       "sha256": "1c85d19c062ff90f62270d9bea3ca21312cfb74b6b78286bca258ecaf9658dfb",
       "bytes": 14566
@@ -3069,6 +3149,11 @@
       "bytes": 14934
     },
     {
+      "path": "knowledge/games/g-l/loom.md",
+      "sha256": "f749031b4110cc2fb0d67633181c897725ac00e63bb14603bb2a4af4a175b3f0",
+      "bytes": 13728
+    },
+    {
       "path": "knowledge/games/g-l/loop-hero.md",
       "sha256": "fbd389d4432cae6c2dbdcc3e877f2a276e7dfe26a866d42adbbce03a7ebde086",
       "bytes": 18727
@@ -3110,8 +3195,8 @@
     },
     {
       "path": "knowledge/games/index-metadata.json",
-      "sha256": "acf91d1a34f1995653bf6442ebee11c6c95100eda117131847b3a013197195a6",
-      "bytes": 100087
+      "sha256": "0542316254aba34551b3a25a8ba8d8d92d9081b18bd327556769f5d940ca02bd",
+      "bytes": 105581
     },
     {
       "path": "knowledge/games/m-r/machinarium.md",
@@ -3229,6 +3314,11 @@
       "bytes": 13175
     },
     {
+      "path": "knowledge/games/m-r/meteos.md",
+      "sha256": "0243273f4f65cd765f57dc08097f2a4949f9c51a2d25879f2e2eb637508730f7",
+      "bytes": 14136
+    },
+    {
       "path": "knowledge/games/m-r/metro-exodus.md",
       "sha256": "581ce42781aa29969bb1878106531c6758e9b8cef98236c5d86260d24cee7b88",
       "bytes": 33401
@@ -3257,6 +3347,11 @@
       "path": "knowledge/games/m-r/microsoft-flight-simulator-2024.md",
       "sha256": "156807b449b5cdfea27c2375944681648d8e4793d1c8665b1174335c2973e4e3",
       "bytes": 24650
+    },
+    {
+      "path": "knowledge/games/m-r/mina-the-hollower.md",
+      "sha256": "ccca5deac4da747759d1f74522a27aa2a5c0f584fcd5c97bb47cd91a8ed9f52c",
+      "bytes": 12923
     },
     {
       "path": "knowledge/games/m-r/minecraft.md",
@@ -3312,6 +3407,11 @@
       "path": "knowledge/games/m-r/monster-hunter-world.md",
       "sha256": "ae87e35f542a8c6d6c048827fcbba55ef92832fe0f9dac2b9c72200600e6a726",
       "bytes": 25580
+    },
+    {
+      "path": "knowledge/games/m-r/monument-valley-3.md",
+      "sha256": "7c233ad53d69522d052f37f67575d5238753b5f53b768576d0dd2460fb91dcea",
+      "bytes": 13161
     },
     {
       "path": "knowledge/games/m-r/monument-valley.md",
@@ -3479,6 +3579,11 @@
       "bytes": 6151
     },
     {
+      "path": "knowledge/games/m-r/open-roads.md",
+      "sha256": "19f3466be95c991ad3be125b9e5e16ae8c3c15005c5dc5fceabe200746a1f5b1",
+      "bytes": 13971
+    },
+    {
       "path": "knowledge/games/m-r/opus-magnum.md",
       "sha256": "2c32f70b5ca7183c70c73d8eaa7d10a3ed7fda4ba61ae1ebcb0ee63dc81d75b9",
       "bytes": 20093
@@ -3542,6 +3647,11 @@
       "path": "knowledge/games/m-r/palworld.md",
       "sha256": "e287cd01283421407d85418fd28a570cb546b350a081335d661006dc1528d0b2",
       "bytes": 17953
+    },
+    {
+      "path": "knowledge/games/m-r/panel-de-pon.md",
+      "sha256": "f97f268d77b8da84b311193cb6300b1860172467e9fdcede3d98f3dee5618ecf",
+      "bytes": 14525
     },
     {
       "path": "knowledge/games/m-r/panzer-dragoon-ii-zwei.md",
@@ -3794,9 +3904,19 @@
       "bytes": 28803
     },
     {
+      "path": "knowledge/games/m-r/prince-of-persia-the-lost-crown.md",
+      "sha256": "b50e833a90aa34e70a05aec82cce2367393ce55f43263863fab4e0f7d9886b6a",
+      "bytes": 16454
+    },
+    {
       "path": "knowledge/games/m-r/prince-of-persia-the-sands-of-time.md",
       "sha256": "4580064c998f5bd18a030e948508ffd02367d922a339a6f9e3d34a0e0975521e",
       "bytes": 24798
+    },
+    {
+      "path": "knowledge/games/m-r/prince-of-persia.md",
+      "sha256": "fc473c9f765efb0c6c6042965804d85d42d45dd78355f4a78537844cec2cfe1a",
+      "bytes": 13873
     },
     {
       "path": "knowledge/games/m-r/professor-layton-and-the-curious-village.md",
@@ -3882,6 +4002,11 @@
       "path": "knowledge/games/m-r/rampart.md",
       "sha256": "202ae780d5c82a6ef47d7d51adc4acb5b4bd57f1740c14b91b44aa4899ac5a3b",
       "bytes": 15509
+    },
+    {
+      "path": "knowledge/games/m-r/ratchet-and-clank-rift-apart.md",
+      "sha256": "47a8fdb7011b408d44653bb207644a19d63f1670239a82030b85576988456b1b",
+      "bytes": 12336
     },
     {
       "path": "knowledge/games/m-r/ratchet-and-clank.md",
@@ -4104,6 +4229,11 @@
       "bytes": 15445
     },
     {
+      "path": "knowledge/games/s-z/shadow-gambit-the-cursed-crew.md",
+      "sha256": "bfdf2e70f2075f8dbb7de6b9c0aaf5e949cbc5c4c133a4d1618d1522be19696b",
+      "bytes": 12586
+    },
+    {
       "path": "knowledge/games/s-z/shadow-of-the-colossus.md",
       "sha256": "2c94d426b1479eb444e61c6fe0594fb7a310fb55671f56f4ea29619c3a23e39b",
       "bytes": 24399
@@ -4112,6 +4242,11 @@
       "path": "knowledge/games/s-z/shadow-point.md",
       "sha256": "720227151b613cf3c055a07f278332e42dba0279312b5db87d2695f19732acae",
       "bytes": 14315
+    },
+    {
+      "path": "knowledge/games/s-z/shantae.md",
+      "sha256": "2cf2ffe679a2f571de1e4682c6e0da387cc1e7019b9e44ea6571e8bf6a2e0112",
+      "bytes": 14355
     },
     {
       "path": "knowledge/games/s-z/shapez-2.md",
@@ -4132,6 +4267,11 @@
       "path": "knowledge/games/s-z/shogun-showdown.md",
       "sha256": "472130baaa6bfb9171abd060b6965a915d18f9fbf6f2e4759309fb1d5edccb9a",
       "bytes": 17327
+    },
+    {
+      "path": "knowledge/games/s-z/shovel-knight-pocket-dungeon.md",
+      "sha256": "d5ed94daae28541ebe9127a95f4f06f259652a1a196b822abeae239f6116bcc3",
+      "bytes": 17395
     },
     {
       "path": "knowledge/games/s-z/sid-meiers-civilization-vi.md",
@@ -4389,6 +4529,11 @@
       "bytes": 23891
     },
     {
+      "path": "knowledge/games/s-z/steamworld-heist-ii.md",
+      "sha256": "43629b02888f4c1a608f046539cb10df45dd6938d3859b1e0aa3ed9812ebee40",
+      "bytes": 14692
+    },
+    {
       "path": "knowledge/games/s-z/stellaris.md",
       "sha256": "150396cd87bea1b92dd94ed41ab0c7ef3e3cf64abfc198608c2755fb8fe9d21a",
       "bytes": 29301
@@ -4397,6 +4542,11 @@
       "path": "knowledge/games/s-z/stephens-sausage-roll.md",
       "sha256": "4afe9dfa110aa05d8f872ccb191d20e7400b49559c7bcf21063e320da058f7fa",
       "bytes": 20562
+    },
+    {
+      "path": "knowledge/games/s-z/still-wakes-the-deep.md",
+      "sha256": "cc2044361a3853a0bc56caf05a5e3e03c35cb52be1579587484a779e8fec0de0",
+      "bytes": 11583
     },
     {
       "path": "knowledge/games/s-z/strands.md",
@@ -4594,6 +4744,11 @@
       "bytes": 19419
     },
     {
+      "path": "knowledge/games/s-z/the-cosmic-wheel-sisterhood.md",
+      "sha256": "b2c333afeadb961c613152b507be1be9db71af58a2c5d363f9f94a22f5d69897",
+      "bytes": 14468
+    },
+    {
       "path": "knowledge/games/s-z/the-dig.md",
       "sha256": "d3f8c3f0f420df92e36e5e2baa2d3aef9f209d7163ac02879bb6f173bc70a7be",
       "bytes": 13072
@@ -4699,6 +4854,11 @@
       "bytes": 24476
     },
     {
+      "path": "knowledge/games/s-z/the-messenger.md",
+      "sha256": "a5abd05d02d292d0df3c6997c37afa94bcd37c1f3e7b82197063d6ad4c1ebe64",
+      "bytes": 12964
+    },
+    {
       "path": "knowledge/games/s-z/the-midnight-walk.md",
       "sha256": "8d64fec52fea0af435d594b02943e13fb61de14d3082f967ec4f9590097e1697",
       "bytes": 18499
@@ -4732,6 +4892,11 @@
       "path": "knowledge/games/s-z/the-rise-of-the-golden-idol.md",
       "sha256": "67777d9e35060e9a2cfb9590b96dfe4a0cded877b9e610fe20eb5122d7bc84bc",
       "bytes": 15041
+    },
+    {
+      "path": "knowledge/games/s-z/the-room-old-sins.md",
+      "sha256": "161b7e2578a20cfdc1c43644116829d9cd360f46768911f3c2dac281f1f05961",
+      "bytes": 13515
     },
     {
       "path": "knowledge/games/s-z/the-room.md",
@@ -4782,6 +4947,11 @@
       "path": "knowledge/games/s-z/the-swapper.md",
       "sha256": "a340b0029ce658bd8d0a1fdc5f77c992bd2b96bb920882fb36adc13f9bcd6580",
       "bytes": 20895
+    },
+    {
+      "path": "knowledge/games/s-z/the-talos-principle-2.md",
+      "sha256": "7d334b85acbc3c8aa4890fc07c38167c8bb09c248567258ded687229d01829a1",
+      "bytes": 14571
     },
     {
       "path": "knowledge/games/s-z/the-talos-principle.md",
@@ -4929,6 +5099,11 @@
       "bytes": 17866
     },
     {
+      "path": "knowledge/games/s-z/ufo-50.md",
+      "sha256": "d4e3e14208d11453d11050abcde4ffdbf096d2dfdda5910ff62d64f0a75381ef",
+      "bytes": 14178
+    },
+    {
       "path": "knowledge/games/s-z/uncharted-2-among-thieves.md",
       "sha256": "125feb8d8e3f5ed60377ecbadca540a8aa265e1a781fa0e1ea50500a0aa51a69",
       "bytes": 14344
@@ -5044,9 +5219,19 @@
       "bytes": 19679
     },
     {
+      "path": "knowledge/games/s-z/wario-land-the-shake-dimension.md",
+      "sha256": "a74573946f1378aa79695425a7d4431223c813d1fadbedf23b51c9bd8d826913",
+      "bytes": 14860
+    },
+    {
       "path": "knowledge/games/s-z/warioware-inc-mega-microgame.md",
       "sha256": "95f28f858a403b4749709c222805348383b0fb116b01e690edb27000b90257c2",
       "bytes": 14896
+    },
+    {
+      "path": "knowledge/games/s-z/warioware-twisted.md",
+      "sha256": "71658215f9fe8c541d4cf03622732121277d98bc22b3e3eab26875e75e6d42db",
+      "bytes": 12338
     },
     {
       "path": "knowledge/games/s-z/water-sort.md",
@@ -5064,9 +5249,19 @@
       "bytes": 17971
     },
     {
+      "path": "knowledge/games/s-z/we-love-katamari.md",
+      "sha256": "e64ce292191460e80ce86103a748e58b0d1beda6c6c6226c06b82740335a6a1a",
+      "bytes": 14197
+    },
+    {
       "path": "knowledge/games/s-z/what-the-car.md",
       "sha256": "7205d9d0ce7d9afc3e5feec502115006eab43c4d6ca39fc073eb0813fffda7e5",
       "bytes": 14998
+    },
+    {
+      "path": "knowledge/games/s-z/what-the-golf.md",
+      "sha256": "aad85ab514007954266bdab2375469ebaf7f56a866461cc2bbaaf2043685202b",
+      "bytes": 13822
     },
     {
       "path": "knowledge/games/s-z/wheel-world.md",
@@ -5160,33 +5355,33 @@
     },
     {
       "path": "knowledge/genes/actions.md",
-      "sha256": "fe3850eb168ddc499876d2e6eeca97ca84d667dd445a6c4f33cd69742f3d454c",
-      "bytes": 1040227
+      "sha256": "b1ba8ca82a429bae085e45687c934de635afc5e2e2c10abe76b6cac7602245f0",
+      "bytes": 1056462
     },
     {
       "path": "knowledge/genes/constraints.md",
-      "sha256": "da9a770cad234b35247bb43ae121ed412248ed0361884df763409002e6cf6b8f",
-      "bytes": 931724
+      "sha256": "74dd3855c6e17860ec6137057f30f112c52edb1e64d042855a7b5a5689e38e15",
+      "bytes": 936566
     },
     {
       "path": "knowledge/genes/information.md",
-      "sha256": "b4c9ccf5c52ebf1001378f2c4b21b44b1f23113fc8643e6e5cf195b18e1228bd",
-      "bytes": 746522
+      "sha256": "931c17d51c6869839c6fb3895a3a625f77dcad694cc76255e3603637e1c550e9",
+      "bytes": 759583
     },
     {
       "path": "knowledge/genes/objectives.md",
-      "sha256": "cc717a2dc450d2c4288b6c648e44bc54d351d374cf4005f85ea807a5502d45df",
-      "bytes": 428490
+      "sha256": "ee2e0107d8aa47bf20f5b2e9d1f10243140eba68279e09e457b1495a90d7b7e6",
+      "bytes": 440616
     },
     {
       "path": "knowledge/genes/system-behaviours.md",
-      "sha256": "c6f3eac50a8f8e608c5b32fa7d95c406636d99157a72ebbe57c1d128e19f3dc7",
-      "bytes": 2336435
+      "sha256": "5eb0ec434f51823790a0b6c28d1f498b98a6928f242d2e8d26a8919f3078e0f5",
+      "bytes": 2403503
     },
     {
       "path": "knowledge/genes/time.md",
-      "sha256": "dc9834868bdc0aea41140d2a6442f0585bbf5f09bad053885b2e78b7bd47eeac",
-      "bytes": 75084
+      "sha256": "7aa4f253ff1ad81da41110c82063db6c1de95e09d592a466ca1353323d66650e",
+      "bytes": 77582
     },
     {
       "path": "knowledge/locales/uk/GAMES.md",
@@ -5205,13 +5400,13 @@
     },
     {
       "path": "knowledge/locales/uk/games.json",
-      "sha256": "66f059fc81bc4e81418be7ab38c1f768d5da261fd6f38485bc51ba1d0ba1e35f",
-      "bytes": 4276293
+      "sha256": "489bc935c542850265b80e110e5e426ce550e122f4677dfd199c8c4d1ad9b5fe",
+      "bytes": 4409390
     },
     {
       "path": "knowledge/locales/uk/genes.json",
-      "sha256": "529659bb96d2bb337b9fd0b2fd609a2a18939141d2f9c39915c3312182acd46f",
-      "bytes": 5838522
+      "sha256": "d9a9130506d80a7b3b21920b42a69a6bd439495bd1d22b35ac8786ae2dee196c",
+      "bytes": 5947515
     },
     {
       "path": "knowledge/locales/uk/platforms.json",
@@ -6620,8 +6815,8 @@
     },
     {
       "path": "knowledge/locales/uk/research/games/INDEX.md",
-      "sha256": "7a6f631462b0264597907ceca9af0dc5eba043c06d7185522f8ab154730804bb",
-      "bytes": 45184
+      "sha256": "1adc443ac081498a3e627676d96559b1e456486cc02332a60cbe4d2b2f0886cb",
+      "bytes": 47779
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/a-game-about-digging-a-hole.md",
@@ -6679,6 +6874,11 @@
       "bytes": 12861
     },
     {
+      "path": "knowledge/locales/uk/research/games/a-f/age-of-empires.md",
+      "sha256": "6cb0979bc0d2a1affba83ae753d34d2a1a039e10271ac74b9868670007b0063d",
+      "bytes": 6863
+    },
+    {
       "path": "knowledge/locales/uk/research/games/a-f/age-of-mythology.md",
       "sha256": "dc3a42614c1e0733eb274415aca79ec4ef49f1f3150af12d7bcf0709b5595d19",
       "bytes": 17449
@@ -6722,6 +6922,11 @@
       "path": "knowledge/locales/uk/research/games/a-f/american-truck-simulator.md",
       "sha256": "55eb58441227de111635e19a3c12df9166fdf0f8ef6548cf9fad6eae5a9fd03b",
       "bytes": 13375
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/amnesia-the-bunker.md",
+      "sha256": "ecbfc20a1b92c80c6d1f23d8c46ec580a3f0c304a4f11fdd91d28f88eff7718d",
+      "bytes": 4691
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/angry-birds-classic.md",
@@ -6772,6 +6977,11 @@
       "path": "knowledge/locales/uk/research/games/a-f/arc-raiders.md",
       "sha256": "dd57c414f9c65fc696ac05efa283da124c2f09921aa3064d41da944f7186a550",
       "bytes": 17780
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/arco.md",
+      "sha256": "0499c3ebf22a0abfb3e66da5c382f81b29dcf7089057baa2f8ca3213733894e0",
+      "bytes": 5653
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/asphalt-legends.md",
@@ -6944,6 +7154,11 @@
       "bytes": 7147
     },
     {
+      "path": "knowledge/locales/uk/research/games/a-f/bonks-adventure.md",
+      "sha256": "da38a4894c25cfc9125d6336d5cd02dcff1b2f05d310d6219c11bec314c73ded",
+      "bytes": 5990
+    },
+    {
       "path": "knowledge/locales/uk/research/games/a-f/boom-blox.md",
       "sha256": "39a394855debdd115dd9830ede7f4a9f216d2d6f31e6c396b1bb4ba298953a93",
       "bytes": 8653
@@ -6962,6 +7177,11 @@
       "path": "knowledge/locales/uk/research/games/a-f/bridges.md",
       "sha256": "b1efd9b66919dc38ee65499563d836c9f1a08ac5f8395dec8ca68b35fef2588b",
       "bytes": 5880
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/bubble-bobble.md",
+      "sha256": "6e36dd47a54ecdbd854e645a1ae2a0733ad22f3c0c5e0b2dbf05c02befbba679",
+      "bytes": 6281
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/burning-rangers.md",
@@ -7164,6 +7384,11 @@
       "bytes": 11616
     },
     {
+      "path": "knowledge/locales/uk/research/games/a-f/crazy-taxi-2.md",
+      "sha256": "e94f59da54138ad6d4b7f6bc7a17ff643d1605f848e57bf5824e95dc96a626d7",
+      "bytes": 7591
+    },
+    {
       "path": "knowledge/locales/uk/research/games/a-f/crazy-taxi.md",
       "sha256": "8acaeba404bb103c2c689a9bb6a55fca9ffaaab3223d24ddc6ac91af53ab2255",
       "bytes": 9331
@@ -7354,6 +7579,11 @@
       "bytes": 9269
     },
     {
+      "path": "knowledge/locales/uk/research/games/a-f/dig-dug.md",
+      "sha256": "72da92894d2436cef7adee85ab52104aa7c0794a3c57854b1c5c6b56991d05ee",
+      "bytes": 7996
+    },
+    {
       "path": "knowledge/locales/uk/research/games/a-f/diner-dash.md",
       "sha256": "8bd0dbcf24a1ff4c055f820090dc8e0437797d0ba338df554598a39c735288f9",
       "bytes": 10718
@@ -7442,6 +7672,11 @@
       "path": "knowledge/locales/uk/research/games/a-f/dota-2.md",
       "sha256": "0120b30a0447aa72086d503b7688dfa1b3171aff199421eb4ef0385c2d466fe1",
       "bytes": 10431
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/dr-mario-64.md",
+      "sha256": "1ddc9bfeb7bd4cbfb654682b8dd0e2870ad14afff1e17ec8d119dfc47966031c",
+      "bytes": 6718
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/dr-mario.md",
@@ -7542,6 +7777,11 @@
       "path": "knowledge/locales/uk/research/games/a-f/eloh.md",
       "sha256": "55846dd9b820bf213cdb27e51492d43ce2eb0bf8bb0d2eaa311adb9ed94149dd",
       "bytes": 6128
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/emio-the-smiling-man-famicom-detective-club.md",
+      "sha256": "d4a10bb77745a3092ed902fc38d6626f5a0df01e80089df8f817b2d08e25d5a6",
+      "bytes": 5154
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/escaping-wonderland.md",
@@ -7649,9 +7889,19 @@
       "bytes": 13028
     },
     {
+      "path": "knowledge/locales/uk/research/games/a-f/fire-emblem-path-of-radiance.md",
+      "sha256": "d0b40bc2d0044b10d55d7664d2e1f6ed2d5b2952b88f22516fe9b08686c59600",
+      "bytes": 7333
+    },
+    {
       "path": "knowledge/locales/uk/research/games/a-f/firestriker.md",
       "sha256": "1ab2e95cada41ca848908349d32778efe686af3387d3d17278505af288dd91f9",
       "bytes": 6534
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/a-f/flashback.md",
+      "sha256": "555e25f53948c2131489ad093f7c096977fad5f3625d4c8f83d9d7dffd187284",
+      "bytes": 4853
     },
     {
       "path": "knowledge/locales/uk/research/games/a-f/flock.md",
@@ -7799,6 +8049,11 @@
       "bytes": 5757
     },
     {
+      "path": "knowledge/locales/uk/research/games/g-l/gran-turismo-2.md",
+      "sha256": "be6310ba5dd013aa0a506eb388c81da9d2cd5103a32d86d0279ffdced1209b98",
+      "bytes": 5752
+    },
+    {
       "path": "knowledge/locales/uk/research/games/g-l/gran-turismo.md",
       "sha256": "75d903327afaded5f4acf835da5eff42ceabab660fb41c2865966e8ade350e3f",
       "bytes": 9112
@@ -7827,6 +8082,11 @@
       "path": "knowledge/locales/uk/research/games/g-l/grounded.md",
       "sha256": "e217d32ac359c4a3b6b56567d460f72be1a1ec905e3eb8e7007d3639c4beaae4",
       "bytes": 13410
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/g-l/guardian-heroes.md",
+      "sha256": "4f10b5a2214296bfb366acefe61a1c14fc1ef743ab3b034267f936d48ec807d0",
+      "bytes": 4597
     },
     {
       "path": "knowledge/locales/uk/research/games/g-l/guitar-hero-iii-legends-of-rock.md",
@@ -7882,6 +8142,11 @@
       "path": "knowledge/locales/uk/research/games/g-l/harvest-moon-back-to-nature.md",
       "sha256": "39f05e667668f2232dc1056ad5db1423014093ec750650965240120ac5bbdb3d",
       "bytes": 11999
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/g-l/heart-of-darkness.md",
+      "sha256": "24c8cfff6a568f83c6fdadc78ffc2945ef14a22bb05cad4c384a66e4fb19eb90",
+      "bytes": 5310
     },
     {
       "path": "knowledge/locales/uk/research/games/g-l/hearts-of-iron-iv.md",
@@ -8024,6 +8289,11 @@
       "bytes": 7789
     },
     {
+      "path": "knowledge/locales/uk/research/games/g-l/isles-of-sea-and-sky.md",
+      "sha256": "d08514376a1f6883a1d5afdf15563a1850cd796d9a9732a6806fcc84c85c21d0",
+      "bytes": 4653
+    },
+    {
       "path": "knowledge/locales/uk/research/games/g-l/it-takes-two.md",
       "sha256": "ea5f02588299b2a8262d3d5477da4ce993710a2de7317fa4ffa421e3a3aa2398",
       "bytes": 12352
@@ -8134,6 +8404,11 @@
       "bytes": 6051
     },
     {
+      "path": "knowledge/locales/uk/research/games/g-l/knights-in-tight-spaces.md",
+      "sha256": "75a9d8883139efb1f09b8e697c5466f76c6c407d7307364ffef06e9c547988c9",
+      "bytes": 5920
+    },
+    {
       "path": "knowledge/locales/uk/research/games/g-l/kula-world.md",
       "sha256": "538882b77a3ffb9234c7742398ca27a6434d62db004c085d46c4e44787008875",
       "bytes": 4957
@@ -8212,6 +8487,11 @@
       "path": "knowledge/locales/uk/research/games/g-l/lode-runner.md",
       "sha256": "b177a9af5bfbb99e5c600a242fcc6b64a89839a4cd99154f1e326bb7a7bf4231",
       "bytes": 9562
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/g-l/loom.md",
+      "sha256": "d91d74f509bd1bfdf3de446b7dcbe18116ef6e15f4eb4b00e8867433d05d3da8",
+      "bytes": 5281
     },
     {
       "path": "knowledge/locales/uk/research/games/g-l/loop-hero.md",
@@ -8369,6 +8649,11 @@
       "bytes": 4406
     },
     {
+      "path": "knowledge/locales/uk/research/games/m-r/meteos.md",
+      "sha256": "076710d22b12c024c8eb2c4e3ebb467c5171e31b7fc84e0e460e5033a47e9d12",
+      "bytes": 5586
+    },
+    {
       "path": "knowledge/locales/uk/research/games/m-r/metro-exodus.md",
       "sha256": "eccab39c871dac5c3f03028e2248120dab309293b9d800d956c33d17038e3430",
       "bytes": 21468
@@ -8397,6 +8682,11 @@
       "path": "knowledge/locales/uk/research/games/m-r/microsoft-flight-simulator-2024.md",
       "sha256": "287dfc7319042bde3f891127ea63700b046143513e9e73b9da3a806dd0cca9b4",
       "bytes": 13720
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/m-r/mina-the-hollower.md",
+      "sha256": "838f9085776810b4bd9cf04b1744d47f9169a88096892473dda33bdb0fae3a60",
+      "bytes": 4888
     },
     {
       "path": "knowledge/locales/uk/research/games/m-r/minecraft.md",
@@ -8452,6 +8742,11 @@
       "path": "knowledge/locales/uk/research/games/m-r/monster-hunter-world.md",
       "sha256": "03d3d5102c1a21fc6a77140fe1940320bbaa5ecdbb32cddebb6bfe22eef55729",
       "bytes": 13724
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/m-r/monument-valley-3.md",
+      "sha256": "e30c3a3d96aa9edf95de57d4fc5e33b1259e1c099a5f94381435756ec70612b0",
+      "bytes": 4767
     },
     {
       "path": "knowledge/locales/uk/research/games/m-r/monument-valley.md",
@@ -8619,6 +8914,11 @@
       "bytes": 4385
     },
     {
+      "path": "knowledge/locales/uk/research/games/m-r/open-roads.md",
+      "sha256": "9acdf3e55b4327b8f758421e1118a69da685044c675f5549fe3f993915bc9c60",
+      "bytes": 5058
+    },
+    {
       "path": "knowledge/locales/uk/research/games/m-r/opus-magnum.md",
       "sha256": "165edd80d679e9d559222c9717e6dfa5bf2a97cb9fbfd9d627392373511269d5",
       "bytes": 6437
@@ -8682,6 +8982,11 @@
       "path": "knowledge/locales/uk/research/games/m-r/palworld.md",
       "sha256": "ab66be310b850c22d857d8d3936529fa16d1e81b125f1f7e1ece4d31e507f489",
       "bytes": 13571
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/m-r/panel-de-pon.md",
+      "sha256": "ac05eefe89c955850636071b695d7a9b1f25e0bc6862ed046973acdd1506c75f",
+      "bytes": 5674
     },
     {
       "path": "knowledge/locales/uk/research/games/m-r/panzer-dragoon-ii-zwei.md",
@@ -8934,9 +9239,19 @@
       "bytes": 16378
     },
     {
+      "path": "knowledge/locales/uk/research/games/m-r/prince-of-persia-the-lost-crown.md",
+      "sha256": "2ce9a366ab2a98c38730342035ee3a698fcf27816a259fe10df923b713983693",
+      "bytes": 7222
+    },
+    {
       "path": "knowledge/locales/uk/research/games/m-r/prince-of-persia-the-sands-of-time.md",
       "sha256": "6301d1022ab221f88c2514e4125ea52d655d7a0b87b82492720b9300681602de",
       "bytes": 13193
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/m-r/prince-of-persia.md",
+      "sha256": "3feecc2202b54510befd92285f50d3ddbecf12105907058c58c72bc581875fb6",
+      "bytes": 5365
     },
     {
       "path": "knowledge/locales/uk/research/games/m-r/professor-layton-and-the-curious-village.md",
@@ -9022,6 +9337,11 @@
       "path": "knowledge/locales/uk/research/games/m-r/rampart.md",
       "sha256": "23f9bf21678a60e8b0dfb8e1692eed3dfbb0e3b6010513623e63dd18ff6b5137",
       "bytes": 5531
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/m-r/ratchet-and-clank-rift-apart.md",
+      "sha256": "4c96be98e800e4edea104462edc970275c8a90635f6c3f063a33832ba2accd80",
+      "bytes": 5133
     },
     {
       "path": "knowledge/locales/uk/research/games/m-r/ratchet-and-clank.md",
@@ -9244,6 +9564,11 @@
       "bytes": 5715
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/shadow-gambit-the-cursed-crew.md",
+      "sha256": "a2b38845fd77486a1060d36d93f70c4ea4a55632d773322f3ced9afe50d8aa80",
+      "bytes": 5505
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/shadow-of-the-colossus.md",
       "sha256": "34df3ffe9d6d83d4f0586d02fdaa7f8a16e9e10fc0918c2acd69569c2c23f151",
       "bytes": 13625
@@ -9252,6 +9577,11 @@
       "path": "knowledge/locales/uk/research/games/s-z/shadow-point.md",
       "sha256": "b3c1166b9f69a8e0a83f444080fd3355fa651c17ca658f3bb3f9632e9b52c0d0",
       "bytes": 5508
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/shantae.md",
+      "sha256": "445e890f24d27b775f9d58477be86ac974a1df43651c92702ac5867b7c2167ee",
+      "bytes": 5578
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/shapez-2.md",
@@ -9272,6 +9602,11 @@
       "path": "knowledge/locales/uk/research/games/s-z/shogun-showdown.md",
       "sha256": "60f78e70e1a76ca61db8ea105d6f75502cd27f4e59785c8353b7b40caf3da4fa",
       "bytes": 9326
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/shovel-knight-pocket-dungeon.md",
+      "sha256": "3a31be2d20d8ad06bb158586eb10c0e276a18b315ba14929370d08ffc3943905",
+      "bytes": 6903
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/sid-meiers-civilization-vi.md",
@@ -9529,6 +9864,11 @@
       "bytes": 14048
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/steamworld-heist-ii.md",
+      "sha256": "ef43e0daabae4c2657267c8eb262dab19b4b47caab519a9b07207322c6598efb",
+      "bytes": 6734
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/stellaris.md",
       "sha256": "d5153b3d773b30055058beb51fc96a8e07b8a412340cf77ac05828479dd7193d",
       "bytes": 15559
@@ -9537,6 +9877,11 @@
       "path": "knowledge/locales/uk/research/games/s-z/stephens-sausage-roll.md",
       "sha256": "7586d884dacfac4e57e2835d4941adaf081b8c64747371c4d4e416c0ed14d29a",
       "bytes": 8450
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/still-wakes-the-deep.md",
+      "sha256": "0b6ca07df01f6297762dcf334d0183ffb75883d2c269d4e85fdfb345c5a15d2c",
+      "bytes": 4529
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/strands.md",
@@ -9734,6 +10079,11 @@
       "bytes": 7527
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/the-cosmic-wheel-sisterhood.md",
+      "sha256": "63cc86e3323dfc40ea94879903aeb0839dfe60d3ecdc121eeb9dc19dee54432b",
+      "bytes": 6200
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/the-dig.md",
       "sha256": "816e544bfd68aa37d66f0b51c74d0bf7c8ca7a1922cace69613e732a7d32d6dc",
       "bytes": 5546
@@ -9839,6 +10189,11 @@
       "bytes": 15686
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/the-messenger.md",
+      "sha256": "e33d9f2b5002ffb0b8b3b700ad0f827d6435d768b2c6bb7d2c4fd189883b1509",
+      "bytes": 5214
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/the-midnight-walk.md",
       "sha256": "7c9f67e007f907ae3a2d761551f6946d648731fb04750539505d214a2dc17219",
       "bytes": 7624
@@ -9872,6 +10227,11 @@
       "path": "knowledge/locales/uk/research/games/s-z/the-rise-of-the-golden-idol.md",
       "sha256": "9c45501f7e602dbc84c4209780fe45ec86aae1962ca67fa3d55ff84abc0de5e5",
       "bytes": 5052
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/the-room-old-sins.md",
+      "sha256": "ec4dcb7a14fb8090f2a968a9d0b09dfb6f9a97674b0619de692c74c07edf1207",
+      "bytes": 5027
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/the-room.md",
@@ -9922,6 +10282,11 @@
       "path": "knowledge/locales/uk/research/games/s-z/the-swapper.md",
       "sha256": "05a198e5d26854eee03e9289c5885f54f4532af580eebe76c1d202813c36ed75",
       "bytes": 7983
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/the-talos-principle-2.md",
+      "sha256": "44c71d9f5a62bba575621db2599266e6434f86b283867bfa7a1c6af614b60266",
+      "bytes": 5885
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/the-talos-principle.md",
@@ -10069,6 +10434,11 @@
       "bytes": 12026
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/ufo-50.md",
+      "sha256": "94a642352f240be4b4bd041824057e0e297130db316d299bcf841b0785569688",
+      "bytes": 4793
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/uncharted-2-among-thieves.md",
       "sha256": "22c32fb613cedb8962934f3ab5f3c41509c724e5bdc656a9437e3cae4ede12fc",
       "bytes": 8347
@@ -10184,9 +10554,19 @@
       "bytes": 11725
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/wario-land-the-shake-dimension.md",
+      "sha256": "c3ae8335bd4cd1fa644f8446ddd1048dd2da9f245e3769f13da390bb3851e59e",
+      "bytes": 6449
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/warioware-inc-mega-microgame.md",
       "sha256": "1a4c9cadf40973dcecc3392c98d8b5d3c7b5aa697cf518da60bea0c59e165708",
       "bytes": 9177
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/warioware-twisted.md",
+      "sha256": "1ab27c3ac73c0d5d933fb3803e59b8662a2b45398d88493fc1c61df9655a79a4",
+      "bytes": 5283
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/water-sort.md",
@@ -10204,9 +10584,19 @@
       "bytes": 8065
     },
     {
+      "path": "knowledge/locales/uk/research/games/s-z/we-love-katamari.md",
+      "sha256": "d88340d518f2670925f1a3038db17f0682a32538439abe5305681f3c56820694",
+      "bytes": 5279
+    },
+    {
       "path": "knowledge/locales/uk/research/games/s-z/what-the-car.md",
       "sha256": "8034ad769a12a09c258cef389629782efc83e4558385ea44e1a93bfaf742ad65",
       "bytes": 6148
+    },
+    {
+      "path": "knowledge/locales/uk/research/games/s-z/what-the-golf.md",
+      "sha256": "d98edce69ac3710b5716ecf8a31bef9a0ee909f308087d0150367ef09bfed113",
+      "bytes": 5617
     },
     {
       "path": "knowledge/locales/uk/research/games/s-z/wheel-world.md",
@@ -10300,33 +10690,33 @@
     },
     {
       "path": "knowledge/locales/uk/research/genes/actions.md",
-      "sha256": "f2270ba39f0d3423ce491edfcd76722fb33616fe5867268ad08bc856ef1c5f1c",
-      "bytes": 1329688
+      "sha256": "1080e6dd11d8954aed786ae730a317682868ad5454fcf6c58e2145ed5e6c3e05",
+      "bytes": 1351398
     },
     {
       "path": "knowledge/locales/uk/research/genes/constraints.md",
-      "sha256": "8e4a3e36ec9ecb009fa9d249771d177855fa8f94bf3e5a75e21fa18ea0c6172f",
-      "bytes": 1200797
+      "sha256": "a2fdbe695685c76f2c55a40dffe457fbfd231fc297890b591c8570e3b81b7a46",
+      "bytes": 1208917
     },
     {
       "path": "knowledge/locales/uk/research/genes/information.md",
-      "sha256": "0f6efcdcd70e222790a45c5b64cbd983d947a4a5427e4e13c1761ff5b5e3ad32",
-      "bytes": 930761
+      "sha256": "4bf7f63b317e87325e8028cfe2d349e11f96723cca7daa36603bffddea2464d1",
+      "bytes": 947103
     },
     {
       "path": "knowledge/locales/uk/research/genes/objectives.md",
-      "sha256": "e3dd99ad36735316cb2dee7bd517327dbc6accb501912396990b7adb0ae7bbc2",
-      "bytes": 517158
+      "sha256": "4acb409f638cc14f2cf1b783738fe5631af68da878b9ba77419a6e63f0b7ea35",
+      "bytes": 531326
     },
     {
       "path": "knowledge/locales/uk/research/genes/system-behaviours.md",
-      "sha256": "79513886a4277f8807f885a65dd52e45d3818274f7121b898c107a33f5ebd909",
-      "bytes": 2848455
+      "sha256": "852171e710c88f08770801b258e464eff32f0f8499fa2c935a34e169da817f95",
+      "bytes": 2923125
     },
     {
       "path": "knowledge/locales/uk/research/genes/time.md",
-      "sha256": "e8d94c16441fc4651e642a53af2685b6367e51f1d784585bea0d9633d9ec71ad",
-      "bytes": 134083
+      "sha256": "c2fd80cde881f482be8e51223ac229f8866c60abf95d2dc03945cb8c67ad3bee",
+      "bytes": 139319
     },
     {
       "path": "knowledge/plain-language/README.md",
@@ -10335,8 +10725,8 @@
     },
     {
       "path": "knowledge/plain-language/pilot.json",
-      "sha256": "48db96b84a8117bf953acaf1ba1ec44fd724ab815142908fae8f8fa8fb26b373",
-      "bytes": 10296065
+      "sha256": "d23fb53f349993b3ff9ea34d2d38bc4fc90d2ac1ce51c5b3abade1dc5cf50163",
+      "bytes": 10568378
     },
     {
       "path": "knowledge/platforms/README.md",
@@ -10345,8 +10735,8 @@
     },
     {
       "path": "knowledge/platforms/games.json",
-      "sha256": "1c8c5feadf686c0e8273512cbe6c50eea6c1f27134b2ca6439063e0d840dfb05",
-      "bytes": 1421481
+      "sha256": "4e2c95e8868a1e8bb3f5489f698071823ee9e0ae9290660b86f3fe1398c706f1",
+      "bytes": 1456734
     },
     {
       "path": "knowledge/platforms/registry.json",
@@ -10365,8 +10755,8 @@
     },
     {
       "path": "knowledge/presentation/games.json",
-      "sha256": "db1dd992ee5f16510f552dd462adffdb2b2fae0b676ae887c278a3455f0ab82f",
-      "bytes": 1281166
+      "sha256": "ae943368bc3df917c8abff4e80e15fd279e5f123b0f1693ec46e2d4ca3dacbea",
+      "bytes": 1310548
     },
     {
       "path": "knowledge/salience/README.md",
@@ -10375,8 +10765,8 @@
     },
     {
       "path": "knowledge/salience/pilot.json",
-      "sha256": "ce9485fa35fc0a0ea04d5aaa1c9502988be2220e42bb513696a27883ee4c2a1f",
-      "bytes": 1028634
+      "sha256": "f9aaa601e9c80bc56655e686e29f0704502a1953702d8dcc2ae2839d9453dde8",
+      "bytes": 1057517
     },
     {
       "path": "research/negative-results/NEGATIVE_RESULT_002.md",
@@ -12809,6 +13199,181 @@
       "bytes": 1835
     },
     {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_485.md",
+      "sha256": "ef5be31122e1c9d00025dc77560cf81f198df9b3f204375a694c4400251ea6fd",
+      "bytes": 1588
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_486.md",
+      "sha256": "a6d260f0a80082b6392a3862f4e0cb6cc56b53bb8012fc29f5a451f48804a4e1",
+      "bytes": 1026
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_487.md",
+      "sha256": "497667ff14a7f612a948b0b73bdd5d6fa33ef3eef6c0874b6727ef9842691b3f",
+      "bytes": 1308
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_488.md",
+      "sha256": "d77631b96703e92a69d100d1830aa8d342e9b0af87cec1dadd331d8b2a34b84c",
+      "bytes": 1245
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_489.md",
+      "sha256": "d365cdb58ee4610441dfe7ad9c153482e8a944cc9fc6e622f33d3a25b7253e70",
+      "bytes": 1275
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_490.md",
+      "sha256": "dec6c19109f97f55080b6182b061903fd4dc1673e51060e491430b2f4084d332",
+      "bytes": 1699
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_491.md",
+      "sha256": "557a0eed80b8adb2c2e45da511c42cbf0ffb81572b954943aad2ef099670bfb3",
+      "bytes": 1160
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_492.md",
+      "sha256": "4c1ab3fc6544423db21c6159e4050ca847823e90e31e97ec584c998e61848fcc",
+      "bytes": 1223
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_493.md",
+      "sha256": "b46c7f34b0b73b21917fde7a077b1b9fe77a1a45b8f89b828cf8911836a8f234",
+      "bytes": 1353
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_494.md",
+      "sha256": "30de779f159460c9b8f5125f2d71e23dbd5d3ee4dff514e711f358c5f8b2bfe9",
+      "bytes": 1701
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_495.md",
+      "sha256": "0a7a0731271f0ec04213038641c38219cfab20f591dc79cfd6d60bd374e9a16b",
+      "bytes": 1570
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_496.md",
+      "sha256": "f3b170beda9883fc2fbf21b8c7cd01485e5524cdd1744c3d810fe4d3746650bb",
+      "bytes": 1566
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_497.md",
+      "sha256": "91f84e56b4bf5c57c75104e52bde3c35daf7a03617a99402058c840bd669fc39",
+      "bytes": 2290
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_498.md",
+      "sha256": "324b486b4574bbd628619373b734c8d8c9ae62514f188f2f03431553011cd16c",
+      "bytes": 1270
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_499.md",
+      "sha256": "96aec9f407a4ef74397bc196c74f85fcec5256f00d5d99dabe21f8c2fc8bf685",
+      "bytes": 1620
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_500.md",
+      "sha256": "97781aedd7352a606839caac62c7d4a668037ca296797bebab5e0d0173ba8914",
+      "bytes": 1390
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_501.md",
+      "sha256": "580e7cf2c2210da0e53127877712f9c4edd4282ef13dfcbcfc2b7817ecd34633",
+      "bytes": 1554
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_502.md",
+      "sha256": "be57fa72421831093f8eb4b5e727efb425de1147ec77be96587a208e3f6bd653",
+      "bytes": 1666
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_503.md",
+      "sha256": "8383d4283a85a7655aa832ca82e0d0ead134e60c36a1421b239940370979355d",
+      "bytes": 1387
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_504.md",
+      "sha256": "5362eea76f371a3954d97811164456fe5873d5f48723ded60d23dff15c0ef23a",
+      "bytes": 1761
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_505.md",
+      "sha256": "08b00df5b55c7c2f3138d52d19637c51166bd039a645c89e6d0b249f3bd77438",
+      "bytes": 1666
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_506.md",
+      "sha256": "272c447362c86304b541833a9edfb461accf5f59439d8e6b818dd9e54dfaf74a",
+      "bytes": 1541
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_507.md",
+      "sha256": "11c9422f070d35d99ee4144baf8b8805b7fd971c29493e939b612bac78f9ea62",
+      "bytes": 1907
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_508.md",
+      "sha256": "17e25ab13fb9ebb104088889c6b9c140c4258a5b3afb62d27c81007fc8f59b3d",
+      "bytes": 2077
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_509.md",
+      "sha256": "a548665f1cb6f4fe261e286b47568e061f939cd650989966e4746b29bf640d90",
+      "bytes": 1962
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_510.md",
+      "sha256": "19302c674e80f3ae79d405dac2481284c8e08ef4d3833f9ecab93785e4765a41",
+      "bytes": 2041
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_511.md",
+      "sha256": "6cfba6a07d07efcb2742d131670dabce56da95da3c54b2090f44df6995293514",
+      "bytes": 2273
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_512.md",
+      "sha256": "c73d7a7b41fb38959d33e8fab8a60cfb8cfb8910d24a45e534daa82bc93c0758",
+      "bytes": 2258
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_513.md",
+      "sha256": "190784284862ed8d2a81f2a11547eb60298a947fcd324eb0d617cf85d84a086f",
+      "bytes": 1983
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_514.md",
+      "sha256": "7f8d77eb28f97213afb74d9176584386d2b0cb32755e7be5c00c2a9088e7a7e3",
+      "bytes": 2549
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_515.md",
+      "sha256": "ed3cfafa684ad9d3b027eca24509f4f1feccf39e94a4368c061eb8c648f74707",
+      "bytes": 2184
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_516.md",
+      "sha256": "fc4101d3a0e9cb0df6751d80033e520823cafce214881dfb7bf3f98ccecf5b6f",
+      "bytes": 1759
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_517.md",
+      "sha256": "7dfcaf97ea8890297bc641de5f19d5c5e8049fb0492b55e10451a73af62bd764",
+      "bytes": 1547
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_518.md",
+      "sha256": "b7a88e37567d9dd40b2fc4d972ef83397ad543fdd3c9e97256669f1bfcbdc906",
+      "bytes": 2646
+    },
+    {
+      "path": "research/taxonomy-changes/TAXONOMY_CHANGE_519.md",
+      "sha256": "46ca0a007de6d28a08d0220285d6210d4de405ea948dae278523aee8d3c47db5",
+      "bytes": 1730
+    },
+    {
       "path": "scripts/verify_antichamber_control.py",
       "sha256": "08a3ad0b8980507af10b27ab32f8af66f664df66169308f7eadb01acab33e35e",
       "bytes": 3442
@@ -13169,5 +13734,5 @@
       "bytes": 1195
     }
   ],
-  "payloadSha256": "e2a5df26519f7db31043955c9c16eb16618dbc1accc69d6e26e0ac9428903f04"
+  "payloadSha256": "6bc18d73936ba712a45af9c6d5b541495d8aa84dd6afe7a2446ed5b9cba0b3a1"
 }

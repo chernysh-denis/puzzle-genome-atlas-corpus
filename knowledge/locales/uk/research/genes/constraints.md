@@ -36,11 +36,13 @@
 - [`GAME-0037` — Cosmic Express](../games/a-f/cosmic-express.md)
 - [`GAME-0281` — Darkest Dungeon](../games/a-f/darkest-dungeon.md)
 - [`GAME-0073` — Dominosa](../games/a-f/dominosa.md)
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
 - [`GAME-0079` — Filling](../games/a-f/filling.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0012` — Flow Free](../games/a-f/flow-free.md)
 - [`GAME-0078` — Galaxies](../games/g-l/galaxies.md)
 - [`GAME-0057` — Golf Peaks](../games/g-l/golf-peaks.md)
@@ -53,9 +55,11 @@
 - [`GAME-0070` — Inertia](../games/g-l/inertia.md)
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 - [`GAME-0579` — Is This Seat Taken?](../games/g-l/is-this-seat-taken.md)
+- [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 - [`GAME-0059` — KAMI](../games/g-l/kami.md)
 - [`GAME-0080` — Keen](../games/g-l/keen.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0075` — Light Up](../games/g-l/light-up.md)
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
@@ -63,11 +67,13 @@
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
 - [`GAME-0061` — LYNE](../games/g-l/lyne.md)
 - [`GAME-0077` — Map](../games/m-r/map.md)
+- [`GAME-0758` — "Meteos"](../games/m-r/meteos.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
 - [`GAME-0003` — Minesweeper](../games/m-r/minesweeper.md)
 - [`GAME-0083` — Net](../games/m-r/net.md)
 - [`GAME-0084` — Netslide](../games/m-r/netslide.md)
 - [`GAME-0008` — Nonogram](../games/m-r/nonogram.md)
+- [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
 - [`GAME-0081` — Pearl](../games/m-r/pearl.md)
 - [`GAME-0019` — Peg Solitaire](../games/m-r/peg-solitaire.md)
 - [`GAME-0016` — Pipe Mania / Pipe Dream](../games/m-r/pipe-mania.md)
@@ -79,6 +85,7 @@
 - [`GAME-0063` — Rush Hour](../games/m-r/rush-hour.md)
 - [`GAME-0618` — Shining Force III](../games/s-z/shining-force-iii.md)
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
 - [`GAME-0082` — Signpost](../games/s-z/signpost.md)
 - [`GAME-0071` — Slant](../games/s-z/slant.md)
 - [`GAME-0045` — Snakebird](../games/s-z/snakebird.md)
@@ -232,6 +239,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
@@ -258,6 +266,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
 - [`GAME-0529` — Tetris Effect](../games/s-z/tetris-effect.md)
@@ -334,9 +343,11 @@
 - [`GAME-0053` — Can of Wormholes](../games/a-f/can-of-wormholes.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0057` — Golf Peaks](../games/g-l/golf-peaks.md)
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0036` — "Patrick’s Parabox"](../games/m-r/patricks-parabox.md)
 - [`GAME-0618` — Shining Force III](../games/s-z/shining-force-iii.md)
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
@@ -548,6 +559,7 @@
 - [`GAME-0109` — Candy Crush Saga](../games/a-f/candy-crush-saga.md)
 - [`GAME-0723` — "holedown"](../games/g-l/holedown.md)
 - [`GAME-0065` — Mastermind](../games/m-r/mastermind.md)
+- [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
 - [`GAME-0009` — Royal Match](../games/m-r/royal-match.md)
 - [`GAME-0068` — Wordle](../games/s-z/wordle.md)
 
@@ -857,6 +869,7 @@
 ### Ігри-носії
 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 
 ## CON-035
@@ -1619,7 +1632,9 @@ Gorogoa забороняє безпосередньо крутити руків�
 - [`GAME-0735` — "Toki Tori"](../games/s-z/toki-tori.md)
 - [`GAME-0471` — 'Trauma Center: Under the Knife'](../games/s-z/trauma-center-under-the-knife.md)
 - [`GAME-0658` — "Unicorn Overlord"](../games/s-z/unicorn-overlord.md)
+- [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
 - [`GAME-0398` — 'WarioWare, Inc.: Mega Microgame$!'](../games/s-z/warioware-inc-mega-microgame.md)
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
 
 ## CON-069
 
@@ -2189,6 +2204,7 @@ The Case of the Golden Idol обмежує пропуски імені, місц
 ### Ігри-носії
 
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -2577,6 +2593,7 @@ Wordle приймає розпізнане п’ятибуквене слово 
 - [`GAME-0401` — "Fruit Ninja"](../games/a-f/fruit-ninja.md)
 - [`GAME-0167` — Geometry Dash](../games/g-l/geometry-dash.md)
 - [`GAME-0070` — Inertia](../games/g-l/inertia.md)
+- [`GAME-0764` — "Prince of Persia"](../games/m-r/prince-of-persia.md)
 - [`GAME-0556` — Sayonara Wild Hearts](../games/s-z/sayonara-wild-hearts.md)
 
 ## CON-114
@@ -3075,9 +3092,11 @@ The Room вимагає пластину перед викручуванням �
 - [`GAME-0636` — "The Dig"](../games/s-z/the-dig.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
 - [`GAME-0087` — The Longest Journey](../games/s-z/the-longest-journey.md)
+- [`GAME-0761` — "The Room: Old Sins"](../games/s-z/the-room-old-sins.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
 - [`GAME-0606` — "The Séance of Blake Manor"](../games/s-z/the-seance-of-blake-manor.md)
 - [`GAME-0343` — The Secret of Monkey Island](../games/s-z/the-secret-of-monkey-island.md)
+- [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
 - [`GAME-0197` — Valheim](../games/s-z/valheim.md)
@@ -3250,6 +3269,7 @@ Monument Valley чекає, доки міст Розділу I зафіксує�
 
 ### Ігри-носії
 
+- [`GAME-0747` — "Monument Valley 3"](../games/m-r/monument-valley-3.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 
 ## CON-145
@@ -4143,7 +4163,9 @@ Cities: Skylines не надає доступу до міських служб �
 
 ### Ігри-носії
 
+- [`GAME-0767` — "Bubble Bobble"](../games/a-f/bubble-bobble.md)
 - [`GAME-0546` — Burning Rangers](../games/a-f/burning-rangers.md)
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0401` — "Fruit Ninja"](../games/a-f/fruit-ninja.md)
 - [`GAME-0400` — "Geometry Wars: Retro Evolved"](../games/g-l/geometry-wars-retro-evolved.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
@@ -5295,6 +5317,7 @@ Cities: Skylines не надає доступу до міських служб �
 
 ### Ігри-носії
 
+- [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0133` — Timberborn](../games/s-z/timberborn.md)
 
 ## CON-234
@@ -7641,6 +7664,7 @@ Knox Infection у режимі Apocalypse Project Zomboid.
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 - [`GAME-0303` — Sifu](../games/s-z/sifu.md)
 - [`GAME-0213` — "STAR WARS Jedi: Fallen Order"](../games/s-z/star-wars-jedi-fallen-order.md)
@@ -8280,6 +8304,7 @@ Bind за повної котушки, Silkspear і Needolin у Hollow Knight: S
 
 ### Ігри-носії
 
+- [`GAME-0765` — "Arco"](../games/a-f/arco.md)
 - [`GAME-0150` — "Hollow Knight: Silksong"](../games/g-l/hollow-knight-silksong.md)
 - [`GAME-0274` — Hollow Knight](../games/g-l/hollow-knight.md)
 - [`GAME-0382` — Ōkami HD](../games/m-r/okami-hd.md)
@@ -10552,6 +10577,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 
 ### Ігри-носії
 
+- [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## CON-456
@@ -10767,6 +10793,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 ### Ігри-носії
 
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0209` — Cossacks 3](../games/a-f/cossacks-3.md)
 
@@ -10790,6 +10817,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 ### Ігри-носії
 
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0397` — 'Command & Conquer: Red Alert 2'](../games/a-f/command-and-conquer-red-alert-2.md)
 - [`GAME-0275` — Command & Conquer Remastered Collection](../games/a-f/command-and-conquer-remastered-collection.md)
@@ -10819,6 +10847,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 ### Ігри-носії
 
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 
 ## CON-469
 
@@ -10840,6 +10869,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 ### Ігри-носії
 
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
+- [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0209` — Cossacks 3](../games/a-f/cossacks-3.md)
 - [`GAME-0517` — Homeworld](../games/g-l/homeworld.md)
@@ -13912,6 +13942,7 @@ Boon першої спроби Hades, обмежені передумовами 
 
 - [`GAME-0277` — Cuphead](../games/a-f/cuphead.md)
 - [`GAME-0527` — Nine Sols](../games/m-r/nine-sols.md)
+- [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
 - [`GAME-0691` — "REPLACED"](../games/m-r/replaced.md)
 
 ## CON-620
@@ -14516,6 +14547,7 @@ Resource Analyzer із трьома зарядами та аналіз Pebblet, 
 
 ### Ігри-носії
 
+- [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 
 ## CON-648
@@ -15213,6 +15245,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 ### Ігри-носії
 
 - [`GAME-0376` — Katamari Damacy REROLL](../games/g-l/katamari-damacy-reroll.md)
+- [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
 
 ## CON-681
 
@@ -15637,6 +15670,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 
 ### Ігри-носії
 
+- [`GAME-0751` — "Crazy Taxi 2"](../games/a-f/crazy-taxi-2.md)
 - [`GAME-0415` — Crazy Taxi](../games/a-f/crazy-taxi.md)
 
 ## CON-701
@@ -15658,6 +15692,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 
 ### Ігри-носії
 
+- [`GAME-0751` — "Crazy Taxi 2"](../games/a-f/crazy-taxi-2.md)
 - [`GAME-0415` — Crazy Taxi](../games/a-f/crazy-taxi.md)
 
 ## CON-702
@@ -16247,6 +16282,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 
 ### Ігри-носії
 
+- [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 
 ## CON-730
@@ -17055,7 +17091,11 @@ ISDK дискової BBC Micro Elite; вилучену третю загаль�
 
 ### Ігри-носії
 
+- [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
+- [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
+- [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
+- [`GAME-0755` — "The Messenger"](../games/s-z/the-messenger.md)
 - [`GAME-0499` — Vagrant Story](../games/s-z/vagrant-story.md)
 
 ## CON-768
@@ -18902,6 +18942,8 @@ Dome Keeper вимагає повернутися з шахти й обрати 
 ### Ігри-носії
 
 - [`GAME-0612` — "Pipistrello and the Cursed Yoyo"](../games/m-r/pipistrello-and-the-cursed-yoyo.md)
+- [`GAME-0764` — "Prince of Persia"](../games/m-r/prince-of-persia.md)
+- [`GAME-0755` — "The Messenger"](../games/s-z/the-messenger.md)
 - [`GAME-0644` — "WHAT THE CAR?"](../games/s-z/what-the-car.md)
 
 ## CON-855
@@ -18923,6 +18965,7 @@ Dome Keeper вимагає повернутися з шахти й обрати 
 
 ### Ігри-носії
 
+- [`GAME-0757` — "Mina the Hollower"](../games/m-r/mina-the-hollower.md)
 - [`GAME-0614` — "Mole Mania"](../games/m-r/mole-mania.md)
 
 ## CON-856
@@ -20016,3 +20059,87 @@ A виконує удар або підкат залежно від володі
 ### Ігри-носії
 
 - [`GAME-0738` — "Dandara: Trials of Fear Edition"](../games/a-f/dandara-trials-of-fear-edition.md)
+
+## CON-908
+
+- Назва: Дозволяти перехід лише до розлому, доступного з поточної позиції
+- Переглянуто: `2026-11-26`
+
+### Операційне визначення
+
+Для переходу потрібен придатний розлом, заданий у рівні й доступний із поточної позиції та напрямку погляду. Рух опори й тимчасова перешкода можуть відкрити або закрити можливість переходу, хоча сам розлом лишається.
+
+### Включає
+
+Біля кранів у Мегалополісі скористайся першим золотим розломом, коли вантаж наблизиться. З наступного контейнера дочекайся, поки вертикальна перешкода відкриє розлом до виходу.
+
+### Виключає
+
+Вхід через дотик до постійно активного порталу, умова лише за інвентарем, поширення правила на довільні декорації й точний числовий поріг прямої видимості.
+
+### Ігри-носії
+
+- [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
+
+## CON-909
+
+- Назва: Вимагати достатньо енергії кожної стихії для складника
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Додати складник можна, лише якщо залишок окремо покриває його ціну в кожному потрібному виді енергії. Витрата однієї стихії може закрити подальший вибір. Надлишок енергії іншої стихії не замінює потрібної.
+
+### Включає
+
+На екранах вибору сфери, аркана й символу ціни позначено кольорами. Якщо певної стихії бракує, пропозиція лишається недоступною навіть за наявності інших.
+
+### Виключає
+
+Єдиний запас без поділу на стихії, оцінювання вигляду карти, сталий список інгредієнтів рецепта й доплата за дублювання зображення з уже вибраного набору.
+
+### Ігри-носії
+
+- [`GAME-0766` — "The Cosmic Wheel Sisterhood"](../games/s-z/the-cosmic-wheel-sisterhood.md)
+
+## CON-910
+
+- Назва: Завершувати спробу з одним життям після поразки або заповнення поля
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Режим з одним життям вимагає, щоб персонаж залишався живим, а на полі було місце. Поразка в бою або заповнення поля завершує спробу й повертає до табору.
+
+### Включає
+
+У пригоді з одним життям спроба закінчується, якщо лицар загине в бою або поле заповниться.
+
+### Виключає
+
+Необмежені повторні появи, втрата одного життя із запасу, заповнення поля, що лише блокує одну дію, й умова за очками.
+
+### Ігри-носії
+
+- [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
+
+## CON-911
+
+- Назва: Підійти до предмета, щоб оглянути його й зіграти для нього мелодію
+- Переглянуто: `2026-11-27`
+
+### Операційне визначення
+
+Огляд і застосування мелодії доступні, коли персонаж підійшов до вибраного предмета. Сам значок може бути видимий ще до того, як предмет опиниться в межах досяжності.
+
+### Включає
+
+Підійди до яйця, дочекайся назви під значком, а тоді оглянь його й зіграй мелодію.
+
+### Виключає
+
+Саме наведення вказівника, виконання без вибраного предмета, поєднання речей лише в інвентарі й вимога діяти у визначений момент.
+
+### Ігри-носії
+
+- [`GAME-0773` — "Loom"](../games/g-l/loom.md)
