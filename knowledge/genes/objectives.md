@@ -1,5 +1,187 @@
 # Objective Genes
 
+## OBJ-403 — Complete a drink lesson at the accepted served-cup handoff
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The bounded teaching request settles when the requester accepts the prepared drink in the cup offered by the player. The infusion in the apparatus and the unserved or empty cup are intermediate states.
+- Includes: In Wanderstop carry the filled Chip Chip tea cup to Boro and affirm the offer to reach his acceptance.
+- Excludes: Brewing without service, setting a cup down, a shop sale for currency, or a required perfect fill level.
+- Parameters: Current teaching request, prepared drink, carried serving, addressed recipient, explicit offer and acknowledgement.
+- Evidence: [First tea lesson](../games/s-z/wanderstop.md), WS-007–WS-008.
+- Novelty: first isolated for `GAME-0822`. See [TAXONOMY_CHANGE_562](../../research/taxonomy-changes/TAXONOMY_CHANGE_562.md). No external novelty claim.
+
+## OBJ-402 — Finish a casting lesson by lighting the instructed local sources
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The authored teaching step asks the player to apply a named ignition spell to the nearby light sources. The step reaches its result when the cast changes the local sources to lit and the game acknowledges the teaching application.
+- Includes: Apply Ignite in the corridor below the goblin prison in Arx Fatalis and see the lit sources followed by the next teaching hint.
+- Excludes: Opening a physical gate, equipping a portable torch to walk onward, supplying a timed generator or merely recognizing the spell without applying it.
+- Parameters: Teaching step, requested named spell, local sources, lit condition and acknowledgement.
+- Evidence: [Directional Ignite lesson](../games/a-f/arx-fatalis.md), AF-005–AF-006.
+- Novelty: first isolated for `GAME-0821`. See [TAXONOMY_CHANGE_561](../../research/taxonomy-changes/TAXONOMY_CHANGE_561.md). No external novelty claim.
+
+## OBJ-401 — Rescue an occupant by driving their designated vehicle to safety
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The rescue subject begins inside one designated vehicle. The player must take direct control of that vehicle and move that same vehicle to the mission’s safe location. The game credits the rescue when the controlled vehicle reaches the required location within the applicable limit.
+- Includes: Board the blue car in Driver 2’s Beat the Train and drive it off the bridge to the safe marker with time remaining.
+- Excludes: Finding the vehicle without moving it, carrying the person into another carrier, racing to a destination in any vehicle, or a rescue credited on boarding alone.
+- Parameters: Rescue subject, required vehicle, boarding, retained occupant, safe location, applicable limit and settled result.
+- Evidence: [Beat the Train](../games/a-f/driver-2.md), D2-004–D2-007.
+- Novelty: first isolated for `GAME-0819`. See [TAXONOMY_CHANGE_559](../../research/taxonomy-changes/TAXONOMY_CHANGE_559.md). No external novelty claim.
+
+## OBJ-400 — Credit each named captive released against a live crew tally
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Releasing an identified captive adds that member to the crew tally. Remaining captive tasks continue after a partial rescue.
+- Includes: Use the cage key to release Dusty and advance the crew count to one of two.
+- Excludes: Collect the key without opening the cage, count anonymous pickups, or require extraction as part of the individual credit.
+- Parameters: Captive identity, cage release, crew tally and remaining tasks.
+- Evidence: [Periwinkle first rescue](../games/s-z/skin-deep.md), SD-006.
+- Novelty: first isolated for `GAME-0810`. See [TAXONOMY_CHANGE_550](../../research/taxonomy-changes/TAXONOMY_CHANGE_550.md). No external novelty claim.
+
+## OBJ-399 — Leave every traffic cone standing through the city
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Earn a separate route achievement by leaving every tracked City cone upright through the evaluated segment. A cone moved by the handler or an animal invalidates the achievement without locking the street.
+- Includes: Turn through the marked street without touching cones to preserve Careful Pedestrian eligibility.
+- Excludes: Requiring the award to leave the city, collecting the cones and keeping only one selected cone upright.
+- Parameters: Tracked City cones, upright state and independent end-of-segment evaluation.
+- Evidence: [City passage decomposition](../games/g-l/herdling.md), HD-007.
+- Novelty: first isolated for `GAME-0808`. See [TAXONOMY_CHANGE_548](../../research/taxonomy-changes/TAXONOMY_CHANGE_548.md). No external novelty claim.
+
+## OBJ-398 — Win a paired-field duel by leaving the rival without entry space
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Win the current round when the other field reaches its terminal entry obstruction and the player field can still continue. Emptying the player field is unnecessary for the verdict.
+- Includes: Player 1 wins the first Baku Baku Expert duel when Silver Angela cannot continue, with occupied cells still visible on the player board.
+- Excludes: An individual high-score attempt, clearing all local targets, winning by health depletion and a higher score at a fixed timeout.
+- Parameters: Player and rival fields, legal entry, terminal obstruction and round verdict.
+- Evidence: [Baku Baku decomposition](../games/a-f/baku-baku.md), BBK-006. The Sega manual and footage delimit the transition.
+- Novelty: first isolated for `GAME-0803`. See [TAXONOMY_CHANGE_543](../../research/taxonomy-changes/TAXONOMY_CHANGE_543.md). No external novelty claim.
+
+## OBJ-397 — Make an authored concealed credential legible at its source
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Resolve a bounded discovery objective by making an authored credential readable on the designated source. Submission, testing or using it at a different device is a separate task.
+- Includes: End the House Call Find a password objective at the revealed instructions on the paper, before using the soundboard.
+- Excludes: Guessing a credential at the receiver, opening the protected terminal, collecting fragments without rendering the requested answer and completing the whole mission.
+- Parameters: Designated source, hidden credential, observable legibility and local task boundary.
+- Evidence: [I Expect You To Die 3: Cog in the Machine decomposition](../games/g-l/i-expect-you-to-die-3-cog-in-the-machine.md), IE3-005–IE3-006. The source ledger distinguishes the developer's guidance and visibility in the captures.
+- Novelty: first isolated for `GAME-0802`. See [TAXONOMY_CHANGE_542](../../research/taxonomy-changes/TAXONOMY_CHANGE_542.md). No external novelty claim.
+
+## OBJ-396 — Secure a credited evidence item from an authored prepared trace
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a local evidence task by making an authored attached trace eligible and capturing it as its credited evidence identity. The local result settles when the evidence is secured, independent of later interpretation or handover.
+- Includes: Finish the optional glove-box task at Oak Tree Mall in Police Quest II when the print is lifted and the score increases.
+- Excludes: Merely seeing that a trace exists, collecting loose unrelated contents, booking an already collected item, naming a culprit and finishing the case.
+- Parameters: Local trace target, preparation predicate, capture predicate, retained identity, credit and scope boundary.
+- Evidence: [Police Quest II decomposition](../games/m-r/police-quest-ii-the-vengeance.md), PQ2-004–PQ2-005. The manual and the two DOS recordings delimit the operations.
+- Novelty: first isolated for `GAME-0801`. See [TAXONOMY_CHANGE_541](../../research/taxonomy-changes/TAXONOMY_CHANGE_541.md). No external novelty claim.
+
+## OBJ-395 — Meet a museum target by displaying the required class of exhibits
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A local objective counts currently displayed exhibits of the required theme. Ownership through discovery or inventory does not satisfy that display count. The objective is credited when the configured count of placed eligible objects is reached.
+- Includes: Place the returned Helix Fossil as the fifth Prehistory exhibit in the Two Point Museum tutorial.
+- Excludes: Discovery checklist completion, retaining a closed crate, assembly of one required skeleton and awarding permanent first-specimen donation credit.
+- Parameters: Required theme, local count, placed eligible exhibit, stored ownership and credited threshold.
+- Evidence: [Two Point Museum decomposition](../games/s-z/two-point-museum.md), TPM-007. The claim ledger distinguishes filmed launch rules from later product changes.
+- Novelty: first isolated for `GAME-0798`. See [TAXONOMY_CHANGE_538](../../research/taxonomy-changes/TAXONOMY_CHANGE_538.md). No external novelty claim.
+
+## OBJ-394 — Secure the optional collectible inside a held access window
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reach and collect one fixed optional reward while an otherwise closing approach is kept open by the current time effect. The affirmative pickup marks the local result without requiring the stage clear. Waiting for the approach to close can require a separate intervention.
+- Includes: Spend Pause before the first statue falls, reach its base and collect the silver Cat Medal while the route is still open.
+- Excludes: A stage clear, viewing an uncredited object, a token required to open the next stage, permanent route activation and a distinct post-collapse restoration route.
+- Parameters: Optional target, normally closing approach, maintained access, contact credit and independent stage completion.
+- Evidence: [Blinx: The Time Sweeper decomposition](../games/a-f/blinx-the-time-sweeper.md), BTS-004–BTS-006. The ledger separates observed outcomes from booklet variants.
+- Novelty: first isolated for `GAME-0795`. See [TAXONOMY_CHANGE_536](../../research/taxonomy-changes/TAXONOMY_CHANGE_536.md). No external novelty claim.
+
+## OBJ-393 — Resolve a photo request by earning a named route reference
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the bounded photographic request by offering a matching saved subject to its receiver and receiving the specified route reference. The map or comparable navigational aid is awarded separately from capture and marks the success condition for this inquiry.
+- Includes: Show the Sacred Firebowl photo to the factory bowl to receive the Hand-Drawn Map for reaching the mountain.
+- Excludes: Filling an album without an addressed match, completing a timed race, simply reaching the destination, a different reward for a nonmatch or an inferred later use of the map.
+- Parameters: Request receiver, target subject, accepted photo, named navigational reference and local completion.
+- Evidence: [OPUS: Prism Peak decomposition](../games/m-r/opus-prism-peak.md), OPP-002–OPP-005. The sources and their limits are in the claim ledger.
+- Novelty: first isolated for `GAME-0794`. See [TAXONOMY_CHANGE_535](../../research/taxonomy-changes/TAXONOMY_CHANGE_535.md). No external novelty claim.
+
+## OBJ-392 — Cross a released local combat boundary within the same live attempt
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After an authored local combat boundary becomes traversable, guide the present avatar across it into the contiguous next section during the same ongoing attempt. Release is an intermediate state. The boundary crossing is the completion condition for this local traversal.
+- Includes: Captain Jose traverses the first Seattle hangar opening after its shutter breaks. The credit and current countdown continue on the indoor floor without a stage result.
+- Excludes: Merely waiting for an opening, defeating the terminal stage boss and receiving results, entering a successor from a separate menu, and mandatory elimination of every opponent unless separately evidenced.
+- Parameters: authored boundary, released state, controlled crossing, live attempt and successor section.
+- Evidence: [Ninja Baseball Bat Man decomposition](../games/m-r/ninja-baseball-bat-man.md), NBB-004–NBB-005. See source-specific limitations in the claim ledger.
+- Novelty: first isolated for `GAME-0789`. See [Taxonomy Change 530](../../research/taxonomy-changes/TAXONOMY_CHANGE_530.md). No external novelty claim.
+
+## OBJ-391 — Defeat the scheduled boss while the separate defended core survives
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: To complete the bounded defence encounter, defeat its required final boss while the separate protected core retains positive health. A lost local defending unit or an unblocked tier does not immediately fail the encounter. Ordinary enemy cleanup is not a separate required terminal predicate.
+- Includes: In Monster Train 2, defeat the boss of Dominion’s Preservation while the Pyre lives to reach the battle victory report.
+- Excludes: Reaching a survival clock or wave count with lives remaining regardless of a boss, killing every ordinary enemy as the predicate, an invulnerable core, and a complete multi-battle run victory.
+- Parameters: final boss, defended core and health, permitted local losses, victory report and scope exit.
+- Evidence: [Monster Train 2 decomposition](../games/m-r/monster-train-2.md), MT2-007 and MT2-008, the boss instruction and two first-battle results.
+- Novelty: first isolated for `GAME-0782`. See [Taxonomy Change 523](../../research/taxonomy-changes/TAXONOMY_CHANGE_523.md). No external novelty claim.
+
+## OBJ-390 — Carry the same vessel beyond a low span and restore sail drive
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a bounded vessel traversal by carrying the same occupied hull beyond a fixed low passage in a compact rig state, then restoring wind-driven travel past the obstruction. The crew’s movement without the vessel cannot satisfy that traversal.
+- Includes: In FAR: Changing Tides, steer on board, fold the rig, coast beneath the bridge and set the sail on the far side before the sawmill.
+- Excludes: Crossing on foot alone, only folding the mast, winning a timed race, opening a bridge with a trigger, or clearing the following sawmill.
+- Parameters: same occupied vessel, near and far side, lower rig, cleared span and restored sail drive.
+- Evidence: [FAR: Changing Tides decomposition](../games/a-f/far-changing-tides.md), FCT-004 and FCT-005, both complete witnessed bridge transitions.
+- Novelty: first isolated for `GAME-0780`. See [Taxonomy Change 522](../../research/taxonomy-changes/TAXONOMY_CHANGE_522.md). No external novelty claim.
+
 ## OBJ-389 — Settle a scenario by completing its designated Age transition
 
 - Lifecycle: `Active`

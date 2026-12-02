@@ -193,6 +193,10 @@
       "name": "Neo Geo MVS",
       "shortName": "MVS"
     },
+    "PLAT-NEO-GEO-POCKET-COLOR": {
+      "name": "Neo Geo Pocket Color",
+      "shortName": "Neo Geo Pocket Color"
+    },
     "PLAT-NEW-NINTENDO-3DS": {
       "name": "New Nintendo 3DS",
       "shortName": "New 3DS"

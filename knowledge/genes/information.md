@@ -1,5 +1,434 @@
 # Information Genes
 
+## INF-710 — Display spatial planting recipes and the class of output
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An in-game instruction shows the relative seed positions that qualify a hybrid and identifies whether the resulting class produces new seeds or fruit.
+- Includes: Boro shows a line for the Small Hybrid and the centre and surrounding positions for the Large Hybrid in Wanderstop.
+- Excludes: An external walkthrough, hidden experimentation without a reference, a plain ingredient count, or live fluid and heat feedback.
+- Parameters: Reference, displayed offsets, eligible seed identities, output type and visibility.
+- Evidence: [First tea lesson](../games/s-z/wanderstop.md), WS-003, WS-005.
+- Novelty: first isolated for `GAME-0822`. See [TAXONOMY_CHANGE_562](../../research/taxonomy-changes/TAXONOMY_CHANGE_562.md). No external novelty claim.
+
+## INF-709 — Disclose an ordered spell formula and each rune’s directional input
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A spell reference shows the ordered rune components of a named spell and lets the player read their separate directional inputs. The player can retain the selected component sequence as a reference in the live view without thereby applying the spell.
+- Includes: The Xbox Arx Fatalis Spell Book links Ignite to Aam and Yok and can keep their pair visible while the player enters their directional groups.
+- Excludes: An external list, a success label seen only after casting, one icon without its component recipe, or a preparation slot that automatically applies the displayed recipe.
+- Parameters: Reference, spell identity, component order, component input, display pin and visibility during entry.
+- Evidence: [Directional Ignite lesson](../games/a-f/arx-fatalis.md), AF-003–AF-005.
+- Novelty: first isolated for `GAME-0821`. See [TAXONOMY_CHANGE_561](../../research/taxonomy-changes/TAXONOMY_CHANGE_561.md). No external novelty claim.
+
+## INF-708 — Preview incoming attacks on each threatened hero
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before the hostile response, expose each addressed hero’s projected damage from its announced sources, distinguish protection and a potentially lethal remainder, and update the forecast when defence changes or a source is removed.
+- Includes: In Slice & Dice, inspect the links from an attacker to its hero targets and read the yellow damage marks and shield indicator before ending the turn.
+- Excludes: A monster attack icon without a recipient, showing only settled damage, revealing future random rolls, or requiring displayed spatial execution order.
+- Parameters: Hostile sources, recipients, projected damage, temporary protection and live changes.
+- Evidence: [Full Classic Normal battle](../games/s-z/slice-and-dice.md), SD-004, SD-007, SD-009.
+- Novelty: first isolated for `GAME-0820`. See [TAXONOMY_CHANGE_560](../../research/taxonomy-changes/TAXONOMY_CHANGE_560.md). No external novelty claim.
+
+## INF-707 — Retarget guidance from the vehicle to its delivery point after boarding
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The active mission guide initially marks a particular vehicle the player must board. Once control of that vehicle is accepted, the marker identifies a distinct place to drive that vehicle. A running deadline remains readable across the change.
+- Includes: The red marker over the blue car in Driver 2 and its later placement at the safe area, with the same visible countdown.
+- Excludes: A static world destination, a map listing all routes without the current stage, or a new timed mission started at the vehicle switch.
+- Parameters: Current phase, required vehicle, boarding event, safe location, marker and time display.
+- Evidence: [Beat the Train](../games/a-f/driver-2.md), D2-002, D2-004, D2-005.
+- Novelty: first isolated for `GAME-0819`. See [TAXONOMY_CHANGE_559](../../research/taxonomy-changes/TAXONOMY_CHANGE_559.md). No external novelty claim.
+
+## INF-706 — Distinguish camera tracking from pending weapon marks and flight resources
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A live flight display identifies the camera’s tracked subject separately from the aircraft-aligned sight and pending weapon acquisition. It shows available optional ammunition and engine heat as distinct resources for choosing the next approach.
+- Includes: SkyGunner’s upper-right subject display, independent sight and optional-lock marks, current Fireworks count and thermometer.
+- Excludes: A generic target icon that commits both camera and weapon, a hit confirmation in place of a pending lock, or one combined resource bar.
+- Parameters: Camera subject, sight location, pending acquisition, current ammunition and shared heat.
+- Evidence: [First fighter interception](../games/s-z/skygunner.md), SG-003–SG-005, SG-007.
+- Novelty: first isolated for `GAME-0817`. See [TAXONOMY_CHANGE_557](../../research/taxonomy-changes/TAXONOMY_CHANGE_557.md). No external novelty claim.
+
+## INF-705 — Show the draft route, projected effects and current shared action affordability
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The tactical planner displays legal cells and the proposed route beside current provisional damage, status and board positions. A separate display exposes shared points left and the selected actor’s next price before the plan is committed.
+- Includes: Read the paid and available AP circles and the students’ next quoted costs. Read the attack path and the provisional two-defeat counter before holding Action.
+- Excludes: A display of permanently settled damage alone. A separate simulation of the hostile phase. A personal movement radius without shared cost information.
+- Parameters: Draft, path, target, actor, provisional outcomes, shared points remaining and next price.
+- Evidence: [First harbour planning turn](../games/a-f/demonschool.md), DS-002, DS-003, DS-006, DS-008.
+- Novelty: first isolated for `GAME-0816`. See [TAXONOMY_CHANGE_556](../../research/taxonomy-changes/TAXONOMY_CHANGE_556.md). No external novelty claim.
+
+## INF-704 — Show current scene location beside the narrative clock
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The active story scene exposes its named location together with the current in-world hour and minute. That display makes the passage of story time checkable during a conversation.
+- Includes: Read the cabin label and ship time before and after a reply.
+- Excludes: A timer for real-world reaction speed, a date without the current hour and minute, or an omniscient timetable of future actor locations.
+- Parameters: Scene label, current hour, current minute, update event and visibility.
+- Evidence: [Morning cabin exchange](../games/m-r/overboard.md), OB-003.
+- Novelty: first isolated for `GAME-0814`. See [TAXONOMY_CHANGE_554](../../research/taxonomy-changes/TAXONOMY_CHANGE_554.md). No external novelty claim.
+
+## INF-703 — Confirm the attributed statement or belief just registered
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After an interaction changes a story fact, a transient notice identifies the statement, act of presentation or resulting belief and attributes it to the relevant speaker or listener.
+- Includes: Read the impersonation notice or the notice that the steward believes Malcolm disappeared overnight.
+- Excludes: A persistent notebook of discovered clues, a bare replay of the spoken line, or a global numeric suspicion gauge.
+- Parameters: Committed action, attribution, new story state, notice content and display interval.
+- Evidence: [Morning cabin exchange](../games/m-r/overboard.md), OB-004.
+- Novelty: first isolated for `GAME-0814`. See [TAXONOMY_CHANGE_554](../../research/taxonomy-changes/TAXONOMY_CHANGE_554.md). No external novelty claim.
+
+## INF-702 — Show current speed separately from engine temperature
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a vehicle run, the interface displays current travel speed and a separate engine-temperature measure. A driver can assess pace and the cost of another thermal boost independently.
+- Includes: Read the changing mph value next to the TEMP arc in the Kyoto race.
+- Excludes: A finite fuel reserve, a hidden temperature simulation, or a stunt-target display where speed is not exposed.
+- Parameters: Speed readout, engine heat indicator, boost request and cooling status.
+- Evidence: [Kyoto race decomposition](../games/a-f/excitebike-64.md), EB64-004, EB64-005.
+- Novelty: first isolated for `GAME-0813`. See [TAXONOMY_CHANGE_553](../../research/taxonomy-changes/TAXONOMY_CHANGE_553.md). No external novelty claim.
+
+## INF-701 — Expose the live hit sequence and distinguish its named reactions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Show the number of contacts in the ongoing attack sequence and give separate named feedback for how an interaction resolved. A grade can replace the count when the sequence settles.
+- Includes: Read the rising hit count, Deflect or Tech hit and the grade that replaces the current count.
+- Excludes: A permanent score total, a spell meter, or a bare impact flash without the sequence or response information.
+- Parameters: Running contact count, reaction label, grade and sequence boundary.
+- Evidence: [Roncevalles cavern and convoy](../games/a-f/absolum.md), AB-003, AB-007.
+- Novelty: first isolated for `GAME-0812`. See [TAXONOMY_CHANGE_552](../../research/taxonomy-changes/TAXONOMY_CHANGE_552.md). No external novelty claim.
+
+## INF-700 — Show a repeatable technique animation before command commitment
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Highlighting a command displays a separate worked animation that identifies participants and demonstrates the ordered inputs. Observing it leaves the selected action uncommitted.
+- Includes: When highlighting Green Shell, watch the upper screen show each adult’s kick and the baby’s impact contribution.
+- Excludes: A prompt that arrives only during execution, an instruction that must be acted out before it closes, or an exact predicted damage number.
+- Parameters: Highlighted command, worked animation, actor mapping and confirmation state.
+- Evidence: [Castle piggyback lesson](../games/m-r/mario-and-luigi-partners-in-time.md), PT-005.
+- Novelty: first isolated for `GAME-0811`. See [TAXONOMY_CHANGE_551](../../research/taxonomy-changes/TAXONOMY_CHANGE_551.md). No external novelty claim.
+
+## INF-699 — Identify the source, stimulus and responder in the event log
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A visible sequence distinguishes a stimulus, its source, the actor who detected it, and the resulting status change.
+- Includes: Read the cloud, sneeze, Gladys hearing it and the subsequent alert as separate entries.
+- Excludes: A single alert lamp, an activity log without attribution, or forecasts of where a guard will move.
+- Parameters: Log entry order, source, stimulus, responder and outcome.
+- Evidence: [Periwinkle first rescue](../games/s-z/skin-deep.md), SD-003, SD-007.
+- Novelty: first isolated for `GAME-0810`. See [TAXONOMY_CHANGE_550](../../research/taxonomy-changes/TAXONOMY_CHANGE_550.md). No external novelty claim.
+
+## INF-698 — Preview the weapon footprint from the pose produced by earlier chips
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During editing, show a prospective location and facing distinct from the unit’s actual pose. Highlight the inspected weapon’s footprint relative to the prospective pose reached by the current movement sequence.
+- Includes: After three Fw chips, inspect W1 and see the dish inside the highlighted region while Ronin is still farther west.
+- Excludes: A highlight based only on the current actual pose, an exact future enemy trajectory and a guaranteed hit or damage forecast.
+- Parameters: Current pose, ordered draft movement, projected position and heading, selected weapon and highlighted tiles.
+- Evidence: [Dawn Giant decomposition](../games/a-f/faselei.md), FS-003–FS-004.
+- Novelty: first isolated for `GAME-0809`. See [TAXONOMY_CHANGE_549](../../research/taxonomy-changes/TAXONOMY_CHANGE_549.md). No external novelty claim.
+
+## INF-697 — Read the guidance trace and response cue before steering again
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A visible guide trace and a recipient cue show the direction in which the current local herd command is taking effect. Use both to choose the handler’s next position.
+- Includes: Watch the response above the herd and the ground trace as the group begins the cone-lined bend.
+- Excludes: A cursor used to select a remote destination, a fixed route marker and a general overhead map.
+- Parameters: Local trace, recipient cue, current direction and handler position.
+- Evidence: [City passage decomposition](../games/g-l/herdling.md), HD-002.
+- Novelty: first isolated for `GAME-0808`. See [TAXONOMY_CHANGE_548](../../research/taxonomy-changes/TAXONOMY_CHANGE_548.md). No external novelty claim.
+
+## INF-696 — Expose projected changes to shared command and performance meters
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Display a team’s remaining ordinary command points and separate accumulated combat gauge, along with their projected changes on the candidate action. Keep defended-object health separately readable.
+- Includes: The first academy defence shows current AP, Voltage, predicted cost and gain and the barrier generator’s own health.
+- Excludes: A single unit’s current allowance, a hit-probability forecast and stage stock without candidate action previews.
+- Parameters: Shared resources, estimated spend or gain, protected integrity and candidate action.
+- Evidence: [The Hundred Line decomposition](../games/s-z/the-hundred-line-last-defense-academy.md), HL-002–HL-004, HL-007.
+- Novelty: first isolated for `GAME-0806`. See [TAXONOMY_CHANGE_546](../../research/taxonomy-changes/TAXONOMY_CHANGE_546.md). No external novelty claim.
+
+## INF-695 — Show attached target text, remaining characters and live focus
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An attached target panel keeps the complete reference label and exposes its still-required characters in a separate line. Its focus indicator identifies the one active entry, and the panel can also show the target's changing approach state.
+- Includes: In The Typing of the Dead the active 3D panel has corner markers and displays just D in its lower line once 3 has been accepted.
+- Excludes: A health bar alone, a global typed-text box with no addressed target, a label with no remaining-character state and an exact numeric time-to-impact readout.
+- Parameters: Target panel, reference text, incomplete suffix, focus mark and visible approach stage.
+- Evidence: [The Typing of the Dead decomposition](../games/s-z/the-typing-of-the-dead.md), TTD-002, TTD-004.
+- Novelty: first isolated for `GAME-0805`. See [TAXONOMY_CHANGE_545](../../research/taxonomy-changes/TAXONOMY_CHANGE_545.md). No external novelty claim.
+
+## INF-694 — Show stored vehicle charge as fillable divisions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A live vehicle HUD represents spendable charge as separate divisions. A division may be partially filled. The driver can read changes in the stored reserve independently of immediate speed effects.
+- Includes: In Hot Wheels Unleashed 2: Turbocharged, read a banked charge division going dark during a commanded straight boost, after the route launch.
+- Excludes: A speedometer, a light that only signals current thrust, a single unmarked gauge and an assertion that each action uses one full division.
+- Parameters: Current reserve, visible divisions, partial fill, spending and separate speed feedback.
+- Evidence: [Hot Wheels Unleashed 2: Turbocharged decomposition](../games/g-l/hot-wheels-unleashed-2-turbocharged.md), HW2-003, HW2-005.
+- Novelty: first isolated for `GAME-0804`. See [TAXONOMY_CHANGE_544](../../research/taxonomy-changes/TAXONOMY_CHANGE_544.md). No external novelty claim.
+
+## INF-693 — Show the numeric pending block attack on its receiving side
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The interface shows the number of extra blocks awaiting delivery to the corresponding board. That count changes with queued attacks and clears after delivery. It exposes pressure before the extra tiles can be counted as settled board occupancy.
+- Includes: Read 23 in the heart above the rival field in Baku Baku and see it return to zero as the pending tiles arrive.
+- Excludes: An accumulated match score, a qualitative threat warning, a preview of only the next ordinary piece, and a disclosure of every incoming tile type and column.
+- Parameters: Receiving side, displayed pending quantity, observation before delivery and display update when the batch settles.
+- Evidence: [Baku Baku decomposition](../games/a-f/baku-baku.md), BBK-005. The Sega manual and footage delimit the transition.
+- Novelty: first isolated for `GAME-0803`. See [TAXONOMY_CHANGE_543](../../research/taxonomy-changes/TAXONOMY_CHANGE_543.md). No external novelty claim.
+
+## INF-692 — Distinguish fixture rejection, prepared trace and credited acquisition in the interface
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The interface exposes a current fixture-state reason when an inspection fails, reports when a prepared trace is available, and acknowledges its separate capture. The cumulative score updates for the captured evidence rather than for a positive preparation message.
+- Includes: In Police Quest II, read the closed-box rejection, then the usable trace cue, the lift acknowledgement and the increased score.
+- Excludes: A language-syntax error alone, a full list of procedural answers, a hidden reward and counting a preparation message as a confirmed acquisition.
+- Parameters: Fixture access, addressed command, rejection text, positive preparation cue, capture acknowledgement and updated score.
+- Evidence: [Police Quest II decomposition](../games/m-r/police-quest-ii-the-vengeance.md), PQ2-003–PQ2-004. The manual and the two DOS recordings delimit the operations.
+- Novelty: first isolated for `GAME-0801`. See [TAXONOMY_CHANGE_541](../../research/taxonomy-changes/TAXONOMY_CHANGE_541.md). No external novelty claim.
+
+## INF-691 — Compare an expedition’s mapped discovery and prepared event forecast
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before funding, the site exposes its discovered targets, survey level, and staffed role requirement. The configured departure separately exposes crew readiness, revised duration, cost, survey gain and typed possible or prevented events.
+- Includes: See the survey and team requirement at Greasy Fields, then compare Safe and Detailed and inspect the First Aid Kit’s changed event card in Two Point Museum.
+- Excludes: A generic world map, a timer without alternative setup previews, or a revealed reward mistakenly treated as a pre-departure guarantee.
+- Parameters: Discovered finds, survey, role, configured cost and duration, expected survey advance and event forecast.
+- Evidence: [Two Point Museum decomposition](../games/s-z/two-point-museum.md), TPM-002–TPM-003. The claim ledger distinguishes filmed launch rules from later product changes.
+- Novelty: first isolated for `GAME-0798`. See [TAXONOMY_CHANGE_538](../../research/taxonomy-changes/TAXONOMY_CHANGE_538.md). No external novelty claim.
+
+## INF-690 — Distinguish rolling piece types, floor charges, rotation benchmark and misses
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The active field shows the moving piece types and distinguishes a prepared ordinary tile, a stored area charge and the footprint firing. The HUD separately exposes counted advances, their prescribed benchmark, miss allowance and running score.
+- Includes: Read normal, green and black cubes in Intelligent Qube. See a blue mark and a green charge on the Grid, with red area feedback on activation. Read the actual and expected rolls above the separate white miss-scale ticks.
+- Excludes: A single score, a simple countdown, an untyped preview of future supply and a result screen without live floor setup.
+- Parameters: Piece and tile classes, firing footprint, actual versus typical rotations, independent miss scale and running score.
+- Evidence: [Intelligent Qube decomposition](../games/g-l/intelligent-qube.md), IQ-007. The claim ledger separates the retail rules from the observed route.
+- Novelty: first isolated for `GAME-0797`. See [TAXONOMY_CHANGE_537](../../research/taxonomy-changes/TAXONOMY_CHANGE_537.md). No external novelty claim.
+
+## INF-689 — Separate accumulated inputs, ready uses and the live effect gauge
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Present the staged typed inputs separately from the available use count of each command. Highlight the selectable command in the choosing view. While it is active, show its own remaining duration independently of the still-visible stage clock.
+- Includes: The crystal row fills and clears, the Pause count rises to one, and a separate effect bar drains after spending it as the elapsed stage timer advances.
+- Excludes: One combined charge and duration bar, a total of all uses without types, a hidden batch, an inventory-only record and a stage timer that doubles as the effect gauge.
+- Parameters: Batch slots, command types and counts, selection highlight, effect gauge and elapsed clock.
+- Evidence: [Blinx: The Time Sweeper decomposition](../games/a-f/blinx-the-time-sweeper.md), BTS-002–BTS-004. The ledger separates observed outcomes from booklet variants.
+- Novelty: first isolated for `GAME-0795`. See [TAXONOMY_CHANGE_536](../../research/taxonomy-changes/TAXONOMY_CHANGE_536.md). No external novelty claim.
+
+## INF-688 — Present a request clue beside stored candidates and separate image inspection
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A pending request presents its textual clue together with a selectable set of image candidates. A candidate can be opened to inspect its pictured subject and stored title before committing the offer.
+- Includes: Read the clue to understand the firebowl, then open a candidate photo to see its picture and title before choosing whether to show it.
+- Excludes: A generic album with no active request, a numerical score after submission, a marker that explicitly chooses the correct answer, and a preview used solely to confirm a new exposure.
+- Parameters: Pending clue text, candidate thumbnails, opened image, stored title and pre-offer inspection.
+- Evidence: [OPUS: Prism Peak decomposition](../games/m-r/opus-prism-peak.md), OPP-002, OPP-004. The sources and their limits are in the claim ledger.
+- Novelty: first isolated for `GAME-0794`. See [TAXONOMY_CHANGE_535](../../research/taxonomy-changes/TAXONOMY_CHANGE_535.md). No external novelty claim.
+
+## INF-687 — Separate owned tiers, live shift readiness and target durability
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The interface displays acquired gear capacity apart from the active tier and live fill-to-shift reading. The current timing cue identifies an upshift opportunity. The currently worked obstacle has a separate remaining-durability display when engaged, so its remaining work can be distinguished from the drill running state.
+- Includes: Two acquired gear markers stay visible while the drill uses first, the cue invites the second press, and the low separate barrier bar falls in second gear.
+- Excludes: A single shared progress bar for tool and target, a visible barrier with no durability feedback, a permanent owned gear marker interpreted as the active shift, or a real-world hardware timing measurement.
+- Parameters: Owned gear markers, active tier, fill gauge and shift cue, targeted barrier bar and display timing.
+- Evidence: [Drill Dozer decomposition](../games/a-f/drill-dozer.md), DD-003–DD-006. The serial-specific booklet and English recordings are delimited in the claim ledger.
+- Novelty: first isolated for `GAME-0793`. See [TAXONOMY_CHANGE_534](../../research/taxonomy-changes/TAXONOMY_CHANGE_534.md). No external novelty claim.
+
+## INF-686 — Show registered contact identities against still hidden portrait slots
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A roster view reveals the portrait for each registered contact and keeps unreached entries as silhouettes. It shows the registered count alongside the individual identities, so the player distinguishes a recorded contact from a visibly unresolved slot without being told how to recruit the missing person.
+- Includes: After Hoop’s separate phone award, the Birds tab shows her portrait and the count one, alongside silhouettes of still missing birds.
+- Excludes: A list that spells out every missing identity and its exact acquisition recipe, a transient award without a retained viewing surface, or an action that recruits or assigns a unit.
+- Parameters: Roster, registered identities, hidden slots, reveal representation, count and viewing surface.
+- Evidence: [30 Birds decomposition](../games/0-9/30-birds.md), TB-005. The official release listing and English retail recordings are delimited in the claim ledger.
+- Novelty: first isolated for `GAME-0792`. See [TAXONOMY_CHANGE_533](../../research/taxonomy-changes/TAXONOMY_CHANGE_533.md). No external novelty claim.
+
+## INF-685 — Show the current motif reference and retained panel acceptance separately
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The local puzzle displays the sample for the selected panel, its editable motif and available controls together with separate indicators of which panels have already been accepted. The sample supports the current local comparison and the indicators expose progress across different targets.
+- Includes: Compare the small reference above Hoop’s cage to the large motif and confirm that the last indicator is still dark after three matches.
+- Excludes: A hidden target, an unsolicited solution reveal, a single quality grade for the whole task, or a list without feedback about the actual accepted panels.
+- Parameters: Active reference, editable motif, rail availability, per-panel indicator and persistent aggregate progress.
+- Evidence: [30 Birds decomposition](../games/0-9/30-birds.md), TB-003–TB-004. The official release listing and English retail recordings are delimited in the claim ledger.
+- Novelty: first isolated for `GAME-0792`. See [TAXONOMY_CHANGE_533](../../research/taxonomy-changes/TAXONOMY_CHANGE_533.md). No external novelty claim.
+
+## INF-684 — Show ready counter stock, partial refill and concurrent explosions separately
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The running encounter distinguishes units that can be spent now from progress toward the next unit. A separate live concurrent-explosion count and score allow the player to see the current destruction state and credited points without reading either as stock. Pilot, health and time may appear alongside them.
+- Includes: The Dreamcast Bangai-O display has a ready-unit number beside the refill gauge and an explosion counter beside the main score and life information.
+- Excludes: A combined weapon power bar with no count of ready units, a stage-end bonus alone, a prediction of the precise outgoing projectile count and a count of fruit held.
+- Parameters: active explosion count, score, ready unit count, partial gauge, mode, health and time.
+- Evidence: [Bangai-O decomposition](../games/a-f/bangai-o.md), BGO-004–BGO-007. Printed North American rules and bounded Dreamcast footage are addressed in the ledger.
+- Novelty: first isolated for `GAME-0791`. See [Taxonomy Change 532](../../research/taxonomy-changes/TAXONOMY_CHANGE_532.md). No external novelty claim.
+
+## INF-683 — Show advance guidance independently of the physical passage state
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During continuous play an advance cue indicates where to move next. Separately visible geometry communicates whether the passage is currently traversable. The advance cue may coexist with an intact obstruction and continuing combat.
+- Includes: The upper-right COME ON cue can appear before the Seattle hangar shutter has broken. The shutter and floor edge remain visible to the player.
+- Excludes: An unconditional confirmation of route availability, a static destination marker alone and a prompt that directly executes a scripted cut.
+- Parameters: direction cue, current encounter, visible obstacle state and route threshold.
+- Evidence: [Ninja Baseball Bat Man decomposition](../games/m-r/ninja-baseball-bat-man.md), NBB-004–NBB-005. See source-specific limitations in the claim ledger.
+- Novelty: first isolated for `GAME-0789`. See [Taxonomy Change 530](../../research/taxonomy-changes/TAXONOMY_CHANGE_530.md). No external novelty claim.
+
+## INF-682 — Show the unresolved sale quote beside buyer intent, interest and patience
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The negotiation view shows the product’s current price and separate live interest and patience indicators. A preview of the buyer’s next response category gives the seller another basis for deciding whether to continue or settle.
+- Includes: Potionomics shows the live coin quote, Interest and Patience meters, and the customer’s next response marker before a card or closing decision.
+- Excludes: An after-sale receipt alone, a fixed product tag before the shop opens, a hidden-bid auction, and predicting every future response or exact drawn card.
+- Parameters: current quote, buyer, interest, remaining patience, indicated response and available next choice.
+- Evidence: [Potionomics: Masterwork Edition decomposition](../games/m-r/potionomics-masterwork-edition.md), POM-006–POM-008. Publisher demonstration, attributed Xbox play and Switch Masterwork frames as specified.
+- Novelty: first isolated for `GAME-0788`. See [Taxonomy Change 529](../../research/taxonomy-changes/TAXONOMY_CHANGE_529.md). No external novelty claim.
+
+## INF-681 — Signal when the next untargeted input can advance the vignette
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A distinct cue becomes visible when the current vignette accepts a scene-wide advance input. It distinguishes waiting for the cue from choosing when to advance after it appears. An addressed local interaction communicates a separate affordance.
+- Includes: In Before Your Eyes, the metronome tells the player a blink can advance whether or not their view is aligned to a hotspot.
+- Excludes: An aimed local interaction icon, a countdown to an automatic cut, a rhythm accuracy signal, and a prediction of the next scene content.
+- Parameters: current vignette, separate readiness cue, available global input and visible state change.
+- Evidence: [Before Your Eyes decomposition](../games/a-f/before-your-eyes.md), BYE-001–BYE-005 and both PS VR2 playthroughs.
+- Novelty: first isolated for `GAME-0784`. See [Taxonomy Change 525](../../research/taxonomy-changes/TAXONOMY_CHANGE_525.md). No external novelty claim.
+
+## INF-680 — Mark predicted casualties of the currently arranged automatic engagement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before the player commits the combat phase, the board marks which individual units are projected to be defeated using the current layout, queued combat and known effects. Legal changes to that state can revise these indications.
+- Includes: In Monster Train 2, marks appear beside threatened units on the current floor as the player plans. Reordering the front or changing damage can change the forecast.
+- Excludes: A generic hostile move category, revealing an attack after it resolves, deterministic fixed casualties in an uneditable scene and an exact forecast across an unknown later wave.
+- Parameters: prepared layout, pre-commit time, individual unit, local casualty mark, legal intervention and updated projection.
+- Evidence: [Monster Train 2 decomposition](../games/m-r/monster-train-2.md), MT2-006, the forecast markers before the final-wave exchanges.
+- Novelty: first isolated for `GAME-0782`. See [Taxonomy Change 523](../../research/taxonomy-changes/TAXONOMY_CHANGE_523.md). No external novelty claim.
+
+## INF-679 — Expose local wind and sail trim on a rig-adjacent visual indicator
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A visible mast-side flag exposes the current wind bearing and a marked reference makes relative trim quality legible as the sail rotates. The indicator helps tune the current configuration without predicting every later wind state.
+- Includes: In FAR: Changing Tides, read the small flag and its relation to the marked section beside the mast when turning the sail lever.
+- Excludes: An exact future wind forecast, a decorative moving flag with no relation to trim, a speedometer alone, and inferring an exact numerical angle from footage.
+- Parameters: wind-bearing cue, trim reference, current angle change and visible alignment response.
+- Evidence: [FAR: Changing Tides decomposition](../games/a-f/far-changing-tides.md), FCT-003, official sail function, the written route and visible mast-side marker.
+- Novelty: first isolated for `GAME-0780`. See [Taxonomy Change 522](../../research/taxonomy-changes/TAXONOMY_CHANGE_522.md). No external novelty claim.
+
+## INF-678 — Switch the charge display to remaining sweeps and expose the retained tally
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before activation, a live indicator shows accrued charge. While its bounded mode is active, the same indicator shows remaining traversals. A separate marker reports the growing retained group and its credited result.
+- Includes: The percentage above the Lumines Arise Timeline becomes a pass count during Burst. The marked group has its own changing tally and later credited result.
+- Excludes: A permanent mode-independent clock, a hidden or purely decorative indicator, and inferring exact group size from an unrelated score.
+- Parameters: indicator location, charge reading, mode transition, remaining passes, live group tally and final credit.
+- Evidence: [Lumines Arise decomposition](../games/g-l/lumines-arise.md), LUA-004 and LUA-007, documented and visible in both captures.
+- Novelty: first isolated for `GAME-0778`. See [TAXONOMY_CHANGE_520](../../research/taxonomy-changes/TAXONOMY_CHANGE_520.md). No external novelty claim.
+
 ## INF-677 — Expose a fixed source’s remaining operation on a portable readout
 
 - Lifecycle: `Active`

@@ -530,6 +530,17 @@
       "infoUrl": "https://neogeomuseum.snk-corp.co.jp/english/catalogue/index.php"
     },
     {
+      "id": "PLAT-NEO-GEO-POCKET-COLOR",
+      "slug": "neo-geo-pocket-color",
+      "nameEn": "Neo Geo Pocket Color",
+      "kind": "handheld",
+      "ecosystem": "snk",
+      "generation": "fifth generation",
+      "legacy": true,
+      "iconPath": "/platform-icons/neo-geo-pocket-color.svg",
+      "infoUrl": "https://www.snk-corp.co.jp/us/games/ngpcs/"
+    },
+    {
       "id": "PLAT-NEW-NINTENDO-3DS",
       "slug": "new-nintendo-3ds",
       "nameEn": "New Nintendo 3DS",

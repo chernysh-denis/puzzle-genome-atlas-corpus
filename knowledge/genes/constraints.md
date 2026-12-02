@@ -1,5 +1,278 @@
 # Constraint Genes
 
+## CON-932 — Qualify a living hybrid by the local seed pattern
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The current hybrid recipe requires eligible basic plants at the specified relative world positions. Plant identities and relative placement determine which hybrid class can form.
+- Includes: In Wanderstop three blue positions in a straight line qualify the small hybrid. One central blue position with three blue positions in the shown triangle qualifies the large hybrid.
+- Excludes: A slot-based crafting grid, water availability after the egg exists, an unordered material total, or a fixed crop placed from a single seed.
+- Parameters: Plant class, seed identity, relative offsets and output class.
+- Evidence: [First tea lesson](../games/s-z/wanderstop.md), WS-003.
+- Novelty: first isolated for `GAME-0822`. See [TAXONOMY_CHANGE_562](../../research/taxonomy-changes/TAXONOMY_CHANGE_562.md). No external novelty claim.
+
+## CON-931 — Require learned rune components in the recognized recipe order
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The directional casting scheme admits a spell recipe only from its recognized component runes in the required order, after those component identities have been learned. Holding their physical items or displaying a reference does not itself admit the spell.
+- Includes: In Arx Fatalis on Xbox, learn the two runes and submit the recognized Aam component followed by the recognized Yok component to ready Ignite.
+- Excludes: Entering a physical seal’s single key string, having the stones without using them, pressing an ordinary action button, or displaying a recipe without supplying the ordered recognized input.
+- Parameters: Learned rune alphabet, component identities, recognized input, relative order and eligibility.
+- Evidence: [Directional Ignite lesson](../games/a-f/arx-fatalis.md), AF-002–AF-005.
+- Novelty: first isolated for `GAME-0821`. See [TAXONOMY_CHANGE_561](../../research/taxonomy-changes/TAXONOMY_CHANGE_561.md). No external novelty claim.
+
+## CON-930 — Allow one ordinary activation from each settled hero face
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In the use phase the hero’s own settled nonblank die face supplies one ordinary direct activation. A spent face is unavailable for further ordinary use unless eligible undo, an explicit reuse rule or a new roll restores it.
+- Includes: After the Fighter attacks the Rat in Slice & Dice, the Fighter’s used sword side is dim; an unused Healer face can still be played.
+- Excludes: Spending mana on a separate spell, one use per independent item for any compatible die, treating blanks as attacks, or assuming special reuse and roll-triggered effects cannot exist.
+- Parameters: Hero, settled face, blank predicate, spent state and restoring transition.
+- Evidence: [Full Classic Normal battle](../games/s-z/slice-and-dice.md), SD-005, SD-008.
+- Novelty: first isolated for `GAME-0820`. See [TAXONOMY_CHANGE_560](../../research/taxonomy-changes/TAXONOMY_CHANGE_560.md). No external novelty claim.
+
+## CON-929 — Require stationary vehicles for voluntary exit and entry
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The controlled driver can voluntarily leave the occupied road vehicle only when it has stopped. A separate eligible vehicle can be entered from the world only when that vehicle is stationary. Reach and other eligibility conditions can still apply.
+- Includes: Stop Tanner’s pickup, exit it, approach the stationary marked car and board it in Driver 2.
+- Excludes: An allowed moving dismount, an instant remote transfer, or a stop required only for mission settlement.
+- Parameters: Occupied vehicle, target vehicle, stopped predicates, eligible entry and local approach.
+- Evidence: [Beat the Train](../games/a-f/driver-2.md), D2-003.
+- Novelty: first isolated for `GAME-0819`. See [TAXONOMY_CHANGE_559](../../research/taxonomy-changes/TAXONOMY_CHANGE_559.md). No external novelty claim.
+
+## CON-928 — Suspend thrust boost and special armament at one engine overheat threshold
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `Medium`
+- Definition: Optional weapon launches and special flight manoeuvres add to shared engine heat. At overheat that state suspends speed boost, the special manoeuvre and optional armament together until cooling restores eligibility.
+- Includes: SkyGunner’s common temperature restraint on boost, Branché’s Active Turn and Fireworks missiles while basic machine guns remain a separate action.
+- Excludes: An empty reserve, boost-only heat, a cooled single weapon barrel, or independent cooldown timers for the gated actions.
+- Parameters: Engine temperature, heat-producing action, threshold, disallowed action set and cooling.
+- Evidence: [First fighter interception](../games/s-z/skygunner.md), SG-004, SG-005.
+- Novelty: first isolated for `GAME-0817`. See [TAXONOMY_CHANGE_557](../../research/taxonomy-changes/TAXONOMY_CHANGE_557.md). No external novelty claim.
+
+## CON-927 — Pay escalating per-actor costs from one shared turn pool
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Ordinary planned moves draw from one finite team pool. The price is the current actor’s next ordinal command in that turn. The first command costs one, the second two and the third three. A command is unavailable when the shared remainder cannot meet its own price.
+- Includes: Faye schedules three commands at one, two and three points. Namako’s first costs one point from the same pool, leaving one point that cannot fund either student’s next ordinary command.
+- Excludes: Separate AP accounts for each actor. A fixed price for every unit move. Stage-wide failure for spending the final point. Later special and sidestep exceptions.
+- Parameters: Turn, shared remainder, acting student, previously drafted commands and next quoted cost.
+- Evidence: [First harbour planning turn](../games/a-f/demonschool.md), DS-003, DS-008.
+- Novelty: first isolated for `GAME-0816`. See [TAXONOMY_CHANGE_556](../../research/taxonomy-changes/TAXONOMY_CHANGE_556.md). No external novelty claim.
+
+## CON-926 — Keep a floor-travelling attack below a floating target’s reach
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An attack that follows the floor can strike a grounded target but cannot damage a floating target above that path. Timed continuation does not change the attack’s vertical reach.
+- Includes: Use the Green Shell against the grounded Goomba and Jump against Boo.
+- Excludes: A restriction on highlighting an enemy, a positional damage multiplier for compatible targets, or a specific defence value.
+- Parameters: Attack path, enemy height and damaging contact.
+- Evidence: [Castle piggyback lesson](../games/m-r/mario-and-luigi-partners-in-time.md), PT-006.
+- Novelty: first isolated for `GAME-0811`. See [TAXONOMY_CHANGE_551](../../research/taxonomy-changes/TAXONOMY_CHANGE_551.md). No external novelty claim.
+
+## CON-925 — Require a live alert, radio charge and an empty nearby-unit readout
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The search cancellation is available only during an eligible alert, with charge and no nearby unit detected by the radio.
+- Includes: Use the charged radio while the search is active and its nearby-unit readout is clear.
+- Excludes: A timer-only reset, a battery check without encounter conditions, or a scheduled call outside an alert.
+- Parameters: Current alert, charge and nearby-unit count.
+- Evidence: [Periwinkle first rescue](../games/s-z/skin-deep.md), SD-004.
+- Novelty: first isolated for `GAME-0810`. See [TAXONOMY_CHANGE_550](../../research/taxonomy-changes/TAXONOMY_CHANGE_550.md). No external novelty claim.
+
+## CON-924 — Require every slot to be filled before explicit program commitment
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An actor has a fixed number of command positions for this turn. All of them must hold commands before a separate confirm control can enter execution. Reaching capacity alone does not begin execution.
+- Includes: Fill all five positions in Ronin’s row and then confirm at OK.
+- Excludes: A maximum that permits execution with an incomplete row, a spend-as-you-go action-point phase and automatic release when the last command is inserted.
+- Parameters: Actor slot capacity, fill guard, confirmation input and execution phase.
+- Evidence: [Dawn Giant decomposition](../games/a-f/faselei.md), FS-002.
+- Novelty: first isolated for `GAME-0809`. See [TAXONOMY_CHANGE_549](../../research/taxonomy-changes/TAXONOMY_CHANGE_549.md). No external novelty claim.
+
+## CON-923 — Reach an obstructed gate’s operable face by a separate route
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An initially closed gate only offers its working handle on the far face. The handler can bypass the barrier by a separate route and operate it there to release the ground passage.
+- Includes: Climb over the pile beside the City enclosure and push the blue handle from the inner side.
+- Excludes: A two-sided gate, a remote switch, and bypassing a gate permanently without opening the passage.
+- Parameters: Blocked near face, traversal bypass, far-face handle and released passage.
+- Evidence: [City passage decomposition](../games/g-l/herdling.md), HD-004.
+- Novelty: first isolated for `GAME-0808`. See [TAXONOMY_CHANGE_548](../../research/taxonomy-changes/TAXONOMY_CHANGE_548.md). No external novelty claim.
+
+## CON-922 — Renew a learned release after one compatible barrier uses it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `Medium`
+- Definition: One available instance of a learned song or equivalent authorization is spent on one compatible barrier release. The durable teaching source can supply another instance for a later barrier.
+- Includes: After removing the first barrier in Two Tides, return to the same key glyph to obtain the song for the second barrier.
+- Excludes: Permanently reusable credentials, consuming the physical source itself and automatically unlocking a whole set with one response.
+- Parameters: Teaching source, available use, compatible barrier and renewal requirement.
+- Evidence: [Two Tides decomposition](../games/a-f/ecco-the-tides-of-time.md), ETT-004–ETT-005.
+- Novelty: first isolated for `GAME-0807`. See [TAXONOMY_CHANGE_547](../../research/taxonomy-changes/TAXONOMY_CHANGE_547.md). No external novelty claim.
+
+## CON-921 — Any single allied combatant’s defeat fails the encounter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The bounded encounter fails when any one of its allied combatants dies, even with other allied combatants and the defended resource still present.
+- Includes: The first academy defence wave lists any ally death as a loss independently of generator destruction.
+- Excludes: Losing only after a squad wipe or death of a designated escort, and optional casualty-free bonuses.
+- Parameters: Set of allied combatants and encounter failure event.
+- Evidence: [The Hundred Line decomposition](../games/s-z/the-hundred-line-last-defense-academy.md), HL-002.
+- Novelty: first isolated for `GAME-0806`. See [TAXONOMY_CHANGE_546](../../research/taxonomy-changes/TAXONOMY_CHANGE_546.md). No external novelty claim.
+
+## CON-920 — Fatigue limits an actor’s subsequent movement within the same turn
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `Medium`
+- Definition: Using a regular skill reduces that actor’s available movement for the remainder of the allied turn. Further legal skills remain available when their costs can be paid.
+- Includes: One tile of movement after an ordinary academy defence skill. The restriction clears on the next allied turn.
+- Excludes: Ending all command access, charging a separate per-actor action allowance, and permanent movement reduction.
+- Parameters: Triggering skill, remaining range and reset phase.
+- Evidence: [The Hundred Line decomposition](../games/s-z/the-hundred-line-last-defense-academy.md), HL-005.
+- Novelty: first isolated for `GAME-0806`. See [TAXONOMY_CHANGE_546](../../research/taxonomy-changes/TAXONOMY_CHANGE_546.md). No external novelty claim.
+
+## CON-919 — Spend one shared renewable allowance on allied commands
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Eligible ordinary commands debit the same current-turn reserve across allied actors. Any legal actor can spend what remains, including an actor that has already used a command. The allowance refreshes on returning to the allied phase.
+- Includes: Three shared AP at the start of the academy turn. Exhaustion blocks ordinary spending while ending the current turn remains possible.
+- Excludes: Independent per-unit activations, an extra action earned by the acting unit alone, and conserved spending pools with no ordinary turn renewal.
+- Parameters: Shared reserve, costs, refresh phase and command eligibility.
+- Evidence: [The Hundred Line decomposition](../games/s-z/the-hundred-line-last-defense-academy.md), HL-002–HL-006.
+- Novelty: first isolated for `GAME-0806`. See [TAXONOMY_CHANGE_546](../../research/taxonomy-changes/TAXONOMY_CHANGE_546.md). No external novelty claim.
+
+## CON-918 — Keep character entry exclusive to one unresolved target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While a selected target has only a partial accepted character prefix, character input belongs to that entry alone. A different target can receive an entry after the selected entry finishes or the cancellation command clears it.
+- Includes: In The Typing of the Dead, a partially entered 3D retains focus until D is accepted or targeting is cancelled.
+- Excludes: Concurrent per-target progress from one input stream, free retargeting with a retained prefix and a particular tie-break for labels with equal first characters.
+- Parameters: Actor, current target, accepted prefix, completion and cancellation.
+- Evidence: [The Typing of the Dead decomposition](../games/s-z/the-typing-of-the-dead.md), TTD-003.
+- Novelty: first isolated for `GAME-0805`. See [TAXONOMY_CHANGE_545](../../research/taxonomy-changes/TAXONOMY_CHANGE_545.md). No external novelty claim.
+
+## CON-917 — Fund forward boost, jump and side dash from one reserve
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Forward boost, a commanded vehicle jump and a commanded side dash all debit one finite driving reserve. Spending it on one action can reduce availability for the others until it is replenished.
+- Includes: In Hot Wheels Unleashed 2: Turbocharged, spending Boost Charge for a side dash leaves less for acceleration or a later deliberate jump.
+- Excludes: Fuel for throttle alone, three separate action meters, an ordinary airborne launch from a track ramp and an assumption that costs are identical.
+- Parameters: Shared cap, current charge, eligible spend, ability consumed and replenishment.
+- Evidence: [Hot Wheels Unleashed 2: Turbocharged decomposition](../games/g-l/hot-wheels-unleashed-2-turbocharged.md), HW2-003–HW2-004.
+- Novelty: first isolated for `GAME-0804`. See [TAXONOMY_CHANGE_544](../../research/taxonomy-changes/TAXONOMY_CHANGE_544.md). No external novelty claim.
+
+## CON-916 — Require a first retained companion-count threshold to enable a command
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The initial availability of a contextual companion command is gated by reaching a declared retained roster count. Below that threshold the player has no enabled instance of this command. The count describes unlocked eligibility rather than the number of visible participants in one use.
+- Includes: In Kena: Bridge of Spirits the first five retained Rot enable one Rot Action for the local environment.
+- Excludes: Temporary helpers gathering only for one rescue, a maximum squad size, a cost debited for each use, a specific named recruit by itself and repeated capacity growth at later thresholds.
+- Parameters: companion roster, first count threshold, credited recruit and enabled command.
+- Evidence: [Kena: Bridge of Spirits decomposition](../games/g-l/kena-bridge-of-spirits.md), KEN-002. Release-window PS4 footage and the source boundaries in the claim ledger apply.
+- Novelty: first isolated for `GAME-0790`. See [Taxonomy Change 531](../../research/taxonomy-changes/TAXONOMY_CHANGE_531.md). No external novelty claim.
+
+## CON-915 — Block a live encounter threshold with a shutter until its visible release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A physical shutter bounds an ongoing local encounter. Crossing that threshold requires the shutter to release into a traversable state. The release condition is distinct from a mere on-screen suggestion to advance and does not require inferring the precise internal release trigger.
+- Includes: The first Seattle hangar entrance is closed during exterior combat, and it becomes passable after the shutter breaks apart.
+- Excludes: A fence that stays impassable, an invisible camera limit with no physical passage state, automatic movement to a new level, and claims that the shutter necessarily checks every visible enemy.
+- Parameters: local threshold, closed barrier, release, remaining fragments and accessible floor.
+- Evidence: [Ninja Baseball Bat Man decomposition](../games/m-r/ninja-baseball-bat-man.md), NBB-004–NBB-006. See source-specific limitations in the claim ledger.
+- Novelty: first isolated for `GAME-0789`. See [Taxonomy Change 530](../../research/taxonomy-changes/TAXONOMY_CHANGE_530.md). No external novelty claim.
+
+## CON-914 — Spend the buyer’s unreplenished patience until sale or departure
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One buyer supplies a finite patience budget for the currently offered item. Charged card plays and turn endings consume from that budget across turns. If patience is exhausted before the deal settles, the buyer may leave without purchasing.
+- Includes: Potionomics charges card and End Turn patience costs during a negotiation, and the tutorial shows a customer leaving without credit when patience expires.
+- Excludes: A player hand-size cap, a renewable per-turn energy budget, Sylvia’s Stress, the shared day-slot clock and a required minimum price.
+- Parameters: buyer, patience budget, card and turn charges, exhausted state, settlement and departure.
+- Evidence: [Potionomics: Masterwork Edition decomposition](../games/m-r/potionomics-masterwork-edition.md), POM-006. Publisher demonstration, attributed Xbox play and Switch Masterwork frames as specified.
+- Novelty: first isolated for `GAME-0788`. See [Taxonomy Change 529](../../research/taxonomy-changes/TAXONOMY_CHANGE_529.md). No external novelty claim.
+
+## CON-913 — Require the current installed rig height to fit beneath a fixed span
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A locally operated vehicle can transit a fixed overhead passage without impact only when its collision-relevant fitted rig lies within the current vertical clearance. The height of the hull alone is insufficient to establish safe passage.
+- Includes: FAR: Changing Tides lowers the mast and sail before the first low steel bridge, then raises them beyond it.
+- Excludes: A keyed or commanded opening, a tested clearance for the hull alone, mandatory loss of the whole vehicle on any contact, or a rotating free span requiring lateral gap tests.
+- Parameters: fitted rig, variable vertical profile, fixed span, approach, safe crossing and impact boundary.
+- Evidence: [FAR: Changing Tides decomposition](../games/a-f/far-changing-tides.md), FCT-004 and FCT-006, the bridge route and independent low-profile traces.
+- Novelty: first isolated for `GAME-0780`. See [Taxonomy Change 522](../../research/taxonomy-changes/TAXONOMY_CHANGE_522.md). No external novelty claim.
+
+## CON-912 — Require the shared simulation reserve to cover a priced terrain intervention
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A world intervention that clears a local surface obstruction is available only when the current bounded simulation reserve covers the declared price. An accepted intervention debits that reserve independently of the separate development order.
+- Includes: Fillmore Lightning needs ten SP. Its accepted cast spends ten while the road direction is set separately.
+- Excludes: Personal weapon ammunition, a free direction command, assuming every intervention costs the same, and any fixed reserve restoration formula inferred from one recording.
+- Parameters: intervention type, current reserve, capacity, required amount, debit and accepted invocation.
+- Evidence: [ActRaiser decomposition](../games/a-f/actraiser.md), AR-004, printed SP price and observed exact debits in both Fillmore captures.
+- Novelty: first isolated for `GAME-0779`. See [TAXONOMY_CHANGE_521](../../research/taxonomy-changes/TAXONOMY_CHANGE_521.md). No external novelty claim.
+
 ## CON-911 — Require an object to be within reach for examination and draft application
 
 - Lifecycle: `Active`

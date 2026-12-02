@@ -30110,6 +30110,771 @@
         "checked": null
       },
       "releases": []
+    },
+    "GAME-0778": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-5",
+        "edition": "Commercial PlayStation 5 Standard Edition, 11 November 2025",
+        "editionUk": "Комерційне стандартне видання для PlayStation 5 від 11 листопада 2025 року",
+        "version": "English non-VR solo Journey, Standard tab, Dissonance opening through one credited Burst. Exact installed patch and capture difficulty unverified.",
+        "distribution": "Commercial base game from PlayStation Store with optional PS VR2 support. The scoped sequence uses non-VR play.",
+        "evidenceUrl": "https://store.playstation.com/en-us/concept/10011885",
+        "checked": "2026-11-30"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0779": {
+      "analysisTarget": {
+        "platformId": "PLAT-SUPER-NINTENDO",
+        "edition": "North American commercial Super NES cartridge, 1991",
+        "editionUk": "Північноамериканський комерційний картридж для Super NES, 1991 рік",
+        "version": "Original English North American rules, Fillmore Act I guardian to the first observed roadside construction in Simulation. Exact cartridge revision and capture hardware unverified.",
+        "distribution": "Original English North American retail game documented by Enix America. This scope excludes later ports, the Wii listing’s distinct distribution and Actraiser Renaissance.",
+        "evidenceUrl": "https://www.retrogames.cz/manualy/SNES/ActRaiser_-_SNES_-_Manual.pdf",
+        "checked": "2026-11-30"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0780": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX-ONE",
+        "edition": "Commercial Xbox One base game, 1 March 2022",
+        "editionUk": "Комерційна базова гра для Xbox One від 1 березня 2022 року",
+        "version": "English single-player opening, pre-engine sailing leg through the first low bridge before the sawmill. Installed Xbox One revision and control timing unverified.",
+        "distribution": "Commercial base game on Xbox One. Xbox Smart Delivery also distributes the Series versions. The Series S capture corroborates the rules without authenticating the Xbox One binary.",
+        "evidenceUrl": "https://www.xbox.com/en-US/games/store/far-changing-tides/9N29VZ9LRNNQ",
+        "checked": "2026-11-30"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0781": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-64",
+        "edition": "Original North American Nintendo 64 Game Pak, 1998",
+        "editionUk": "Оригінальний картридж Nintendo 64 для Північної Америки, 1998",
+        "version": "English single-player Expert Grand Prix, first Jack Cup race at Mute City: Figure Eight, Fire Stingray near the middle engine setting. Recording hardware and revision unverified.",
+        "distribution": "Commercial North American Nintendo 64 cartridge. Later Switch Online emulation and the 64DD Expansion Kit are outside this analysis.",
+        "evidenceUrl": "https://world-of-nintendo.com/manuals/nintendo_64/f-zero_x.shtml",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0782": {
+      "analysisTarget": {
+        "platformId": "PLAT-WINDOWS-PC",
+        "edition": "Commercial Windows Steam base game, released 21 May 2025, app 2742830",
+        "editionUk": "Комерційна базова гра для Windows у Steam, випущена 21 травня 2025 року, застосунок 2742830",
+        "version": "English first-run tutorial, Dominion's Preservation, from Fel's initial Deployment Phase to first battle victory. Release-era footage; precise build and recording system unverified.",
+        "distribution": "Commercial Steam base game. The demo, downloadable content and later variant rules are excluded.",
+        "evidenceUrl": "https://store.steampowered.com/app/2742830/Monster_Train_2/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0783": {
+      "analysisTarget": {
+        "platformId": "PLAT-SEGA-GENESIS",
+        "edition": "Commercial North American Sega Genesis cartridge, 1994",
+        "editionUk": "Комерційний картридж для Sega Genesis у Північній Америці, 1994",
+        "version": "English one-player campaign, original default controls. Scene 2–2, Toys N the Hood, lower Pin Head route. Exact cartridge print unverified.",
+        "distribution": "Commercial cartridge. Sega preserves the original booklet. Japanese version, regional ports and modern collections are outside this analysis.",
+        "evidenceUrl": "https://manuals.sega.com/genesismini/pdf/DYNAMITE_HEADDY.pdf",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0784": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-5",
+        "edition": "Commercial PlayStation 5 digital release with mandatory PS VR2, 10 March 2023",
+        "editionUk": "Комерційне цифрове видання для PlayStation 5 з обов’язковою гарнітурою PS VR2, 10 березня 2023 року",
+        "version": "English PS VR2 eye-detection mode. First coastal memory from the eye marker through arrival at the pink-sky beach. Captured binary and tracking parameters unverified.",
+        "distribution": "Commercial PlayStation Store base game. PS VR2 headset required. The captures do not use the controller alternative in the scoped sequence.",
+        "evidenceUrl": "https://store.playstation.com/en-us/product/UP2908-PPSA13412_00-BEFOREYOUREYESVR",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0785": {
+      "analysisTarget": {
+        "platformId": "PLAT-GAME-BOY",
+        "edition": "Commercial North American Game Boy cartridge, 1991",
+        "editionUk": "Комерційний картридж для Game Boy у Північній Америці, 1991",
+        "version": "English New Game and default controls. Under World Tower area 1-1 from the opening climb through the first Bat Chamber return. Exact cartridge print unverified.",
+        "distribution": "Commercial Game Boy cartridge. The English Nintendo booklet supplies release rules. Later Nintendo emulated releases are outside the analysis.",
+        "evidenceUrl": "https://www.sprintinglegs.com/gbdb/manuals/manualdata?id=217",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0786": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-SWITCH",
+        "edition": "Commercial Nintendo Switch base game download, December 2023",
+        "editionUk": "Комерційна базова версія для Nintendo Switch, грудень 2023 року",
+        "version": "English single-player surface tutorial from the Old Train Station through the first board-funded Worker Residential placement after lumber supply. Exact revision unverified.",
+        "distribution": "Official commercial Nintendo Switch download. The 2023 launch-era Switch footage is a rules witness. Demos, expansions and other platform builds are excluded.",
+        "evidenceUrl": "https://www.nintendo.com/us/store/products/steamworld-build-switch/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0787": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION",
+        "edition": "Commercial North American PlayStation disc, SCUS-94449, 1999",
+        "editionUk": "Комерційний диск для PlayStation у Північній Америці, SCUS-94449, 1999",
+        "version": "English Normal Campaign with Standard control reference, from the first zone opening through credited completion and ordinary successor flight. Exact revision unverified.",
+        "distribution": "Retail original PlayStation disc. The attributed booklet and retail disc scan identify the North American edition. Demo, previews, later variants and cheats are excluded.",
+        "evidenceUrl": "https://www.psxdatacenter.com/games/U/O/SCUS-94449.html",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0788": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX-SERIES",
+        "edition": "Commercial Xbox Series X|S Masterwork Edition, October 2024",
+        "editionUk": "Комерційне майстерне видання для Xbox Series X|S, жовтень 2024 року",
+        "version": "English Classic story, Day 1 first health-potion batch through the first credited sale of one newly brewed bottle. Exact Xbox build and numerical parity are unverified.",
+        "distribution": "Full commercial Xbox Series release, base Masterwork Edition. Older Windows, Switch and publisher material supply documented comparison only.",
+        "evidenceUrl": "https://www.xbox.com/en-us/games/store/potionomics-masterwork-edition/9MX5J32HS2XH",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0789": {
+      "analysisTarget": {
+        "platformId": "PLAT-ARCADE-CABINET",
+        "edition": "Original commercial Irem M92 arcade release, English World set, 1993",
+        "editionUk": "Оригінальна комерційна аркадна версія Irem для M92, англомовний міжнародний набір, 1993 рік",
+        "version": "Fresh solo Captain Jose credit from the first Seattle approach through the first hangar threshold. World attribution supported by board register and title credit. Exact capture binary and cabinet settings are unverified.",
+        "distribution": "Original full coin-operated cabinet release. US co-op footage is a corroborating observation only.",
+        "evidenceUrl": "https://flyers.arcade-museum.com/videogames/show/98",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0790": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-4",
+        "edition": "Commercial PlayStation 4 Standard Edition, September 2021",
+        "editionUk": "Комерційне стандартне видання для PlayStation 4, вересень 2021 року",
+        "version": "English solo opening, from recruiting the fifth Rot through the first non-combat Deadzone Heart and log crossing. Exact patch and difficulty unverified.",
+        "distribution": "Full digital base game through the shared PS4/PS5 Standard Edition entitlement. PS5 footage corroborates the witnessed transition only.",
+        "evidenceUrl": "https://store.playstation.com/en-us/product/UP4364-PPSA01746_00-KENAAMST00000005",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0791": {
+      "analysisTarget": {
+        "platformId": "PLAT-DREAMCAST",
+        "edition": "Commercial North American Dreamcast disc T-40217N, March 2001",
+        "editionUk": "Комерційний північноамериканський диск Dreamcast T-40217N, березень 2001 року",
+        "version": "English single-player Level 1 through Sabu, score settlement and ordinary Level 2 control. Exact recorded binary and hardware unverified.",
+        "distribution": "Original full North American GD-ROM. Conspiracy Entertainment publication, Crave distribution. French PAL footage is corroboration only.",
+        "evidenceUrl": "https://gamefaqs.gamespot.com/dreamcast/196683-bangai-o/data",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0792": {
+      "analysisTarget": {
+        "platformId": "PLAT-MACOS",
+        "edition": "Commercial macOS Steam base game, App 1708770, 2024",
+        "editionUk": "Комерційна базова гра для macOS у Steam, застосунок 1708770, 2024 рік",
+        "version": "English solo College Lantern after the merchant leaves the shop through Hoop’s four cage matches, first phone contact and restored walking. Exact recorded binary unverified.",
+        "distribution": "Commercial Steam base game with dedicated macOS depot 1708772. The Steam date is November 27 and the ARTE announcement specifies November 28, 2024.",
+        "evidenceUrl": "https://steamdb.info/app/1708770/depots/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0793": {
+      "analysisTarget": {
+        "platformId": "PLAT-GAME-BOY-ADVANCE",
+        "edition": "Commercial North American Game Boy Advance cartridge AGB-V49E-USA, February 2006",
+        "editionUk": "Комерційний північноамериканський картридж Game Boy Advance AGB-V49E-USA, лютий 2006 року",
+        "version": "English Area 1-1 Skullker Hideout after the pit through the first self-repairing barrier and ordinary control in the next room. Exact recorded binaries unverified.",
+        "distribution": "Nintendo of America full retail Game Pak with documented rumble feature. Rules from the serial-specific booklet and English recordings.",
+        "evidenceUrl": "https://gbhwdb.gekkio.fi/cartridges/AGB-V49E-0/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0794": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-SWITCH-2",
+        "edition": "Commercial native Nintendo Switch 2 digital base game, English, April 16, 2026",
+        "editionUk": "Комерційна цифрова базова гра для Nintendo Switch 2, англійською, 16 квітня 2026 року",
+        "version": "Launch-period English Chapter 1 from ordinary control inside the abandoned factory through the first Sacred Firebowl request and Hand-Drawn Map. Exact recorded binaries unverified.",
+        "distribution": "SIGONO and Shueisha Games commercial Nintendo eShop release. Nintendo lists the separate original Switch edition and its compatibility notice.",
+        "evidenceUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/OPUS-Prism-Peak-3074982.html?nsuid=70010000110390",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0795": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX",
+        "edition": "Original commercial North American Xbox disc, English, October 2002",
+        "editionUk": "Оригінальний комерційний північноамериканський диск для Xbox, англійською, жовтень 2002 року",
+        "version": "Time Square Stage 1 from the first batch through the silver Cat Medal under the first statue. The observed binaries and original hardware use are unverified.",
+        "distribution": "Microsoft Game Studios boxed release from Artoon. The Xbox store reissue and Xbox One compatibility are distinct from the analysed North American disc rules.",
+        "evidenceUrl": "https://news.microsoft.com/source/2002/10/16/blinx-the-time-sweeper-fast-forwards-onto-store-shelves-nationwide/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0796": {
+      "analysisTarget": {
+        "platformId": "PLAT-WINDOWS-PC",
+        "edition": "Commercial Windows Steam base game, application 2416450, April 16, 2026",
+        "editionUk": "Комерційна базова гра для Windows у Steam, застосунок 2416450, 16 квітня 2026 року",
+        "version": "Launch-period English solo Big Mouse, Little Hope from the first Micer encounter to the upper lift room. Exact observed binaries unverified.",
+        "distribution": "PlaySide commercial Steam release. Two launch-period full-game captures, one attributed to Windows Steam, with individual build identity unverified.",
+        "evidenceUrl": "https://www.mousethegame.com/faq",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0797": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION",
+        "edition": "Original North American English PlayStation retail disc, SCUS-94181, 1997",
+        "editionUk": "Оригінальний англомовний диск для PlayStation, виданий у Північній Америці 1997 року, SCUS-94181",
+        "version": "Original solo Stage 1 through the third opening section. Default controller mapping. Exact recorded revisions unverified.",
+        "distribution": "Commercial North American PlayStation disc. Later emulated releases and demo discs are outside scope.",
+        "evidenceUrl": "https://www.psxdatacenter.com/games/U/I/SCUS-94181.html",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0798": {
+      "analysisTarget": {
+        "platformId": "PLAT-MACOS",
+        "edition": "English commercial macOS Steam base game, application 2185060, March 4, 2025",
+        "editionUk": "Англомовна комерційна базова гра в Steam для macOS, застосунок 2185060, 4 березня 2025 року",
+        "version": "Launch-period Memento Mile repeat Greasy Fields expedition through the fifth displayed Prehistory exhibit. Exact recorded binaries and native macOS parity unverified.",
+        "distribution": "SEGA commercial Steam base product for macOS. Desktop recordings are transition evidence and do not establish native platform parity.",
+        "evidenceUrl": "https://support.sega.com/hc/en-gb/articles/33034332924689-GENERAL-FAQs",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0799": {
+      "analysisTarget": {
+        "platformId": "PLAT-ARCADE-CABINET",
+        "edition": "Original English Konami four-seat arcade release, 1991, one active player as Steve",
+        "editionUk": "Оригінальна англомовна аркадна версія Konami 1991 року, автомат на чотири місця, один гравець за Стіва",
+        "version": "Commercial arcade rules through the burning bridge, cattle and Simon Greedwell handoff. Exact filmed ROM region and operator settings unverified.",
+        "distribution": "Original Konami arcade cabinet board. The MAME witness corroborates shared transitions; console conversions and the Arcade Archives wrapper are excluded.",
+        "evidenceUrl": "https://www.konami.com/games/jp/ja/products/dl_sunsetriders_arcade_c/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0800": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-SWITCH-2",
+        "edition": "Native English Nintendo Switch 2 commercial digital base game, January 2026",
+        "editionUk": "Комерційна цифрова англомовна базова гра для Nintendo Switch 2, січень 2026 року",
+        "version": "Release-window Hairpin acquisition, first memory and Dwellings shaft. Witness for early Switch 2 context reports version 1.1.0.0. The installed build of each full route witness is unverified.",
+        "distribution": "Single-player retail Nintendo eShop release. Nintendo Switch compatibility mode, prerelease demo and later patches are excluded.",
+        "evidenceUrl": "https://www.nintendo.com/us/store/products/mio-memories-in-orbit-switch-2/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0801": {
+      "analysisTarget": {
+        "platformId": "PLAT-DOS",
+        "edition": "Original English commercial MS-DOS game from 1988",
+        "editionUk": "Оригінальна англомовна комерційна гра для MS-DOS 1988 року",
+        "version": "Oak Tree Mall first credited glove-box print. Attributed game 1.002.011 in DOSBox 0.74. The second DOS capture does not identify its executable.",
+        "distribution": "Original Sierra On-Line DOS release rules. GOG supplies a licensed collection. Its compatibility wrapper, fan patches and other ports are outside the target.",
+        "evidenceUrl": "https://www.mocagh.org/sierra/pq2-manual.pdf",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0802": {
+      "analysisTarget": {
+        "platformId": "PLAT-META-QUEST",
+        "edition": "Native English commercial Meta Quest 2 release, August 17, 2023",
+        "editionUk": "Оригінальне англомовне комерційне видання для Meta Quest 2 від 17 серпня 2023 року",
+        "version": "House Call, Find a password. Retail Quest witness and native Quest 2 platform verification. Executable revision unknown.",
+        "distribution": "Commercial Meta Quest base app, Meta Horizon Store 4676322075753574. The SteamVR edition and other headset builds are outside scope.",
+        "evidenceUrl": "https://schellgames.com/blog/i-expect-you-to-die-3-cog-in-the-machine-is-now-available-on-meta-quest-2-and-meta-quest-pro",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0803": {
+      "analysisTarget": {
+        "platformId": "PLAT-SEGA-SATURN",
+        "edition": "Original English North American Sega Saturn disc, 1996",
+        "editionUk": "Оригінальний англомовний диск Sega Saturn для Північної Америки, 1996 рік",
+        "version": "Arcade Mode 1P Polly, Expert Stage 1 Silver Angela. US disc 81501 / MK-81501 v1.004 in the disk registry. Captured disk hashes are unknown.",
+        "distribution": "Commercial North American boxed Sega of America Saturn disc. The museum link documents the licensed release; it is not a means of playing it.",
+        "evidenceUrl": "https://redump.info/disc/26572",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0804": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX-ONE",
+        "edition": "Original commercial English Xbox One base game, 2023",
+        "editionUk": "Оригінальне англомовне базове видання для Xbox One, 2023 рік",
+        "version": "Xbox One X recording, Quick Race Work in progress, Mini Golf Course, 3 laps, HW Demo Derby, Extreme, driving and jump assists off. Installed patch unknown.",
+        "distribution": "Licensed base product on Xbox Store, 9MWDKL3SD6D9. The storefront identifies Xbox One support.",
+        "evidenceUrl": "https://hotwheelsunleashed.com/new-patch-released-7/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0805": {
+      "analysisTarget": {
+        "platformId": "PLAT-DREAMCAST",
+        "edition": "Original English North American Dreamcast disc, 2001",
+        "editionUk": "Оригінальний англомовний диск Dreamcast для Північної Америки, 2001 рік",
+        "version": "US product 51144. One-player Arcade Mode, Story Mode, Chapter 1 A Prelude. Dreamcast keyboard. Captured disc hashes are unknown.",
+        "distribution": "Sega commercial North American Dreamcast GD-ROM. The linked Sega manual documents the required keyboard.",
+        "evidenceUrl": "https://gamefaqs.gamespot.com/dreamcast/250638-the-typing-of-the-dead/data",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0806": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-SWITCH",
+        "edition": "Commercial English Nintendo Switch Standard edition, Americas, 2025",
+        "editionUk": "Англомовне комерційне стандартне видання для Nintendo Switch, Америка, 2025 рік",
+        "version": "April 24, 2025 commercial release. Day 001 Defensive Battle, Wave 1. Captured regions, difficulty and patches are unverified.",
+        "distribution": "Physical and digital Nintendo Switch release in the Americas via XSEED Games.",
+        "evidenceUrl": "https://marvelous-usa.com/2025/04/24/the-curtain-lifts-on-100-days-of-despair-xseed-games-launches-the-hundred-line-last-defense-academy-on-nintendo-switch/",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0807": {
+      "analysisTarget": {
+        "platformId": "PLAT-SEGA-GENESIS",
+        "edition": "Original English North American Sega Genesis cartridge, 1994",
+        "editionUk": "Оригінальний англомовний картридж Sega Genesis для Північної Америки, 1994 рік",
+        "version": "Retail product 1553, header serial MK-1553-00. Two Tides present-day half after Fault Zone. Captured binaries and difficulty selections are unverified.",
+        "distribution": "Commercial North American cartridge published by Sega of America. The linked release entry identifies the cartridge separately from Sega Channel and Sega CD.",
+        "evidenceUrl": "https://titlescreen.org/release/rd14fjr0/ecco-the-tides-of-time",
+        "checked": "2026-12-01"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0808": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX-SERIES",
+        "edition": "English commercial Xbox Series X|S digital base game, 2025",
+        "editionUk": "Англомовна комерційна базова гра в цифровому виданні для Xbox Series X|S, 2025 рік",
+        "version": "v1.1.2, Xbox package 1.1.2.0. Chapter I: City, from the first named herd member through the gate to Countryside.",
+        "distribution": "Commercial Xbox Store base game, product 9NNHK7K8RV9C. The store lists Xbox Series X|S compatibility.",
+        "evidenceUrl": "https://www.xbox.com/en-us/games/store/herdling/9NNHK7K8RV9C",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0809": {
+      "analysisTarget": {
+        "platformId": "PLAT-NEO-GEO-POCKET-COLOR",
+        "edition": "Original English United Kingdom Neo Geo Pocket Color retail cartridge, 2000",
+        "editionUk": "Оригінальний англомовний картридж Neo Geo Pocket Color для Великої Британії, 2000 рік",
+        "version": "SNK NEOP0090, English United Kingdom 2000 ruleset. Dawn Giant with the starting Ronin through the first tank exchange. Cartridge revisions and captured ROM identities unverified.",
+        "distribution": "Original commercial SNK cartridge, product NEOP0090. The release entry identifies the 2000 European retail SKU.",
+        "evidenceUrl": "https://gamefaqs.gamespot.com/ngpc/916538-faselei/data",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0810": {
+      "analysisTarget": {
+        "platformId": "PLAT-WINDOWS-PC",
+        "edition": "English commercial Windows Steam base game, 2025",
+        "editionUk": "Англомовна комерційна базова гра для Windows у Steam, 2025 рік",
+        "version": "Early May retail Periwinkle before Update01. Steam launch build 18258534; captured manifests unverified. From the pepper dispenser through Dusty’s rescue.",
+        "distribution": "Commercial Steam base game app 301280. Steam lists Windows requirements and April 30, 2025 release.",
+        "evidenceUrl": "https://blendogames.com/news/post/2025-04-30-skindeeplaunch/",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0811": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-DS",
+        "edition": "Original English United States commercial Nintendo DS cartridge, 2005",
+        "editionUk": "Оригінальний англомовний комерційний картридж Nintendo DS для США, 2005 рік",
+        "version": "NTR-ARME-USA. Bowser’s Castle piggyback tutorial, from Stuffwell’s first instruction through the first payout. Cartridge revision unverified.",
+        "distribution": "North American Nintendo DS Game Card. November 28, 2005 American launch in Nintendo’s annual release schedule. Cartridge code corroborated by physical distribution catalogues.",
+        "evidenceUrl": "https://www.sec.gov/Archives/edgar/vprr/0601/06014789.pdf#page=36",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0812": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-4",
+        "edition": "Commercial PlayStation 4 digital base game, 2025",
+        "editionUk": "Комерційна базова гра в цифровому виданні для PlayStation 4, 2025 рік",
+        "version": "Pass of Roncevalles prologue with Galandra, cavern through convoy. PlayStation Store concept 10014070, released October 9, 2025. Installed PS4 builds unverified.",
+        "distribution": "PlayStation Store PS4 base game; the shared store concept also lists PS5. Dotemu names PS4 separately at retail launch.",
+        "evidenceUrl": "https://www.dotemu.com/absolum-gameplay-trailer-shows-brawler-genre-evolution/",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0813": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-64",
+        "edition": "Original North American commercial Nintendo 64 Game Pak, 2000",
+        "editionUk": "Оригінальний комерційний картридж для Nintendo 64, Північна Америка, 2000 рік",
+        "version": "NUS-NMXE-USA. Season, Novice, Bronze Round, Kyoto, Japan. Cartridge revision unverified in the recordings.",
+        "distribution": "Nintendo North American retail Nintendo 64 Game Pak; no kiosk or subscription reissue.",
+        "evidenceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_Excitebike64_EN.pdf",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0814": {
+      "analysisTarget": {
+        "platformId": "PLAT-IOS",
+        "edition": "Commercial English iOS base game, 2021",
+        "editionUk": "Комерційне англомовне базове видання для iOS, 2021 рік",
+        "version": "App Store 1557505849. June 2, 2021 iOS launch. Release-day ruleset corroborated by another launch-week iOS trace and an iPad 1.4.2 account. Installed build unverified in the recordings.",
+        "distribution": "Commercial App Store release for iPhone and iPad.",
+        "evidenceUrl": "https://www.inklestudios.com/press/overboard/",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0815": {
+      "analysisTarget": {
+        "platformId": "PLAT-NINTENDO-GAMECUBE",
+        "edition": "Original North American commercial Nintendo GameCube disc, 2003",
+        "editionUk": "Оригінальне північноамериканське комерційне видання на диску для Nintendo GameCube, 2003 рік",
+        "version": "Original English NTSC GameCube rules. Americas launch: June 23, 2003 in Nintendo’s release table. Exact disc revision unverified.",
+        "distribution": "Commercial Nintendo GameCube disc.",
+        "evidenceUrl": "https://www.nintendo.co.jp/ir/pdf/2004/040129e.pdf#page=4",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0816": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-5",
+        "edition": "Commercial English PlayStation 5 base game, 2025",
+        "editionUk": "Комерційна англомовна базова гра для PlayStation 5, 2025 рік",
+        "version": "PS5 base product UP2251-PPSA15170_00-0685588062806723, released November 19, 2025. First harbour cycle documented on PS5 in December 2025. Installed build unverified.",
+        "distribution": "Digital PlayStation Store base game.",
+        "evidenceUrl": "https://press.necrosoftgames.com/demonschool/",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0817": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-2",
+        "edition": "North American commercial English PS2 disc, 2002",
+        "editionUk": "Північноамериканський комерційний англомовний диск PS2, 2002 рік",
+        "version": "Original NTSC U/C disc SLUS-20384, announced shipping in June 2002. Exact disc revision unverified.",
+        "distribution": "Commercial North American PlayStation 2 retail disc.",
+        "evidenceUrl": "https://psxdatacenter.com/psx2/games2/SLUS-20384.html",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0818": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX-SERIES",
+        "edition": "Commercial Xbox Series X|S Standard Edition base game, 2026",
+        "editionUk": "Комерційна базова гра стандартного видання для Xbox Series X|S, 2026 рік",
+        "version": "Xbox product 9P5786PJB9RP, released September 29, 2026. A separate Xbox Series X install showed 1.1.1.0 on October 1. Gameplay builds unverified.",
+        "distribution": "Microsoft Store digital base game or equivalent Game Pass entitlement.",
+        "evidenceUrl": "https://www.minecraft.net/en-us/article/minecraft-dungeons-ii-is-live",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0819": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION",
+        "edition": "Original North American English two-disc PlayStation release, 2000",
+        "editionUk": "Оригінальне північноамериканське англомовне дводискове видання PlayStation, 2000 рік",
+        "version": "NTSC-U PlayStation retail discs SLUS-01161 and SLUS-01318, November 2000. Beat the Train on disc 2. Capture revisions unverified.",
+        "distribution": "Commercial North American PlayStation two-disc retail set.",
+        "evidenceUrl": "https://www.psxdatacenter.com/games/U/D/SLUS-01161.html",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0820": {
+      "analysisTarget": {
+        "platformId": "PLAT-ANDROID",
+        "edition": "Commercial English Android 3.0 release, full game unlocked, 2024",
+        "editionUk": "Комерційний англомовний випуск 3.0 для Android із розблокованою повною грою, 2024 рік",
+        "version": "Android release line 3.0 from March 2024 (com.com.tann.dice), full Classic Normal with Basic layout. Exact installed patch and capture platform parity unverified.",
+        "distribution": "Google Play Android package with a one-time in-app purchase unlocking the full game; March Android release also documented by the creator on itch.io.",
+        "evidenceUrl": "https://tann.itch.io/slice-dice/devlog/701202/30-release",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0821": {
+      "analysisTarget": {
+        "platformId": "PLAT-XBOX",
+        "edition": "Original North American Xbox retail disc in English, December 2003",
+        "editionUk": "Оригінальне північноамериканське дискове видання для Xbox англійською, грудень 2003 року",
+        "version": "North American original Xbox retail disc DC-002 (title ID 44430002), English. Original directional magic during the first Ignite lesson. Capture revision unverified.",
+        "distribution": "Commercial North American Xbox retail disc published by DreamCatcher Games.",
+        "evidenceUrl": "https://rpgdot.rpgwatch.com/localhost/rpgdot.rpgwatch.com/httpdocs/index44b5-3.html?hsaction=10077&newsid=24144",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
+    },
+    "GAME-0822": {
+      "analysisTarget": {
+        "platformId": "PLAT-PLAYSTATION-5",
+        "edition": "North American commercial digital PS5 base game in English, 11 March 2025",
+        "editionUk": "Північноамериканська повна цифрова гра для PS5 англійською, 11 березня 2025 року",
+        "version": "PlayStation 5 launch-day commercial base release, UP2470-PPSA24028_00-WANDERSTOPSIEA00, English. Chapter 1 first tea lesson for Boro. Capture patch unverified.",
+        "distribution": "Commercial digital base game distributed by Annapurna Interactive through PlayStation Store.",
+        "evidenceUrl": "https://store.playstation.com/en-us/product/UP2470-PPSA24028_00-WANDERSTOPSIEA00",
+        "checked": "2026-12-02"
+      },
+      "releaseAudit": {
+        "status": "not-started",
+        "methodVersion": null,
+        "checked": null
+      },
+      "releases": []
     }
   }
 }

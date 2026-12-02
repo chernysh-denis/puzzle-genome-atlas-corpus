@@ -26,6 +26,7 @@
 - [`GAME-0304` — Azul](../games/a-f/azul.md)
 - [`GAME-0013` — Baba Is You](../games/a-f/baba-is-you.md)
 - [`GAME-0027` — Bad North: Jotunn Edition](../games/a-f/bad-north.md)
+- [`GAME-0803` — Baku Baku](../games/a-f/baku-baku.md)
 - [`GAME-0411` — Bejeweled 3](../games/a-f/bejeweled-3.md)
 - [`GAME-0055` — Bonfire Peaks](../games/a-f/bonfire-peaks.md)
 - [`GAME-0074` — Bridges](../games/a-f/bridges.md)
@@ -35,10 +36,12 @@
 - [`GAME-0589` — ChuChu Rocket!](../games/a-f/chuchu-rocket.md)
 - [`GAME-0037` — Cosmic Express](../games/a-f/cosmic-express.md)
 - [`GAME-0281` — Darkest Dungeon](../games/a-f/darkest-dungeon.md)
+- [`GAME-0816` — Demonschool](../games/a-f/demonschool.md)
 - [`GAME-0073` — Dominosa](../games/a-f/dominosa.md)
 - [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
+- [`GAME-0809` — Faselei!](../games/a-f/faselei.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
 - [`GAME-0079` — Filling](../games/a-f/filling.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
@@ -64,6 +67,7 @@
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
 - [`GAME-0076` — Loopy](../games/g-l/loopy.md)
+- [`GAME-0778` — "Lumines Arise"](../games/g-l/lumines-arise.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
 - [`GAME-0061` — LYNE](../games/g-l/lyne.md)
 - [`GAME-0077` — Map](../games/m-r/map.md)
@@ -101,6 +105,7 @@
 - [`GAME-0072` — Tents](../games/s-z/tents.md)
 - [`GAME-0529` — Tetris Effect](../games/s-z/tetris-effect.md)
 - [`GAME-0004` — Tetris](../games/s-z/tetris.md)
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
 - [`GAME-0528` — The Neverhood](../games/s-z/the-neverhood.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 - [`GAME-0039` — The Witness](../games/s-z/the-witness.md)
@@ -242,6 +247,7 @@
 - [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0649` — Drop Duchy](../games/a-f/drop-duchy.md)
+- [`GAME-0778` — "Lumines Arise"](../games/g-l/lumines-arise.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
 - [`GAME-0063` — Rush Hour](../games/m-r/rush-hour.md)
 - [`GAME-0529` — Tetris Effect](../games/s-z/tetris-effect.md)
@@ -266,6 +272,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0803` — Baku Baku](../games/a-f/baku-baku.md)
 - [`GAME-0762` — "Dr. Mario 64"](../games/a-f/dr-mario-64.md)
 - [`GAME-0452` — Dr. Mario](../games/a-f/dr-mario.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
@@ -355,6 +362,7 @@
 - [`GAME-0006` — Sokoban](../games/s-z/sokoban.md)
 - [`GAME-0043` — Stephen’s Sausage Roll](../games/s-z/stephens-sausage-roll.md)
 - [`GAME-0048` — Tactical Breach Wizards](../games/s-z/tactical-breach-wizards.md)
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## CON-012
@@ -582,6 +590,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0010` — Water Sort](../games/s-z/water-sort.md)
 
 ## CON-022
@@ -913,6 +922,7 @@
 ### Ігри-носії
 
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
 
 ## CON-038
 
@@ -1463,9 +1473,11 @@ Opus Magnum не дозволяє базам маніпуляторів, глі�
 - [`GAME-0128` — Satisfactory](../games/s-z/satisfactory.md)
 - [`GAME-0122` — shapez 2 - Factory](../games/s-z/shapez-2.md)
 - [`GAME-0166` — Sid Meier’s Civilization VI](../games/s-z/sid-meiers-civilization-vi.md)
+- [`GAME-0786` — "SteamWorld Build"](../games/s-z/steamworld-build.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0133` — Timberborn](../games/s-z/timberborn.md)
 - [`GAME-0498` — Transport Fever 2](../games/s-z/transport-fever-2.md)
+- [`GAME-0798` — Two Point Museum](../games/s-z/two-point-museum.md)
 - [`GAME-0134` — "Workers & Resources: Soviet Republic"](../games/s-z/workers-resources-soviet-republic.md)
 
 ## CON-063
@@ -1598,6 +1610,7 @@ Gorogoa забороняє безпосередньо крутити руків�
 
 - [`GAME-0620` — Alien Soldier](../games/a-f/alien-soldier.md)
 - [`GAME-0545` — Dispatch](../games/a-f/dispatch.md)
+- [`GAME-0819` — Driver 2](../games/a-f/driver-2.md)
 - [`GAME-0542` — Excite Truck](../games/a-f/excite-truck.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0533` — "Ghost Trick: Phantom Detective"](../games/g-l/ghost-trick-phantom-detective.md)
@@ -3076,6 +3089,7 @@ The Room вимагає пластину перед викручуванням �
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
 - [`GAME-0582` — Grim Fandango](../games/g-l/grim-fandango.md)
 - [`GAME-0410` — Halo Wars](../games/g-l/halo-wars.md)
+- [`GAME-0802` — 'I Expect You To Die 3: Cog in the Machine'](../games/g-l/i-expect-you-to-die-3-cog-in-the-machine.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
@@ -3086,6 +3100,7 @@ The Room вимагає пластину перед викручуванням �
 - [`GAME-0111` — Myst](../games/m-r/myst.md)
 - [`GAME-0431` — Ori and the Blind Forest](../games/m-r/ori-and-the-blind-forest.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
+- [`GAME-0801` — 'Police Quest II: The Vengeance'](../games/m-r/police-quest-ii-the-vengeance.md)
 - [`GAME-0089` — Stardew Valley](../games/s-z/stardew-valley.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0604` — "The Alters"](../games/s-z/the-alters.md)
@@ -3940,6 +3955,7 @@ ATLAS і P-body у кооперативній кампанії Portal 2.
 
 - [`GAME-0611` — "Culdcept"](../games/a-f/culdcept.md)
 - [`GAME-0185` — "Magic: The Gathering Arena"](../games/m-r/magic-the-gathering-arena.md)
+- [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -4177,6 +4193,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
 - [`GAME-0417` — Sly Cooper and the Thievius Raccoonus](../games/s-z/sly-cooper-and-the-thievius-raccoonus.md)
 - [`GAME-0360` — "Space Invaders"](../games/s-z/space-invaders.md)
+- [`GAME-0799` — Sunset Riders](../games/s-z/sunset-riders.md)
 - [`GAME-0443` — Time Crisis](../games/s-z/time-crisis.md)
 - [`GAME-0580` — Viewtiful Joe](../games/s-z/viewtiful-joe.md)
 - [`GAME-0398` — 'WarioWare, Inc.: Mega Microgame$!'](../games/s-z/warioware-inc-mega-microgame.md)
@@ -4205,6 +4222,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0132` — Anno 1800](../games/a-f/anno-1800.md)
 - [`GAME-0504` — Frostpunk 2](../games/a-f/frostpunk-2.md)
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
+- [`GAME-0786` — "SteamWorld Build"](../games/s-z/steamworld-build.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0133` — Timberborn](../games/s-z/timberborn.md)
 - [`GAME-0134` — "Workers & Resources: Soviet Republic"](../games/s-z/workers-resources-soviet-republic.md)
@@ -4236,6 +4254,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0166` — Sid Meier’s Civilization VI](../games/s-z/sid-meiers-civilization-vi.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0133` — Timberborn](../games/s-z/timberborn.md)
+- [`GAME-0798` — Two Point Museum](../games/s-z/two-point-museum.md)
 - [`GAME-0134` — "Workers & Resources: Soviet Republic"](../games/s-z/workers-resources-soviet-republic.md)
 
 ## CON-186
@@ -6134,6 +6153,7 @@ Cities: Skylines не надає доступу до міських служб �
 
 ### Ігри-носії
 
+- [`GAME-0812` — Absolum](../games/a-f/absolum.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0223` — Aion Classic](../games/a-f/aion-classic.md)
 - [`GAME-0154` — Apex Legends](../games/a-f/apex-legends.md)
@@ -6173,6 +6193,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0150` — "Hollow Knight: Silksong"](../games/g-l/hollow-knight-silksong.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
+- [`GAME-0811` — "Mario & Luigi: Partners in Time"](../games/m-r/mario-and-luigi-partners-in-time.md)
 - [`GAME-0147` — Marvel Rivals](../games/m-r/marvel-rivals.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
@@ -6181,6 +6202,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0355` — Metroid Prime](../games/m-r/metroid-prime.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
+- [`GAME-0800` — 'MIO: Memories in Orbit'](../games/m-r/mio-memories-in-orbit.md)
 - [`GAME-0194` — "Mount & Blade II: Bannerlord"](../games/m-r/mount-and-blade-ii-bannerlord.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0181` — Overwatch](../games/m-r/overwatch.md)
@@ -6754,6 +6776,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
 - [`GAME-0260` — Metro Exodus](../games/m-r/metro-exodus.md)
 - [`GAME-0151` — Monster Hunter Wilds](../games/m-r/monster-hunter-wilds.md)
+- [`GAME-0796` — "MOUSE: P.I. For Hire"](../games/m-r/mouse-pi-for-hire.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0258` — "Prey (2017)"](../games/m-r/prey-2017.md)
 - [`GAME-0140` — "PUBG: BATTLEGROUNDS"](../games/m-r/pubg-battlegrounds.md)
@@ -8254,6 +8277,7 @@ Knox Infection у режимі Apocalypse Project Zomboid.
 - [`GAME-0150` — "Hollow Knight: Silksong"](../games/g-l/hollow-knight-silksong.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
 - [`GAME-0474` — Metroid Fusion](../games/m-r/metroid-fusion.md)
+- [`GAME-0800` — 'MIO: Memories in Orbit'](../games/m-r/mio-memories-in-orbit.md)
 - [`GAME-0382` — Ōkami HD](../games/m-r/okami-hd.md)
 - [`GAME-0431` — Ori and the Blind Forest](../games/m-r/ori-and-the-blind-forest.md)
 - [`GAME-0293` — Ori and the Will of the Wisps](../games/m-r/ori-and-the-will-of-the-wisps.md)
@@ -9387,6 +9411,7 @@ Reinforce у Helldivers 2, для якого потрібні живий вик�
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0355` — Metroid Prime](../games/m-r/metroid-prime.md)
+- [`GAME-0818` — Minecraft Dungeons II](../games/m-r/minecraft-dungeons-ii.md)
 - [`GAME-0572` — Neon White](../games/m-r/neon-white.md)
 - [`GAME-0659` — "Ristar"](../games/m-r/ristar.md)
 - [`GAME-0272` — Serious Sam 4](../games/s-z/serious-sam-4.md)
@@ -10174,6 +10199,7 @@ Reinforce у Helldivers 2, для якого потрібні живий вик�
 - [`GAME-0242` — "Asphalt Legends"](../games/a-f/asphalt-legends.md)
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
 - [`GAME-0384` — F-Zero GX](../games/a-f/f-zero-gx.md)
+- [`GAME-0781` — F-Zero X](../games/a-f/f-zero-x.md)
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
@@ -10686,6 +10712,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 - [`GAME-0278` — DAVE THE DIVER](../games/a-f/dave-the-diver.md)
 - [`GAME-0656` — "Ecco the Dolphin: Defender of the Future"](../games/a-f/ecco-the-dolphin-defender-of-the-future.md)
 - [`GAME-0433` — Ecco the Dolphin](../games/a-f/ecco-the-dolphin.md)
+- [`GAME-0807` — "Ecco: The Tides of Time"](../games/a-f/ecco-the-tides-of-time.md)
 - [`GAME-0178` — Subnautica](../games/s-z/subnautica.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
@@ -15437,6 +15464,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 ### Ігри-носії
 
 - [`GAME-0384` — F-Zero GX](../games/a-f/f-zero-gx.md)
+- [`GAME-0781` — F-Zero X](../games/a-f/f-zero-x.md)
 
 ## CON-690
 
@@ -16009,6 +16037,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 
 ### Ігри-носії
 
+- [`GAME-0778` — "Lumines Arise"](../games/g-l/lumines-arise.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
 
 ## CON-717
@@ -16641,6 +16670,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 
 ### Ігри-носії
 
+- [`GAME-0783` — Dynamite Headdy](../games/a-f/dynamite-headdy.md)
 - [`GAME-0717` — "LocoRoco 2"](../games/g-l/locoroco-2.md)
 - [`GAME-0482` — LocoRoco](../games/g-l/locoroco.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
@@ -17953,6 +17983,7 @@ Nintendo описує завершення незакритої лунки ди�
 ### Ігри-носії
 
 - [`GAME-0525` — "Anno 117: Pax Romana"](../games/a-f/anno-117-pax-romana.md)
+- [`GAME-0786` — "SteamWorld Build"](../games/s-z/steamworld-build.md)
 
 ## CON-808
 
@@ -20143,3 +20174,444 @@ A виконує удар або підкат залежно від володі
 ### Ігри-носії
 
 - [`GAME-0773` — "Loom"](../games/g-l/loom.md)
+
+## CON-912
+
+- Назва: Вимагати спільний запас сили для платного очищення місцевості
+- Переглянуто: `2026-11-30`
+
+### Операційне визначення
+
+Дія для усунення місцевої перешкоди доступна, якщо поточного обмеженого запасу сили в режимі поселення вистачає на її вартість. Прийнята дія витрачає цей запас незалежно від окремої вказівки з розвитку.
+
+### Включає
+
+Для блискавки у Філлморі потрібно десять очок сили. Прийняте диво витрачає десять очок, а напрямок будівництва дороги задають окремо.
+
+### Виключає
+
+Особисті боєприпаси, безплатна вказівка щодо дороги, припущення про однакову ціну всіх дій і точна формула відновлення запасу, виведена з одного запису.
+
+### Ігри-носії
+
+- [`GAME-0779` — "ActRaiser"](../games/a-f/actraiser.md)
+
+## CON-913
+
+- Назва: Умістити оснащення судна за висотою під нерухомим прольотом
+- Переглянуто: `2026-11-30`
+
+### Операційне визначення
+
+Судно, яким керують з борту, без удару проходить під нерухомим прольотом, лише якщо закріплене оснащення вміщується у вертикальний просвіт. Самої висоти корпусу для оцінки безпечного проходу замало.
+
+### Включає
+
+У FAR: Changing Tides щоглу й вітрило опускають перед першим низьким сталевим мостом і піднімають після нього.
+
+### Виключає
+
+Відкривання ключем чи командою, оцінка лише за висотою корпусу, гарантована втрата судна після будь-якого контакту й окремий випадок обертової деталі, для якої важливі бічні зазори.
+
+### Ігри-носії
+
+- [`GAME-0780` — "FAR: Changing Tides"](../games/a-f/far-changing-tides.md)
+
+## CON-914
+
+- Назва: Витрачати терпіння покупця до угоди або його відходу
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Покупець має обмежений запас терпіння для торгу за запропонований товар. Платні карти й завершення ходу витрачають цей запас упродовж кількох ходів. Якщо терпіння вичерпано до угоди, покупець може піти без покупки.
+
+### Включає
+
+У Potionomics карти й завершення ходу можуть витрачати терпіння. У навчанні видно, як покупець іде без оплати, коли його терпіння закінчується.
+
+### Виключає
+
+Обмеження розміру руки, поновлювана енергія ходу, стрес Сільвії, спільні відрізки часу доби й обов’язкова мінімальна ціна.
+
+### Ігри-носії
+
+- [`GAME-0788` — "Potionomics: Masterwork Edition"](../games/m-r/potionomics-masterwork-edition.md)
+
+## CON-915
+
+- Назва: Перекривати поріг під час сутички до відкриття заслінки
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Фізична заслінка окреслює межу поточної сутички. Щоб пройти через поріг, дочекайся, поки заслінка звільнить прохід. Напис із закликом рухатися не замінює цієї умови. Конкретна причина відкриття може бути невідома.
+
+### Включає
+
+Перший вхід до ангара в Сіетлі зачинений під час зовнішньої сутички. Пройти можна після руйнування заслінки.
+
+### Виключає
+
+Постійно непрохідна огорожа, невидима межа камери без фізичного проходу, автоматичний перехід на інший рівень і припущення, що заслінка обов’язково перевіряє всіх видимих ворогів.
+
+### Ігри-носії
+
+- [`GAME-0789` — Ninja Baseball Bat Man](../games/m-r/ninja-baseball-bat-man.md)
+
+## CON-916
+
+- Назва: Відкривати команду після досягнення першого порога чисельності загону
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Початкова доступність команди для помічників залежить від кількості вже зібраних учасників загону. Поки їх менше за визначений поріг, команда недоступна. Це поріг розблокування, а не кількість помічників, яких видно під час окремої дії.
+
+### Включає
+
+У Kena: Bridge of Spirits після збирання перших п’яти Rot відкривається перша команда, якою можна скористатися для взаємодії з оточенням.
+
+### Виключає
+
+Тимчасовий збір помічників для одного порятунку, найбільший розмір загону, витрати за кожне використання, сама присутність конкретного помічника й зростання запасу дій на подальших порогах.
+
+### Ігри-носії
+
+- [`GAME-0790` — "Kena: Bridge of Spirits"](../games/g-l/kena-bridge-of-spirits.md)
+
+## CON-917
+
+- Назва: Витрачай один запас на прискорення, стрибок і ривок убік
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Прискорення, стрибок за командою й ривок убік витрачають один обмежений запас. Витрата на одну дію може зробити інші недоступними до поповнення.
+
+### Включає
+
+У Hot Wheels Unleashed 2: Turbocharged після ривка лишається менше заряду для прискорення чи наступного стрибка.
+
+### Виключає
+
+Паливо лише для руху вперед, три окремі шкали, звичайний виліт із рампи та припущення, що всі дії мають однакову ціну.
+
+### Ігри-носії
+
+- [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
+
+## CON-918
+
+- Назва: Набирай символи лише для однієї незавершеної цілі
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Поки в написі вибраної цілі набрано тільки початок, символи надходять лише до цього напису. Іншу ціль можна вибрати після завершення набору або його скидання окремою командою.
+
+### Включає
+
+У The Typing of the Dead частково набраний напис 3D лишається активним до прийняття D або скасування вибору.
+
+### Виключає
+
+Одночасний набір різних написів одним потоком введення, вільне перемикання зі збереженням набраного та конкретне правило вибору за однакових перших символів.
+
+### Ігри-носії
+
+- [`GAME-0805` — The Typing of the Dead](../games/s-z/the-typing-of-the-dead.md)
+
+## CON-919
+
+- Назва: Спільний запас очок дій на хід
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Звичайні команди всіх союзників витрачають очки зі спільного запасу. Решту може витратити будь-який союзник, здатний виконати команду, навіть якщо вже діяв. Запас поновлюється, коли настає хід союзників.
+
+### Включає
+
+На початку ходу захисники академії мають три спільні очки дій. Коли запас вичерпано, хід можна завершити.
+
+### Виключає
+
+Окремі активації кожного бійця, додаткова дія лише для того, хто її здобув, і запаси без звичайного поновлення на початку ходу.
+
+### Ігри-носії
+
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
+
+## CON-920
+
+- Назва: Втома обмежує подальший рух протягом ходу
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Звичайне вміння зменшує доступну дальність руху цього бійця до кінця ходу союзників. Він і далі може застосувати доступне вміння, якщо вистачає очок.
+
+### Включає
+
+Після звичайного вміння в обороні академії боєць може зміститися на одну клітинку. На початку наступного ходу обмеження зникає.
+
+### Виключає
+
+Повна заборона команд, витрати з окремого запасу бійця та постійне зменшення дальності руху.
+
+### Ігри-носії
+
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
+
+## CON-921
+
+- Назва: Загибель будь-якого союзника завершує бій поразкою
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Сутичка завершується поразкою, щойно гине будь-який із союзних бійців, навіть якщо решта союзників і об’єкт під захистом уціліли.
+
+### Включає
+
+У першій хвилі оборони академії загибель будь-якого союзника й руйнування генератора є окремими умовами поразки.
+
+### Виключає
+
+Поразка лише після знищення всього загону або загибелі конкретної особи під супроводом, а також необов’язкові нагороди за відсутність втрат.
+
+### Ігри-носії
+
+- [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
+
+## CON-922
+
+- Назва: Знову отримати дозвіл після відкриття однієї сумісної перепони
+- Переглянуто: `2026-12-01`
+
+### Операційне визначення
+
+Одне застосування вивченої пісні чи подібного дозволу витрачається на відкриття однієї сумісної перепони. Джерело лишається доступним і може дати дозвіл ще раз для наступної перепони.
+
+### Включає
+
+Після відкриття першого проходу в Two Tides повернися до того самого гліфа-ключа по пісню для другої перепони.
+
+### Виключає
+
+Дозволи з необмеженою кількістю застосувань, витрачання самого фізичного джерела й автоматичне відкриття групи перепон за одне застосування.
+
+### Ігри-носії
+
+- [`GAME-0807` — "Ecco: The Tides of Time"](../games/a-f/ecco-the-tides-of-time.md)
+
+## CON-923
+
+- Назва: Обійти ворота, щоб відкрити їх із доступного боку
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Ручка зачинених воріт працює з протилежного боку. Дістанься до неї обхідним шляхом і відкрий ворота, щоб звільнити прохід унизу.
+
+### Включає
+
+Перелізь через завал біля міських воріт і штовхни синю ручку з внутрішнього боку.
+
+### Виключає
+
+Ворота з ручками з обох боків, дистанційний перемикач і постійний обхід без відкриття проходу.
+
+### Ігри-носії
+
+- [`GAME-0808` — Herdling](../games/g-l/herdling.md)
+
+## CON-924
+
+- Назва: Заповнити всі комірки, перш ніж підтвердити виконання
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+На цей хід машина має фіксовану кількість комірок. Заповни їх усі, щоб стало доступне окреме підтвердження. Додавання останньої команди саме по собі не починає виконання.
+
+### Включає
+
+Заповни п’ять комірок «Роніна», після чого підтвердь чергу в полі OK.
+
+### Виключає
+
+Ліміт, що дозволяє виконувати неповну чергу, негайне витрачання очок за кожну дію й автоматичний запуск після додавання останньої команди.
+
+### Ігри-носії
+
+- [`GAME-0809` — Faselei!](../games/a-f/faselei.md)
+
+## CON-925
+
+- Назва: Для скасування пошуку потрібні тривога, заряд і відсутність піратів на індикаторі
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Пошук можна скасувати лише за активної тривоги, якщо в рації є заряд і вона не показує піратів поблизу.
+
+### Включає
+
+Скористайся зарядженою рацією під час тривоги, коли її індикатор не показує піратів поруч.
+
+### Виключає
+
+Скасування лише за таймером, перевірка самого заряду без урахування ситуації та плановий сеанс зв’язку поза тривогою.
+
+### Ігри-носії
+
+- [`GAME-0810` — Skin Deep](../games/s-z/skin-deep.md)
+
+## CON-926
+
+- Назва: Атака вздовж підлоги не дістає ціль, що зависла в повітрі
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Атака, що проходить уздовж підлоги, може вразити ціль на землі, але не завдає шкоди цілі, яка зависла вище за її траєкторію. Вчасне продовження не змінює висоту атаки.
+
+### Включає
+
+Використай Зелений панцир проти Ґумби на землі, а проти Бу обери стрибок.
+
+### Виключає
+
+Обмеження підсвічування ворога, множник шкоди залежно від позиції доступної цілі й конкретний показник захисту.
+
+### Ігри-носії
+
+- [`GAME-0811` — "Mario & Luigi: Partners in Time"](../games/m-r/mario-and-luigi-partners-in-time.md)
+
+## CON-927
+
+- Назва: Платити щораз більше за дії одного персонажа зі спільного запасу
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+На звичайні заплановані дії команда витрачає спільний обмежений запас очок. Ціну визначає порядковий номер дії цього персонажа в поточному ході. Перша коштує одне очко, друга два, третя три. Дія недоступна, якщо в спільному запасі бракує очок на її ціну.
+
+### Включає
+
+Три дії Фей коштують одне, два й три очки. Перша дія Намако витрачає одне з того самого запасу. Останнього очка не вистачає на наступну звичайну дію жодної з них.
+
+### Виключає
+
+Окремий запас очок для кожного персонажа. Однакова ціна всіх дій. Програш усього бою після витрати останнього очка. Пізніші винятки для особливих атак і кроку вбік.
+
+### Ігри-носії
+
+- [`GAME-0816` — Demonschool](../games/a-f/demonschool.md)
+
+## CON-928
+
+- Назва: Блокувати прискорення й додаткову зброю через спільний перегрів
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Запуск додаткової зброї та особливі маневри нагрівають той самий двигун. У разі перегріву прискорення, особливий маневр і додаткова зброя одночасно стають недоступними. Охолодження повертає можливість їх використати.
+
+### Включає
+
+У SkyGunner спільна температура обмежує прискорення, швидкий розворот «Бранше» й ракети «Феєрверк». Кулемет має окрему дію.
+
+### Виключає
+
+Порожній запас. Перегрів, який блокує лише прискорення. Охолодження ствола однієї зброї. Незалежні таймери відновлення для кожної дії.
+
+### Ігри-носії
+
+- [`GAME-0817` — SkyGunner](../games/s-z/skygunner.md)
+
+## CON-929
+
+- Назва: Виходити з нерухомої машини й сідати в нерухому
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Водій може самостійно вийти зі своєї машини лише після її зупинки. Сісти в інше доступне авто можна лише тоді, коли стоїть і воно. Відстань до нього та інші умови доступу теж можуть обмежувати дію.
+
+### Включає
+
+У Driver 2 зупини пікап Таннера, вийди, підійди до нерухомого позначеного авто й сядь за кермо.
+
+### Виключає
+
+Дозволений вихід на ходу. Миттєва пересадка на відстані. Зупинка, потрібна лише для завершення місії.
+
+### Ігри-носії
+
+- [`GAME-0819` — Driver 2](../games/a-f/driver-2.md)
+
+## CON-930
+
+- Назва: Дозволяти одну звичайну дію з підтвердженої грані героя
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+На етапі застосування власна підтверджена непорожня грань героя дає одну звичайну пряму дію. Використана грань лишається недоступною для звичайних дій, доки її не відновить допустиме скасування, окреме правило повторного використання або новий кидок.
+
+### Включає
+
+Після удару бійця по щуру в Slice & Dice використана грань із мечем тьмяніє. Невикористану грань цілительки ще можна застосувати.
+
+### Виключає
+
+Витрачання мани на окреме заклинання. Окремий ліміт на предмет, у який можна вкласти будь-який сумісний кубик. Трактування порожньої грані як атаки. Припущення, що правила повторного використання й ефекти від самого кидка неможливі.
+
+### Ігри-носії
+
+- [`GAME-0820` — "Slice & Dice"](../games/s-z/slice-and-dice.md)
+
+## CON-931
+
+- Назва: Вимагати вивчені руни в заданій послідовності
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+За схеми з введенням напрямків заклинання стає доступним, коли гра розпізнає потрібні руни в заданому порядку й усі ці руни вже вивчено. Самих рунічних каменів в інвентарі чи підказки на екрані для цього замало.
+
+### Включає
+
+У версії Arx Fatalis для Xbox вивчи дві руни й введи спершу Aam, а потім Yok. Гра має розпізнати обидві, щоб підготувати «Запалити».
+
+### Виключає
+
+Введення єдиного коду для фізичної печатки. Наявність невикористаних каменів. Натискання звичайної кнопки дії. Показ формули без розпізнаного введення в потрібному порядку.
+
+### Ігри-носії
+
+- [`GAME-0821` — Arx Fatalis](../games/a-f/arx-fatalis.md)
+
+## CON-932
+
+- Назва: Перевіряти схему посадки для утворення гібрида
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Для гібрида потрібні відповідні базові рослини в заданих позиціях ігрового світу. Вид рослин та їхнє взаємне розташування визначають, який гібрид може утворитися.
+
+### Включає
+
+У Wanderstop три сині позиції в ряд утворюють малий гібрид. Для великого потрібна одна синя позиція в центрі й три сині позиції довкола неї за показаною трикутною схемою.
+
+### Виключає
+
+Сітка комірок для ремесла. Наявність води після появи яйця. Лише загальна кількість матеріалів. Окрема рослина з однієї насінини.
+
+### Ігри-носії
+
+- [`GAME-0822` — Wanderstop](../games/s-z/wanderstop.md)

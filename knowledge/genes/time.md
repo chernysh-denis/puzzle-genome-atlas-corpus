@@ -1,5 +1,44 @@
 # Time Genes
 
+## TIM-052 — Commit an editable party projection to playback before the hostile response
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The game successively projects planned friendly commands on a temporary board that remains editable. A separate commit starts the accepted party sequence from the turn’s live initial state. The surviving opponents respond after that execution, before a fresh planning phase.
+- Includes: The first harbour draft shows two projected defeats. Holding Action returns to the pre-plan battle state for resolution, registers the two defeats during Action and then lets enemies act.
+- Excludes: A forecast of enemy attacks before commit. One immediate effect per final player input. A live defence prompt inside the committed animation. Undoing an already completed turn.
+- Parameters: Planning state, provisional sequence, commit, separate resolution, surviving opponents and successor phase.
+- Evidence: [First harbour planning turn](../games/a-f/demonschool.md), DS-006–DS-008.
+- Novelty: first isolated for `GAME-0816`. See [TAXONOMY_CHANGE_556](../../research/taxonomy-changes/TAXONOMY_CHANGE_556.md). No external novelty claim.
+
+## TIM-051 — Open a live timing window inside discrete combat turns
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A discrete command phase hands off to an executing action that accepts timed player inputs before the next command phase. A hostile action can likewise grant a live defensive window without a separate player turn.
+- Includes: Select Jump or a shell, perform the active button sequence, then time a jump on an enemy action before receiving the next command menu.
+- Excludes: Fully automatic command resolution, a continuously running readiness gauge, or opposing players exchanging priority over a stack.
+- Parameters: Command boundary, executing action, live input window, current actor and next selection.
+- Evidence: [Castle piggyback lesson](../games/m-r/mario-and-luigi-partners-in-time.md), PT-008.
+- Novelty: first isolated for `GAME-0811`. See [TAXONOMY_CHANGE_551](../../research/taxonomy-changes/TAXONOMY_CHANGE_551.md). No external novelty claim.
+
+## TIM-050 — Freeze selected world states while avatar and stage clock advance
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A player-triggered limited effect temporarily holds the environment in its current state while ordinary avatar movement and the elapsed stage clock continue. The effect uses its own remaining-duration measure. Expiration resumes ordinary eligible world progression.
+- Includes: Pause preserves the statue approach while Blinx moves to the medal and the elapsed stage counter advances. Once Pause ends, the statue can collapse.
+- Excludes: A menu that stops avatar control and the stage clock, playback of retained history, slowing the world without stopping the relevant state, and freezing the final elapsed result.
+- Parameters: Frozen environment state, free avatar input, independent stage clock, remaining effect and resumption.
+- Evidence: [Blinx: The Time Sweeper decomposition](../games/a-f/blinx-the-time-sweeper.md), BTS-003–BTS-005. The ledger separates observed outcomes from booklet variants.
+- Novelty: first isolated for `GAME-0795`. See [TAXONOMY_CHANGE_536](../../research/taxonomy-changes/TAXONOMY_CHANGE_536.md). No external novelty claim.
+
 ## TIM-049 — Advance drops faster on movement while allowing slower idle progression
 
 - Lifecycle: `Active`
