@@ -13,6 +13,617 @@
 - Evidence: [Two Point Museum decomposition](../games/s-z/two-point-museum.md), TPM-002–TPM-004. The claim ledger distinguishes filmed launch rules from later product changes.
 - Novelty: first isolated for `GAME-0798`. See [TAXONOMY_CHANGE_538](../../research/taxonomy-changes/TAXONOMY_CHANGE_538.md). No external novelty claim.
 
+## ACT-1014 — Aim and release the carried die at a world position
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the reusable die is carried, aim the dedicated throw at a reachable position and release to send the die to that part of the live field.
+- Includes: Aim a Fortune throw at a patch near the enemies in The Eternal Die.
+- Excludes: Selecting an already rolled value from a pool, spending a disposable grenade, autonomous companion attacks and recalling a deployed hand tool.
+- Parameters: Carried die, aim input, projected position, release and range.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-003.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## ACT-1016 — Invoke a selected orbital surface scan
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While in orbit, choose and trigger a specific survey mode or their combined sweep. The selected mode reveals its corresponding surface object class before landing.
+- Includes: Use Mineral Scan to mark Mercury’s deposits or Auto Scan to apply the combined scans.
+- Excludes: Collecting an item during surface movement, taking a handheld sample of one local target and opening already revealed cargo data.
+- Parameters: Orbital state, selected scan mode, eligible surface class and display update.
+- Evidence: [First Mercury lander sortie](../games/s-z/star-control-ii.md), SC2-002.
+- Novelty: first isolated for `GAME-0838`. See [TAXONOMY_CHANGE_578](../../research/taxonomy-changes/TAXONOMY_CHANGE_578.md). No external novelty claim.
+
+## ACT-1042 — Invoke one slotted captured creature’s attack
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use the current slot’s assigned creature to perform its attack while retaining the same directly controlled summoner.
+- Includes: Ellen uses one of the opening Folk powers assigned to a face button. A manifestation attacks while Ellen remains the controllable character.
+- Excludes: Transferring player control to the captured creature, deploying an autonomous companion for the rest of an encounter, or the action that captures it.
+- Parameters: Current assignments, eligible power, direction and shared reserve price.
+- Evidence: [First ordinary two-Id pull](../games/a-f/folklore.md), FLK-001–FLK-002.
+- Novelty: first isolated for `GAME-0868`. See [Taxonomy Change 607](../../research/taxonomy-changes/TAXONOMY_CHANGE_607.md). No external novelty claim.
+
+## ACT-1050 — Call a preset cohort to follow, then release it to autonomous work
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player issues a command on the controlled leader to recruit a preset whole-number cohort of allied agents, and can later release a fraction or all of those followers. Dismissed agents regain their autonomous task choice at the current position.
+- Includes: The Yellow Ant commands Recruit 5 or Recruit 10, leads the called group and then uses a partial or full release near food.
+- Excludes: Recruiting a single addressed ally, selecting each member of a permanent squad, commanding agents to work directly on a chosen object, or scent attraction with no held cohort relation.
+- Parameters: Leader, available allied population, preset cohort size, follow relation, release fraction and location
+- Evidence: [The first food return](../games/s-z/simant.md), SA-005.
+- Novelty: first isolated for `GAME-0888`. See [Taxonomy Change 626](../../research/taxonomy-changes/TAXONOMY_CHANGE_626.md). No external novelty claim.
+
+## ACT-1049 — Request a different automatic target while keeping weapon readiness active
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With the equipped weapon already readied, the player issues a separate retarget input. The game selects another eligible target while the readied state persists. Attacking requires a separate input.
+- Includes: In Dino Crisis 2 hold R1 with the shotgun equipped, then press L1 to request another raptor target before separately firing.
+- Excludes: Free aiming, changing weapons, arming a missile for crosshair acquisition, and a forced switch on defeat without player input.
+- Parameters: Equipped weapon, ready input, retarget command, available targets and separate fire command.
+- Evidence: [Raptor credit and the next jungle route](../games/a-f/dino-crisis-2.md), DC2-002.
+- Novelty: first isolated for `GAME-0882`. See [Taxonomy Change 621](../../research/taxonomy-changes/TAXONOMY_CHANGE_621.md). No external novelty claim.
+
+## ACT-1048 — Record a bounded live input sequence for an embodied replay agent
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Start recording the current tracked input and perform a bounded segment of movements and interactions. Completing capture commits those inputs to a newly placed replay actor.
+- Includes: Record a reach, grip and release beside a Blusher plant so a gardener can later perform that sequence.
+- Excludes: Selecting an existing spectator replay, choosing an action from a menu for an agent, or queuing discrete authored commands.
+- Parameters: Recording start, tracked input, bounded duration, clip completion and actor placement.
+- Evidence: [Recorded harvesting in Blusher Garden](../games/s-z/the-last-clockwinder.md), CLK-002.
+- Novelty: first isolated for `GAME-0881`. See [Taxonomy Change 620](../../research/taxonomy-changes/TAXONOMY_CHANGE_620.md). No external novelty claim.
+
+## ACT-1047 — Commit an available geographic marker as the next local scene
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player selects an available named marker on a regional map to open the scene attached to that marker directly. The command chooses the destination as a whole without providing the avatar’s intervening movement or a route edge.
+- Includes: Select the newly registered Mausoleum marker in NORCO and enter the attached exterior scene.
+- Excludes: Selecting a marker to preview its description alone, choosing a connected route-graph branch, steering along the intervening world path, or placing a player-authored waypoint.
+- Parameters: Geographic marker, available set, map interaction, selected scene, arrival view and any current restrictions.
+- Evidence: [From Blue's thought to the Mausoleum](../games/m-r/norco.md), NOR-004–NOR-005.
+- Novelty: first isolated for `GAME-0877`. See [Taxonomy Change 616](../../research/taxonomy-changes/TAXONOMY_CHANGE_616.md). No external novelty claim.
+
+## ACT-1046 — Step the avatar to shift the movable occupants of its line
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose one orthogonal step for the controlled avatar. The input addresses the row or column through that avatar and shifts eligible aligned occupants by one cell wherever the local route allows the move.
+- Includes: Jemma takes a leftward step in the Mayor's foyer. The flowerpot one cell to her left moves left onto the pressure plate during the same action.
+- Excludes: Independent line selection without the avatar carrier, global slide in all parallel lines, walking while only pushing the immediate neighbour, or dragging the prop directly.
+- Parameters: Avatar cell, input axis and direction, affected aligned occupants, unit step and local move eligibility.
+- Evidence: [Mayor foyer flowerpot delivery](../games/a-f/arranger-a-role-puzzling-adventure.md), ARR-002 and ARR-005.
+- Novelty: first isolated for `GAME-0875`. See [Taxonomy Change 614](../../research/taxonomy-changes/TAXONOMY_CHANGE_614.md). No external novelty claim.
+
+## ACT-1045 — Convert a close dash into a finisher using an acquired item
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Acquire the temporary finisher item. While it is ready, commit a dash toward a compatible nearby hostile; the item is used to execute the contextual finisher.
+- Includes: Pick up the item presented before the timed tutorial, then use the shown finisher input toward the nearby robot.
+- Excludes: An ordinary dash, a kick with no held finisher item, a permanently equipped melee weapon or a finisher that requires a separate rhythm sequence.
+- Parameters: Temporary item, ready state, target compatibility, approach range, committed dash and consumption.
+- Evidence: [Timed tutorial corridor and checkpoint](../games/m-r/mullet-madjack.md), MMJ-002.
+- Novelty: first isolated for `GAME-0871`. See [Taxonomy Change 610](../../research/taxonomy-changes/TAXONOMY_CHANGE_610.md). No external novelty claim.
+
+## ACT-1044 — Spend a stored evade point on a separate lateral step
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose left or right using a dedicated movement input. Spend one previously granted evade point and translate the entire controlled craft with its mounted parts by one column.
+- Includes: Play Basic Dodge to gain a point, then use ZR to shift the Cobalt Core ship right by one column. The first action grants the point and the second uses it.
+- Excludes: A card that directly moves the ship during its own resolution, automatic dodging, free steering, or moving one mounted part relative to its craft.
+- Parameters: Evade stock, side, column step and mounted part offsets.
+- Evidence: [First five-damage cannon lane](../games/a-f/cobalt-core.md), COB-002–COB-003.
+- Novelty: first isolated for `GAME-0869`. See [Taxonomy Change 608](../../research/taxonomy-changes/TAXONOMY_CHANGE_608.md). No external novelty claim.
+
+## ACT-1043 — Hold a capture selection and commit it with a motion pull
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Hold the capture control to attach one or more eligible exposed spirits. Use a separate motion input to pull the currently attached selection.
+- Includes: Attach two exposed Ids by holding R1, then pull the SIXAXIS controller once while both are linked.
+- Excludes: Single button confirmation, exclusive target lock that changes movement, motion aiming before a shot, and repeated timed pulls against a boss.
+- Parameters: Eligible spirits, held selection input, current linked set and motion commit.
+- Evidence: [First ordinary two-Id pull](../games/a-f/folklore.md), FLK-004.
+- Novelty: first isolated for `GAME-0868`. See [Taxonomy Change 607](../../research/taxonomy-changes/TAXONOMY_CHANGE_607.md). No external novelty claim.
+
+## ACT-1041 — Combine two side-specific inputs to move one walking vehicle
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player combines the two distinct analogue movement channels of one occupied walking vehicle to steer and translate it. Neither stick is a free camera control in this mode.
+- Includes: Use the left and right sticks together to walk and steer the first Trotmobile along the Seagull Beach approach.
+- Excludes: Free camera plus one movement stick, selecting a target for automatic routing, and lifting, aiming and placing each foot through separate hold-and-release intervals.
+- Parameters: Ridden vehicle, left and right channels, direction requests and combined movement
+- Evidence: [Clear the beach road and confirm departure](../games/s-z/steambot-chronicles.md), STC-002.
+- Novelty: first isolated for `GAME-0867`. See [TAXONOMY_CHANGE_606](../../research/taxonomy-changes/TAXONOMY_CHANGE_606.md). No external novelty claim.
+
+## ACT-1040 — Confirm a designated unit’s movement-and-fixture command
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select the required tactical unit’s offered fixture destination and confirm a single command that routes that unit to the fixture and activates it on arrival.
+- Includes: Confirm Operate Crane for Aurelio on the marked console tile. The indicated move carries its Action Point cost and the interaction starts without a separate post-arrival interaction selection.
+- Excludes: Walking past the fixture, arrival that automatically settles a mission without a selected command, and selecting an adjacent use after a separately committed move.
+- Parameters: Required unit, eligible console tile, selected route, action cost, confirmation and activation
+- Evidence: [Operate the crane and respond](../games/s-z/star-wars-zero-company.md), ZC-002.
+- Novelty: first isolated for `GAME-0864`. See [TAXONOMY_CHANGE_603](../../research/taxonomy-changes/TAXONOMY_CHANGE_603.md). No external novelty claim.
+
+## ACT-1039 — Drill into the adjacent block in the current facing direction
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Commit a local tool strike into the adjacent solid cell in the selected facing direction while the avatar is still in its own cell.
+- Includes: Point the drill down, up or sideways and strike the adjacent target with the drill button.
+- Excludes: Removing terrain just by walking into it, a held movement burst that crosses intact material, remote targeting, or the separate effects of a successful hit.
+- Parameters: Avatar cell, facing, adjacency, addressed solid cell and drill input
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-002.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## ACT-1038 — Bag addressed loose waste with the equipped collection tool
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With the collection bag open and equipped, address one currently reachable piece of eligible loose waste and commit collection. Repeating the operation targets another piece rather than picking up or carrying the bag as a separate world object.
+- Includes: With Collecting trash selected, aim at wrappers or cans by the first job’s entrance and use R2 to bag them.
+- Excludes: Picking up furniture with bare hands, selling an addressed prop, scrubbing a stain and carrying a closed bag to a bin.
+- Parameters: Selected tool, bag availability, reachable loose waste, addressed selection and collection input.
+- Evidence: [Bag the entrance litter](../games/g-l/house-flipper-2.md), HF2-002.
+- Novelty: first isolated for `GAME-0862`. See [TAXONOMY_CHANGE_601](../../research/taxonomy-changes/TAXONOMY_CHANGE_601.md). No external novelty claim.
+
+## ACT-1037 — Call a specific waiting ally with a reusable proximity signal
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Activate a carried reusable signal tool near its addressed waiting actor. The player can use it without directly touching the recipient. It requests that actor’s configured action when the actor can receive the signal, without spending a limited-use activation.
+- Includes: Use the Birdcall near Basso’s hiding place to send him down the mansion route in Running Interference.
+- Excludes: Consuming a rescue flare, issuing free-form navigation orders, activating the recipient through contact and addressing ordinary hostiles as a noise distraction.
+- Parameters: Selected tool, addressed recipient, eligible proximity, waiting state and configured response.
+- Evidence: [Prepare Basso’s basement route](../games/s-z/thief-ii-the-metal-age.md), T2-006.
+- Novelty: first isolated for `GAME-0861`. See [TAXONOMY_CHANGE_600](../../research/taxonomy-changes/TAXONOMY_CHANGE_600.md). No external novelty claim.
+
+## ACT-1036 — Submit one offered value directly into a missing answer slot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Commit one candidate from the question’s supplied discrete values by choosing it. The choice assigns the only missing value and submits that attempt without a separate edit or confirmation.
+- Includes: Tap one of 7, 10 and 12 as the missing result for 6 + 1 in River Crossing.
+- Excludes: Typing a free-form answer, choosing values for multiple revisable selectors before confirming, marking a picture region and separately submitting it, and mutually exclusive rewards whose choice grants the selected asset.
+- Parameters: Current prompt, visible candidates, single blank, selected value and submission.
+- Evidence: [Answer the River Crossing question](../games/a-f/bella-and-pan.md), BP-002 and BP-003.
+- Novelty: first isolated for `GAME-0860`. See [TAXONOMY_CHANGE_599](../../research/taxonomy-changes/TAXONOMY_CHANGE_599.md). No external novelty claim.
+
+## ACT-1035 — Steer a supported rolling prop from continuous side contact
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Keep a separate rounded world object rolling along a supported route by steering the embodied actor while it remains engaged from the side. The controlled actor and rolling object stay distinct, and the route positions the object to contact other world items.
+- Includes: Billy remains on foot and steers the golden egg along the Forest Village path, sweeping it across reachable fruit.
+- Excludes: One-step grid pushes, a held object lifted clear of the ground, steering the actor as the rolling body, and a launch after which the prop moves independently.
+- Parameters: Actor, attached contact side, rolling object, supported surface, turn direction and pickup contact.
+- Evidence: [Hatch Oma-Oma’s golden egg](../games/a-f/billy-hatcher-and-the-giant-egg.md), BH-002 and BH-003.
+- Novelty: first isolated for `GAME-0859`. See [TAXONOMY_CHANGE_598](../../research/taxonomy-changes/TAXONOMY_CHANGE_598.md). No external novelty claim.
+
+## ACT-1034 — Reverse the two endpoint values of one fixed bridge
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select one existing edge to swap its two given numbers between the same two endpoints. Either orientation retains the same endpoint pair and the same two values.
+- Includes: The Fern–Gull bridge on Lantern Harbor board 2 switches from assigning 1 to Fern and 4 to Gull to assigning 4 to Fern and 1 to Gull.
+- Excludes: Changing whether an edge exists, cycling parallel bridge multiplicity, reallocating values independently at both ends, and moving or exchanging the endpoints themselves.
+- Parameters: Selected edge, fixed endpoints, original ordered pair and swapped pair.
+- Evidence: [Lantern Harbor board 2](../games/m-r/number-puzzles-sumbriska.md), SUM-002 and SUM-004.
+- Novelty: first isolated for `GAME-0856`. See [TAXONOMY_CHANGE_596](../../research/taxonomy-changes/TAXONOMY_CHANGE_596.md). No external novelty claim.
+
+## ACT-1033 — Tap one prompted button repeatedly during a short dance break
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a scheduled break requests repeated input, supply successive presses of the same prompted button to charge the move before the break ends.
+- Includes: Taneo Dance Fever requests rapid presses of the cross button during the two spin prompts.
+- Excludes: Holding the button continuously, returning to the preceding mixed-symbol rhythm, alternating different buttons and drawing repeated turns with a stylus.
+- Parameters: Active break, designated button, discrete presses, duration and charged move.
+- Evidence: [Taneo Dance Fever](../games/g-l/incredible-crisis.md), IC-005.
+- Novelty: first isolated for `GAME-0855`. See [TAXONOMY_CHANGE_595](../../research/taxonomy-changes/TAXONOMY_CHANGE_595.md). No external novelty claim.
+
+## ACT-1032 — Press the matching controller symbol at a scrolling rhythm mark
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a live rhythm sequence press the direction or face button identified by the approaching symbol as it reaches the timing mark. The required command varies with the displayed symbols.
+- Includes: In Taneo Dance Fever, answer the approaching arrow with its D-pad direction or the approaching triangle with the matching face button.
+- Excludes: Operating a physical floor panel, strumming with a held fret, choosing a movement direction freely and returning a phrase from memory without a current scrolling cue.
+- Parameters: Symbol class, mapped control, scroll, judgement point and timing window.
+- Evidence: [Taneo Dance Fever](../games/g-l/incredible-crisis.md), IC-002 and IC-003.
+- Novelty: first isolated for `GAME-0855`. See [TAXONOMY_CHANGE_595](../../research/taxonomy-changes/TAXONOMY_CHANGE_595.md). No external novelty claim.
+
+## ACT-1031 — Choose airborne reach with the ground movement trigger
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After leaving support on a ski jump, hold or release the same movement trigger to choose the shorter or longer airborne travel option. The control selects airborne reach after takeoff.
+- Includes: The Xbox training slope teaches holding RT in the air for a short jump and releasing RT in the air for a long jump.
+- Excludes: A separate takeoff button, holding a jump button to vary its initial launch, a second jump in midair, and automatic flight determined only by the ramp.
+- Parameters: Prior support, airborne state, held or released movement trigger, relative travel length and target landing.
+- Evidence: [Solo Blue Eisige Allee](../games/g-l/lonely-mountains-snow-riders.md), LM-002.
+- Novelty: first isolated for `GAME-0854`. See [TAXONOMY_CHANGE_594](../../research/taxonomy-changes/TAXONOMY_CHANGE_594.md). No external novelty claim.
+
+## ACT-1030 — Assign separate targets to independently pending action slots
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Within a shared planning state, the player selects an eligible named action slot and addresses its target. Another slot can receive its own target while the first action remains pending.
+- Includes: Assign each of Cooper’s two firearms a different target during the Dual Shot lesson and keep both choices waiting.
+- Excludes: Immediate targeting that resolves on selection, an ordered list of attacks without individually addressed targets and selecting a party member for live movement.
+- Parameters: Acting character, eligible slot, target, retained pending assignments and separate execution.
+- Evidence: [Byers Pass Dual Shot lesson](../games/a-f/desperados-iii.md), D3-004.
+- Novelty: first isolated for `GAME-0850`. See [TAXONOMY_CHANGE_590](../../research/taxonomy-changes/TAXONOMY_CHANGE_590.md). No external novelty claim.
+
+## ACT-1029 — Commit an airborne stomp onto the surface directly below
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While airborne, the down input changes the avatar from ordinary jump motion to a directed downward attack that can strike a compatible surface beneath the current position.
+- Includes: Line up above the marked floor cap and stomp to break it open.
+- Excludes: Normal fall or landing, an airborne shot, and a head-first spin whose repetition prolongs the same descent.
+- Parameters: Airborne state, down input, vertical alignment, attacking descent, eligible contact and cleared path.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-003 and JJ-005.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## ACT-1028 — Renew a steerable slow descent by pressing jump again in air
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After takeoff, a fresh jump press deploys a steerable slow-descent action inherent to the avatar. Additional jump presses can sustain the descent action in the same airborne passage without supplying a new upward jump.
+- Includes: Use Jazz’s ears to prolong descent and move left or right after the initial jump.
+- Excludes: Acquiring a separate glider or holding its flare, making a new upward jump impulse and accelerating into a downward attack.
+- Parameters: Airborne passage, character ability, repeated jump pulses, descent rate, lateral steering and landing.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-002.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## ACT-1027 — Launch a higher jump from the held crouch posture
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While supported, hold the crouch control and then issue jump from that posture. The action launches the avatar higher than its ordinary takeoff and can carry an eligible upward strike.
+- Includes: With Jazz on a floor, set the crouch and then press jump for the documented Super Jump.
+- Excludes: A jump varied only by how long its launch button is held, a jump from a spring fixture, a separate airborne double jump and automatic upward momentum after contact.
+- Parameters: Ground support, crouch posture, separate jump input, raised takeoff and upward attack eligibility.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-002.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## ACT-1026 — Drive a cleaner across a service surface while keeping movable loads aloft
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Once the movable loads have been lifted clear of the sweep path, operate the surface cleaner with the control assigned to its travel. Keep the lifted groups clear while sweeping the exposed surface before replacing them.
+- Includes: Hold the dish groups overhead, then crank the Soup-A Sweep-A through the dirty part of the table.
+- Excludes: Lifting dishes without cleaning, an instant clean command that ignores obstructions and pushing crumbs with the same arm used to carry plates.
+- Parameters: Cleared sweep path, separate held loads, travel control, sweeper pass and residue.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-004 and MA-005.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## ACT-1025 — Lift and lower two independently held groups of tabletop objects
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select a reachable stack or object with each separate manipulator, lift it, then lower it onto a reachable surface or compatible existing stack. One manipulator can hold its load while the other changes what supports the remaining objects.
+- Includes: Use the left and right tentacles separately to consolidate dishes, then hold the remaining groups above the tabletop together.
+- Excludes: Carrying a freely navigable rigid body across a world, moving every object with one lift and selecting a stack from an inventory menu.
+- Parameters: Left and right manipulator, reachable support, selected objects, held load, stack and release position.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-004.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## ACT-1024 — Invite by holding confirmation or reject by lowering the inspection shutter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Resolve one presented visitor with two different inputs: hold a dedicated confirmation to invite them, or lower the viewing shutter to close their case without entry.
+- Includes: Lower the hatch on the two-eyed caller, then hold the invitation for the frowning cyclops at a later knock.
+- Excludes: Physically stamping a case record, automatically admitting anyone seen through the hatch and dismissing a visitor by moving the camera alone.
+- Parameters: Waiting visitor, invitation hold, shutter closure, entry transition and cleared visitor.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-003.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## ACT-1023 — Open a variable inspection shutter without admitting the visitor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Turn a reversible control to raise or lower a viewing aperture at a staffed door. Opening it changes visual access to the visitor without opening the entrance or committing an invitation.
+- Includes: Crank the window upward to see the face waiting outside while the door stays shut.
+- Excludes: Opening the entry door itself, a camera zoom without an aperture, and an authority check that automatically admits a qualified visitor.
+- Parameters: Inspection aperture, reversible crank travel, retained door state and the distinct invitation action.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-002 and MA-003.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## ACT-1022 — Commit a putt with one pace stop on its running meter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a putt is available, start its moving pace meter and stop it to commit the shot. The input selects putting pace without waiting for a return pass to confirm impact.
+- Includes: Aim at a line on the green, start the putting gauge and stop it for the selected pace.
+- Excludes: The separate power and impact stops of a full swing, tracked putter contact, and an automatic short-putt concession.
+- Parameters: Putting mode, aim, meter scale, start input, pace stop and release.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-005 and HG-006.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## ACT-1021 — Start a swing meter and commit power and impact in order
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: For a shot other than a putt, the player starts a moving swing gauge, explicitly fixes the power on its first pass, and separately commits impact on its return pass.
+- Includes: From the tee or a sand lie, start the gauge, select the power and time the strike against the impact zone.
+- Excludes: One-stop putting, pressure-sensitive gestures that replace the ordered stops, and selecting the shot’s bearing before starting the gauge.
+- Parameters: Club shot, gauge state, power stop, reversed pass, impact stop and accepted swing.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-002 and HG-003.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## ACT-1020 — Commit core extraction against an eligible living opponent
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Aim at a nearby living opponent with an extractable core and commit the contextual extraction input while the ability is ready. The action acts directly on that opponent before the resource can be used.
+- Includes: Approach a training robot until the rip prompt appears and extract its core.
+- Excludes: Finishing a target that first has to enter temporary stagger, harvesting a dead body, and picking up the loose charge that restores readiness.
+- Parameters: Living target, targeting direction, usable range, readiness and extraction input.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-002 and ME-003.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## ACT-1019 — Steer the companion through a held fire input
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Once a companion is present, keeping the primary fire input held routes the same directional controls to that companion. The primary body remains in play and can continue firing. Releasing the input returns direct steering to the primary body.
+- Includes: In solo play, hold fire to guide Catelite to an airborne pigment drop, then release it to steer the larger Wizball.
+- Excludes: Permanently switching protagonists, assigning an autonomous helper order and splitting the two bodies across separate players.
+- Parameters: Primary body, companion availability, fire hold, steering recipient, concurrent fire and release.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-005.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## ACT-1018 — Choose a hammer operation with the direction held at the attack input
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A direction held when starting an attack selects the current hammer operation, such as an ordinary lateral swing, an upward strike, or a ground-directed strike with a separate effect.
+- Includes: Use Up with Hammer against an overhead object, or Down with Hammer to strike the street.
+- Excludes: A freely aimed continuous attack with unchanged effect, changing to another equipped weapon, or automatic target selection by a squad.
+- Parameters: Equipment, held direction, attack input, attack angle, target surface and distinct effect.
+- Evidence: [Stage 1 street and supervisor](../games/g-l/hammerin-harry.md), HH-001 and HH-003.
+- Novelty: first isolated for `GAME-0840`. See [TAXONOMY_CHANGE_580](../../research/taxonomy-changes/TAXONOMY_CHANGE_580.md). No external novelty claim.
+
+## ACT-1017 — Select a surface waypoint and dispatch the carried lander
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In orbit, position the landing target on the current planet’s map, then affirm dispatch of an available carried lander. The confirmed point guides the transition to local surface control.
+- Includes: Move the Mercury landing reticle near scanned deposits before confirming Lander dispatch.
+- Excludes: Merely opening the target overlay, landing the entire flagship, assigning workers to an abstract destination and using a fixed embarkation port.
+- Parameters: Orbital planet, selected map point, available lander, confirmation command and surface handoff.
+- Evidence: [First Mercury lander sortie](../games/s-z/star-control-ii.md), SC2-003.
+- Novelty: first isolated for `GAME-0838`. See [TAXONOMY_CHANGE_578](../../research/taxonomy-changes/TAXONOMY_CHANGE_578.md). No external novelty claim.
+
+## ACT-1015 — Time the release of a held card attack to its flash
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Hold the input for an available equipped card attack and release it during the visible flash to qualify the enhanced variant of that same attack. A release outside the window does not qualify for that bonus.
+- Includes: Release Orb of Voids at the card flash to qualify for its extra shockwave that inflicts Weak.
+- Excludes: A turn-based follow-up button sequence, selecting a card from a hand, charging an ordinary weapon to full and relying on a random critical hit.
+- Parameters: Equipped card, sufficient charges, held input, flash, release window and enhanced effect.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-005.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## ACT-1013 — Select a support type and launch it on enemy arrival
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Prepare an available allied helper type. As a hostile group first comes into view, commit the dedicated launch input to deploy the active group before the ordinary menu opens.
+- Includes: Keep Muran’s Succubus type active and send her when Bat and Ghost first arrive.
+- Excludes: Selecting an ordinary party attack after the battle menu opens, summoning a companion for continuous control and switching targets during a committed strike.
+- Parameters: Available types, active icon, encounter onset, launch input and support group.
+- Evidence: [Muran and the Desire Mine encounter](../games/s-z/shining-the-holy-ark.md), SHA-003 and SHA-004.
+- Novelty: first isolated for `GAME-0836`. See [TAXONOMY_CHANGE_576](../../research/taxonomy-changes/TAXONOMY_CHANGE_576.md). No external novelty claim.
+
+## ACT-1012 — Tap a reactive block on the attacking opponent’s cue
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During an executing hostile attack, the player taps the momentary block command at the enemy’s timing cue, independently of the previously selected actions.
+- Includes: Press the prompted button on the Percushroom’s yellow flash during its turn.
+- Excludes: Selecting a shield-generating action in the friendly phase, holding guard indefinitely, choosing from a dodge or parry menu and performing a counterattack.
+- Parameters: Enemy action, visible or rhythmic cue, block input and contact window.
+- Evidence: [Opening Percushroom encounter](../games/a-f/fretless-the-wrath-of-riffson.md), FR-004.
+- Novelty: first isolated for `GAME-0835`. See [TAXONOMY_CHANGE_575](../../research/taxonomy-changes/TAXONOMY_CHANGE_575.md). No external novelty claim.
+
+## ACT-1011 — Choose a projecting upper spray or a short downward spray
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use one of two discrete commands on the same hose. The upper command sprays forward above nearby ground, while the downward command directs a short fan at the adjacent floor.
+- Includes: Use the forward stream on taller fire in the Metrotech corridor, then switch to the downward spray beside the low patch.
+- Excludes: Switching to another weapon, charging a pulse, following two timed note tracks and tilting one freely aimed spray without choosing a mode.
+- Parameters: Hose, command, upper or downward mode, facing and local footprint.
+- Evidence: [First-floor suppression and rescue](../games/s-z/the-firemen.md), TF-002 and TF-003.
+- Novelty: first isolated for `GAME-0834`. See [TAXONOMY_CHANGE_574](../../research/taxonomy-changes/TAXONOMY_CHANGE_574.md). No external novelty claim.
+
+## ACT-1010 — Time a high or low attack to the corresponding note lane
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a note approaches its judgement line, the player commits the discrete attack command assigned to the note’s height. The two attack channels are available without changing chart or instrument.
+- Includes: Punch low for the first lower note at Ground Zero, then switch to high attacks for the incoming upper pair.
+- Excludes: Stepping on a floor panel, choosing a different instrument track, holding guitar frets while strumming, and sustains or paired inputs outside the sampled taps.
+- Parameters: Current note, approaching height, judgement line, assigned high or low input and input time.
+- Evidence: [Ground Zero opening hits](../games/s-z/unbeatable.md), UB-002 and UB-003.
+- Novelty: first isolated for `GAME-0833`. See [TAXONOMY_CHANGE_573](../../research/taxonomy-changes/TAXONOMY_CHANGE_573.md). No external novelty claim.
+
+## ACT-1009 — Choose ingredients in successive recipe positions before brewing
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player fills a fixed sequence of ingredient positions from eligible types, starting with the base. A type can be picked again in a later slot. The choices remain staged until the player commits the brew.
+- Includes: Select green tea as the base and select milk once for each remaining position while preparing Baileys’s green tea latte.
+- Excludes: Selecting an entire recipe at once, adding unordered quantities to an ingredient pool, rearranging a spatial grid, and the later irreversible batch transformation.
+- Parameters: Available type, base, ordered additions, repeated type, pending slots and brew control.
+- Evidence: [Baileys’s opening-day latte order](../games/a-f/coffee-talk.md), CT-004.
+- Novelty: first isolated for `GAME-0831`. See [TAXONOMY_CHANGE_571](../../research/taxonomy-changes/TAXONOMY_CHANGE_571.md). No external novelty claim.
+
+## ACT-1008 — Select a live vehicle contact independently of steering and fire
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player uses a dedicated target-selection command to set one eligible world contact as current while retaining direct steering and a separate fire command.
+- Includes: Use target toggle to reacquire the fleeing truck during the first G-Police mission, then keep flying and select the weapon separately.
+- Excludes: Firing to choose the target, assigning an autonomous vehicle to attack, binding steering to orbit the selected contact and making a directed missile launch.
+- Parameters: Eligible contact, selection input, current target, direct movement and separate fire.
+- Evidence: [First mission smuggler interception](../games/g-l/g-police.md), GP-003 and GP-004.
+- Novelty: first isolated for `GAME-0830`. See [TAXONOMY_CHANGE_570](../../research/taxonomy-changes/TAXONOMY_CHANGE_570.md). No external novelty claim.
+
+## ACT-1007 — Kick a reachable loose prop into a free trajectory
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player faces an eligible loose world prop within reach and uses a dedicated kick. The prop is launched away along the committed direction while the player retains separate movement control.
+- Includes: From the near lip of the spike pit, kick the loose rock toward the aura-protected guard across the gap.
+- Excludes: An inventory projectile, pushing a box one grid cell by walking into it, aiming a pass at a registered receiver and resolving the effect on the struck target.
+- Parameters: Facing, reachable prop, committed kick, launch direction, initial trajectory and shared world geometry.
+- Evidence: [Zagros Village aura lesson and exit](../games/s-z/the-rogue-prince-of-persia.md), RPP-002 and RPP-003.
+- Novelty: first isolated for `GAME-0829`. See [TAXONOMY_CHANGE_569](../../research/taxonomy-changes/TAXONOMY_CHANGE_569.md). No external novelty claim.
+
+## ACT-1006 — Enter and submit an answer with the current character palette
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Within an authored question, the player selects individual characters of the available on-screen palette to compose a candidate response and commits the resulting string for that question.
+- Includes: Enter Gibson’s age with the numeric palette, then answer the separate mark questions using the alphabetic palette.
+- Excludes: Choosing a complete scripted response, filing evidence in typed slots drawn from the case vocabulary, submitting a search query and typing a parser command addressed to the world.
+- Parameters: Question, offered characters, candidate string, editing options and confirm input.
+- Evidence: [Gibson’s house inquiry](../games/s-z/snatcher.md), SN-003, W1 and S2.
+- Novelty: first isolated for `GAME-0824`. See [TAXONOMY_CHANGE_564](../../research/taxonomy-changes/TAXONOMY_CHANGE_564.md). No external novelty claim.
+
+## ACT-1005 — Choose an executable leaf in the current scene’s action menu
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player opens a contextual action category and, when it branches, chooses a currently offered target or narrower action until the selected leaf immediately executes its addressed operation.
+- Includes: Select Investigate then House, or choose Possessions, Show and the held JUNKER ID at Gibson’s door.
+- Excludes: Keeping a persistent verb mode active, building a pending verb-and-object sentence for a separate dispatch, moving a free cursor to click a scene hotspot, and selecting characters to submit a typed answer.
+- Parameters: Scene, context, chosen category, available entries, target, depth and leaf result.
+- Evidence: [Gibson’s house inquiry](../games/s-z/snatcher.md), SN-002, SN-005, P1 and W1.
+- Novelty: first isolated for `GAME-0824`. See [TAXONOMY_CHANGE_564](../../research/taxonomy-changes/TAXONOMY_CHANGE_564.md). No external novelty claim.
+
+## ACT-1004 — Change the directly controlled actor’s live combat style
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During live combat, the player selects another permitted style for the same directly controlled actor. The change selects a corresponding move set, equipment channel and ability controls without transferring control to another body.
+- Includes: Style Shift between Samurai and Ninja during the Edo Castle route, with the tutorial showing a different usable kit after the change.
+- Excludes: A stance adjustment within one weapon, swapping only a prepared equipment pair, an appearance change, changing control to another actor or the conditional interruption processed by SYS-2193.
+- Parameters: Actor, available styles, selected style, active kit, transition input and separate counter setting.
+- Evidence: [The Fall of Edo Castle](../games/m-r/nioh-3.md), N3-002, N3-006, P3 and W1.
+- Novelty: first isolated for `GAME-0823`. See [TAXONOMY_CHANGE_563](../../research/taxonomy-changes/TAXONOMY_CHANGE_563.md). No external novelty claim.
+
 ## ACT-1003 — Confirm a recognized spell from a separate ready state
 
 - Lifecycle: `Active`

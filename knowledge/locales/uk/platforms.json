@@ -265,6 +265,10 @@
       "name": "Фізична настільна форма",
       "shortName": "Настільна форма"
     },
+    "PLAT-PLAYDATE": {
+      "name": "Playdate",
+      "shortName": "Playdate"
+    },
     "PLAT-PLAYSTATION": {
       "name": "PlayStation",
       "shortName": "PS1"
@@ -304,6 +308,10 @@
     "PLAT-SAM-COUPE": {
       "name": "SAM Coupé",
       "shortName": "SAM Coupé"
+    },
+    "PLAT-SEGA-CD": {
+      "name": "Sega CD / Mega-CD",
+      "shortName": "Sega CD"
     },
     "PLAT-SEGA-GENESIS": {
       "name": "Sega Genesis / Mega Drive",

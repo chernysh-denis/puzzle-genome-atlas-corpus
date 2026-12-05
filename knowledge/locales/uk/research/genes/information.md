@@ -33,6 +33,7 @@
 - [`GAME-0027` — Bad North: Jotunn Edition](../games/a-f/bad-north.md)
 - [`GAME-0803` — Baku Baku](../games/a-f/baku-baku.md)
 - [`GAME-0411` — Bejeweled 3](../games/a-f/bejeweled-3.md)
+- [`GAME-0860` — "Bella and Pan"](../games/a-f/bella-and-pan.md)
 - [`GAME-0055` — Bonfire Peaks](../games/a-f/bonfire-peaks.md)
 - [`GAME-0465` — Boom Blox](../games/a-f/boom-blox.md)
 - [`GAME-0034` — Braid, Anniversary Edition](../games/a-f/braid.md)
@@ -82,6 +83,7 @@
 - [`GAME-0042` — Infinifactory](../games/g-l/infinifactory.md)
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 - [`GAME-0579` — Is This Seat Taken?](../games/g-l/is-this-seat-taken.md)
+- [`GAME-0825` — Islands of Insight](../games/g-l/islands-of-insight.md)
 - [`GAME-0215` — It Takes Two](../games/g-l/it-takes-two.md)
 - [`GAME-0059` — KAMI](../games/g-l/kami.md)
 - [`GAME-0080` — Keen](../games/g-l/keen.md)
@@ -107,6 +109,7 @@
 - [`GAME-0083` — Net](../games/m-r/net.md)
 - [`GAME-0084` — Netslide](../games/m-r/netslide.md)
 - [`GAME-0008` — Nonogram](../games/m-r/nonogram.md)
+- [`GAME-0856` — "Number Puzzles: Sumbriska"](../games/m-r/number-puzzles-sumbriska.md)
 - [`GAME-0117` — OneShot](../games/m-r/oneshot.md)
 - [`GAME-0022` — Opus Magnum](../games/m-r/opus-magnum.md)
 - [`GAME-0125` — Oxygen Not Included](../games/m-r/oxygen-not-included.md)
@@ -259,6 +262,7 @@
 - [`GAME-0017` — Balatro](../games/a-f/balatro.md)
 - [`GAME-0066` — Black Box](../games/a-f/black-box.md)
 - [`GAME-0377` — CATAN](../games/a-f/catan.md)
+- [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
 - [`GAME-0281` — Darkest Dungeon](../games/a-f/darkest-dungeon.md)
 - [`GAME-0126` — Dwarf Fortress](../games/a-f/dwarf-fortress.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
@@ -270,6 +274,7 @@
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
 - [`GAME-0185` — "Magic: The Gathering Arena"](../games/m-r/magic-the-gathering-arena.md)
 - [`GAME-0686` — "Maniac Mansion"](../games/m-r/maniac-mansion.md)
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
 - [`GAME-0065` — Mastermind](../games/m-r/mastermind.md)
 - [`GAME-0003` — Minesweeper](../games/m-r/minesweeper.md)
 - [`GAME-0125` — Oxygen Not Included](../games/m-r/oxygen-not-included.md)
@@ -982,6 +987,7 @@ Wordle зберігає кожне припущене слово у вигляд
 
 ### Ігри-носії
 
+- [`GAME-0866` — "Mouthwashing"](../games/m-r/mouthwashing.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
 
 ## INF-036
@@ -1153,8 +1159,10 @@ Echochrome показує, коли віддалені кінці доріжки
 
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
+- [`GAME-0877` — NORCO](../games/m-r/norco.md)
 - [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
 - [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 
 ## INF-044
@@ -1218,6 +1226,7 @@ Maquette показує центральну модель усередині д�
 
 ### Ігри-носії
 
+- [`GAME-0827` — A Fisherman's Tale](../games/a-f/a-fishermans-tale.md)
 - [`GAME-0096` — Maquette](../games/m-r/maquette.md)
 
 ## INF-047
@@ -1572,6 +1581,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 ### Ігри-носії
 
 - [`GAME-0765` — "Arco"](../games/a-f/arco.md)
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 - [`GAME-0820` — "Slice & Dice"](../games/s-z/slice-and-dice.md)
@@ -2958,6 +2968,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0261` — The Last of Us Part I](../games/s-z/the-last-of-us-part-i.md)
 - [`GAME-0531` — The Midnight Walk](../games/s-z/the-midnight-walk.md)
 - [`GAME-0205` — "The Witcher 3: Wild Hunt"](../games/s-z/the-witcher-3-wild-hunt.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0253` — "Titanfall 2"](../games/s-z/titanfall-2.md)
 - [`GAME-0174` — Tom Clancy’s Rainbow Six Siege](../games/s-z/tom-clancys-rainbow-six-siege.md)
@@ -3180,9 +3191,11 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0688` — "Lunar: Silver Star Story Complete"](../games/g-l/lunar-silver-star-story-complete.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
@@ -3205,6 +3218,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0527` — Nine Sols](../games/m-r/nine-sols.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
 - [`GAME-0382` — Ōkami HD](../games/m-r/okami-hd.md)
@@ -3222,6 +3236,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0291` — Persona 5 Royal](../games/m-r/persona-5-royal.md)
 - [`GAME-0670` — "Phantom Dust"](../games/m-r/phantom-dust.md)
 - [`GAME-0160` — "Pokémon Legends: Z-A"](../games/m-r/pokemon-legends-z-a.md)
+- [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
 - [`GAME-0258` — "Prey (2017)"](../games/m-r/prey-2017.md)
 - [`GAME-0750` — "Prince of Persia: The Lost Crown"](../games/m-r/prince-of-persia-the-lost-crown.md)
@@ -3946,6 +3961,7 @@ Palbox, Monitoring Stand, сховища й екрани стану бази в 
 - [`GAME-0608` — "Dosa Divas"](../games/a-f/dosa-divas.md)
 - [`GAME-0592` — Dungeons of Hinterberg](../games/a-f/dungeons-of-hinterberg.md)
 - [`GAME-0591` — Fatal Frame](../games/a-f/fatal-frame.md)
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0532` — Hades II](../games/g-l/hades-ii.md)
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
@@ -4774,6 +4790,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 
 - [`GAME-0540` — Afterplace](../games/a-f/afterplace.md)
 - [`GAME-0520` — Animal Well](../games/a-f/animal-well.md)
+- [`GAME-0875` — "Arranger: A Role-Puzzling Adventure"](../games/a-f/arranger-a-role-puzzling-adventure.md)
 - [`GAME-0594` — "Bionic Bay"](../games/a-f/bionic-bay.md)
 - [`GAME-0623` — "Blue Lightning"](../games/a-f/blue-lightning.md)
 - [`GAME-0557` — "Boktai: The Sun Is in Your Hand"](../games/a-f/boktai-the-sun-is-in-your-hand.md)
@@ -4784,8 +4801,10 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0596` — "Custom Robo"](../games/a-f/custom-robo.md)
 - [`GAME-0738` — "Dandara: Trials of Fear Edition"](../games/a-f/dandara-trials-of-fear-edition.md)
 - [`GAME-0459` — Daxter](../games/a-f/daxter.md)
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
 - [`GAME-0597` — "Duck Detective: The Ghost of Glamping"](../games/a-f/duck-detective-the-ghost-of-glamping.md)
 - [`GAME-0592` — Dungeons of Hinterberg](../games/a-f/dungeons-of-hinterberg.md)
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0809` — Faselei!](../games/a-f/faselei.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0533` — "Ghost Trick: Phantom Detective"](../games/g-l/ghost-trick-phantom-detective.md)
@@ -4793,16 +4812,21 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0532` — Hades II](../games/g-l/hades-ii.md)
 - [`GAME-0251` — Hades](../games/g-l/hades.md)
 - [`GAME-0808` — Herdling](../games/g-l/herdling.md)
+- [`GAME-0857` — "Hired Guns"](../games/g-l/hired-guns.md)
 - [`GAME-0399` — Ico](../games/g-l/ico.md)
 - [`GAME-0484` — Impossible Mission](../games/g-l/impossible-mission.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0627` — "Killer7"](../games/g-l/killer7.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
 - [`GAME-0757` — "Mina the Hollower"](../games/m-r/mina-the-hollower.md)
 - [`GAME-0818` — Minecraft Dungeons II](../games/m-r/minecraft-dungeons-ii.md)
+- [`GAME-0883` — "Minishoot' Adventures"](../games/m-r/minishoot-adventures.md)
 - [`GAME-0614` — "Mole Mania"](../games/m-r/mole-mania.md)
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 - [`GAME-0625` — "Ninja Gaiden Dragon Sword"](../games/m-r/ninja-gaiden-dragon-sword.md)
 - [`GAME-0500` — Pacific Drive](../games/m-r/pacific-drive.md)
@@ -4811,11 +4835,14 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0731` — "Pengo"](../games/m-r/pengo.md)
 - [`GAME-0622` — "Pepper Grinder"](../games/m-r/pepper-grinder.md)
 - [`GAME-0612` — "Pipistrello and the Cursed Yoyo"](../games/m-r/pipistrello-and-the-cursed-yoyo.md)
+- [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 - [`GAME-0737` — "Pullblox"](../games/m-r/pullblox.md)
 - [`GAME-0584` — Saturn Bomberman](../games/s-z/saturn-bomberman.md)
 - [`GAME-0556` — Sayonara Wild Hearts](../games/s-z/sayonara-wild-hearts.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 - [`GAME-0615` — "Skate Story"](../games/s-z/skate-story.md)
 - [`GAME-0810` — Skin Deep](../games/s-z/skin-deep.md)
 - [`GAME-0733` — "Solomon's Key"](../games/s-z/solomons-key.md)
@@ -5129,6 +5156,8 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0780` — "FAR: Changing Tides"](../games/a-f/far-changing-tides.md)
 - [`GAME-0167` — Geometry Dash](../games/g-l/geometry-dash.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0720` — "Kaze and the Wild Masks"](../games/g-l/kaze-and-the-wild-masks.md)
 - [`GAME-0785` — "Kid Icarus: Of Myths and Monsters"](../games/g-l/kid-icarus-of-myths-and-monsters.md)
 - [`GAME-0408` — Kirby's Adventure](../games/g-l/kirbys-adventure.md)
@@ -5153,6 +5182,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0467` — Vib-Ribbon](../games/s-z/vib-ribbon.md)
 - [`GAME-0645` — Wario Land 3](../games/s-z/wario-land-3.md)
 - [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
 
 ## INF-193
 
@@ -5430,6 +5460,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0457` — Sega Rally Championship](../games/s-z/sega-rally-championship.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 
 ## INF-205
 
@@ -5464,6 +5495,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
 - [`GAME-0655` — "Kirby Air Riders"](../games/g-l/kirby-air-riders.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
 - [`GAME-0226` — "Need for Speed: Most Wanted (2005)"](../games/m-r/need-for-speed-most-wanted-2005.md)
@@ -5476,6 +5508,8 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0621` — "Sonic Racing: CrossWorlds"](../games/s-z/sonic-racing-crossworlds.md)
 - [`GAME-0632` — "Star Wars Episode I: Racer"](../games/s-z/star-wars-episode-i-racer.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 - [`GAME-0524` — Wave Race 64](../games/s-z/wave-race-64.md)
 - [`GAME-0603` — "Wheel World"](../games/s-z/wheel-world.md)
 - [`GAME-0488` — wipEout](../games/s-z/wipeout.md)
@@ -5567,6 +5601,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
 - [`GAME-0208` — 'Need for Speed Payback'](../games/m-r/need-for-speed-payback.md)
@@ -5578,6 +5613,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
 - [`GAME-0632` — "Star Wars Episode I: Racer"](../games/s-z/star-wars-episode-i-racer.md)
 - [`GAME-0677` — "Stunt Car Racer"](../games/s-z/stunt-car-racer.md)
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
 - [`GAME-0524` — Wave Race 64](../games/s-z/wave-race-64.md)
 - [`GAME-0674` — "Wave Race: Blue Storm"](../games/s-z/wave-race-blue-storm.md)
 - [`GAME-0603` — "Wheel World"](../games/s-z/wheel-world.md)
@@ -6933,6 +6969,7 @@ Burst Nitrous, рівень уваги, погоня, пошук і стан г�
 - [`GAME-0273` — Max Payne 3](../games/m-r/max-payne-3.md)
 - [`GAME-0800` — 'MIO: Memories in Orbit'](../games/m-r/mio-memories-in-orbit.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0229` — "No Man’s Sky"](../games/m-r/no-mans-sky.md)
 - [`GAME-0224` — Once Human](../games/m-r/once-human.md)
 - [`GAME-0344` — "Prince of Persia: The Sands of Time"](../games/m-r/prince-of-persia-the-sands-of-time.md)
@@ -7613,9 +7650,11 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 - [`GAME-0278` — DAVE THE DIVER](../games/a-f/dave-the-diver.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
 - [`GAME-0566` — Elite Beat Agents](../games/a-f/elite-beat-agents.md)
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
 - [`GAME-0663` — "Gitaroo Man"](../games/g-l/gitaroo-man.md)
 - [`GAME-0372` — "Guitar Hero III: Legends of Rock"](../games/g-l/guitar-hero-iii-legends-of-rock.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
@@ -7968,6 +8007,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 ### Ігри-носії
 
 - [`GAME-0260` — Metro Exodus](../games/m-r/metro-exodus.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0349` — "Tom Clancy’s Splinter Cell"](../games/s-z/tom-clancys-splinter-cell.md)
 
@@ -8102,6 +8142,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 ### Ігри-носії
 
 - [`GAME-0264` — Disco Elysium - The Final Cut](../games/a-f/disco-elysium-the-final-cut.md)
+- [`GAME-0841` — Esoteric Ebb](../games/a-f/esoteric-ebb.md)
 
 ## INF-322
 
@@ -8529,6 +8570,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 ### Ігри-носії
 
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 
 ## INF-343
 
@@ -9174,8 +9216,11 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 - [`GAME-0784` — Before Your Eyes](../games/a-f/before-your-eyes.md)
 - [`GAME-0629` — "Dark Cloud"](../games/a-f/dark-cloud.md)
+- [`GAME-0850` — "Desperados III"](../games/a-f/desperados-iii.md)
 - [`GAME-0543` — Keeper](../games/g-l/keeper.md)
 - [`GAME-0382` — Ōkami HD](../games/m-r/okami-hd.md)
+- [`GAME-0849` — "PARANORMASIGHT: The Mermaid’s Curse"](../games/m-r/paranormasight-the-mermaids-curse.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
@@ -9244,6 +9289,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 ### Ігри-носії
 
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
+- [`GAME-0829` — The Rogue Prince of Persia](../games/s-z/the-rogue-prince-of-persia.md)
 
 ## INF-376
 
@@ -9624,12 +9670,14 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
 - [`GAME-0624` — "Paradise Killer"](../games/m-r/paradise-killer.md)
 - [`GAME-0523` — Pentiment](../games/m-r/pentiment.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
 
 ## INF-394
@@ -9693,6 +9741,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0878` — "PaRappa the Rapper 2"](../games/m-r/parappa-the-rapper-2.md)
 - [`GAME-0396` — "PaRappa the Rapper Remastered"](../games/m-r/parappa-the-rapper-remastered.md)
 
 ## INF-397
@@ -9969,6 +10018,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
 - [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 
 ## INF-410
 
@@ -10896,6 +10946,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
 - [`GAME-0479` — Pitfall!](../games/m-r/pitfall.md)
 
 ## INF-454
@@ -11467,9 +11518,11 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 ### Ігри-носії
 
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
+- [`GAME-0862` — "House Flipper 2"](../games/g-l/house-flipper-2.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0502` — South of Midnight](../games/s-z/south-of-midnight.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
 ## INF-481
@@ -11659,6 +11712,7 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 
 ### Ігри-носії
 
+- [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0787` — Omega Boost](../games/m-r/omega-boost.md)
 - [`GAME-0587` — Panzer Dragoon II Zwei](../games/m-r/panzer-dragoon-ii-zwei.md)
 - [`GAME-0505` — Panzer Dragoon](../games/m-r/panzer-dragoon.md)
@@ -11703,6 +11757,7 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 
 ### Ігри-носії
 
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 
 ## INF-492
@@ -11851,6 +11906,8 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 
 ### Ігри-носії
 
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
 ## INF-499
@@ -13388,6 +13445,7 @@ Dome Keeper розкриває близькі ознаки твердості п
 
 ### Ігри-носії
 
+- [`GAME-0877` — NORCO](../games/m-r/norco.md)
 - [`GAME-0606` — "The Séance of Blake Manor"](../games/s-z/the-seance-of-blake-manor.md)
 
 ## INF-572
@@ -15301,6 +15359,7 @@ Dome Keeper розкриває близькі ознаки твердості п
 
 ### Ігри-носії
 
+- [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 
 ## INF-663
@@ -16310,3 +16369,1158 @@ Dome Keeper розкриває близькі ознаки твердості п
 ### Ігри-носії
 
 - [`GAME-0822` — Wanderstop](../games/s-z/wanderstop.md)
+
+## INF-711
+
+- Назва: Показувати поточні команди й відкриті під час огляду цілі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Інтерфейс показує команди й названі цілі, доступні в поточній сцені на цьому рівні меню. Доречний огляд може відкрити раніше приховану дію або докладнішу ціль для взаємодії.
+
+### Включає
+
+Після дослідження будинку стає доступним стукіт у двері. Огляд письмового столу відкриває пляшку й фотографію як цілі в меню кабінету.
+
+### Виключає
+
+Постійний загальний перелік дій, попередній показ складеної команди, відомості про всі майбутні маршрути й вільний курсор, який лише вказує на одну відому ціль.
+
+### Ігри-носії
+
+- [`GAME-0824` — Snatcher](../games/s-z/snatcher.md)
+
+## INF-712
+
+- Назва: Позначити ділянку порушення правила в незаповненому полі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Під час заповнення інтерфейс показує ділянку, пов’язану з поточним порушенням, і вказує відповідне правило, коли в гравця ще є незаповнені клітини. Позначка може змінюватися після редагування.
+
+### Включає
+
+В останній логічній сітці у First Echoes пробна темна клітина може спричинити червоний контур ділянки й підсвічування правила зв’язності світлих клітин, поки інші клітини ще сірі.
+
+### Виключає
+
+Лише повідомлення про прийняття чи відхилення повної відповіді, позитивне підтвердження виконаної умови, розкриття правильної заміни й лише відмова виконати недоступну дію.
+
+### Ігри-носії
+
+- [`GAME-0825` — Islands of Insight](../games/g-l/islands-of-insight.md)
+
+## INF-713
+
+- Назва: Показати назву розпізнаного трюку під час повернення на трасу
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Коли гра розпізнає поточний рух у повітрі, поруч із керованим одноколісником з’являється назва трюку. Позначка може з’явитися до контакту колеса і сама по собі не підтверджує успішне приземлення.
+
+### Включає
+
+Побачити Twist під час повороту в повітрі або Roll наприкінці повернення на пряму Dragster.
+
+### Виключає
+
+Перелік трюків для вибору перед стрибком, сумарні очки за трюки, показник швидкості й перелік рухів лише на екрані результатів.
+
+### Ігри-носії
+
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
+
+## INF-714
+
+- Назва: Показати вміст сховища окремо від предмета в руці
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На екрані вибору видно зайняті комірки сховища. Окрема позначка показує, який переносний предмет затиснуто, поки гравець перемикається на екран, де його можна відпустити.
+
+### Включає
+
+Гранула зникає зі своєї комірки, з’являється на окремій позначці й залишається там після переходу до акваріума, доки кнопки затиснуто.
+
+### Виключає
+
+Лічильник інвентарю без показу предмета в руці, підсвічування пункту без захоплення й перехід, який автоматично застосовує предмет.
+
+### Ігри-носії
+
+- [`GAME-0828` — Seaman](../games/s-z/seaman.md)
+
+## INF-715
+
+- Назва: Показувати вже відомий статус вибраної цілі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Під час руху машини інтерфейс позначає вибрану ціль і показує вже встановлений статус. Гравець може розрізнити її роль за цією позначкою, а не лише за розташуванням.
+
+### Включає
+
+Коли гравець знову вибирає вантажівку контрабандиста в Деворрі, інтерфейс обводить її рамкою й показує статус порушника.
+
+### Виключає
+
+Звичайний приціл, хід аналізу, назва активної зброї та перше встановлення статусу цілі.
+
+### Ігри-носії
+
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
+
+## INF-716
+
+- Назва: Показувати замовлення й смакові показники під час вибору інгредієнтів
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Поки гравець вибирає інгредієнти, інтерфейс показує поточне замовлення клієнта, уже заповнені позиції й окремі показники смакового профілю вибраного поєднання.
+
+### Включає
+
+Замовлення Бейліса лишається на екрані, а шкали тепла, прохолоди, солодкості й гіркоти змінюються під час вибору зеленого чаю й молока.
+
+### Виключає
+
+Відлік часу до скасування замовлення, зовнішня довідка, підсумкова оцінка клієнта й сам перелік рецептів.
+
+### Ігри-носії
+
+- [`GAME-0831` — Coffee Talk](../games/a-f/coffee-talk.md)
+
+## INF-717
+
+- Назва: Звірити порядок інгредієнтів напою в довіднику
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+В ігровій довідці названому напою відповідає точна послідовність інгредієнтів. Читання рецепта не змінює заготовку. Гравець і далі вибирає інгредієнти самостійно.
+
+### Включає
+
+Відкрити довідник рецептів поруч із панеллю приготування й прочитати рецепт лате із зеленим чаєм перед заповненням трьох позицій.
+
+### Виключає
+
+Автоматичне додавання інгредієнтів за вибором рецепта, прихована формула, відома лише з дослідів, шкала перебігу й саме замовлення без рецепта.
+
+### Ігри-носії
+
+- [`GAME-0831` — Coffee Talk](../games/a-f/coffee-talk.md)
+
+## INF-718
+
+- Назва: Розрізняти вибір цілі для предмета й результат його застосування
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Інтерфейс повідомляє про відхилену дію, окремо просить вибрати ціль для предмета з інвентарю, а після застосування предмета до пристрою показує результат.
+
+### Включає
+
+Журнал Ultima Underworld повідомляє, що двері замкнені, просить вибрати ціль для червоного ключа й підтверджує відімкнення замка. Двері ще зачинені.
+
+### Виключає
+
+Постійний перелік команд, висновок про успіх лише за відчиненням дверей, підсвічування цілі без запиту на вибір і суто декоративна анімація зіткнення.
+
+### Ігри-носії
+
+- [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
+
+## INF-719
+
+- Назва: Показувати ноти на двох висотах і спільну лінію удару
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Ноти рухаються двома лініями на різній висоті. Обидві перетинають спільну лінію удару, тож гравець завчасно бачить, який удар підготувати і коли нота наблизиться.
+
+### Включає
+
+У Ground Zero подивитися, якою лінією рухається нота і скільки їй лишилося до спільної лінії удару.
+
+### Виключає
+
+Підказка лише звуком, зміна інструмента, показ усієї послідовності наперед і оцінка вже виконаного удару.
+
+### Ігри-носії
+
+- [`GAME-0833` — UNBEATABLE](../games/s-z/unbeatable.md)
+
+## INF-720
+
+- Назва: Показувати оцінку окремого удару й поточні показники
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Після удару гра показує оцінку влучання, іноді разом зі значенням відхилення зі знаком. Поточні очки, точність і серію влучань видно окремо, поки наближаються наступні ноти.
+
+### Включає
+
+Побачити Good після першого нижнього удару й Perfect зі значенням зі знаком після наступного. Потім звірити очки, відсоток точності й серію.
+
+### Виключає
+
+Підсумковий звіт пісні, прогноз невідомих меж оцінювання, самі майбутні ноти й припущення, що лічильник серії є множником очок.
+
+### Ігри-носії
+
+- [`GAME-0833` — UNBEATABLE](../games/s-z/unbeatable.md)
+
+## INF-721
+
+- Назва: Показувати близькість постраждалого сигналом детектора
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Показник детектора змінює форму хвилі, коли рятувальник наближається до постраждалого. Він розрізняє відсутність сигналу, наближення й малу відстань без точної позначки місця.
+
+### Включає
+
+На першому поверсі Metrotech детектор дає сигнал ще до того, як постраждалого видно на екрані.
+
+### Виключає
+
+Точна позначка, показ усього маршруту на мапі, детектор, що створює предмет для збирання, і повідомлення про вже здійснений порятунок.
+
+### Ігри-носії
+
+- [`GAME-0834` — The Firemen](../games/s-z/the-firemen.md)
+
+## INF-722
+
+- Назва: Показувати активного помічника й напрямок появи ворога
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Під час руху видно значок активного типу помічника. На початку бою анімація показує, звідки наближається ворог. За цими двома підказками можна вирішити, чи підходить помічник для першого удару.
+
+### Включає
+
+Звір значок сукуба внизу праворуч і подивися, звідки з’являється ворог у шахті.
+
+### Виключає
+
+Точний числовий відлік до удару, прогноз шкоди на наступний хід і позначка постійної вразливості.
+
+### Ігри-носії
+
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
+
+## INF-723
+
+- Назва: Позначати зону кидка кубика й місце, де його можна підібрати
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Контур на підлозі показує очікувану зону удару. Після дії окрема позначка показує, де насправді лежить кубик і куди по нього повертатися.
+
+### Включає
+
+Перед кидком звірити контур цілі, а після удару знайти світлий кубик у синій позначці на підлозі.
+
+### Виключає
+
+Прогноз точної грані, постійний значок відновлення вміння й звичайне коло дальності заклинання без предмета, який треба підібрати.
+
+### Ігри-носії
+
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
+
+## INF-724
+
+- Назва: Позначати на мапі розташування, тип і розмір покладів
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Пошук мінералів перед посадкою наносить доступні для виявлення поклади на мапу поверхні. Колір точки показує клас мінералу, а її розмір — величину покладу.
+
+### Включає
+
+Звірити позначені поклади Меркурія перед переміщенням мітки посадки.
+
+### Виключає
+
+Разовий спалах під час підбирання, маршрут з автоматичним відвіданням усіх покладів, прогноз небезпек і позначка з точним обсягом ще не розкритого окремого покладу.
+
+### Ігри-носії
+
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
+
+## INF-725
+
+- Назва: Окремо показувати екіпаж і вантаж модуля та запаси флагмана
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Інтерфейс окремо показує екіпаж головного корабля, вцілілих у висадженому модулі та його вантаж. Під час підготовки вильоту витрата пального лишається видимою, коли гравець переміщує мітку посадки.
+
+### Включає
+
+Стежити, як на Меркурії меншає зелених позначок модуля, а Crew на флагмані лишається 38. Перед посадкою звірити Fuel Use 0.7.
+
+### Виключає
+
+Спільна шкала здоров’я, відлік до гарантованої шкоди й перегляд кінцевого переліку вантажу замість спостереження за поточним вильотом.
+
+### Ігри-носії
+
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
+
+## INF-726
+
+- Назва: Розподіляти взаємні підказки між двома ігровими перспективами
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Кожна роль бачить потрібні для дії відомості у власній інтерактивній сцені. Дія на одному боці використовує підказку з іншого й відкриває нову підказку для першого боку. Гравці самі передають одне одному обидві підказки.
+
+### Включає
+
+Дата з листа в Минулому потрібна в Майбутньому. Прийнятий рік відкриває на пристрої візерунок для скриньки в Минулому.
+
+### Виключає
+
+Роль, яка лише читає незмінний довідник, спільне поле, необов’язкова тактична розмова й автоматичний показ пристрою партнера.
+
+### Ігри-носії
+
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
+
+## INF-727
+
+- Назва: Показувати в діалозі складність, результат і зміну досвіду
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+У діалозі видно, яка характеристика пройшла пасивну перевірку, її складність і результат. Вибрана репліка, що дає досвід, окремо показує нагороду та оновлену суму досвіду.
+
+### Включає
+
+Прочитай результат перевірки Спритності біля першої нагороди, а потім порівняй лічильник до й після необов’язкового запитання.
+
+### Виключає
+
+Шанси на успіх до вибору, аркуш характеристик без результатів і досвід, який видно лише на окремому екрані завершення завдання.
+
+### Ігри-носії
+
+- [`GAME-0841` — Esoteric Ebb](../games/a-f/esoteric-ebb.md)
+
+## INF-728
+
+- Назва: Показувати запаси базових барвників і наповнення цільового відтінку окремо
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На екрані видно окремі запаси базових барвників і окремий казан, наповнення якого показує внесок у потрібний відтінок. Запас барвника й наближення до цілі можна розрізнити.
+
+### Включає
+
+Звір три казани з барвниками й стеж, як четвертий заповнюється першим червоним відтінком.
+
+### Виключає
+
+Один спільний лічильник предметів, підсвічування підсилення й рецепт, видимий лише після спроби.
+
+### Ігри-носії
+
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
+
+## INF-729
+
+- Назва: Розрізняти на екрані доступність вилучення, дії з ядром і відновлення здібності
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Інтерфейс показує придатну близьку ціль, доступну дію з уже здобутим ядром та окремий стан відновлення вилучення. Підготовлений удар і лічильник навчальних вилучень мають власні підказки.
+
+### Включає
+
+Прочитай підказку про вилучення, потім варіант кидка чи поглинання та окремий індикатор відновлення.
+
+### Виключає
+
+Загальна смуга витривалості, прогноз шкоди для кожної цілі й один індикатор, що змішує наявність ядра з готовністю вилучення.
+
+### Ігри-носії
+
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
+
+## INF-730
+
+- Назва: Показувати дальність ключки, умови та стан замаху до й під час удару
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Перед звичайним ударом видно номінальну дальність ключки, відстань до цілі, вітер і діапазон передавання сили для положення м’яча. Рухома шкала відділяє задану силу від зони моменту удару. Після удару видно фактичний контакт і результат.
+
+### Включає
+
+Зістав дальність айрона № 7 та діапазон у бункері з пройденою відстанню й залишком від високої трави.
+
+### Виключає
+
+Точно передбачене місце приземлення, шкала лише із загальною силою й сітка місцевості для пату.
+
+### Ігри-носії
+
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+
+## INF-731
+
+- Назва: Показувати схил гріну, відстань до лунки й вибраний масштаб пату
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Перед патом видно сітку з рухомими позначками, що показують місцевий напрям спуску й відносну крутість. Відстань до лунки й профіль висот доповнюють сітку, а шкала показує вибраний масштаб сили.
+
+### Включає
+
+Перед ударом у записі звір сітку гріну, відстань 6,2 фута до лунки та масштаб шкали 40 футів.
+
+### Виключає
+
+Точно передбачена траєкторія, підготовка за видом відстежуваної головки ключки й показники вітру та передавання сили для звичайного замаху.
+
+### Ігри-носії
+
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+
+## INF-732
+
+- Назва: Зіставляти видимі ознаки гостя з піктограмами крізь обмежений отвір
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Оголошення біля люка показує допустимі й недопустимі ознаки. Підніми люк і зміни напрям погляду, щоб побачити частину обличчя поза краєм отвору. Рішення гра залишає за тобою.
+
+### Включає
+
+Прочитай піктограми на внутрішньому боці люка. Потім поглянь униз і знову вгору, щоб роздивитися обличчя й перевірити друге око.
+
+### Виключає
+
+Автоматичний вердикт, наближення вже повністю видимого портрета й довідник про поля документів або місця їх видачі.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## INF-733
+
+- Назва: Показувати бруд і положення посуду поруч зі схемою розкладки
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На столі видно крихти, положення посуду й те, як складено предмети. Постійна схема поруч показує потрібну розкладку, а чистоту поверхні можна оцінити окремо.
+
+### Включає
+
+Після змітання крихт звір за плакатом, де мають стояти тарілки, пиріг і столове приладдя.
+
+### Виключає
+
+Лише шкала чистоти, декоративний малюнок без цільової розкладки й рецепт зі списком складників замість розташування предметів.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## INF-734
+
+- Назва: Показувати тип приймання й накопичений поступ кожного робота
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Кожен доступний стаціонарний робот показує, який тип предметів приймає і скільки вже зараховано саме в ньому. Його шкала відображається окремо від інвентарю й загального лічильника завдання.
+
+### Включає
+
+Роботи для перероблення мають значки матеріалів і окремі жовті шкали. Перед здаванням звір значок. Після прийому шкала може зрости, а запас у вибраній комірці зменшитися.
+
+### Виключає
+
+Спільний лічильник завдання без підказки біля приймача, значок лише вибраного предмета та світловий індикатор без позначення типу матеріалу.
+
+### Ігри-носії
+
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
+
+## INF-735
+
+- Назва: Показувати спільний лічильник прийнятих предметів окремо від запасу
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Показник завдання відображає кількість предметів, прийнятих усіма чинними пристроями, і потрібну загальну кількість. Підбирання чи спроба здавання самі по собі не змінюють лічильник. Він зростає після прийому сумісним пристроєм.
+
+### Включає
+
+У Домашній бухті після невідповідного здавання лишається 2/15. Лічильник зростає, коли роботи приймають бляшанки, пляшки й пластикові кільця.
+
+### Виключає
+
+Показ запасу замість зарахованої здачі, шкала одного приймача й оцінка, яку показують лише в підсумку.
+
+### Ігри-носії
+
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
+
+## INF-736
+
+- Назва: Показувати умову входу, відкриття зображення, готовність до впіймання й час
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Ігрове поле показує готовність до входу, відкриті частини зображення, позначку зарахованих ударів і залишок часу. За цими підказками видно, який етап триває до зарахування впіймання.
+
+### Включає
+
+На Червоному столі звір стрілки, частини портрета й напис, який поступово заповнюється. Таймер показує, скільки часу залишилося.
+
+### Виключає
+
+Лише поточні очки, числовий довідник шансів упіймання та готовий запис у колекції без відомостей про поточну спробу.
+
+### Ігри-носії
+
+- [`GAME-0848` — Pokémon Pinball](../games/m-r/pokemon-pinball.md)
+
+## INF-737
+
+- Назва: Давати напрямок пошуку для попередньої сцени після глухого кута
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Після невдалого сюжетного результату гра підказує, куди подивитися чи повернути в уже відвіданій сцені, перш ніж повернути до неї керування. Гравець може застосувати цю підказку, щоб спробувати інший маршрут.
+
+### Включає
+
+Після першого фіналу Оповідач радить озирнутися від початкового напрямку занурення. Після повернення звичайний маршрут збору лишається доступним.
+
+### Виключає
+
+Навігаційна стрілка до всіх наступних цілей, прихована зміна доступності без пояснення та підказка, яку вперше дають уже в іншій зустрічі.
+
+### Ігри-носії
+
+- [`GAME-0849` — "PARANORMASIGHT: The Mermaid’s Curse"](../games/m-r/paranormasight-the-mermaids-curse.md)
+
+## INF-738
+
+- Назва: Показувати призначену ціль кожної підготовленої дії
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Під час планування позначки й лінії показують збережені цілі окремих дій. Гравець може перевірити цей розподіл перед виконанням плану.
+
+### Включає
+
+Перед спільною командою виконання в режимі Showdown видно позначки й лінії до обох призначених цілей.
+
+### Виключає
+
+Приціл, який показує лише поточну доступність цілі, позначка після влучання й загальна кількість дій без зв’язку з їхніми цілями.
+
+### Ігри-носії
+
+- [`GAME-0850` — "Desperados III"](../games/a-f/desperados-iii.md)
+
+## INF-739
+
+- Назва: Показувати зафіксований час кола поряд із відліком нового кола й рештою часу заїзду
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Коли заїзд триває після межі кола, інтерфейс окремо показує зафіксований час попереднього кола, поточний час нового кола й залишок часу всього заїзду.
+
+### Включає
+
+Після першого кола Big Forest видно позначку найкращого кола (BEST LAP) з часом 41,03 секунди, поточний час другого кола й залишок часу заїзду (TIME).
+
+### Виключає
+
+Єдиний лічильник минулого часу, лише повідомлення про додані секунди й показ часу кіл уперше на фінальному екрані результатів.
+
+### Ігри-носії
+
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
+
+## INF-740
+
+- Назва: Показувати, на який саме аргумент спрямовано кожну оголошену відповідь
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+До завершення ходу інтерфейс прив’язує оголошену атаку до її аргументу-цілі й показує очікувану силу. Кілька аргументів одного учасника можуть мати різні позначки.
+
+### Включає
+
+Спершу дві відповіді по дві одиниці позначено над аргументом істоти. На наступному ході видно відповідь на чотири одиниці, спрямовану на основний аргумент Сал.
+
+### Виключає
+
+Показ лише типу атаки співрозмовника, показ цілі й шкоди вже після виконання й прогноз удару в позицію без прив’язки до конкретного чинного аргументу.
+
+### Ігри-носії
+
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
+
+## INF-741
+
+- Назва: Зберігай видимі сліди після повтору ділянки
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Після повернення до контрольної точки сліди лиж залишаються на снігу. На новій спробі видно попередній підхід. Слід показує, де вже їхав лижник.
+
+### Включає
+
+На Eisige Allee після кількох спроб пройти виступ униз від точки повернення на третій ділянці видно дві різні лінії слідів.
+
+### Виключає
+
+Записаний лижник-привид, вказівник майбутнього маршруту, твердження про зміну тертя від сліду й збереження сліду між усіма сеансами.
+
+### Ігри-носії
+
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
+
+## INF-742
+
+- Назва: Показуй час заїзду, час ділянки й падіння окремо
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Під час спуску гра окремо показує зарахований загальний час, час поточної ділянки та кількість падінь. Номер ділянки залишається видимим. Скидання часу ділянки можна відрізнити від спуску без падінь.
+
+### Включає
+
+Після відновлення на третій ділянці інтерфейс показує 3/6, близько 0:26 загального часу, 0,0 секунди на ділянці й два падіння.
+
+### Виключає
+
+Єдиний підсумковий час, у якому приховані всі падіння, місце серед інших лижників, спідометр замість часу ділянки й екран завдань лише після фінішу.
+
+### Ігри-носії
+
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
+
+## INF-743
+
+- Назва: Показуй окремі умови за часом і падіннями для спуску
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Картка обраної траси перелічує умови для двох вимірюваних показників, часу й кількості падінь. До початку заїзду видно завдання на один показник, спільне завдання і відповідні винагороди.
+
+### Включає
+
+На картці синьої траси Eisige Allee окремо показано умову за часом, за падіннями та обома показниками разом.
+
+### Виключає
+
+Загальна картка типу гонки й класу транспорту, прихована умова винагороди, повна перевірка правила видачі спільної винагороди та загальна шкала кількох трас.
+
+### Ігри-носії
+
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
+
+## INF-744
+
+- Назва: Розрізняй позначку ритму, стрес і запас повторів
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+У грі видно наступні символи кнопок та їхнє положення відносно центральної позначки натискання. Заповнення індикатора у формі голови показує стрес, а число на ньому окремо показує запас повторів.
+
+### Включає
+
+Стрілка чи трикутник збільшується біля позначки Push. Індикатор голови змінює синій колір на червоний, хоча число на ньому може лишатися четвіркою.
+
+### Виключає
+
+Уся послідовність до початку танцю, точні межі допустимого часу натискання, оцінка виступу за числом повторів і окремий тимчасовий силует під час обертання.
+
+### Ігри-носії
+
+- [`GAME-0855` — Incredible Crisis](../games/g-l/incredible-crisis.md)
+
+## INF-745
+
+- Назва: Показуй поточну суму острова, ціль і ознаку збігу
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Для кожного острова видно поточну суму й точну ціль. Після зміни чисел на прилеглому мосту гра одразу позначає збіг. Можна відрізнити окремий збіг від розв’язання всієї дошки.
+
+### Включає
+
+На острові Fern спочатку видно 3 за цілі 6, а після першого перевороту — 6 за цілі 6. На Gull ще 2 за цілі 3. На знімку тренування для iPhone панель Logic Lens також показує поточну суму, ціль і різницю.
+
+### Виключає
+
+Нерухома підказка про кількість мостів без поточної суми, лише підсумок усієї дошки, показ прихованого повного розв’язку й зарахування всієї дошки за одним збігом.
+
+### Ігри-носії
+
+- [`GAME-0856` — "Number Puzzles: Sumbriska"](../games/m-r/number-puzzles-sumbriska.md)
+
+## INF-746
+
+- Назва: Показуй вихід і клавішу повернення у вікні бійця
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Кожен боєць має своє вікно. Після зарахованого виходу вид із його позиції замінюють позначка виходу та підказка про його клавішу повернення. Решта вікон і далі показує, де перебувають бійці.
+
+### Включає
+
+На Покинутому складі три темні вікна показують EXIT і підказки F3, F2 та F4. У верхньому лівому вікні ще видно коридор.
+
+### Виключає
+
+Знак EXIT у видимому коридорі, підсумок усієї місії та кілька живих видів без позначки виходу окремого бійця.
+
+### Ігри-носії
+
+- [`GAME-0857` — "Hired Guns"](../games/g-l/hired-guns.md)
+
+## INF-747
+
+- Назва: Відрізняй ріст яйця від готовності до вилуплення
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Поки вибраний предмет росте, видно зміну його розміру й заповнення показника. Коли він дозріває, з’являється окрема позначка в ігровому світі й підсвічується повний показник. Готовність можна відрізнити і від росту, і від уже зарахованого відкриття.
+
+### Включає
+
+Золоте яйце збільшується, а його показник заповнюється. На межі росту з’являються промені й світиться повний показник. Ома-Ома ще всередині.
+
+### Виключає
+
+Звичайний блиск без окремої ознаки готовності, лічильник уже відкритих предметів і кінцева анімація замість підказки про доступну дію.
+
+### Ігри-носії
+
+- [`GAME-0859` — "Billy Hatcher and the Giant Egg"](../games/a-f/billy-hatcher-and-the-giant-egg.md)
+
+## INF-748
+
+- Назва: Окремо показувати глибину, повітря й життя та попереджати про нестачу повітря
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Інтерфейс розрізняє глибину й поточний рівень, залишок повітря та запас життів. Попередження про нестачу повітря позначає наближення задухи окремо від загрози падіння блоків.
+
+### Включає
+
+Під час буріння читати показники «DEPTH», «LEVEL», «AIR» і «LIVES». Інструкція описує позначку з черепом та відлік, коли повітря стає мало.
+
+### Виключає
+
+Шкала самого здоров’я, визначення повітря за очками, повне передбачення траєкторій падіння або зарахування завершення лише за номером поточного рівня.
+
+### Ігри-носії
+
+- [`GAME-0863` — "Mr. Driller"](../games/m-r/mr-driller.md)
+
+## INF-749
+
+- Назва: Відрізняти особисті очки дії від спільної переваги загону
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Комірки бійців показують, скільки звичайних дій ще може виконати кожен доступний боєць. Окремий показник зберігає спільний ресурс сутички, коли активний боєць змінюється.
+
+### Включає
+
+Прочитати сині поділки очок дії під доступними портретами й окремий рядок «ADV». Після влучання Гокса навчання обирає Тріка, а зароблена величина лишається в цьому рядку.
+
+### Виключає
+
+Скидання особистої шкали особливого вміння при виборі бійця, визначення спільного ресурсу за здоров’ям або трактування портрета вибулого бійця як доступного для вибору.
+
+### Ігри-носії
+
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
+
+## INF-750
+
+- Назва: Розпізнавати сигнал поточного подавача й бачити результат удару
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Різні передбачені сценарієм джерела подають різні вступні сигнали для відповіді тією самою кнопкою. Рух предмета і його траєкторія після натискання розрізняють вчасний удар, удар повз ціль і промах.
+
+### Включає
+
+У вправі «Hole in One» розпізнати повільнішу подачу мавпочки й окремий швидший сигнал мандрила. Стежити, як м’яч падає в лунку, летить повз неї або пролітає без вдалого удару.
+
+### Виключає
+
+Рухома смуга нот із позначками різних кнопок, ручне наведення чи вибір сили удару, шкала зворотного відліку до кожного удару й трактування однієї анімації як остаточної оцінки виступу.
+
+### Ігри-носії
+
+- [`GAME-0865` — "Rhythm Heaven Fever"](../games/m-r/rhythm-heaven-fever.md)
+
+## INF-751
+
+- Назва: Позначати можливість підняти предмет попереду
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Тимчасова позначка над керованою машиною показує, що предмет попереду вже в межах захоплення і його можна підняти. Вона з’являється до самої дії.
+
+### Включає
+
+Звернути увагу на червону позначку над тротмобілем, коли предмет на пляжі опиняється в межах захоплення.
+
+### Виключає
+
+Постійна позначка маршруту, підтвердження вже виконаного підняття, фіксація цілі для атаки й числовий показник відстані.
+
+### Ігри-носії
+
+- [`GAME-0867` — "Steambot Chronicles"](../games/s-z/steambot-chronicles.md)
+
+## INF-752
+
+- Назва: Окремо показати готовність духа й те, чи його причеплено
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Вигляд духа дає змогу відрізнити його першу появу від готовності до захоплення. Окремий зв’язок показує, чи підтягнеш саме цього духа наступним ривком.
+
+### Включає
+
+На початку Царства фей блакитний сигнал передує рожево-червоному сигналу готовності. Дві світні лінії показують, яких двох духів причеплено.
+
+### Виключає
+
+Не охоплює загальну шкалу здоров’я без ознаки доступності захоплення, сам приціл без сигналу готовності або лише повідомлення про вже нараховану нагороду.
+
+### Ігри-носії
+
+- [`GAME-0868` — Folklore](../games/a-f/folklore.md)
+
+## INF-753
+
+- Назва: Показати стовпець і шкоду підготовленого ворожого пострілу
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Під час фази гравця познач джерело майбутнього пострілу, його прямий стовпець і заявлену шкоду. Зіставляй позначений стовпець із поточними позиціями деталей корабля, поки ще можна діяти.
+
+### Включає
+
+До команди «End Turn» під гарматою дрона «Cicada» видно стовпець із позначкою 5 одиниць шкоди. Після витрати одного очка ухилення він залишається видимим поряд із кораблем гравця.
+
+### Виключає
+
+Не охоплює числову позначку без траєкторії, покажчик, який просто слідує за ціллю, повідомлення про вже завершене влучання або загальний прогноз ще не вибраних дій ворога.
+
+### Ігри-носії
+
+- [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
+
+## INF-754
+
+- Назва: Показати змінну дугу кидка утримуваного предмета
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Поки предмет утримується й гравець прицілюється, покажи попередню траєкторію. Оновлюй її зі зміною прицілу до виконання кидка.
+
+### Включає
+
+В окремому показі Paint Misbehavin’ червона дуга змінюється, поки вівця ще утримується.
+
+### Виключає
+
+Не охоплює лінію, що з’являється лише після кидка, нерухому позначку цілі без дуги, підказку місця приземлення персонажа або гарантію закріплення.
+
+### Ігри-носії
+
+- [`GAME-0870` — "Rocket: Robot on Wheels"](../games/m-r/rocket-robot-on-wheels.md)
+
+## INF-755
+
+- Назва: Окремо показувати залишок життя й кожну винагороду часом
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Під час керування залишок спільного запасу життя має бути видимим. В окремій підказці про подію покажи джерело або тип винагороди та її розмір, щоб гравець міг відрізнити здобуті секунди від поточного залишку.
+
+### Включає
+
+Телефон і нижній лічильник показують залишок життя. Окремі підказки повідомляють про винагороду за звичайне знищення, добивання, напій і коротку серію.
+
+### Виключає
+
+Не охоплює лічильник витраченого часу для оцінки результату, загальний спалах відновлення, постійний показ боєприпасів чи прогноз ворогів у наступній кімнаті.
+
+### Ігри-носії
+
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
+
+## INF-756
+
+- Назва: Окремо показувати складники оцінки й витрачений час
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+На екрані завершення покажи назву або позначку кожного складника та його внесок у загальну оцінку. Витрачений час винеси в окреме поле. Якщо складник має вагу, покажи зараховані бали.
+
+### Включає
+
+У підсумку замку окремо видно бали за діаманти, бранців, здоров’я й магію. Біля портрета бранця може стояти 25 балів за п’ятьох людей. Для часу є окремий рядок.
+
+### Виключає
+
+Не охоплює тільки поточний лічильник знахідок, оцінку без її складників, ототожнення зважених балів із кількістю предметів або ранжування лише за часом.
+
+### Ігри-носії
+
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
+
+## INF-757
+
+- Назва: Позначати необов’язкові запитання в списку поточних реплік
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+У поточному списку реплік окрема позначка вирізняє запитання для дослідження. Гравець бачить їх перед тим, як розпитати далі або обрати продовження сцени.
+
+### Включає
+
+На початковій стежці й у підвалі позначка дослідження вирізняє необов’язкові запитання серед звичайних реплік і дій.
+
+### Виключає
+
+Не охоплює список реплік без позначки дослідження, мітки на мапі поза списком вибору або розкриття точного наслідку кожного рішення.
+
+### Ігри-носії
+
+- [`GAME-0873` — "Slay the Princess: The Pristine Cut"](../games/s-z/slay-the-princess-the-pristine-cut.md)
+
+## INF-758
+
+- Назва: Вирізняти охолодження від покриття на індикаторі нагріву
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Коли сумісне покриття охолоджує машину, індикатор прискорення змінює вигляд, щоб показати поточне охолодження. Заповнення шкали або попередження й далі показують поточний нагрів двигуна.
+
+### Включає
+
+На трасі «Каньйон Снігового Бога» індикатор у снігу змінює помаранчевий колір на блакитний. Частина шкали при цьому може залишатися заповненою.
+
+### Виключає
+
+Не охоплює шкалу, що показує лише поточний нагрів, попередження про майбутню втрату зчеплення, спідометр або індикатор накопичених витратних зарядів.
+
+### Ігри-носії
+
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
+
+## INF-759
+
+- Назва: Окремо показувати роз’єм, готовність троса й підказку від’єднання
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Інтерфейс окремо позначає сумісний роз’єм, готовність троса до підключення та стан, у якому можна залишити під’єднаного робота. Спочатку видно захоплення цілі, після підключення видно поточний режим керування.
+
+### Включає
+
+Рожевий роз’єм показує місце підключення, зелені позначки підтверджують готовність троса, а після перехоплення керування з’являється підказка виходу з робота.
+
+### Виключає
+
+Не охоплює звичайне наведення прицілу, обведення цілі без сигналу готовності, гарантію безпеки під’єднаного робота або саме від’єднання.
+
+### Ігри-носії
+
+- [`GAME-0876` — "Metal Arms: Glitch in the System"](../games/m-r/metal-arms-glitch-in-the-system.md)
+
+## INF-760
+
+- Назва: Показувати наступну фразу наставника в окремому рядку під час поточної відповіді
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Поки триває відповідь на вже показану фразу, інтерфейс може відобразити іншу, наступну фразу наставника в окремому рядку. Поточна відповідь зберігається зі своїм рухомим маркером. Попередній показ не змінює рядка, за яким гравець зараз відповідає.
+
+### Включає
+
+У першій пісні на кухні в PaRappa the Rapper 2 у рядку наставника вже видно коло, поки в нижньому рядку поточної відповіді ще видно трикутники.
+
+### Виключає
+
+Не охоплює показ лише поточної відповіді, повну послідовність підказок до початку гри, почерговий показ в одному рядку без одночасної видимості або зарахування завчасної відповіді на наступну фразу.
+
+### Ігри-носії
+
+- [`GAME-0878` — "PaRappa the Rapper 2"](../games/m-r/parappa-the-rapper-2.md)
+
+## INF-761
+
+- Назва: Показувати відповідність роботі, поточний ризик і придатну підтримку
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Пов’язані екрани показують відповідність працівника пропозиції та його готовність, назву призначеної роботи, її час і винагороди під загрозою. Під час втручання видно тип і здоров’я перешкоди, ціну карт підтримки, відповідні значення дій і залишок дій.
+
+### Включає
+
+Перед завданням у книгарні видно придатність до роботи з безпеки й витривалість То-Фу. У сповіщенні видно, хто й на якій роботі потребує допомоги. На екрані втручання показано сліди, здоров’я дверей, дії та значення карт.
+
+### Виключає
+
+Не охоплює повної формули успіху чи появи пригод, списку робіт без даних про працівників і ризик або показу карт майбутнього добору.
+
+### Ігри-носії
+
+- [`GAME-0885` — Promise Mascot Agency](../games/m-r/promise-mascot-agency.md)
+
+## INF-762
+
+- Назва: Позначати пропущені обов’язкові двері й підтверджувати вхід
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+За виглядом дверей можна відрізнити обов’язкові відвідини, які ще не зараховано, від необов’язкових і звичайних дверей. Контекстна підказка може вказати на пропущені двері. Після зарахованого входу гра подає підтвердження, а двері змінюють вигляд.
+
+### Включає
+
+На невідвіданих червоних дверях може з’явитися підказка Go In Door. Після входу гра підтверджує здобуття даних, а на тому самому місці видно звичайні зелені двері. Сині двері з предметами не зараховуються до цієї цілі.
+
+### Виключає
+
+Не охоплює кольору, який нічого не каже про перебіг, позначки лише на виході, виділення необов’язкового предмета або зарахування входу за однією лише підказкою.
+
+### Ігри-носії
+
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
+
+## INF-763
+
+- Назва: Видимість джерела небезпеки залежить від вибраного персонажа
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Перехід до іншого персонажа в тому самому місці змінює доступ до ознак джерела поточної небезпеки. Інше сприйняття показує конкретне джерело, на яке гравець може вплинути.
+
+### Включає
+
+Антея бачить крізь густий туман і розпізнає примарні нарости, які його підтримують, ще до атаки.
+
+### Виключає
+
+Зміна лише положення камери, відкриття дослідженої території на мапі, окремий інструмент огляду або попередження про небезпеку без вказання її джерел.
+
+### Ігри-носії
+
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
+
+## INF-764
+
+- Назва: Показати на місцевості слід, яким користуються самостійні збирачі
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Перемикач показує вибраний різновид тимчасового сліду, який уже використовують самостійні виконавці. Видимість для гравця змінюється. Слід далі існує й діє за тими самими правилами.
+
+### Включає
+
+Показ харчового сліду чорної колонії робить залишений запах видимим. Мурахи відчувають його й тоді, коли цей шар приховано.
+
+### Виключає
+
+Команда тривоги, яка сама залишає запах, розмітка маршруту як наказ, постійний покажчик проходу або знімок прихованого поля.
+
+### Ігри-носії
+
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
+
+## INF-765
+
+- Назва: Показати стан мурахи та поріг, що визначає використання їжі
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Інтерфейс показує поточний стан виконавця й видимий поріг. Гравець може з’ясувати, чи наступна взаємодія з їжею відновить сили, чи дасть вантаж.
+
+### Включає
+
+Після двох різних взаємодій із кульками навчання показує шкалу здоров’я жовтої мурахи й риску порога.
+
+### Виключає
+
+Шкала здоров’я без риски порога, перелік сталих ефектів їжі або підрахунок запасів усієї колонії.
+
+### Ігри-носії
+
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)

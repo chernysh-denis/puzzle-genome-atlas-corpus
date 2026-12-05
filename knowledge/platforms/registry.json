@@ -728,6 +728,17 @@
       "infoUrl": "https://en.wikipedia.org/wiki/Tabletop_game"
     },
     {
+      "id": "PLAT-PLAYDATE",
+      "slug": "playdate",
+      "nameEn": "Playdate",
+      "kind": "handheld",
+      "ecosystem": "panic",
+      "generation": "current generation",
+      "legacy": false,
+      "iconPath": "/platform-icons/playdate.svg",
+      "infoUrl": "https://play.date/"
+    },
+    {
       "id": "PLAT-PLAYSTATION",
       "slug": "playstation",
       "nameEn": "PlayStation",
@@ -836,6 +847,17 @@
       "legacy": true,
       "iconPath": "/platform-icons/sam-coupe.svg",
       "infoUrl": "https://en.wikipedia.org/wiki/SAM_Coup%C3%A9"
+    },
+    {
+      "id": "PLAT-SEGA-CD",
+      "slug": "sega-cd",
+      "nameEn": "Sega CD / Mega-CD",
+      "kind": "console",
+      "ecosystem": "sega",
+      "generation": "fourth generation",
+      "legacy": true,
+      "iconPath": "/platform-icons/sega-cd.svg",
+      "infoUrl": "https://www.sega.jp/history/hard/mega-cd/index.html"
     },
     {
       "id": "PLAT-SEGA-GENESIS",

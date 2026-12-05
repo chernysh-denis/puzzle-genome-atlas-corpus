@@ -1,5 +1,31 @@
 # Time Genes
 
+## TIM-054 — Hold the live field while drafting independently targeted slot actions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A tactical planning mode can hold ordinary live field progression while accepting separate target assignments into multiple pending slots. A later shared execution command releases the held plan into active resolution.
+- Includes: In the paused Showdown lesson, positions hold while Cooper addresses both targets, then the plan resolves together.
+- Excludes: An inactive pause menu without target assignment, live world action during the unpaused timing variant and an ordered projection that applies each draft action to a simulated board.
+- Parameters: Pause variant, field progression, accepted target assignments, shared commit and resumed progression.
+- Evidence: [Byers Pass Dual Shot lesson](../games/a-f/desperados-iii.md), D3-003 and D3-005.
+- Novelty: first isolated for `GAME-0850`. See [TAXONOMY_CHANGE_590](../../research/taxonomy-changes/TAXONOMY_CHANGE_590.md). No external novelty claim.
+
+## TIM-053 — Return from a settled story dead end to an earlier controllable activity with a lead
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When an authored narrative dead end has settled, the game returns to a specific earlier playable activity and supplies a lead to apply during the new passage. A fresh choice can diverge while the ordinary local action remains available.
+- Includes: The Storyteller addresses the player after the first fatal outcome and returns play to the opening dive with a different direction to investigate.
+- Excludes: Scrubbing an editable continuous simulation, loading an arbitrary manual save and repeating an ordinary failed activity with only the same initial information.
+- Parameters: Settled story branch, authored return point, disclosed lead, restored control and permitted divergence.
+- Evidence: [Southern Sea dive return](../games/m-r/paranormasight-the-mermaids-curse.md), PM-002 and PM-003.
+- Novelty: first isolated for `GAME-0849`. See [TAXONOMY_CHANGE_589](../../research/taxonomy-changes/TAXONOMY_CHANGE_589.md). No external novelty claim.
+
 ## TIM-052 — Commit an editable party projection to playback before the hostile response
 
 - Lifecycle: `Active`

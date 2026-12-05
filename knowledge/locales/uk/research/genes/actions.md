@@ -195,6 +195,7 @@
 - [`GAME-0066` — Black Box](../games/a-f/black-box.md)
 - [`GAME-0079` — Filling](../games/a-f/filling.md)
 - [`GAME-0062` — Hexologic](../games/g-l/hexologic.md)
+- [`GAME-0825` — Islands of Insight](../games/g-l/islands-of-insight.md)
 - [`GAME-0080` — Keen](../games/g-l/keen.md)
 - [`GAME-0075` — Light Up](../games/g-l/light-up.md)
 - [`GAME-0077` — Map](../games/m-r/map.md)
@@ -255,6 +256,7 @@
 - [`GAME-0148` — Baldur’s Gate 3](../games/a-f/baldurs-gate-3.md)
 - [`GAME-0610` — "BALL x PIT"](../games/a-f/ball-x-pit.md)
 - [`GAME-0791` — Bangai-O](../games/a-f/bangai-o.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0386` — Banjo-Kazooie](../games/a-f/banjo-kazooie.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
 - [`GAME-0662` — "Batman: Arkham Shadow"](../games/a-f/batman-arkham-shadow.md)
@@ -263,6 +265,7 @@
 - [`GAME-0243` — Battlefield Hardline](../games/a-f/battlefield-hardline.md)
 - [`GAME-0220` — Battlefield V](../games/a-f/battlefield-v.md)
 - [`GAME-0318` — Battletoads](../games/a-f/battletoads.md)
+- [`GAME-0859` — "Billy Hatcher and the Giant Egg"](../games/a-f/billy-hatcher-and-the-giant-egg.md)
 - [`GAME-0594` — "Bionic Bay"](../games/a-f/bionic-bay.md)
 - [`GAME-0256` — "BioShock™ Remastered"](../games/a-f/bioshock-remastered.md)
 - [`GAME-0189` — "Black Myth: Wukong"](../games/a-f/black-myth-wukong.md)
@@ -321,11 +324,13 @@
 - [`GAME-0266` — Deep Rock Galactic](../games/a-f/deep-rock-galactic.md)
 - [`GAME-0200` — Delta Force](../games/a-f/delta-force.md)
 - [`GAME-0631` — "despelote"](../games/a-f/despelote.md)
+- [`GAME-0850` — "Desperados III"](../games/a-f/desperados-iii.md)
 - [`GAME-0193` — Destiny 2](../games/a-f/destiny-2.md)
 - [`GAME-0252` — "Detroit: Become Human"](../games/a-f/detroit-become-human.md)
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
 - [`GAME-0322` — "Diablo II: Resurrected"](../games/a-f/diablo-ii-resurrected.md)
 - [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
 - [`GAME-0545` — Dispatch](../games/a-f/dispatch.md)
@@ -352,6 +357,7 @@
 - [`GAME-0433` — Ecco the Dolphin](../games/a-f/ecco-the-dolphin.md)
 - [`GAME-0807` — "Ecco: The Tides of Time"](../games/a-f/ecco-the-tides-of-time.md)
 - [`GAME-0152` — Elden Ring](../games/a-f/elden-ring.md)
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0491` — Elite](../games/a-f/elite.md)
 - [`GAME-0702` — "Escaping Wonderland"](../games/a-f/escaping-wonderland.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
@@ -372,6 +378,7 @@
 - [`GAME-0633` — "Flock"](../games/a-f/flock.md)
 - [`GAME-0227` — Fortnite](../games/a-f/fortnite.md)
 - [`GAME-0724` — "Frequency"](../games/a-f/frequency.md)
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
 - [`GAME-0321` — Gears of War](../games/g-l/gears-of-war.md)
 - [`GAME-0400` — "Geometry Wars: Retro Evolved"](../games/g-l/geometry-wars-retro-evolved.md)
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
@@ -390,16 +397,19 @@
 - [`GAME-0212` — Half-Life 2](../games/g-l/half-life-2.md)
 - [`GAME-0315` — Halo 3](../games/g-l/halo-3.md)
 - [`GAME-0340` — "Halo: Combat Evolved Anniversary"](../games/g-l/halo-combat-evolved-anniversary.md)
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
 - [`GAME-0581` — "Hardspace: Shipbreaker"](../games/g-l/hardspace-shipbreaker.md)
 - [`GAME-0444` — "Harvest Moon: Back to Nature"](../games/g-l/harvest-moon-back-to-nature.md)
 - [`GAME-0760` — "Heart of Darkness"](../games/g-l/heart-of-darkness.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0808` — Herdling](../games/g-l/herdling.md)
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
+- [`GAME-0857` — "Hired Guns"](../games/g-l/hired-guns.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
 - [`GAME-0150` — "Hollow Knight: Silksong"](../games/g-l/hollow-knight-silksong.md)
 - [`GAME-0274` — Hollow Knight](../games/g-l/hollow-knight.md)
 - [`GAME-0654` — "Hotel Dusk: Room 215"](../games/g-l/hotel-dusk-room-215.md)
+- [`GAME-0862` — "House Flipper 2"](../games/g-l/house-flipper-2.md)
 - [`GAME-0112` — Human: Fall Flat](../games/g-l/human-fall-flat.md)
 - [`GAME-0029` — HUMANITY](../games/g-l/humanity.md)
 - [`GAME-0098` — Hyperbolica](../games/g-l/hyperbolica.md)
@@ -411,6 +421,7 @@
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
 - [`GAME-0215` — It Takes Two](../games/g-l/it-takes-two.md)
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0464` — "Jet Set Radio Future"](../games/g-l/jet-set-radio-future.md)
 - [`GAME-0350` — "Jet Set Radio"](../games/g-l/jet-set-radio.md)
 - [`GAME-0436` — Journey](../games/g-l/journey.md)
@@ -428,13 +439,17 @@
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
 - [`GAME-0609` — "Kuru Kuru Kururin"](../games/g-l/kuru-kuru-kururin.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0683` — "Last Window: The Secret of Cape West"](../games/g-l/last-window-the-secret-of-cape-west.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
 - [`GAME-0569` — Lode Runner](../games/g-l/lode-runner.md)
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0403` — "Luigi's Mansion"](../games/g-l/luigis-mansion.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
 - [`GAME-0095` — Manifold Garden](../games/m-r/manifold-garden.md)
@@ -447,6 +462,8 @@
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
 - [`GAME-0652` — Mega Man Battle Network](../games/m-r/mega-man-battle-network.md)
+- [`GAME-0876` — "Metal Arms: Glitch in the System"](../games/m-r/metal-arms-glitch-in-the-system.md)
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
 - [`GAME-0339` — Metal Gear Solid](../games/m-r/metal-gear-solid.md)
 - [`GAME-0462` — Metal Slug 3](../games/m-r/metal-slug-3.md)
@@ -458,6 +475,7 @@
 - [`GAME-0757` — "Mina the Hollower"](../games/m-r/mina-the-hollower.md)
 - [`GAME-0818` — Minecraft Dungeons II](../games/m-r/minecraft-dungeons-ii.md)
 - [`GAME-0129` — Minecraft](../games/m-r/minecraft.md)
+- [`GAME-0883` — "Minishoot' Adventures"](../games/m-r/minishoot-adventures.md)
 - [`GAME-0800` — 'MIO: Memories in Orbit'](../games/m-r/mio-memories-in-orbit.md)
 - [`GAME-0607` — "Mischief Makers"](../games/m-r/mischief-makers.md)
 - [`GAME-0676` — "Mixtape"](../games/m-r/mixtape.md)
@@ -469,6 +487,9 @@
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0194` — "Mount & Blade II: Bannerlord"](../games/m-r/mount-and-blade-ii-bannerlord.md)
 - [`GAME-0796` — "MOUSE: P.I. For Hire"](../games/m-r/mouse-pi-for-hire.md)
+- [`GAME-0866` — "Mouthwashing"](../games/m-r/mouthwashing.md)
+- [`GAME-0863` — "Mr. Driller"](../games/m-r/mr-driller.md)
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
 - [`GAME-0111` — Myst](../games/m-r/myst.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0241` — NBA 2K26](../games/m-r/nba-2k26.md)
@@ -482,6 +503,7 @@
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0625` — "Ninja Gaiden Dragon Sword"](../games/m-r/ninja-gaiden-dragon-sword.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0229` — "No Man’s Sky"](../games/m-r/no-mans-sky.md)
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
@@ -502,6 +524,7 @@
 - [`GAME-0139` — Palworld](../games/m-r/palworld.md)
 - [`GAME-0647` — Panzer Dragoon Saga](../games/m-r/panzer-dragoon-saga.md)
 - [`GAME-0624` — "Paradise Killer"](../games/m-r/paradise-killer.md)
+- [`GAME-0849` — "PARANORMASIGHT: The Mermaid’s Curse"](../games/m-r/paranormasight-the-mermaids-curse.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
 - [`GAME-0703` — "Part Time UFO"](../games/m-r/part-time-ufo.md)
 - [`GAME-0162` — Path of Exile 2](../games/m-r/path-of-exile-2.md)
@@ -526,6 +549,7 @@
 - [`GAME-0518` — Pokémon Pokopia](../games/m-r/pokemon-pokopia.md)
 - [`GAME-0336` — "Pokémon Red Version"](../games/m-r/pokemon-red-version.md)
 - [`GAME-0801` — 'Police Quest II: The Vengeance'](../games/m-r/police-quest-ii-the-vengeance.md)
+- [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 - [`GAME-0113` — Portal 2 — Cooperative Campaign](../games/m-r/portal-2-co-op.md)
 - [`GAME-0033` — Portal](../games/m-r/portal.md)
 - [`GAME-0681` — "Power Stone 2"](../games/m-r/power-stone-2.md)
@@ -575,7 +599,9 @@
 - [`GAME-0759` — "Shadow Gambit: The Cursed Crew"](../games/s-z/shadow-gambit-the-cursed-crew.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 - [`GAME-0771` — "Shantae"](../games/s-z/shantae.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
 - [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
 - [`GAME-0487` — Sid Meier's Pirates!](../games/s-z/sid-meiers-pirates.md)
@@ -605,6 +631,7 @@
 - [`GAME-0373` — Spore](../games/s-z/spore.md)
 - [`GAME-0450` — SSX Tricky](../games/s-z/ssx-tricky.md)
 - [`GAME-0170` — "S.T.A.L.K.E.R. 2: Heart of Chornobyl"](../games/s-z/stalker-2-heart-of-chornobyl.md)
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
 - [`GAME-0230` — "STAR WARS Battlefront II (2017)"](../games/s-z/star-wars-battlefront-ii-2017.md)
 - [`GAME-0213` — "STAR WARS Jedi: Fallen Order"](../games/s-z/star-wars-jedi-fallen-order.md)
 - [`GAME-0331` — Starfield](../games/s-z/starfield.md)
@@ -637,6 +664,7 @@
 - [`GAME-0636` — "The Dig"](../games/s-z/the-dig.md)
 - [`GAME-0362` — "The Elder Scrolls III: Morrowind"](../games/s-z/the-elder-scrolls-iii-morrowind.md)
 - [`GAME-0190` — "The Elder Scrolls V: Skyrim Special Edition"](../games/s-z/the-elder-scrolls-v-skyrim-special-edition.md)
+- [`GAME-0834` — The Firemen](../games/s-z/the-firemen.md)
 - [`GAME-0292` — The Forest](../games/s-z/the-forest.md)
 - [`GAME-0576` — The Forgotten City](../games/s-z/the-forgotten-city.md)
 - [`GAME-0707` — "The Gunk"](../games/s-z/the-gunk.md)
@@ -655,12 +683,14 @@
 - [`GAME-0528` — The Neverhood](../games/s-z/the-neverhood.md)
 - [`GAME-0107` — The Pedestrian](../games/s-z/the-pedestrian.md)
 - [`GAME-0651` — The Plucky Squire](../games/s-z/the-plucky-squire.md)
+- [`GAME-0829` — The Rogue Prince of Persia](../games/s-z/the-rogue-prince-of-persia.md)
 - [`GAME-0606` — "The Séance of Blake Manor"](../games/s-z/the-seance-of-blake-manor.md)
 - [`GAME-0116` — The Stanley Parable: Ultra Deluxe](../games/s-z/the-stanley-parable-ultra-deluxe.md)
 - [`GAME-0038` — The Swapper](../games/s-z/the-swapper.md)
 - [`GAME-0763` — "The Talos Principle 2"](../games/s-z/the-talos-principle-2.md)
 - [`GAME-0090` — The Talos Principle](../games/s-z/the-talos-principle.md)
 - [`GAME-0205` — "The Witcher 3: Wild Hunt"](../games/s-z/the-witcher-3-wild-hunt.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0696` — "Tides of Tomorrow"](../games/s-z/tides-of-tomorrow.md)
 - [`GAME-0253` — "Titanfall 2"](../games/s-z/titanfall-2.md)
@@ -674,6 +704,7 @@
 - [`GAME-0365` — Tony Hawk’s Pro Skater 1 + 2](../games/s-z/tony-hawks-pro-skater-1-plus-2.md)
 - [`GAME-0104` — TUNIC](../games/s-z/tunic.md)
 - [`GAME-0748` — "UFO 50"](../games/s-z/ufo-50.md)
+- [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
 - [`GAME-0391` — "Uncharted 2: Among Thieves"](../games/s-z/uncharted-2-among-thieves.md)
 - [`GAME-0268` — Undertale](../games/s-z/undertale.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
@@ -856,9 +887,11 @@
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
 - [`GAME-0679` — "Jeanne d'Arc"](../games/g-l/jeanne-darc.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 - [`GAME-0019` — Peg Solitaire](../games/m-r/peg-solitaire.md)
 - [`GAME-0063` — Rush Hour](../games/m-r/rush-hour.md)
 - [`GAME-0618` — Shining Force III](../games/s-z/shining-force-iii.md)
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
 - [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 - [`GAME-0048` — Tactical Breach Wizards](../games/s-z/tactical-breach-wizards.md)
 - [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
@@ -986,6 +1019,7 @@
 - [`GAME-0301` — "Divinity: Original Sin 2 - Definitive Edition"](../games/a-f/divinity-original-sin-2-definitive-edition.md)
 - [`GAME-0608` — "Dosa Divas"](../games/a-f/dosa-divas.md)
 - [`GAME-0435` — EarthBound](../games/a-f/earthbound.md)
+- [`GAME-0879` — "Felvidek"](../games/a-f/felvidek.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
@@ -997,6 +1031,7 @@
 - [`GAME-0688` — "Lunar: Silver Star Story Complete"](../games/g-l/lunar-silver-star-story-complete.md)
 - [`GAME-0811` — "Mario & Luigi: Partners in Time"](../games/m-r/mario-and-luigi-partners-in-time.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 - [`GAME-0449` — Paper Mario](../games/m-r/paper-mario.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
 - [`GAME-0577` — People of Note](../games/m-r/people-of-note.md)
@@ -1005,9 +1040,11 @@
 - [`GAME-0160` — "Pokémon Legends: Z-A"](../games/m-r/pokemon-legends-z-a.md)
 - [`GAME-0336` — "Pokémon Red Version"](../games/m-r/pokemon-red-version.md)
 - [`GAME-0618` — Shining Force III](../games/s-z/shining-force-iii.md)
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
 - [`GAME-0166` — Sid Meier’s Civilization VI](../games/s-z/sid-meiers-civilization-vi.md)
 - [`GAME-0535` — Skies of Arcadia](../games/s-z/skies-of-arcadia.md)
 - [`GAME-0820` — "Slice & Dice"](../games/s-z/slice-and-dice.md)
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
 - [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 - [`GAME-0048` — Tactical Breach Wizards](../games/s-z/tactical-breach-wizards.md)
 - [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
@@ -1506,6 +1543,7 @@
 ### Ігри-носії
 
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
 
 ## ACT-042
 
@@ -1694,7 +1732,11 @@
 - [`GAME-0279` — PowerWash Simulator](../games/m-r/powerwash-simulator.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
 - [`GAME-0715` — "Pushover"](../games/m-r/pushover.md)
+- [`GAME-0870` — "Rocket: Robot on Wheels"](../games/m-r/rocket-robot-on-wheels.md)
 - [`GAME-0319` — Sea of Thieves](../games/s-z/sea-of-thieves.md)
+- [`GAME-0828` — Seaman](../games/s-z/seaman.md)
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
+- [`GAME-0867` — "Steambot Chronicles"](../games/s-z/steambot-chronicles.md)
 - [`GAME-0466` — Streets of Rage 2](../games/s-z/streets-of-rage-2.md)
 - [`GAME-0354` — Super Mario World](../games/s-z/super-mario-world.md)
 - [`GAME-0567` — SUPERHOT VR](../games/s-z/superhot-vr.md)
@@ -1814,6 +1856,7 @@
 
 - [`GAME-0329` — "Donkey Kong Country"](../games/a-f/donkey-kong-country.md)
 - [`GAME-0163` — EA SPORTS FC 26](../games/a-f/ea-sports-fc-26.md)
+- [`GAME-0876` — "Metal Arms: Glitch in the System"](../games/m-r/metal-arms-glitch-in-the-system.md)
 - [`GAME-0241` — NBA 2K26](../games/m-r/nba-2k26.md)
 - [`GAME-0600` — "NBA Street Vol. 2"](../games/m-r/nba-street-vol-2.md)
 - [`GAME-0300` — Overcooked! 2](../games/m-r/overcooked-2.md)
@@ -2058,6 +2101,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
 
 ## ACT-066
@@ -2226,6 +2270,7 @@
 - [`GAME-0680` — "Ghost Town"](../games/g-l/ghost-town.md)
 - [`GAME-0060` — HOOK](../games/g-l/hook.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0866` — "Mouthwashing"](../games/m-r/mouthwashing.md)
 - [`GAME-0105` — Outer Wilds](../games/m-r/outer-wilds.md)
 - [`GAME-0698` — "Song of Bloom"](../games/s-z/song-of-bloom.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
@@ -2336,6 +2381,7 @@
 ### Ігри-носії
 
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
 
 ## ACT-078
 
@@ -2580,6 +2626,7 @@
 - [`GAME-0761` — "The Room: Old Sins"](../games/s-z/the-room-old-sins.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
 - [`GAME-0343` — The Secret of Monkey Island](../games/s-z/the-secret-of-monkey-island.md)
+- [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
 - [`GAME-0197` — Valheim](../games/s-z/valheim.md)
 
@@ -2638,9 +2685,11 @@
 - [`GAME-0756` — "Flashback"](../games/a-f/flashback.md)
 - [`GAME-0582` — Grim Fandango](../games/g-l/grim-fandango.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
 - [`GAME-0086` — Machinarium](../games/m-r/machinarium.md)
 - [`GAME-0686` — "Maniac Mansion"](../games/m-r/maniac-mansion.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0431` — Ori and the Blind Forest](../games/m-r/ori-and-the-blind-forest.md)
 - [`GAME-0500` — Pacific Drive](../games/m-r/pacific-drive.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
@@ -2832,6 +2881,7 @@
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 - [`GAME-0722` — "QuackShot Starring Donald Duck"](../games/m-r/quackshot-starring-donald-duck.md)
 - [`GAME-0166` — Sid Meier’s Civilization VI](../games/s-z/sid-meiers-civilization-vi.md)
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0343` — The Secret of Monkey Island](../games/s-z/the-secret-of-monkey-island.md)
 - [`GAME-0158` — The Sims 4](../games/s-z/the-sims-4.md)
@@ -2898,6 +2948,7 @@
 ### Ігри-носії
 
 - [`GAME-0100` — Keep Talking and Nobody Explodes](../games/g-l/keep-talking-and-nobody-explodes.md)
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
 
 ## ACT-100
 
@@ -3004,6 +3055,132 @@
 
 - [`GAME-0821` — Arx Fatalis](../games/a-f/arx-fatalis.md)
 
+## ACT-1004
+
+- Назва: Змінити бойовий стиль керованого персонажа під час сутички
+- Переглянуто: `2026-12-02`
+
+### Операційне визначення
+
+Під час сутички гравець вибирає інший доступний стиль для того самого персонажа, яким керує безпосередньо. Зміна визначає відповідний набір рухів, доступне спорядження й керування здібностями. Керування залишається за тим самим персонажем.
+
+### Включає
+
+Перехід між самураєм і ніндзею в замку Едо. Після перемикання урок показує новий доступний набір дій.
+
+### Виключає
+
+Зміна стійки з тією самою зброєю, заміна лише підготовленої пари спорядження, зміна зовнішності, передача керування іншому персонажеві й умовне переривання атаки, яке описує SYS-2193.
+
+### Ігри-носії
+
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
+
+## ACT-1005
+
+- Назва: Виконати кінцеву команду з меню поточної сцени
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Гравець відкриває категорію дій і, якщо вона має підменю, вибирає доступну ціль або конкретнішу дію, доки кінцева команда одразу не виконає відповідну операцію.
+
+### Включає
+
+Вибір «Дослідити», а потім будинку, або «Предмети», «Показати» й посвідчення JUNKER біля дверей Ґібсона.
+
+### Виключає
+
+Постійно активний режим дії, складання команди з дієслова й об’єкта для окремого підтвердження, наведення вільного курсора на об’єкт у сцені й вибір символів для введення відповіді.
+
+### Ігри-носії
+
+- [`GAME-0824` — Snatcher](../games/s-z/snatcher.md)
+
+## ACT-1006
+
+- Назва: Ввести й подати відповідь із доступного набору символів
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+У відповідь на передбачене грою запитання гравець вибирає окремі символи з доступної екранної клавіатури, складає з них відповідь і підтверджує введений рядок для цього запитання.
+
+### Включає
+
+Ввести вік Ґібсона цифрами, а на окремі запитання про прикмету відповісти літерами.
+
+### Виключає
+
+Вибір готової репліки, заповнення полів доказами зі словника справи, надсилання пошукового запиту й набір текстової команди для взаємодії зі світом.
+
+### Ігри-носії
+
+- [`GAME-0824` — Snatcher](../games/s-z/snatcher.md)
+
+## ACT-1007
+
+- Назва: Запустити доступний предмет ударом ноги
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Гравець повертається до рухомого предмета в межах досяжності й виконує окремий удар ногою. Предмет летить у заданому напрямку, а гравець далі окремо керує рухом персонажа.
+
+### Включає
+
+З ближнього краю ями із шипами вдарити ногою по каменю й спрямувати його в бік ворога під захисною аурою.
+
+### Виключає
+
+Снаряд з інвентарю, штовхання ящика на одну клітинку рухом персонажа, пас визначеному отримувачу і наслідок зіткнення з ціллю.
+
+### Ігри-носії
+
+- [`GAME-0829` — The Rogue Prince of Persia](../games/s-z/the-rogue-prince-of-persia.md)
+
+## ACT-1008
+
+- Назва: Вибрати ціль окремо від керування машиною та стрільби
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Гравець окремою командою вибирає одну доступну ціль і далі самостійно керує машиною. Для пострілу є окрема команда.
+
+### Включає
+
+Під час першої місії G-Police знову вибрати вантажівку, що тікає, продовжити політ і окремо вибрати зброю.
+
+### Виключає
+
+Вибір цілі самим пострілом, наказ автономній машині атакувати, рух по колу навколо вибраної цілі та запуск керованої ракети.
+
+### Ігри-носії
+
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
+
+## ACT-1009
+
+- Назва: Вибрати інгредієнти в задані позиції перед приготуванням
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Гравець послідовно заповнює позиції інгредієнтами доступних видів, починаючи з основи. Той самий інгредієнт можна вибрати ще раз для наступної позиції. Вибір лишається попереднім до запуску приготування.
+
+### Включає
+
+Для лате із зеленим чаєм Бейліса вибрати зелений чай як основу й додати молоко в кожну з двох наступних позицій.
+
+### Виключає
+
+Вибір готового рецепта однією дією, додавання кількостей у спільну суміш без порядку, переставляння предметів у сітці й власне перетворення інгредієнтів на напій.
+
+### Ігри-носії
+
+- [`GAME-0831` — Coffee Talk](../games/a-f/coffee-talk.md)
+
 ## ACT-101
 
 - Назва: Записати редаговане попереднє тлумачення гліфа
@@ -3024,6 +3201,216 @@
 ### Ігри-носії
 
 - [`GAME-0101` — Chants of Sennaar](../games/a-f/chants-of-sennaar.md)
+
+## ACT-1010
+
+- Назва: Вчасно вдарити по ноті на верхній або нижній лінії
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Коли нота наближається до лінії удару, гравець виконує окрему команду, що відповідає висоті ноти. Обидва удари доступні в тій самій послідовності нот і з тим самим інструментом.
+
+### Включає
+
+Ударити знизу по першій нижній ноті в Ground Zero, а для пари нот на верхній лінії використати верхні удари.
+
+### Виключає
+
+Крок на підлогову панель, вибір іншої інструментальної доріжки, затискання ладів разом із ударом по струнах, утримання й парні натискання поза розібраним уривком.
+
+### Ігри-носії
+
+- [`GAME-0833` — UNBEATABLE](../games/s-z/unbeatable.md)
+
+## ACT-1011
+
+- Назва: Вибрати прямий струмінь або короткий струмінь униз
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Вибери одну з двох окремих команд для того самого рукава. Прямий струмінь іде вперед над підлогою, а короткий струмінь униз зрошує підлогу поруч.
+
+### Включає
+
+Спрямуй прямий струмінь на високе полум’я в коридорі Metrotech, а біля низького вогню перемкнися на струмінь униз.
+
+### Виключає
+
+Заміна знаряддя, накопичення заряду, удари в такт нотам на двох лініях і плавний нахил одного струменя без вибору режиму.
+
+### Ігри-носії
+
+- [`GAME-0834` — The Firemen](../games/s-z/the-firemen.md)
+
+## ACT-1012
+
+- Назва: Вчасно натиснути блок за підказкою під час атаки ворога
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Під час атаки ворога гравець коротко натискає блок за сигналом суперника незалежно від дій, підготовлених раніше.
+
+### Включає
+
+Натиснути показану кнопку, коли гриб-барабанщик Percushroom спалахує жовтим під час свого ходу.
+
+### Виключає
+
+Вибір дії, що дає щит у хід гравця, тривале утримання блоку, вибір між ухиленням і парируванням та контратака.
+
+### Ігри-носії
+
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
+
+## ACT-1013
+
+- Назва: Вибрати тип помічника й послати його, коли з’являється ворог
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Підготуй доступний тип помічників. Коли вороги з’являться в полі зору, натисни кнопку запуску, щоб послати активну групу до появи звичайного меню.
+
+### Включає
+
+Вибрати тип сукуба й послати Муран, коли з’являться кажан і привид.
+
+### Виключає
+
+Вибір звичайної атаки після появи бойового меню, виклик напарника для постійного керування й зміна цілі під час уже розпочатого удару.
+
+### Ігри-носії
+
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
+
+## ACT-1014
+
+- Назва: Прицілитися й кинути кубик у вибране місце
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Поки кубик при персонажі, прицілься окремою командою кидка в доступну точку. Відпусти кнопку, щоб кинути кубик у ту частину поля бою.
+
+### Включає
+
+Прицілитися Фортуною в ділянку біля ворогів у The Eternal Die.
+
+### Виключає
+
+Вибір уже випалого значення з набору, витрачання одноразової гранати, самостійна атака помічника й відкликання вже кинутого ручного знаряддя.
+
+### Ігри-носії
+
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
+
+## ACT-1015
+
+- Назва: Відпустити кнопку карткової атаки під час спалаху
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Затисни кнопку доступної атаки спорядженої карти й відпусти її під час видимого спалаху, щоб виконати посилений варіант цієї атаки. Відпускання поза цим моментом не дає бонусу.
+
+### Включає
+
+Відпустити кнопку атаки Orb of Voids під час спалаху, щоб додаткова ударна хвиля наклала ослаблення.
+
+### Виключає
+
+Наступна серія натискань у покроковому бою, вибір карти з руки, повний заряд звичайної зброї й випадковий критичний удар.
+
+### Ігри-носії
+
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
+
+## ACT-1016
+
+- Назва: Запустити вибране сканування поверхні з орбіти
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На орбіті обери й запусти окремий режим огляду або спільне сканування в усіх режимах. Вибраний режим показує відповідний клас об’єктів на поверхні до посадки.
+
+### Включає
+
+Запустити пошук мінералів, щоб позначити поклади Меркурія, або запустити автоматичне сканування в усіх режимах.
+
+### Виключає
+
+Підбирання предмета під час руху поверхнею, взяття одного зразка ручним сканером і відкриття вже доступних відомостей про вантаж.
+
+### Ігри-носії
+
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
+
+## ACT-1017
+
+- Назва: Вибрати точку на поверхні й відправити посадковий модуль
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На орбіті перемісти ціль посадки на мапі поточної планети й підтвердь відправлення доступного модуля з корабля. Підтверджена точка визначає місце переходу до керування на поверхні.
+
+### Включає
+
+Підвести мітку посадки на Меркурії до знайдених покладів перед підтвердженням відправлення.
+
+### Виключає
+
+Саме відкриття розмітки цілі, посадка всього флагмана, призначення працівників на абстрактний маршрут і використання фіксованого порту відправлення.
+
+### Ігри-носії
+
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
+
+## ACT-1018
+
+- Назва: Вибирати дію молота напрямком під час натискання кнопки удару
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Напрямок, затиснутий на початку удару, визначає дію молота: звичайний бічний замах, удар угору або удар по землі з окремим ефектом.
+
+### Включає
+
+Затисни напрямок угору й натисни кнопку удару, щоб влучити в предмет над головою. Затисни напрямок униз, щоб ударити по землі.
+
+### Виключає
+
+Вільне прицілювання без зміни ефекту удару, перехід на іншу споряджену зброю й автоматичний вибір цілі загоном.
+
+### Ігри-носії
+
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
+
+## ACT-1019
+
+- Назва: Керувати супутником, утримуючи кнопку вогню
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Коли супутник присутній, утримування кнопки вогню передає йому ті самі напрямні команди. Основний персонаж лишається на полі й може продовжувати стріляти. Відпускання кнопки повертає йому пряме керування.
+
+### Включає
+
+У соло утримуй кнопку вогню, підведи Кателіта до краплі в повітрі й відпусти кнопку, щоб знову керувати більшою кулею.
+
+### Виключає
+
+Постійне перемикання персонажа, наказ автономному помічнику й розподіл двох персонажів між окремими гравцями.
+
+### Ігри-носії
+
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
 
 ## ACT-102
 
@@ -3046,6 +3433,216 @@
 
 - [`GAME-0101` — Chants of Sennaar](../games/a-f/chants-of-sennaar.md)
 
+## ACT-1020
+
+- Назва: Вилучати ядро з придатного живого супротивника
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Наведися на близького живого супротивника, з якого можна вилучити ядро. Подай контекстну команду, коли здібність готова. Вона діє безпосередньо на супротивника до використання здобутого ресурсу.
+
+### Включає
+
+Наблизься до навчального робота, дочекайся підказки й вилучи його ядро.
+
+### Виключає
+
+Добивання цілі, яку спершу потрібно тимчасово приголомшити, збирання з решток і підбирання заряду, що повертає готовність.
+
+### Ігри-носії
+
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
+
+## ACT-1021
+
+- Назва: Запускати шкалу замаху й послідовно фіксувати силу та момент удару
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Для удару, відмінного від пату, гравець запускає рухому шкалу замаху, фіксує силу під час першого проходу й окремо вибирає момент удару на зворотному проході.
+
+### Включає
+
+На ті або в бункері запусти шкалу, вибери силу й зупини позначку в зоні точного удару.
+
+### Виключає
+
+Пат з однією зупинкою, жести з вимірюванням натиску замість послідовних зупинок і вибір напряму до запуску шкали.
+
+### Ігри-носії
+
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+
+## ACT-1022
+
+- Назва: Виконувати пат однією зупинкою рухомої шкали сили
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Коли доступний пат, запусти його рухому шкалу й зупини її, щоб виконати удар. Ця команда задає силу пату без зворотного проходу й окремого підтвердження моменту удару.
+
+### Включає
+
+Вибери напрям на гріні, запусти шкалу пату й зупини її на потрібній силі.
+
+### Виключає
+
+Окремі зупинки сили й моменту звичайного замаху, контакт відстежуваної ключки з м’ячем і автоматично зарахований короткий пат.
+
+### Ігри-носії
+
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+
+## ACT-1023
+
+- Назва: Відкривати оглядовий люк, не впускаючи відвідувача
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Обертай ручку в потрібний бік, щоб підняти або опустити оглядовий люк у дверях. Через піднятий люк видно відвідувача, а двері лишаються зачиненими, доки ти не запросиш його.
+
+### Включає
+
+Підніми люк ручкою, щоб роздивитися обличчя за зачиненими дверима.
+
+### Виключає
+
+Відчинення самих дверей, наближення камерою без люка й автоматичний допуск після перевірки.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## ACT-1024
+
+- Назва: Запрошувати утриманням кнопки або відмовляти, опускаючи люк
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Для кожного відвідувача є дві різні команди. Утримуй кнопку підтвердження, щоб запросити його, або опусти оглядовий люк, щоб завершити перевірку без допуску.
+
+### Включає
+
+Перед двооким гостем опусти люк, а для наступного похмурого циклопа утримуй кнопку запрошення.
+
+### Виключає
+
+Штамп на документі, автоматичний допуск усіх, кого видно крізь люк, і відмова одним поворотом камери.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## ACT-1025
+
+- Назва: Окремо піднімати й опускати дві групи предметів на столі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Кожним щупальцем можна підняти доступний предмет або стопку й опустити на доступну поверхню чи сумісну стопку. Поки одне щупальце тримає предмети, інше може міняти опору для решти.
+
+### Включає
+
+Окремо скористайся лівим і правим щупальцями, щоб скласти посуд. Потім підніми обидві групи над столом.
+
+### Виключає
+
+Перенесення вільного фізичного предмета між локаціями, спільне підняття всіх предметів однією командою й вибір стопки з інвентарю.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## ACT-1026
+
+- Назва: Проводити щітку поверхнею, тримаючи рухомі предмети піднятими
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Коли рухомі предмети звільнять шлях щітці, окремою командою проведи її столом. Тримай підняті групи над поверхнею, доки не прибереш крихти, а потім поверни їх на місце.
+
+### Включає
+
+Підніми стопки посуду й прокрути ручку, щоб провести щітку Soup-A Sweep-A брудною ділянкою столу.
+
+### Виключає
+
+Підняття посуду без прибирання, миттєве очищення попри перешкоди й змітання крихт тим самим щупальцем, яке переносить тарілки.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## ACT-1027
+
+- Назва: Виконувати вищий стрибок з утримуваного присідання
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Стоячи на опорі, утримуй команду присідання й натисни стрибок із цієї пози. Персонаж злітає вище, ніж у звичайному стрибку, і може завдати удару вгору по придатній цілі.
+
+### Включає
+
+Коли Джаз стоїть на підлозі, присядь і натисни стрибок, щоб виконати описаний у посібнику суперстрибок.
+
+### Виключає
+
+Стрибок, висота якого залежить лише від тривалості натискання, відскок від пружини, окремий подвійний стрибок у повітрі й автоматичний поштовх від контакту.
+
+### Ігри-носії
+
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
+
+## ACT-1028
+
+- Назва: Продовжувати кероване повільне падіння повторними натисканнями стрибка
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Після відриву від опори ще раз натисни стрибок, щоб увімкнути властиве персонажеві повільне кероване падіння. Нові натискання можуть продовжити його в тому самому польоті й не запускають нового стрибка вгору.
+
+### Включає
+
+Після звичайного стрибка Джаз може уповільнити падіння обертанням вух і зміститися ліворуч або праворуч.
+
+### Виключає
+
+Здобуття або гальмування окремого планера, новий поштовх угору в повітрі й прискорення для удару донизу.
+
+### Ігри-носії
+
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
+
+## ACT-1029
+
+- Назва: Виконувати в повітрі удар по поверхні прямо під собою
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+У повітрі команда руху вниз перетворює звичайний стрибок на спрямований удар донизу. Він може вразити придатну поверхню під поточним положенням персонажа.
+
+### Включає
+
+Вирівняйся над позначеним блоком у підлозі й пробий його ударом донизу.
+
+### Виключає
+
+Звичайне падіння або приземлення, постріл у повітрі й обертання головою вниз, повтор якого подовжує той самий політ.
+
+### Ігри-носії
+
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
+
 ## ACT-103
 
 - Назва: Редагувати один постійний рядок відповіді довільної форми
@@ -3066,6 +3663,216 @@
 ### Ігри-носії
 
 - [`GAME-0102` — The Password Game](../games/s-z/the-password-game.md)
+
+## ACT-1030
+
+- Назва: Призначати окремі цілі слотам підготовлених дій
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+У спільному режимі планування гравець обирає доступний слот дії та вказує його ціль. Перший вибір зберігається, коли гравець призначає ціль для іншого слота.
+
+### Включає
+
+У вправі з подвійним пострілом призначити окрему ціль кожній із двох одиниць зброї Купера й зберегти обидві дії до виконання.
+
+### Виключає
+
+Негайна дія під час вибору цілі, упорядкований список атак без окремих цілей і вибір персонажа для звичайного руху.
+
+### Ігри-носії
+
+- [`GAME-0850` — "Desperados III"](../games/a-f/desperados-iii.md)
+
+## ACT-1031
+
+- Назва: Обирай дальність польоту тим самим тригером руху
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Після відриву лиж від опори затисни або відпусти той самий тригер руху, щоб обрати коротший або довший політ. Команда змінює дальність уже після відриву.
+
+### Включає
+
+На навчальному схилі Xbox короткий стрибок показано з утриманням RT у повітрі, а довгий — з відпусканням RT у повітрі.
+
+### Виключає
+
+Окрема кнопка відриву, зміна сили відриву тривалістю утримання кнопки стрибка, другий стрибок у повітрі й політ, який визначається лише трампліном.
+
+### Ігри-носії
+
+- [`GAME-0854` — "Lonely Mountains: Snow Riders"](../games/g-l/lonely-mountains-snow-riders.md)
+
+## ACT-1032
+
+- Назва: Натискай потрібну кнопку біля позначки ритму
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Під час ритмічної послідовності натискай показаний напрямок чи лицьову кнопку, коли відповідний символ наближається до позначки. Потрібна команда змінюється разом із символами.
+
+### Включає
+
+У Taneo Dance Fever натисни відповідний напрямок на хрестовині для стрілки або кнопку з трикутником для трикутника.
+
+### Виключає
+
+Крок на підлогову панель, удар по струнах із затиснутим ладом, вільний вибір напрямку руху й відтворення фрази з пам’яті без поточної рухомої підказки.
+
+### Ігри-носії
+
+- [`GAME-0855` — Incredible Crisis](../games/g-l/incredible-crisis.md)
+
+## ACT-1033
+
+- Назва: Швидко повторюй натискання однієї кнопки під час танцювальної вставки
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Коли під час короткої вставки з’являється підказка швидко натискати, повторюй натискання показаної кнопки до кінця вставки, щоб підготувати рух.
+
+### Включає
+
+У двох вставках з обертанням Taneo Dance Fever гра просить швидко натискати кнопку з хрестиком.
+
+### Виключає
+
+Безперервне утримання кнопки, повернення до попередньої послідовності різних символів, чергування різних кнопок і повторення кіл стилусом.
+
+### Ігри-носії
+
+- [`GAME-0855` — Incredible Crisis](../games/g-l/incredible-crisis.md)
+
+## ACT-1034
+
+- Назва: Міняй місцями числа на кінцях одного моста
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Обери наявний міст, щоб поміняти місцями два задані числа між тими самими островами. В обох положеннях міст з’єднує ту саму пару островів і має ті самі два числа.
+
+### Включає
+
+На другій дошці Lantern Harbor міст спершу дає 1 острову Fern і 4 острову Gull. Після перевороту Fern отримує 4, а Gull — 1.
+
+### Виключає
+
+Додавання чи видалення моста, зміна кількості паралельних мостів, незалежне задання чисел на кінцях і переміщення самих островів.
+
+### Ігри-носії
+
+- [`GAME-0856` — "Number Puzzles: Sumbriska"](../games/m-r/number-puzzles-sumbriska.md)
+
+## ACT-1035
+
+- Назва: Коти окремий предмет, залишаючись поруч із ним
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Спрямовуй персонажа поруч з округлим предметом, щоб безперервно котити його по опорній поверхні. Персонаж і предмет лишаються окремими. Обраний шлях визначає, яких інших об’єктів торкнеться предмет.
+
+### Включає
+
+Біллі йде стежкою Лісового селища й котить перед собою золоте яйце, щоб воно торкалося фруктів.
+
+### Виключає
+
+Поштовхи на одну клітину, перенесення піднятого предмета, керування самим персонажем як кулею та запуск предмета в самостійний рух.
+
+### Ігри-носії
+
+- [`GAME-0859` — "Billy Hatcher and the Giant Egg"](../games/a-f/billy-hatcher-and-the-giant-egg.md)
+
+## ACT-1036
+
+- Назва: Підстав один із варіантів у порожнє місце
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Обери одне з чисел, запропонованих у запитанні. Ця дія заповнює єдине порожнє місце й одразу подає відповідь на перевірку.
+
+### Включає
+
+Для задачі 6 + 1 біля переправи натисни 7, 10 або 12.
+
+### Виключає
+
+Введення довільної відповіді, добір чисел у кількох полях із підтвердженням, позначення ділянки малюнка з окремим поданням і вибір однієї з нагород.
+
+### Ігри-носії
+
+- [`GAME-0860` — "Bella and Pan"](../games/a-f/bella-and-pan.md)
+
+## ACT-1037
+
+- Назва: Подай сигнал конкретному союзникові поблизу
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Скористайся багаторазовим сигнальним предметом поблизу персонажа, який чекає на цей сигнал. Торкатися персонажа не потрібно. Якщо персонаж може прийняти сигнал, той запускає передбачену дію. Запас використань предмета не зменшується.
+
+### Включає
+
+Скористайся пташиним свистком біля схованки Бассо, щоб він рушив маршрутом у маєтку.
+
+### Виключає
+
+Витрата сигнальної ракети, довільні накази про рух, активація дотиком і відволікання звичайних супротивників шумом.
+
+### Ігри-носії
+
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
+
+## ACT-1038
+
+- Назва: Збирай окремі шматки сміття у відкритий мішок
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Обери відкритий мішок як інструмент. Націлься на доступний шматок сміття, який можна зібрати, і підбери його. Наступне натискання дає змогу зібрати інший предмет. Перенесення закритого мішка є окремою дією.
+
+### Включає
+
+З інструментом Collecting trash націлься на обгортки чи бляшанки біля входу на першому замовленні й натисни R2.
+
+### Виключає
+
+Піднімання меблів руками, продаж вибраної речі, відтирання плями й перенесення закритого мішка до бака.
+
+### Ігри-носії
+
+- [`GAME-0862` — "House Flipper 2"](../games/g-l/house-flipper-2.md)
+
+## ACT-1039
+
+- Назва: Бурити сусідній блок у вибраному напрямку
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Завдати інструментом удару по суміжній заповненій клітинці у вибраному напрямку, поки персонаж залишається у своїй клітинці.
+
+### Включає
+
+Спрямувати бур униз, угору чи вбік і вдарити по сусідній цілі кнопкою буріння.
+
+### Виключає
+
+Усунення ґрунту самим рухом у нього, тривалий ривок крізь цілий матеріал, наведення на віддалену ціль або окремі наслідки влучного удару.
+
+### Ігри-носії
+
+- [`GAME-0863` — "Mr. Driller"](../games/m-r/mr-driller.md)
 
 ## ACT-104
 
@@ -3089,6 +3896,216 @@
 - [`GAME-0705` — "Contraband Police"](../games/a-f/contraband-police.md)
 - [`GAME-0103` — Papers, Please](../games/m-r/papers-please.md)
 
+## ACT-1040
+
+- Назва: Підтверджувати рух і взаємодію з пристроєм однією командою призначеного бійця
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Вибрати запропоновану клітинку пристрою для потрібного бійця й підтвердити одну команду, за якою боєць прямує до пристрою та вмикає його після прибуття.
+
+### Включає
+
+Підтвердити «Operate Crane» для Ауреліо на позначеній клітинці пульта. Показаний рух коштує очок дії, а взаємодія починається без окремого вибору після прибуття.
+
+### Виключає
+
+Пройти повз пристрій, завершити завдання простим прибуттям без вибраної команди або вибрати дію біля пристрою після окремо підтвердженого руху.
+
+### Ігри-носії
+
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
+
+## ACT-1041
+
+- Назва: Поєднувати два окремі сигнали руху для однієї крокуючої машини
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Гравець поєднує два окремі аналогові сигнали, щоб повертати й переміщувати машину, в якій сидить персонаж. У цьому режимі жоден зі стіків не керує вільною камерою.
+
+### Включає
+
+Керувати першим тротмобілем на підході до виходу з пляжу за допомогою лівого й правого стіків.
+
+### Виключає
+
+Вільна камера й один стік руху, вибір цілі для автоматичного маршруту та окреме підняття й установлення кожної ноги за допомогою утримання і відпускання кнопки.
+
+### Ігри-носії
+
+- [`GAME-0867` — "Steambot Chronicles"](../games/s-z/steambot-chronicles.md)
+
+## ACT-1042
+
+- Назва: Викликати атаку спійманої істоти з призначеного слота
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Активуй призначену слоту істоту, щоб вона виконала атаку. Під твоїм керуванням лишається той самий персонаж, який її викликав.
+
+### Включає
+
+Еллен використовує одну з початкових здібностей істот, призначених кнопкам дій. Викликана істота атакує, а гравець далі керує Еллен.
+
+### Виключає
+
+Не охоплює перехід керування до спійманої істоти, виклик самостійного помічника до кінця сутички або саме захоплення істоти.
+
+### Ігри-носії
+
+- [`GAME-0868` — Folklore](../games/a-f/folklore.md)
+
+## ACT-1043
+
+- Назва: Утримати вибір духів і захопити їх ривком контролера
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Утримуй кнопку захоплення, щоб причепити одного чи кількох доступних духів. Окремим рухом контролера підтягни саме тих духів, які зараз причеплені.
+
+### Включає
+
+Утримуй R1, щоб причепити два відкриті духи, і зроби один ривок контролером SIXAXIS, поки обидва лишаються причепленими.
+
+### Виключає
+
+Не охоплює підтвердження одним натисканням, фіксацію на одній цілі зі зміною керування, наведення рухом перед пострілом або серію вчасних ривків проти боса.
+
+### Ігри-носії
+
+- [`GAME-0868` — Folklore](../games/a-f/folklore.md)
+
+## ACT-1044
+
+- Назва: Витратити накопичене очко ухилення на окремий зсув убік
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Окремою командою руху вибери лівий або правий бік. Витрать одне раніше отримане очко ухилення й зсунь увесь керований корабель разом з установленими деталями на один стовпець.
+
+### Включає
+
+Зіграй «Basic Dodge», щоб отримати очко, а потім натисни ZR, щоб зсунути корабель у Cobalt Core на один стовпець праворуч. Перша дія дає очко, друга його витрачає.
+
+### Виключає
+
+Не охоплює карту, яка сама рухає корабель під час розв’язання свого ефекту, автоматичне ухилення, вільне кермування або зсув однієї встановленої деталі відносно корабля.
+
+### Ігри-носії
+
+- [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
+
+## ACT-1045
+
+- Назва: Перетворити ривок зблизька на добивання за допомогою підібраного предмета
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Підбери тимчасовий предмет для добивання. Поки він готовий, виконай ривок до сумісного супротивника поблизу. Предмет витрачається на контекстне добивання.
+
+### Включає
+
+Підбери предмет перед вправою з таймером, а тоді виконай показану команду добивання в напрямку найближчого робота.
+
+### Виключає
+
+Не охоплює звичайний ривок, удар ногою без предмета для добивання, постійно споряджену зброю ближнього бою або добивання з окремою ритмічною послідовністю.
+
+### Ігри-носії
+
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
+
+## ACT-1046
+
+- Назва: Зсувати рухомі предмети в ряду чи стовпці кроком персонажа
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Обери один крок персонажа по горизонталі або вертикалі. Дія визначає ряд чи стовпець через його клітинку й зсуває допустимі предмети на цій лінії на одну клітинку там, де це дозволяє маршрут.
+
+### Включає
+
+Джемма крокує ліворуч у передпокої мера. Вазон на клітинці ліворуч від неї тією самою дією зсувається на натискну плиту.
+
+### Виключає
+
+Не охоплює незалежний вибір лінії без персонажа, спільний зсув усіх паралельних ліній, поштовх лише безпосередньо сусіднього предмета або пряме перетягування предмета.
+
+### Ігри-носії
+
+- [`GAME-0875` — "Arranger: A Role-Puzzling Adventure"](../games/a-f/arranger-a-role-puzzling-adventure.md)
+
+## ACT-1047
+
+- Назва: Вибирати доступну географічну позначку для переходу до її сцени
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Гравець вибирає доступну іменовану позначку на мапі регіону й одразу відкриває пов’язану з нею сцену. Дія визначає кінцевий пункт цілком, без керування рухом персонажа між місцями або вибору ребра маршруту.
+
+### Включає
+
+Вибери щойно додану позначку мавзолею в NORCO й перейди до пов’язаної зовнішньої сцени.
+
+### Виключає
+
+Не охоплює вибір позначки лише для перегляду опису, вибір суміжної гілки графа маршруту, керування рухом ігровим світом між місцями або встановлення власної позначки.
+
+### Ігри-носії
+
+- [`GAME-0877` — NORCO](../games/m-r/norco.md)
+
+## ACT-1048
+
+- Назва: Записувати послідовність рухів і дій для робота, який їх повторює
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Гравець вмикає запис і протягом обмеженого часу виконує рухи та взаємодіє з предметами. Після запису на місці з’являється робот, який отримує цю послідовність команд.
+
+### Включає
+
+Біля рослини гравець простягає руку, бере рум’яний плід і відпускає його. Згодом садівник повторює записану послідовність.
+
+### Виключає
+
+Не охоплює перегляд наявного запису, вибір дії робота з меню або складання черги з готових команд.
+
+### Ігри-носії
+
+- [`GAME-0881` — "The Last Clockwinder"](../games/s-z/the-last-clockwinder.md)
+
+## ACT-1049
+
+- Назва: Обирати іншу ціль автоматичного наведення, тримаючи зброю напоготові
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Коли зброя вже напоготові, гравець подає окрему команду зміни цілі. Гра обирає іншу допустиму ціль і зберігає готовність зброї. Для атаки потрібна окрема команда.
+
+### Включає
+
+У Dino Crisis 2 із дробовиком утримуй R1 і натисни L1, щоб перемкнути наведення на іншого раптора. Потім окремо дай команду пострілу.
+
+### Виключає
+
+Не охоплює ручне наведення, зміну зброї, підготовку ракети для захоплення цілі в перехресті чи автоматичне перемикання після перемоги без команди гравця.
+
+### Ігри-носії
+
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
+
 ## ACT-105
 
 - Назва: Поставити на справі штамп з одним із двох остаточних вердиктів
@@ -3110,6 +4127,27 @@
 
 - [`GAME-0705` — "Contraband Police"](../games/a-f/contraband-police.md)
 - [`GAME-0103` — Papers, Please](../games/m-r/papers-please.md)
+
+## ACT-1050
+
+- Назва: Скликати групу заданого розміру й відпустити її до самостійної роботи
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Гравець через керованого ватажка скликає певну кількість своїх виконавців, щоб вони йшли за ним. Згодом він може відпустити частину групи або всю групу. Відпущені виконавці знову самі вибирають роботу на місці.
+
+### Включає
+
+Жовта мураха скликає п’ять або десять мурах, веде їх до корму й відпускає частину або всіх.
+
+### Виключає
+
+Команда одній вибраній мурасі, окремий добір постійного загону, пряме призначення роботи на предметі або приваблення запахом без підпорядкування групи.
+
+### Ігри-носії
+
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 
 ## ACT-106
 
@@ -3161,12 +4199,15 @@
 - [`GAME-0146` — Cyberpunk 2077](../games/a-f/cyberpunk-2077.md)
 - [`GAME-0264` — Disco Elysium - The Final Cut](../games/a-f/disco-elysium-the-final-cut.md)
 - [`GAME-0775` — "Emio – The Smiling Man: Famicom Detective Club"](../games/a-f/emio-the-smiling-man-famicom-detective-club.md)
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0582` — Grim Fandango](../games/g-l/grim-fandango.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0877` — NORCO](../games/m-r/norco.md)
 - [`GAME-0105` — Outer Wilds](../games/m-r/outer-wilds.md)
 - [`GAME-0624` — "Paradise Killer"](../games/m-r/paradise-killer.md)
 - [`GAME-0523` — Pentiment](../games/m-r/pentiment.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
 - [`GAME-0554` — Strange Horticulture](../games/s-z/strange-horticulture.md)
 - [`GAME-0362` — "The Elder Scrolls III: Morrowind"](../games/s-z/the-elder-scrolls-iii-morrowind.md)
@@ -3631,9 +4672,12 @@
 
 ### Ігри-носії
 
+- [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
 - [`GAME-0611` — "Culdcept"](../games/a-f/culdcept.md)
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0788` — "Potionomics: Masterwork Edition"](../games/m-r/potionomics-masterwork-edition.md)
+- [`GAME-0885` — Promise Mascot Agency](../games/m-r/promise-mascot-agency.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -3657,6 +4701,7 @@
 ### Ігри-носії
 
 - [`GAME-0664` — "Dicey Dungeons"](../games/a-f/dicey-dungeons.md)
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
@@ -3708,6 +4753,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
@@ -3838,6 +4884,7 @@
 - [`GAME-0392` — Mario Party 2](../games/m-r/mario-party-2.md)
 - [`GAME-0273` — Max Payne 3](../games/m-r/max-payne-3.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
 - [`GAME-0260` — Metro Exodus](../games/m-r/metro-exodus.md)
 - [`GAME-0297` — 'MONSTER HUNTER RISE'](../games/m-r/monster-hunter-rise.md)
 - [`GAME-0151` — Monster Hunter Wilds](../games/m-r/monster-hunter-wilds.md)
@@ -4572,6 +5619,7 @@
 
 - [`GAME-0233` — 7 Days to Die](../games/0-9/7-days-to-die.md)
 - [`GAME-0812` — Absolum](../games/a-f/absolum.md)
+- [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0779` — "ActRaiser"](../games/a-f/actraiser.md)
 - [`GAME-0540` — Afterplace](../games/a-f/afterplace.md)
 - [`GAME-0223` — Aion Classic](../games/a-f/aion-classic.md)
@@ -4584,6 +5632,7 @@
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0148` — Baldur’s Gate 3](../games/a-f/baldurs-gate-3.md)
 - [`GAME-0791` — Bangai-O](../games/a-f/bangai-o.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0386` — Banjo-Kazooie](../games/a-f/banjo-kazooie.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
 - [`GAME-0662` — "Batman: Arkham Shadow"](../games/a-f/batman-arkham-shadow.md)
@@ -4627,6 +5676,7 @@
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
 - [`GAME-0322` — "Diablo II: Resurrected"](../games/a-f/diablo-ii-resurrected.md)
 - [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
 - [`GAME-0565` — Dome Keeper](../games/a-f/dome-keeper.md)
@@ -4638,6 +5688,7 @@
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 - [`GAME-0650` — Einhänder](../games/a-f/einhander.md)
 - [`GAME-0152` — Elden Ring](../games/a-f/elden-ring.md)
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0491` — Elite](../games/a-f/elite.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
 - [`GAME-0405` — Fable II](../games/a-f/fable-ii.md)
@@ -4649,6 +5700,7 @@
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
 - [`GAME-0188` — FINAL FANTASY XIV Online](../games/a-f/final-fantasy-xiv-online.md)
 - [`GAME-0227` — Fortnite](../games/a-f/fortnite.md)
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
 - [`GAME-0321` — Gears of War](../games/g-l/gears-of-war.md)
 - [`GAME-0400` — "Geometry Wars: Retro Evolved"](../games/g-l/geometry-wars-retro-evolved.md)
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
@@ -4663,6 +5715,7 @@
 - [`GAME-0212` — Half-Life 2](../games/g-l/half-life-2.md)
 - [`GAME-0315` — Halo 3](../games/g-l/halo-3.md)
 - [`GAME-0340` — "Halo: Combat Evolved Anniversary"](../games/g-l/halo-combat-evolved-anniversary.md)
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
@@ -4671,12 +5724,15 @@
 - [`GAME-0399` — Ico](../games/g-l/ico.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0785` — "Kid Icarus: Of Myths and Monsters"](../games/g-l/kid-icarus-of-myths-and-monsters.md)
 - [`GAME-0627` — "Killer7"](../games/g-l/killer7.md)
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0147` — Marvel Rivals](../games/m-r/marvel-rivals.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
@@ -4685,6 +5741,8 @@
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
 - [`GAME-0652` — Mega Man Battle Network](../games/m-r/mega-man-battle-network.md)
+- [`GAME-0876` — "Metal Arms: Glitch in the System"](../games/m-r/metal-arms-glitch-in-the-system.md)
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
 - [`GAME-0339` — Metal Gear Solid](../games/m-r/metal-gear-solid.md)
 - [`GAME-0462` — Metal Slug 3](../games/m-r/metal-slug-3.md)
@@ -4700,6 +5758,7 @@
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0194` — "Mount & Blade II: Bannerlord"](../games/m-r/mount-and-blade-ii-bannerlord.md)
 - [`GAME-0796` — "MOUSE: P.I. For Hire"](../games/m-r/mouse-pi-for-hire.md)
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0572` — Neon White](../games/m-r/neon-white.md)
 - [`GAME-0588` — Neva](../games/m-r/neva.md)
@@ -4707,6 +5766,7 @@
 - [`GAME-0789` — Ninja Baseball Bat Man](../games/m-r/ninja-baseball-bat-man.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
 - [`GAME-0382` — Ōkami HD](../games/m-r/okami-hd.md)
@@ -4725,6 +5785,7 @@
 - [`GAME-0291` — Persona 5 Royal](../games/m-r/persona-5-royal.md)
 - [`GAME-0670` — "Phantom Dust"](../games/m-r/phantom-dust.md)
 - [`GAME-0612` — "Pipistrello and the Cursed Yoyo"](../games/m-r/pipistrello-and-the-cursed-yoyo.md)
+- [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 - [`GAME-0681` — "Power Stone 2"](../games/m-r/power-stone-2.md)
 - [`GAME-0519` — Power Stone](../games/m-r/power-stone.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
@@ -4791,7 +5852,9 @@
 - [`GAME-0593` — "The Legend of Zelda: The Minish Cap"](../games/s-z/the-legend-of-zelda-the-minish-cap.md)
 - [`GAME-0325` — The Legend of Zelda](../games/s-z/the-legend-of-zelda.md)
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
+- [`GAME-0829` — The Rogue Prince of Persia](../games/s-z/the-rogue-prince-of-persia.md)
 - [`GAME-0205` — "The Witcher 3: Wild Hunt"](../games/s-z/the-witcher-3-wild-hunt.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0253` — "Titanfall 2"](../games/s-z/titanfall-2.md)
 - [`GAME-0174` — Tom Clancy’s Rainbow Six Siege](../games/s-z/tom-clancys-rainbow-six-siege.md)
@@ -4804,6 +5867,7 @@
 - [`GAME-0184` — War Thunder](../games/s-z/war-thunder.md)
 - [`GAME-0168` — Warframe](../games/s-z/warframe.md)
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
 - [`GAME-0211` — World of Tanks](../games/s-z/world-of-tanks.md)
 - [`GAME-0221` — World of Warcraft](../games/s-z/world-of-warcraft.md)
 
@@ -4910,8 +5974,10 @@
 - [`GAME-0340` — "Halo: Combat Evolved Anniversary"](../games/g-l/halo-combat-evolved-anniversary.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
+- [`GAME-0862` — "House Flipper 2"](../games/g-l/house-flipper-2.md)
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
 - [`GAME-0238` — "Max Payne (2001)"](../games/m-r/max-payne-2001.md)
 - [`GAME-0273` — Max Payne 3](../games/m-r/max-payne-3.md)
@@ -5661,6 +6727,7 @@
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0527` — Nine Sols](../games/m-r/nine-sols.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0181` — Overwatch](../games/m-r/overwatch.md)
 - [`GAME-0201` — PAYDAY 2](../games/m-r/payday-2.md)
 - [`GAME-0232` — PAYDAY 3](../games/m-r/payday-3.md)
@@ -6060,6 +7127,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 - [`GAME-0140` — "PUBG: BATTLEGROUNDS"](../games/m-r/pubg-battlegrounds.md)
 - [`GAME-0165` — Red Dead Redemption 2](../games/m-r/red-dead-redemption-2.md)
 - [`GAME-0492` — "Resistance: Fall of Man"](../games/m-r/resistance-fall-of-man.md)
+- [`GAME-0870` — "Rocket: Robot on Wheels"](../games/m-r/rocket-robot-on-wheels.md)
 - [`GAME-0157` — Split Fiction](../games/s-z/split-fiction.md)
 - [`GAME-0178` — Subnautica](../games/s-z/subnautica.md)
 - [`GAME-0568` — Teardown](../games/s-z/teardown.md)
@@ -6128,6 +7196,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
 - [`GAME-0261` — The Last of Us Part I](../games/s-z/the-last-of-us-part-i.md)
 - [`GAME-0593` — "The Legend of Zelda: The Minish Cap"](../games/s-z/the-legend-of-zelda-the-minish-cap.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0443` — Time Crisis](../games/s-z/time-crisis.md)
 - [`GAME-0174` — Tom Clancy’s Rainbow Six Siege](../games/s-z/tom-clancys-rainbow-six-siege.md)
@@ -6530,6 +7599,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 - [`GAME-0269` — DREDGE](../games/a-f/dredge.md)
 - [`GAME-0491` — Elite](../games/a-f/elite.md)
 - [`GAME-0444` — "Harvest Moon: Back to Nature"](../games/g-l/harvest-moon-back-to-nature.md)
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
 - [`GAME-0788` — "Potionomics: Masterwork Edition"](../games/m-r/potionomics-masterwork-edition.md)
 - [`GAME-0319` — Sea of Thieves](../games/s-z/sea-of-thieves.md)
 - [`GAME-0307` — Slime Rancher](../games/s-z/slime-rancher.md)
@@ -6580,6 +7650,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 
 - [`GAME-0144` — Clair Obscur: Expedition 33](../games/a-f/clair-obscur-expedition-33.md)
 - [`GAME-0608` — "Dosa Divas"](../games/a-f/dosa-divas.md)
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0811` — "Mario & Luigi: Partners in Time"](../games/m-r/mario-and-luigi-partners-in-time.md)
 - [`GAME-0449` — Paper Mario](../games/m-r/paper-mario.md)
@@ -6771,8 +7842,10 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 
 ### Ігри-носії
 
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0324` — Contra Force](../games/a-f/contra-force.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
+- [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 
 ## ACT-229
 
@@ -6866,12 +7939,14 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 - [`GAME-0478` — 80 Days](../games/0-9/80-days.md)
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0148` — Baldur’s Gate 3](../games/a-f/baldurs-gate-3.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0146` — Cyberpunk 2077](../games/a-f/cyberpunk-2077.md)
 - [`GAME-0252` — "Detroit: Become Human"](../games/a-f/detroit-become-human.md)
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
 - [`GAME-0264` — Disco Elysium - The Final Cut](../games/a-f/disco-elysium-the-final-cut.md)
 - [`GAME-0545` — Dispatch](../games/a-f/dispatch.md)
 - [`GAME-0301` — "Divinity: Original Sin 2 - Definitive Edition"](../games/a-f/divinity-original-sin-2-definitive-edition.md)
+- [`GAME-0841` — Esoteric Ebb](../games/a-f/esoteric-ebb.md)
 - [`GAME-0405` — Fable II](../games/a-f/fable-ii.md)
 - [`GAME-0327` — Fable](../games/a-f/fable.md)
 - [`GAME-0231` — Fallout 4](../games/a-f/fallout-4.md)
@@ -6888,6 +7963,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 - [`GAME-0385` — 'Phoenix Wright: Ace Attorney'](../games/m-r/phoenix-wright-ace-attorney.md)
 - [`GAME-0432` — Reigns](../games/m-r/reigns.md)
 - [`GAME-0556` — Sayonara Wild Hearts](../games/s-z/sayonara-wild-hearts.md)
+- [`GAME-0873` — "Slay the Princess: The Pristine Cut"](../games/s-z/slay-the-princess-the-pristine-cut.md)
 - [`GAME-0170` — "S.T.A.L.K.E.R. 2: Heart of Chornobyl"](../games/s-z/stalker-2-heart-of-chornobyl.md)
 - [`GAME-0331` — Starfield](../games/s-z/starfield.md)
 - [`GAME-0766` — "The Cosmic Wheel Sisterhood"](../games/s-z/the-cosmic-wheel-sisterhood.md)
@@ -7155,6 +8231,7 @@ Bandages, First Aid Kits, Med Kits, Energy Drinks, Painkillers і Adrenaline Syr
 
 ### Ігри-носії
 
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0278` — DAVE THE DIVER](../games/a-f/dave-the-diver.md)
 - [`GAME-0269` — DREDGE](../games/a-f/dredge.md)
 - [`GAME-0314` — Grounded](../games/g-l/grounded.md)
@@ -8134,6 +9211,7 @@ Focus Strikes у Monster Hunter Wilds, спрямовані на відкрит�
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
 - [`GAME-0226` — "Need for Speed: Most Wanted (2005)"](../games/m-r/need-for-speed-most-wanted-2005.md)
@@ -8154,6 +9232,8 @@ Focus Strikes у Monster Hunter Wilds, спрямовані на відкрит�
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
 - [`GAME-0409` — 'Twisted Metal: Black'](../games/s-z/twisted-metal-black.md)
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 - [`GAME-0184` — War Thunder](../games/s-z/war-thunder.md)
 - [`GAME-0524` — Wave Race 64](../games/s-z/wave-race-64.md)
 - [`GAME-0674` — "Wave Race: Blue Storm"](../games/s-z/wave-race-blue-storm.md)
@@ -8240,6 +9320,7 @@ Focus Strikes у Monster Hunter Wilds, спрямовані на відкрит�
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
 - [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
 - [`GAME-0208` — 'Need for Speed Payback'](../games/m-r/need-for-speed-payback.md)
@@ -8632,8 +9713,10 @@ Call it a Day у Blue Prince.
 - [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
 - [`GAME-0655` — "Kirby Air Riders"](../games/g-l/kirby-air-riders.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0177` — Rocket League](../games/m-r/rocket-league.md)
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
 - [`GAME-0488` — wipEout](../games/s-z/wipeout.md)
 
 ## ACT-309
@@ -9381,8 +10464,10 @@ Call it a Day у Blue Prince.
 - [`GAME-0520` — Animal Well](../games/a-f/animal-well.md)
 - [`GAME-0312` — ASTRO BOT](../games/a-f/astro-bot.md)
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0386` — Banjo-Kazooie](../games/a-f/banjo-kazooie.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
+- [`GAME-0859` — "Billy Hatcher and the Giant Egg"](../games/a-f/billy-hatcher-and-the-giant-egg.md)
 - [`GAME-0256` — "BioShock™ Remastered"](../games/a-f/bioshock-remastered.md)
 - [`GAME-0557` — "Boktai: The Sun Is in Your Hand"](../games/a-f/boktai-the-sun-is-in-your-hand.md)
 - [`GAME-0736` — "Bomb Rush Cyberfunk"](../games/a-f/bomb-rush-cyberfunk.md)
@@ -9408,6 +10493,7 @@ Call it a Day у Blue Prince.
 - [`GAME-0252` — "Detroit: Become Human"](../games/a-f/detroit-become-human.md)
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
 - [`GAME-0437` — Diner Dash](../games/a-f/diner-dash.md)
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0264` — Disco Elysium - The Final Cut](../games/a-f/disco-elysium-the-final-cut.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
@@ -9420,6 +10506,7 @@ Call it a Day у Blue Prince.
 - [`GAME-0269` — DREDGE](../games/a-f/dredge.md)
 - [`GAME-0597` — "Duck Detective: The Ghost of Glamping"](../games/a-f/duck-detective-the-ghost-of-glamping.md)
 - [`GAME-0592` — Dungeons of Hinterberg](../games/a-f/dungeons-of-hinterberg.md)
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
 - [`GAME-0405` — Fable II](../games/a-f/fable-ii.md)
 - [`GAME-0231` — Fallout 4](../games/a-f/fallout-4.md)
@@ -9452,6 +10539,7 @@ Call it a Day у Blue Prince.
 - [`GAME-0240` — "Kingdom Come: Deliverance II"](../games/g-l/kingdom-come-deliverance-ii.md)
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0683` — "Last Window: The Secret of Cape West"](../games/g-l/last-window-the-secret-of-cape-west.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
@@ -9508,12 +10596,15 @@ Call it a Day у Blue Prince.
 - [`GAME-0667` — "SAROS"](../games/s-z/saros.md)
 - [`GAME-0440` — Scribblenauts](../games/s-z/scribblenauts.md)
 - [`GAME-0319` — Sea of Thieves](../games/s-z/sea-of-thieves.md)
+- [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
 - [`GAME-0772` — "Shovel Knight Pocket Dungeon"](../games/s-z/shovel-knight-pocket-dungeon.md)
 - [`GAME-0330` — Silent Hill 2 (2024 remake)](../games/s-z/silent-hill-2-2024.md)
 - [`GAME-0430` — Silent Hill](../games/s-z/silent-hill.md)
 - [`GAME-0615` — "Skate Story"](../games/s-z/skate-story.md)
 - [`GAME-0810` — Skin Deep](../games/s-z/skin-deep.md)
+- [`GAME-0873` — "Slay the Princess: The Pristine Cut"](../games/s-z/slay-the-princess-the-pristine-cut.md)
 - [`GAME-0305` — Sons Of The Forest](../games/s-z/sons-of-the-forest.md)
 - [`GAME-0502` — South of Midnight](../games/s-z/south-of-midnight.md)
 - [`GAME-0230` — "STAR WARS Battlefront II (2017)"](../games/s-z/star-wars-battlefront-ii-2017.md)
@@ -9538,7 +10629,9 @@ Call it a Day у Blue Prince.
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
 - [`GAME-0531` — The Midnight Walk](../games/s-z/the-midnight-walk.md)
 - [`GAME-0528` — The Neverhood](../games/s-z/the-neverhood.md)
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
 - [`GAME-0606` — "The Séance of Blake Manor"](../games/s-z/the-seance-of-blake-manor.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0696` — "Tides of Tomorrow"](../games/s-z/tides-of-tomorrow.md)
 - [`GAME-0253` — "Titanfall 2"](../games/s-z/titanfall-2.md)
@@ -9754,6 +10847,7 @@ Reignite the Sparks у Black Myth: Wukong для одного вузла, гіл
 ### Ігри-носії
 
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0235` — "Need for Speed: The Run"](../games/m-r/need-for-speed-the-run.md)
 
@@ -9888,6 +10982,7 @@ Reignite the Sparks у Black Myth: Wukong для одного вузла, гіл
 - [`GAME-0532` — Hades II](../games/g-l/hades-ii.md)
 - [`GAME-0251` — Hades](../games/g-l/hades.md)
 - [`GAME-0516` — Hi-Fi RUSH](../games/g-l/hi-fi-rush.md)
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
 - [`GAME-0447` — Punch-Out!!](../games/m-r/punch-out.md)
@@ -10647,6 +11742,7 @@ Reignite the Sparks у Black Myth: Wukong для одного вузла, гіл
 
 ### Ігри-носії
 
+- [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0359` — "Crimson Skies: High Road to Revenge"](../games/a-f/crimson-skies-high-road-to-revenge.md)
 - [`GAME-0267` — Kerbal Space Program](../games/g-l/kerbal-space-program.md)
 - [`GAME-0225` — "STAR WARS: Squadrons"](../games/s-z/star-wars-squadrons.md)
@@ -11616,6 +12712,7 @@ Glory Kill у DOOM (2016) і DOOM Eternal; наземне добивання у 
 - [`GAME-0295` — DARK SOULS™: REMASTERED](../games/a-f/dark-souls-remastered.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 
 ## ACT-437
 
@@ -11676,6 +12773,7 @@ Glory Kill у DOOM (2016) і DOOM Eternal; наземне добивання у 
 - [`GAME-0327` — Fable](../games/a-f/fable.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0670` — "Phantom Dust"](../games/m-r/phantom-dust.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
@@ -11828,6 +12926,7 @@ Glory Kill у DOOM (2016) і DOOM Eternal; наземне добивання у 
 
 ### Ігри-носії
 
+- [`GAME-0831` — Coffee Talk](../games/a-f/coffee-talk.md)
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
 - [`GAME-0534` — PowerWash Simulator 2](../games/m-r/powerwash-simulator-2.md)
 - [`GAME-0279` — PowerWash Simulator](../games/m-r/powerwash-simulator.md)
@@ -12133,6 +13232,7 @@ Feed і завершальний Bite по придатній людині чи 
 ### Ігри-носії
 
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 
 ## ACT-461
 
@@ -12556,6 +13656,7 @@ Feed і завершальний Bite по придатній людині чи 
 ### Ігри-носії
 
 - [`GAME-0324` — Contra Force](../games/a-f/contra-force.md)
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
 
 ## ACT-481
 
@@ -13675,7 +14776,9 @@ Sam Fisher підіймає непритомного охоронця, пере�
 ### Ігри-носії
 
 - [`GAME-0773` — "Loom"](../games/g-l/loom.md)
+- [`GAME-0866` — "Mouthwashing"](../games/m-r/mouthwashing.md)
 - [`GAME-0395` — "The Legend of Zelda: Majora’s Mask"](../games/s-z/the-legend-of-zelda-majoras-mask.md)
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
 
 ## ACT-533
 
@@ -13696,6 +14799,7 @@ Sam Fisher підіймає непритомного охоронця, пере�
 
 ### Ігри-носії
 
+- [`GAME-0878` — "PaRappa the Rapper 2"](../games/m-r/parappa-the-rapper-2.md)
 - [`GAME-0396` — "PaRappa the Rapper Remastered"](../games/m-r/parappa-the-rapper-remastered.md)
 - [`GAME-0544` — Space Channel 5](../games/s-z/space-channel-5.md)
 
@@ -14057,6 +15161,7 @@ Sam Fisher підіймає непритомного охоронця, пере�
 
 ### Ігри-носії
 
+- [`GAME-0830` — G-Police](../games/g-l/g-police.md)
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0409` — 'Twisted Metal: Black'](../games/s-z/twisted-metal-black.md)
 
@@ -15253,6 +16358,7 @@ PATA PATA PATA PON наказує марширувати, а PON PON PATA PON �
 ### Ігри-носії
 
 - [`GAME-0456` — Alone in the Dark](../games/a-f/alone-in-the-dark.md)
+- [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
 
 ## ACT-607
 
@@ -15320,6 +16426,7 @@ PATA PATA PATA PON наказує марширувати, а PON PON PATA PON �
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
 - [`GAME-0457` — Sega Rally Championship](../games/s-z/sega-rally-championship.md)
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 - [`GAME-0488` — wipEout](../games/s-z/wipeout.md)
 
 ## ACT-610
@@ -16153,6 +17260,7 @@ Homing Attack Соніка проти близького робота під ч�
 
 ### Ігри-носії
 
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0484` — Impossible Mission](../games/g-l/impossible-mission.md)
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
 
@@ -17134,6 +18242,7 @@ Hazel розгортає сплетені крила й керує між зад
 
 ### Ігри-носії
 
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 
 ## ACT-695
@@ -17155,6 +18264,7 @@ Hazel розгортає сплетені крила й керує між зад
 
 ### Ігри-носії
 
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 
 ## ACT-696
@@ -17430,6 +18540,7 @@ Hazel розгортає сплетені крила й керує між зад
 
 ### Ігри-носії
 
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
 ## ACT-709
@@ -17621,6 +18732,7 @@ Hazel розгортає сплетені крила й керує між зад
 
 ### Ігри-носії
 
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
 - [`GAME-0521` — Wii Sports Resort](../games/s-z/wii-sports-resort.md)
 
 ## ACT-718
@@ -18176,6 +19288,7 @@ Hazel розгортає сплетені крила й керує між зад
 ### Ігри-носії
 
 - [`GAME-0545` — Dispatch](../games/a-f/dispatch.md)
+- [`GAME-0885` — Promise Mascot Agency](../games/m-r/promise-mascot-agency.md)
 
 ## ACT-744
 
@@ -18514,6 +19627,7 @@ Quill чіпляється за позначені краї The Clearing, пер
 
 - [`GAME-0594` — "Bionic Bay"](../games/a-f/bionic-bay.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
 
@@ -19106,11 +20220,13 @@ SUPERHOT VR на початковому Quest: переміщення втіле
 
 ### Ігри-носії
 
+- [`GAME-0827` — A Fisherman's Tale](../games/a-f/a-fishermans-tale.md)
 - [`GAME-0702` — "Escaping Wonderland"](../games/a-f/escaping-wonderland.md)
 - [`GAME-0680` — "Ghost Town"](../games/g-l/ghost-town.md)
 - [`GAME-0802` — 'I Expect You To Die 3: Cog in the Machine'](../games/g-l/i-expect-you-to-die-3-cog-in-the-machine.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0689` — "Shadow Point"](../games/s-z/shadow-point.md)
+- [`GAME-0881` — "The Last Clockwinder"](../games/s-z/the-last-clockwinder.md)
 
 ## ACT-788
 
@@ -19197,6 +20313,7 @@ SUPERHOT VR на початковому Quest: переміщення втіле
 ### Ігри-носії
 
 - [`GAME-0595` — "Rhythm Doctor"](../games/m-r/rhythm-doctor.md)
+- [`GAME-0865` — "Rhythm Heaven Fever"](../games/m-r/rhythm-heaven-fever.md)
 
 ## ACT-792
 
@@ -19598,6 +20715,7 @@ SUPERHOT VR на початковому Quest: переміщення втіле
 ### Ігри-носії
 
 - [`GAME-0610` — "BALL x PIT"](../games/a-f/ball-x-pit.md)
+- [`GAME-0883` — "Minishoot' Adventures"](../games/m-r/minishoot-adventures.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 
 ## ACT-811
@@ -19978,6 +21096,7 @@ SUPERHOT VR на початковому Quest: переміщення втіле
 ### Ігри-носії
 
 - [`GAME-0621` — "Sonic Racing: CrossWorlds"](../games/s-z/sonic-racing-crossworlds.md)
+- [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
 
 ## ACT-829
 
@@ -21386,6 +22505,7 @@ SUPERHOT VR на початковому Quest: переміщення втіле
 
 - [`GAME-0704` — "Alien Crush"](../games/a-f/alien-crush.md)
 - [`GAME-0672` — "Devil's Crush"](../games/a-f/devils-crush.md)
+- [`GAME-0848` — Pokémon Pinball](../games/m-r/pokemon-pinball.md)
 
 ## ACT-896
 

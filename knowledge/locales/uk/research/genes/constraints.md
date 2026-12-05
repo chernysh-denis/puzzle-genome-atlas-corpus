@@ -73,6 +73,7 @@
 - [`GAME-0077` — Map](../games/m-r/map.md)
 - [`GAME-0758` — "Meteos"](../games/m-r/meteos.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 - [`GAME-0003` — Minesweeper](../games/m-r/minesweeper.md)
 - [`GAME-0083` — Net](../games/m-r/net.md)
 - [`GAME-0084` — Netslide](../games/m-r/netslide.md)
@@ -299,6 +300,7 @@
 ### Ігри-носії
 
 - [`GAME-0079` — Filling](../games/a-f/filling.md)
+- [`GAME-0825` — Islands of Insight](../games/g-l/islands-of-insight.md)
 - [`GAME-0077` — Map](../games/m-r/map.md)
 - [`GAME-0005` — Sudoku](../games/s-z/sudoku.md)
 
@@ -346,6 +348,7 @@
 
 - [`GAME-0054` — A Monster’s Expedition](../games/a-f/a-monsters-expedition.md)
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
+- [`GAME-0875` — "Arranger: A Role-Puzzling Adventure"](../games/a-f/arranger-a-role-puzzling-adventure.md)
 - [`GAME-0055` — Bonfire Peaks](../games/a-f/bonfire-peaks.md)
 - [`GAME-0053` — Can of Wormholes](../games/a-f/can-of-wormholes.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
@@ -360,6 +363,7 @@
 - [`GAME-0050` — Shogun Showdown](../games/s-z/shogun-showdown.md)
 - [`GAME-0045` — Snakebird](../games/s-z/snakebird.md)
 - [`GAME-0006` — Sokoban](../games/s-z/sokoban.md)
+- [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
 - [`GAME-0043` — Stephen’s Sausage Roll](../games/s-z/stephens-sausage-roll.md)
 - [`GAME-0048` — Tactical Breach Wizards](../games/s-z/tactical-breach-wizards.md)
 - [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
@@ -568,6 +572,7 @@
 - [`GAME-0723` — "holedown"](../games/g-l/holedown.md)
 - [`GAME-0065` — Mastermind](../games/m-r/mastermind.md)
 - [`GAME-0749` — Panel de Pon](../games/m-r/panel-de-pon.md)
+- [`GAME-0885` — Promise Mascot Agency](../games/m-r/promise-mascot-agency.md)
 - [`GAME-0009` — Royal Match](../games/m-r/royal-match.md)
 - [`GAME-0068` — Wordle](../games/s-z/wordle.md)
 
@@ -590,6 +595,7 @@
 
 ### Ігри-носії
 
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0010` — Water Sort](../games/s-z/water-sort.md)
 
@@ -880,6 +886,7 @@
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
 - [`GAME-0753` — "Fire Emblem: Path of Radiance"](../games/a-f/fire-emblem-path-of-radiance.md)
 - [`GAME-0014` — Into the Breach](../games/g-l/into-the-breach.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 
 ## CON-035
 
@@ -1051,6 +1058,7 @@
 
 - [`GAME-0017` — Balatro](../games/a-f/balatro.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
+- [`GAME-0835` — "Fretless – The Wrath of Riffson"](../games/a-f/fretless-the-wrath-of-riffson.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
@@ -1623,9 +1631,11 @@ Gorogoa забороняє безпосередньо крутити руків�
 - [`GAME-0638` — "Lemmings 2: The Tribes"](../games/g-l/lemmings-2-the-tribes.md)
 - [`GAME-0025` — Lemmings](../games/g-l/lemmings.md)
 - [`GAME-0355` — Metroid Prime](../games/m-r/metroid-prime.md)
+- [`GAME-0871` — MULLET MADJACK](../games/m-r/mullet-madjack.md)
 - [`GAME-0578` — OutRun 2](../games/m-r/outrun-2.md)
 - [`GAME-0605` — "Outtrigger"](../games/m-r/outtrigger.md)
 - [`GAME-0670` — "Phantom Dust"](../games/m-r/phantom-dust.md)
+- [`GAME-0848` — Pokémon Pinball](../games/m-r/pokemon-pinball.md)
 - [`GAME-0708` — "Rampart"](../games/m-r/rampart.md)
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
 - [`GAME-0598` — "Sega Bass Fishing"](../games/s-z/sega-bass-fishing.md)
@@ -1645,6 +1655,7 @@ Gorogoa забороняє безпосередньо крутити руків�
 - [`GAME-0735` — "Toki Tori"](../games/s-z/toki-tori.md)
 - [`GAME-0471` — 'Trauma Center: Under the Knife'](../games/s-z/trauma-center-under-the-knife.md)
 - [`GAME-0658` — "Unicorn Overlord"](../games/s-z/unicorn-overlord.md)
+- [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 - [`GAME-0769` — "Wario Land: The Shake Dimension"](../games/s-z/wario-land-the-shake-dimension.md)
 - [`GAME-0398` — 'WarioWare, Inc.: Mega Microgame$!'](../games/s-z/warioware-inc-mega-microgame.md)
 - [`GAME-0774` — "We Love Katamari"](../games/s-z/we-love-katamari.md)
@@ -1851,6 +1862,7 @@ Gorogoa забороняє безпосередньо крутити руків�
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
 - [`GAME-0339` — Metal Gear Solid](../games/m-r/metal-gear-solid.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0031` — Timelie](../games/s-z/timelie.md)
 - [`GAME-0349` — "Tom Clancy’s Splinter Cell"](../games/s-z/tom-clancys-splinter-cell.md)
@@ -2216,7 +2228,9 @@ The Case of the Golden Idol обмежує пропуски імені, місц
 
 ### Ігри-носії
 
+- [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0768` — "Knights in Tight Spaces"](../games/g-l/knights-in-tight-spaces.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
@@ -3101,6 +3115,7 @@ The Room вимагає пластину перед викручуванням �
 - [`GAME-0431` — Ori and the Blind Forest](../games/m-r/ori-and-the-blind-forest.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
 - [`GAME-0801` — 'Police Quest II: The Vengeance'](../games/m-r/police-quest-ii-the-vengeance.md)
+- [`GAME-0824` — Snatcher](../games/s-z/snatcher.md)
 - [`GAME-0089` — Stardew Valley](../games/s-z/stardew-valley.md)
 - [`GAME-0136` — "Surviving Mars: Relaunched"](../games/s-z/surviving-mars.md)
 - [`GAME-0604` — "The Alters"](../games/s-z/the-alters.md)
@@ -3433,6 +3448,7 @@ Antichamber зберігає придатні до використання дв
 ### Ігри-носії
 
 - [`GAME-0100` — Keep Talking and Nobody Explodes](../games/g-l/keep-talking-and-nobody-explodes.md)
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
 
 ## CON-152
 
@@ -3954,8 +3970,10 @@ ATLAS і P-body у кооперативній кампанії Portal 2.
 ### Ігри-носії
 
 - [`GAME-0611` — "Culdcept"](../games/a-f/culdcept.md)
+- [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0185` — "Magic: The Gathering Arena"](../games/m-r/magic-the-gathering-arena.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
+- [`GAME-0885` — Promise Mascot Agency](../games/m-r/promise-mascot-agency.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -4049,6 +4067,7 @@ ATLAS і P-body у кооперативній кампанії Portal 2.
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0392` — Mario Party 2](../games/m-r/mario-party-2.md)
+- [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
 
@@ -4187,6 +4206,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0123` — Inscryption](../games/g-l/inscryption.md)
 - [`GAME-0537` — Kirby Tilt 'n' Tumble](../games/g-l/kirby-tilt-n-tumble.md)
 - [`GAME-0569` — Lode Runner](../games/g-l/lode-runner.md)
+- [`GAME-0863` — "Mr. Driller"](../games/m-r/mr-driller.md)
 - [`GAME-0342` — "PAC-MAN"](../games/m-r/pac-man.md)
 - [`GAME-0505` — Panzer Dragoon](../games/m-r/panzer-dragoon.md)
 - [`GAME-0438` — Q*bert](../games/m-r/qbert.md)
@@ -4321,6 +4341,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0124` — Against the Storm](../games/a-f/against-the-storm.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0610` — "BALL x PIT"](../games/a-f/ball-x-pit.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0173` — Blue Prince](../games/a-f/blue-prince.md)
 - [`GAME-0146` — Cyberpunk 2077](../games/a-f/cyberpunk-2077.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
@@ -6184,6 +6205,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0188` — FINAL FANTASY XIV Online](../games/a-f/final-fantasy-xiv-online.md)
+- [`GAME-0868` — Folklore](../games/a-f/folklore.md)
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0489` — Golden Sun](../games/g-l/golden-sun.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
@@ -6191,7 +6213,9 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0251` — Hades](../games/g-l/hades.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0150` — "Hollow Knight: Silksong"](../games/g-l/hollow-knight-silksong.md)
+- [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0811` — "Mario & Luigi: Partners in Time"](../games/m-r/mario-and-luigi-partners-in-time.md)
 - [`GAME-0147` — Marvel Rivals](../games/m-r/marvel-rivals.md)
@@ -6561,6 +6585,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0257` — "Alien: Isolation"](../games/a-f/alien-isolation.md)
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0148` — Baldur’s Gate 3](../games/a-f/baldurs-gate-3.md)
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
 - [`GAME-0662` — "Batman: Arkham Shadow"](../games/a-f/batman-arkham-shadow.md)
 - [`GAME-0243` — Battlefield Hardline](../games/a-f/battlefield-hardline.md)
@@ -6627,6 +6652,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0235` — "Need for Speed: The Run"](../games/m-r/need-for-speed-the-run.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
 - [`GAME-0224` — Once Human](../games/m-r/once-human.md)
 - [`GAME-0293` — Ori and the Will of the Wisps](../games/m-r/ori-and-the-will-of-the-wisps.md)
@@ -6757,6 +6783,7 @@ Cities: Skylines не надає доступу до міських служб �
 - [`GAME-0368` — Dead Rising](../games/a-f/dead-rising.md)
 - [`GAME-0259` — "Dead Space (2023 remake)"](../games/a-f/dead-space-2023.md)
 - [`GAME-0353` — "Deus Ex: Game of the Year Edition"](../games/a-f/deus-ex-game-of-the-year-edition.md)
+- [`GAME-0882` — "Dino Crisis 2"](../games/a-f/dino-crisis-2.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0247` — Dishonored (2012)](../games/a-f/dishonored-2012.md)
 - [`GAME-0152` — Elden Ring](../games/a-f/elden-ring.md)
@@ -7958,6 +7985,7 @@ Knox Infection у режимі Apocalypse Project Zomboid.
 - [`GAME-0249` — Resident Evil 4 (2023 remake)](../games/m-r/resident-evil-4-2023.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 - [`GAME-0261` — The Last of Us Part I](../games/s-z/the-last-of-us-part-i.md)
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0349` — "Tom Clancy’s Splinter Cell"](../games/s-z/tom-clancys-splinter-cell.md)
 - [`GAME-0250` — Tomb Raider (2013)](../games/s-z/tomb-raider-2013.md)
@@ -7985,6 +8013,7 @@ Knox Infection у режимі Apocalypse Project Zomboid.
 - [`GAME-0148` — Baldur’s Gate 3](../games/a-f/baldurs-gate-3.md)
 - [`GAME-0146` — Cyberpunk 2077](../games/a-f/cyberpunk-2077.md)
 - [`GAME-0240` — "Kingdom Come: Deliverance II"](../games/g-l/kingdom-come-deliverance-ii.md)
+- [`GAME-0873` — "Slay the Princess: The Pristine Cut"](../games/s-z/slay-the-princess-the-pristine-cut.md)
 - [`GAME-0170` — "S.T.A.L.K.E.R. 2: Heart of Chornobyl"](../games/s-z/stalker-2-heart-of-chornobyl.md)
 
 ## CON-337
@@ -9444,6 +9473,7 @@ Reinforce у Helldivers 2, для якого потрібні живий вик�
 
 ### Ігри-носії
 
+- [`GAME-0887` — "Banishers: Ghosts of New Eden"](../games/a-f/banishers-ghosts-of-new-eden.md)
 - [`GAME-0173` — Blue Prince](../games/a-f/blue-prince.md)
 - [`GAME-0293` — Ori and the Will of the Wisps](../games/m-r/ori-and-the-will-of-the-wisps.md)
 - [`GAME-0164` — "The Binding of Isaac: Rebirth"](../games/s-z/the-binding-of-isaac-rebirth.md)
@@ -10713,6 +10743,7 @@ Super Arts рівнів 1, 2 і 3, які використовують трип�
 - [`GAME-0656` — "Ecco the Dolphin: Defender of the Future"](../games/a-f/ecco-the-dolphin-defender-of-the-future.md)
 - [`GAME-0433` — Ecco the Dolphin](../games/a-f/ecco-the-dolphin.md)
 - [`GAME-0807` — "Ecco: The Tides of Time"](../games/a-f/ecco-the-tides-of-time.md)
+- [`GAME-0849` — "PARANORMASIGHT: The Mermaid’s Curse"](../games/m-r/paranormasight-the-mermaids-curse.md)
 - [`GAME-0178` — Subnautica](../games/s-z/subnautica.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
@@ -13227,6 +13258,7 @@ Scanner, Analysis Visor, Mining Beam, захист від середовища, 
 
 ### Ігри-носії
 
+- [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0256` — "BioShock™ Remastered"](../games/a-f/bioshock-remastered.md)
 - [`GAME-0557` — "Boktai: The Sun Is in Your Hand"](../games/a-f/boktai-the-sun-is-in-your-hand.md)
 - [`GAME-0359` — "Crimson Skies: High Road to Revenge"](../games/a-f/crimson-skies-high-road-to-revenge.md)
@@ -13561,6 +13593,7 @@ Scanner, Analysis Visor, Mining Beam, захист від середовища, 
 
 ### Ігри-носії
 
+- [`GAME-0886` — Elevator Action Returns](../games/a-f/elevator-action-returns.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
 
 ## CON-594
@@ -13779,6 +13812,7 @@ Boon першої спроби Hades, обмежені передумовами 
 - [`GAME-0295` — DARK SOULS™: REMASTERED](../games/a-f/dark-souls-remastered.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0823` — Nioh 3](../games/m-r/nioh-3.md)
 
 ## CON-605
 
@@ -15743,6 +15777,7 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 ### Ігри-носії
 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
+- [`GAME-0880` — "Military Madness"](../games/m-r/military-madness.md)
 
 ## CON-703
 
@@ -16886,10 +16921,12 @@ Free Skate без таймера; Speed Runs зі скиданням усіх ц
 ### Ігри-носії
 
 - [`GAME-0601` — "Cassette Beasts"](../games/a-f/cassette-beasts.md)
+- [`GAME-0879` — "Felvidek"](../games/a-f/felvidek.md)
 - [`GAME-0489` — Golden Sun](../games/g-l/golden-sun.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0688` — "Lunar: Silver Star Story Complete"](../games/g-l/lunar-silver-star-story-complete.md)
 - [`GAME-0577` — People of Note](../games/m-r/people-of-note.md)
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
 - [`GAME-0535` — Skies of Arcadia](../games/s-z/skies-of-arcadia.md)
 
 ## CON-757
@@ -17496,6 +17533,7 @@ ISDK дискової BBC Micro Elite; вилучену третю загаль�
 
 ### Ігри-носії
 
+- [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 
 ## CON-785
@@ -17581,7 +17619,9 @@ ISDK дискової BBC Micro Elite; вилучену третю загаль�
 ### Ігри-носії
 
 - [`GAME-0508` — Ready or Not](../games/m-r/ready-or-not.md)
+- [`GAME-0873` — "Slay the Princess: The Pristine Cut"](../games/s-z/slay-the-princess-the-pristine-cut.md)
 - [`GAME-0599` — "Sword of the Sea"](../games/s-z/sword-of-the-sea.md)
+- [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
 
 ## CON-789
 
@@ -17707,6 +17747,7 @@ ISDK дискової BBC Micro Elite; вилучену третю загаль�
 
 ### Ігри-носії
 
+- [`GAME-0861` — "Thief II: The Metal Age"](../games/s-z/thief-ii-the-metal-age.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 
 ## CON-795
@@ -19649,6 +19690,7 @@ A виконує удар або підкат залежно від володі
 ### Ігри-носії
 
 - [`GAME-0673` — "Citizen Sleeper 2: Starward Vector"](../games/a-f/citizen-sleeper-2-starward-vector.md)
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
 
 ## CON-887
 
@@ -20615,3 +20657,486 @@ A виконує удар або підкат залежно від володі
 ### Ігри-носії
 
 - [`GAME-0822` — Wanderstop](../games/s-z/wanderstop.md)
+
+## CON-933
+
+- Назва: З’єднати клітини кожного з двох кольорів через спільні сторони
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+У повністю заповненому двоколірному полі клітини кожного кольору утворюють одну зв’язну область через спільні сторони. Обидві умови діють для одного й того самого заповнення.
+
+### Включає
+
+Остання логічна сітка у First Echoes приймає розв’язок, коли між будь-якими двома темними клітинами і між будь-якими двома світлими клітинами є шлях через спільні сторони клітин відповідного кольору.
+
+### Виключає
+
+Дотик по діагоналі, з’єднання лише заданих кінцевих точок, вибір явних зв’язків між фіксованими вершинами й вимога зв’язності лише для одного кольору.
+
+### Ігри-носії
+
+- [`GAME-0825` — Islands of Insight](../games/g-l/islands-of-insight.md)
+
+## CON-934
+
+- Назва: Зіставити фізичний масштаб ключа й замка
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Замок приймає призначений переносний ключ, коли його фізичний масштаб підходить до цього замка. Той самий ключ в іншому масштабі можна побачити й узяти, хоча він не підходить за розміром.
+
+### Включає
+
+Дістати більший відповідник ключа краба зі збільшеної мушлі, перш ніж застосувати його до дверей звичайної каюти.
+
+### Виключає
+
+Пошук будь-якого ключа абстрактного класу, суто числова позначка володіння, умова можливості підняти ключ рукою і зміна масштабу персонажа для проходу крізь двері.
+
+### Ігри-носії
+
+- [`GAME-0827` — A Fisherman's Tale](../games/a-f/a-fishermans-tale.md)
+
+## CON-935
+
+- Назва: Обмежити годування початковим запасом окремих порцій
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Початкове сховище корму має визначену кількість окремих порцій. Узяту порцію прибирають зі сховища. Так можна вичерпати запас, і для подальшого годування знадобиться інше джерело їжі.
+
+### Включає
+
+Одинадцять гранул у сховищі нового акваріума Seaman до появи іншого джерела їжі.
+
+### Виключає
+
+Автоматично поновлювана годівниця, шкала стану персонажа, необмежений дозатор і пізніше отримання чи перенесення додаткового корму.
+
+### Ігри-носії
+
+- [`GAME-0828` — Seaman](../games/s-z/seaman.md)
+
+## CON-936
+
+- Назва: Збити ударом предмета ауру, яка витримує прямий удар ногою
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Ворог під захисною аурою стійкий до звичайних атак, і прямий удар ногою його не відкидає. Ауру може зняти зіткнення з окремо запущеним придатним предметом або незахищеним ворогом. Після цього можна перейти до звичайної атаки.
+
+### Включає
+
+Камінь перелітає яму із шипами в пролозі Загросу й збиває синю ауру з ворога до того, як Принц перестрибує яму.
+
+### Виключає
+
+Фізична броня на певній частині тіла, поріг шкоди на звичайній шкалі здоров’я, захист, який минає лише від очікування, і зняття показаної аури прямим ударом зброї.
+
+### Ігри-носії
+
+- [`GAME-0829` — The Rogue Prince of Persia](../games/s-z/the-rogue-prince-of-persia.md)
+
+## CON-937
+
+- Назва: Дозволити один удар помічника за напрямком появи й моментом
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+На початку бою може вдарити лише один доступний тип помічників. Він має відповідати напрямку появи ворога відносно загону, а запуск має відбутися до вибору звичайних команд.
+
+### Включає
+
+Сукуб підходить для ворогів, що з’являються ліворуч. Іншому типу відповідає інший напрямок.
+
+### Виключає
+
+Постійна вразливість від положення ворога після появи, запуск після початкового вікна та послідовні удари кількох типів за одну появу.
+
+### Ігри-носії
+
+- [`GAME-0836` — Shining the Holy Ark](../games/s-z/shining-the-holy-ark.md)
+
+## CON-938
+
+- Назва: Дозволяти новий кидок, коли той самий кубик знову при персонажі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Є один багаторазовий бойовий кубик. Його можна кинути, поки він при персонажі. Кубик на арені недоступний для кидка, доки його не повернуто.
+
+### Включає
+
+Підійти до позначеної Фортуни, підібрати її й кинути знову в тому самому бою.
+
+### Виключає
+
+Створення нового снаряда, очікування відновлення невичерпного вміння, перекидання грані вже доступного кубика й твердження, що інших способів повернення немає.
+
+### Ігри-носії
+
+- [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
+
+## CON-939
+
+- Назва: Обмежувати збір і зберігання окремими трюмами
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Зібрані мінерали заповнюють трюм посадкового модуля до його межі. Для наступної знахідки потрібне місце в модулі, а перенесення вантажу окремо обмежує місткість установлених трюмів флагмана.
+
+### Включає
+
+Заповнений модуль повертається, щоб розвантажитися й збирати далі. Додаткові відсіки збільшують місткість флагмана, а не вантаж, який модуль бере за один раз.
+
+### Виключає
+
+Спільний інвентар двох апаратів, комірка для спорядження певного типу, відсутність постійного трюму призначення й твердження, що обидві місткості однакові.
+
+### Ігри-носії
+
+- [`GAME-0838` — Star Control II](../games/s-z/star-control-ii.md)
+
+## CON-940
+
+- Назва: Узгоджувати однаковий варіант розв’язків в окремих копіях
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Перед спільним розв’язанням кожен учасник вибирає в окремій копії той самий варіант із назвою. Він визначає, який набір заданих розв’язків діє.
+
+### Включає
+
+Обидві ролі вибирають «Метелик» перед початком першого розділу.
+
+### Виключає
+
+Вибір мережевого рівня лише організатором, косметична опція й твердження про спостережену помилку при розбіжності.
+
+### Ігри-носії
+
+- [`GAME-0839` — The Past Within](../games/s-z/the-past-within.md)
+
+## CON-941
+
+- Назва: Витрачати надітий захист, щоб пережити одне смертельне влучання
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Надітий захисний предмет рятує від однієї події, яка зазвичай вибиває персонажа з гри. Після цього предмет зникає, а персонаж лишається під керуванням гравця.
+
+### Включає
+
+Підібрана каска рятує від нокауту й злітає після влучання.
+
+### Виключає
+
+Броня, що відновлюється, постійне зменшення шкоди, запасне життя, витрачене після втрати персонажа, й безстрокова невразливість.
+
+### Ігри-носії
+
+- [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
+
+## CON-942
+
+- Назва: Відкривати додаткову репліку за окремим порогом характеристики
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Необов’язкова репліка з’являється, коли поточне значення характеристики досягає заданого для неї порога. Попередня пасивна перевірка може мати інший поріг, і навіть її успіх сам по собі не відкриває репліку.
+
+### Включає
+
+Запитання про пропаганду доступне за Спритності 17. За Спритності 16 можна пройти попередню перевірку складності 16 й отримати іншу необов’язкову репліку.
+
+### Виключає
+
+Видима перевірка, яку завжди можна почати, спільна передумова для всіх реплік й умова, що назавжди блокує вихід зі сцени.
+
+### Ігри-носії
+
+- [`GAME-0841` — Esoteric Ebb](../games/a-f/esoteric-ebb.md)
+
+## CON-943
+
+- Назва: Зараховувати краплі барвника лише за контакту із супутником
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Крапля потрапляє до запасу барвників лише за контакту із супутником-збирачем. Основний персонаж може вивільняти барвник і підбирати інші нагороди, але не має права підбирати краплі.
+
+### Включає
+
+Візбол стріляє в кулю та підбирає зелені перлини підсилення. Доступної краплі барвника має торкнутися Кателіт.
+
+### Виключає
+
+Підбирання тієї самої краплі будь-яким персонажем, автоматична нагорода за влучання й передавання всіх предметів одному персонажу.
+
+### Ігри-носії
+
+- [`GAME-0842` — Wizball](../games/s-z/wizball.md)
+
+## CON-944
+
+- Назва: Блокувати вилучення ядра, доки броня супротивника ціла
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+З близького живого супротивника із цілою захисною бронею не можна вилучити ядро навіть за готової здібності. Після руйнування броні знову діють звичайні вимоги відстані й готовності.
+
+### Включає
+
+Вилучи ядро з менш захищеного робота й використай підготовлений ним удар, щоб зламати зелену броню іншого.
+
+### Виключає
+
+Сама лише вимога відстані, таймер приголомшення та броня, яка зменшує шкоду, але не блокує вилучення.
+
+### Ігри-носії
+
+- [`GAME-0843` — Metal Eden](../games/m-r/metal-eden.md)
+
+## CON-945
+
+- Назва: Обмежувати передавання сили показаним діапазоном для положення м’яча
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Поточне придатне до гри положення м’яча задає межі частки сили, яка передасться йому під час звичайного удару. Удар може вийти слабшим навіть за тієї самої сили, вибраної на шкалі.
+
+### Включає
+
+У записі бункер показує 80–100%, висока трава — 75–100%, а початкове ті — 99–100%.
+
+### Виключає
+
+Заборона удару, однакове послаблення на всіх поверхнях, фіксований штрафний удар і зміна номінальної дальності ключки.
+
+### Ігри-носії
+
+- [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+
+## CON-946
+
+- Назва: Визначати придатність гостя за поєднанням видимих ознак
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Відвідувач підходить для оголошеної зустрічі, коли його зовнішні ознаки й вираз обличчя разом виконують правила на оголошенні. Навіть гостя, який не підходить, можна помилково запросити.
+
+### Включає
+
+Для першої зустрічі шукай похмурого одноокого гостя. Перекреслені зразки відхиляють зайві очі й усмішку.
+
+### Виключає
+
+Перевірка чинності документів, заміна обов’язкової ознаки іншою й замок, який унеможливлює помилкове запрошення.
+
+### Ігри-носії
+
+- [`GAME-0845` — Mars After Midnight](../games/m-r/mars-after-midnight.md)
+
+## CON-947
+
+- Назва: Вимагати удару донизу для руйнування позначеного блока в підлозі
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Позначений блок лишається твердою опорою за звичайного контакту. Він відкриває прохід під собою, якщо по ньому виконати належний удар донизу.
+
+### Включає
+
+Блоки зі знаком оклику над вузькою нішею руйнуються від удару донизу й відкривають доступ до пружин.
+
+### Виключає
+
+Руйнування блока серією пострілів, пробіганням на достатній швидкості й падіння крізь платформу без її руйнування.
+
+### Ігри-носії
+
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
+
+## CON-948
+
+- Назва: Відкривати необов’язковий телепорт лише за потрібної кількості монет
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Бонусний телепорт у межах рівня переносить персонажа, лише якщо видимої кількості монет досить для цього пристрою. Коли монет замало, бонусна зона лишається недоступною, а основним маршрутом можна рухатися далі.
+
+### Включає
+
+Біля телепорта на 20 монет у підземеллі видно, що бракує ще 14. Гравець продовжує рух основним проходом.
+
+### Виключає
+
+Обов’язкова плата за вихід, купівля доступу до нового рівня через меню й припущення про списану кількість монет без підтвердженого перенесення.
+
+### Ігри-носії
+
+- [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
+
+## CON-949
+
+- Назва: Підбирати клас матеріалу до вибраного стаціонарного приймача
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Стаціонарні приймачі розрізняють класи матеріалів. Щоб предмет зарахували, його клас має відповідати вибраному приймачу.
+
+### Включає
+
+Обери бляшанку для робота з перероблення металу, пляшку для робота зі скла або пластикове кільце для відповідного приймача пластику.
+
+### Виключає
+
+Здавання всієї несортованої партії за один раз для автоматичного розподілу, розкладання незакріплених деталей у відкриті банки без вибору в інвентарі та вимога одного іменованого предмета замість класу матеріалу.
+
+### Ігри-носії
+
+- [`GAME-0847` — Loddlenaut](../games/g-l/loddlenaut.md)
+
+## CON-950
+
+- Назва: Досягати потрібної кількості проходів однією петлею перед окремим входом
+- Переглянуто: `2026-12-03`
+
+### Операційне визначення
+
+Повторні проходи через ту саму задану петлю можуть послідовно заповнювати позначки. Після досягнення мінімуму стає доступним окремий приймач, навіть коли лишилися порожні позначки. Щоб почати локальну зустріч, спрямуй рухому кульку в приймач.
+
+### Включає
+
+На Червоному столі дві стрілки впіймання роблять доступним рот Беллспраута. Третя може вплинути на вибір покемона, але для входу вистачає двох.
+
+### Виключає
+
+Заповнення всіх окремих позначок різних проходів, автоматичний вхід після потрібного кола й відкривання рота повторними ударами по ньому самому.
+
+### Ігри-носії
+
+- [`GAME-0848` — Pokémon Pinball](../games/m-r/pokemon-pinball.md)
+
+## CON-951
+
+- Назва: Обмежувати кожен придатний слот підготовленої дії однією ціллю
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Спільний план має окрему ціль для кожного придатного слота. Один слот вміщує одну підготовлену ціль. Щоб додати ще одну пару, потрібен інший доступний слот.
+
+### Включає
+
+У вправі два слоти зброї Купера зберігають дві пари, по одній цілі для кожного слота.
+
+### Виключає
+
+Один спільний список цілей без розподілу за слотами, область дії одного ефекту й місткість спорядження.
+
+### Ігри-носії
+
+- [`GAME-0850` — "Desperados III"](../games/a-f/desperados-iii.md)
+
+## CON-952
+
+- Назва: Зводь суму чисел на кінцях мостів до цілі кожного острова
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Сума на кожному позначеному острові має дорівнювати його цілі. Додаються числа на його кінцях усіх прилеглих мостів. Число з іншого кінця кожного моста зараховується сусідньому острову. У розв’язку збігаються всі цілі одночасно.
+
+### Включає
+
+На другій дошці Lantern Harbor острову Fern потрібні 4 і 2, щоб отримати 6. Те саме положення моста дає острову Gull число 1, тож лишається звести суми Gull і Reed.
+
+### Виключає
+
+Підрахунок мостів чи паралельних копій, незалежний вибір чисел без наслідків для сусіда й виконання лише однієї цілі, коли інші ще не збігаються.
+
+### Ігри-носії
+
+- [`GAME-0856` — "Number Puzzles: Sumbriska"](../games/m-r/number-puzzles-sumbriska.md)
+
+## CON-953
+
+- Назва: Вимагати точної послідовності знаків після явного підтвердження
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Пристрій дозволяє дію лише тоді, коли підтверджена послідовність знаків точно збігається з його заданим кодом. Читання або редагування послідовності саме по собі її не підтверджує.
+
+### Включає
+
+Під час першого входу до вантажного відсіку введи чотири показані цифри по черзі й натисни зелену кнопку підтвердження. Після цього двері відчиняться.
+
+### Виключає
+
+Автоматично зареєстрований факт знання коду, перевірка предмета-ключа, прийняття кількох рівнозначних розташувань, припущення щодо реакції на хибний код або вимоги мати при собі сканер.
+
+### Ігри-носії
+
+- [`GAME-0866` — "Mouthwashing"](../games/m-r/mouthwashing.md)
+
+## CON-954
+
+- Назва: Піднімати лише придатний предмет у зоні захоплення попереду машини
+- Переглянуто: `2026-12-04`
+
+### Операційне визначення
+
+Машина під керуванням гравця може захопити незакріплений предмет лише тоді, коли він придатний до підняття та перебуває в зоні захоплення попереду.
+
+### Включає
+
+Наблизити тротмобіль до уламків або великого валуна на пляжі, щоб їх можна було підняти.
+
+### Виключає
+
+Зіткнення з предметом, автоматичне додавання речі до інвентарю при дотику, вибір віддаленої позиції на полі та припущення про універсальну межу маси чи відстані.
+
+### Ігри-носії
+
+- [`GAME-0867` — "Steambot Chronicles"](../games/s-z/steambot-chronicles.md)
+
+## CON-955
+
+- Назва: Дозволяти підключення після захоплення сумісного роз’єму прицілом
+- Переглянуто: `2026-12-05`
+
+### Операційне визначення
+
+Портативний пристрій перехоплення встановлює зв’язок лише після того, як приціл утримано на сумісному роз’ємі, до якого можна дотягнутися з поточної позиції. Підключення потребує окремої дії після сигналу готовності.
+
+### Включає
+
+Ґлітч наводить трос керування на роз’єм на спині піхотинця Міл і чекає зеленого сигналу. Після цього він може вистрілити тросом і під’єднатися.
+
+### Виключає
+
+Не охоплює звичайну допомогу в прицілюванні, стаціонарний пульт із наперед визначеною ціллю, постріл у довільну частину корпусу або межу дальності вже встановленого зв’язку.
+
+### Ігри-носії
+
+- [`GAME-0876` — "Metal Arms: Glitch in the System"](../games/m-r/metal-arms-glitch-in-the-system.md)

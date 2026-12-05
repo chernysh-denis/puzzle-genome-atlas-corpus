@@ -6533,6 +6533,529 @@
       "playUrl": "https://www.wanderstopgame.com/press-kit",
       "linkLabelEn": "View the official Wanderstop press kit",
       "linkLabelUk": "Переглянути офіційні матеріали про Wanderstop"
+    },
+    "GAME-0823": {
+      "titleUk": "Ніо 3",
+      "summaryEn": "Learn to switch between Samurai and Ninja, break a red-cued attack and reach the underground well in Edo Castle.",
+      "summaryUk": "Навчися перемикатися між самураєм і ніндзею, перерви атаку з червоною аурою й дістанься підземного колодязя в замку Едо.",
+      "playUrl": "https://www.gamecity.ne.jp/manual/nioh3/eng/",
+      "linkLabelEn": "Read the official Nioh 3 manual",
+      "linkLabelUk": "Прочитати офіційний посібник Nioh 3"
+    },
+    "GAME-0824": {
+      "titleUk": "Підмінник",
+      "summaryEn": "Show the JUNKER ID, answer Katrina’s questions and investigate a bottle to register the first study lead.",
+      "summaryUk": "Покажи посвідчення JUNKER, відповідай на запитання Катріни й досліди пляшку, щоб отримати першу зачіпку в кабінеті.",
+      "playUrl": "https://device.report/m/ab695ad73f335e2c11f0f65c7f46bfa563b42cc9b6c90e849e9b957245cc1213",
+      "linkLabelEn": "Read the Sega CD manual",
+      "linkLabelUk": "Прочитати посібник Sega CD"
+    },
+    "GAME-0825": {
+      "titleUk": "Острови осяяння",
+      "summaryEn": "Fill the final First Echoes Logic Grid so its dark cells connect and its light cells connect. Revise the board when the game highlights a conflict.",
+      "summaryUk": "Заповни останню логічну сітку у First Echoes так, щоб темні клітини були зв’язані між собою, а світлі — між собою. Зміни заповнення, якщо гра підсвічує порушення.",
+      "playUrl": "https://store.steampowered.com/app/2071500/Islands_of_Insight/",
+      "linkLabelEn": "View the game on Steam",
+      "linkLabelUk": "Переглянути гру в Steam"
+    },
+    "GAME-0826": {
+      "titleUk": "Одноколісні перегони",
+      "summaryEn": "Use short jumps and wheel-first stunt landings to build speed, beat Bronson and check off the Bronze Dragster sprint.",
+      "summaryUk": "Роби короткі стрибки й приземляйся на колесо після трюків, щоб набрати швидкість, випередити Бронсона й зарахувати Dragster рівня Bronze.",
+      "playUrl": "https://www.videogamemanual.com/snes/Uniracers%20%28USA%29.pdf",
+      "linkLabelEn": "Read the North American SNES manual",
+      "linkLabelUk": "Прочитати північноамериканський посібник SNES"
+    },
+    "GAME-0827": {
+      "titleUk": "Казка рибалки",
+      "summaryEn": "Put the shell in the miniature cabin, take the fitting key from the enlarged shell and unlock the ordinary door.",
+      "summaryUk": "Поклади мушлю в макет каюти, дістань придатний ключ зі збільшеної мушлі й відчини двері звичайної каюти.",
+      "playUrl": "https://www.meta.com/experiences/a-fishermans-tale/2299967930057156/",
+      "linkLabelEn": "View the game on the Quest store",
+      "linkLabelUk": "Переглянути гру в крамниці Quest"
+    },
+    "GAME-0828": {
+      "titleUk": "Сімен",
+      "summaryEn": "Grip one pellet in the storage matrix, switch back while holding it and release it into the aquarium.",
+      "summaryUk": "Візьми гранулу в сховищі, повернися до акваріума із затиснутими кнопками й відпусти її у воду.",
+      "playUrl": "https://www.digitpress.com/library/manuals/dreamcast/seaman.pdf",
+      "linkLabelEn": "Read the original Dreamcast manual",
+      "linkLabelUk": "Прочитати оригінальний посібник Dreamcast"
+    },
+    "GAME-0829": {
+      "titleUk": "Бунтівний принц Персії",
+      "summaryEn": "Launch a loose rock over the spike pit to break the guard’s aura. Jump across to finish the fight and take the Ruined Aqueduct exit.",
+      "summaryUk": "Ударом ноги спрямуй камінь через яму із шипами, щоб збити ауру ворога. Перестрибни яму, заверши бій і вийди до Зруйнованого акведука.",
+      "playUrl": "https://www.xbox.com/en-US/games/store/the-rogue-prince-of-persia/9P7M1VCXKQVD",
+      "linkLabelEn": "View the game on the Xbox store",
+      "linkLabelUk": "Переглянути гру в крамниці Xbox"
+    },
+    "GAME-0830": {
+      "summaryEn": "Reacquire the smuggler’s truck over the Devorr streets, switch weapons and finish the pursuit. Check the interception in the first mission’s debrief.",
+      "summaryUk": "Знову вибери вантажівку контрабандиста над вулицями Деворра, перемкни зброю й заверши погоню. Перевір результат перехоплення у звіті першої місії.",
+      "playUrl": "https://www.psxpaldb.com/variants/g-police/00082-uk-original-full-jewel-pal-hologram-a/",
+      "linkLabelEn": "View the original UK PAL edition",
+      "linkLabelUk": "Переглянути британське PAL-видання"
+    },
+    "GAME-0831": {
+      "titleUk": "Кавові розмови",
+      "summaryEn": "Pick green tea first and milk twice. Brew the latte, optionally add a foam mark and serve the cup to read Baileys’s response.",
+      "summaryUk": "Спочатку вибери зелений чай, а потім двічі молоко. Приготуй лате, за бажанням зроби малюнок із піни й подай чашку, щоб прочитати відповідь Бейліса.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Coffee-Talk-1707809.html?nsuid=70010000019678",
+      "linkLabelEn": "View the game on Nintendo eShop",
+      "linkLabelUk": "Переглянути гру в Nintendo eShop"
+    },
+    "GAME-0832": {
+      "titleUk": "Ультіма: Стігійська безодня",
+      "summaryEn": "The red key unlocks the door while it stays closed. Use the door separately, then cross the threshold with the key still in your inventory.",
+      "summaryUk": "Червоний ключ відмикає замок, а двері лишаються зачиненими. Відчини їх окремою дією й пройди далі з ключем в інвентарі.",
+      "playUrl": "https://www.gog.com/en/game/ultima_underworld_1",
+      "linkLabelEn": "View the DOS edition on GOG",
+      "linkLabelUk": "Переглянути DOS-видання в GOG"
+    },
+    "GAME-0833": {
+      "summaryEn": "Use high and low punches as notes reach the shared line. See Good and Perfect judgements while the opening streak reaches six.",
+      "summaryUk": "Виконуй верхні й нижні удари, коли ноти підходять до спільної лінії удару. Стеж за оцінками Good і Perfect, поки серія зростає до шести влучань.",
+      "playUrl": "https://store.playstation.com/en-us/product/UP3639-PPSA21262_00-0702192039072195",
+      "linkLabelEn": "View the game on PlayStation Store",
+      "linkLabelUk": "Переглянути гру в PlayStation Store"
+    },
+    "GAME-0834": {
+      "titleUk": "Пожежники",
+      "summaryEn": "Aim the hose forward for taller flames or down for low fire. Follow the detector and let Danny rescue the first injured survivor.",
+      "summaryUk": "Спрямовуй струмінь уперед на високе полум’я або вниз на низький вогонь. Іди за сигналом детектора й дай Денні врятувати першого пораненого.",
+      "playUrl": "https://snescentral.com/article.php?id=0829",
+      "linkLabelEn": "View the PAL SNES cartridge",
+      "linkLabelUk": "Переглянути картридж PAL SNES"
+    },
+    "GAME-0835": {
+      "titleUk": "Фретлес: Гнів Ріффсона",
+      "summaryEn": "Arrange up to three riffs and time the guitar strikes and blocks against the first Percushroom.",
+      "summaryUk": "Склади чергу з трьох рифів або менше та вчасно атакуй і блокуй удари першого гриба-барабанщика.",
+      "playUrl": "https://store.steampowered.com/app/2429050/Fretless_-_The_Wrath_of_Riffson/",
+      "linkLabelEn": "View the game on Steam",
+      "linkLabelUk": "Переглянути гру в Steam"
+    },
+    "GAME-0836": {
+      "titleUk": "Сяйво Святого Ковчега",
+      "summaryEn": "Find Muran in a mine recess and time her first strike to the enemy’s arrival before choosing the party’s commands.",
+      "summaryUk": "Знайди Муран у заглибині шахти й пошли її вчасно в перший удар, перш ніж обирати команди загону.",
+      "playUrl": "https://www.satakore.com/sega-saturn-game%2C%2C81306%2C%2CShining-the-Holy-Ark-USA.html",
+      "linkLabelEn": "View the North American edition",
+      "linkLabelUk": "Переглянути північноамериканське видання"
+    },
+    "GAME-0837": {
+      "titleUk": "Загублені у випадковості: Вічний кубик",
+      "summaryEn": "Throw Fortune to damage a group, then fight with the sword and a charged card while you work your way back to the landed die.",
+      "summaryUk": "Кинь Фортуну, щоб завдати шкоди групі ворогів. Бийся мечем і використовуй заряд карти, поки повертаєшся по кубик.",
+      "playUrl": "https://www.xbox.com/en-US/games/store/game/9n72g399183f",
+      "linkLabelEn": "View the game on Xbox",
+      "linkLabelUk": "Переглянути гру в магазині Xbox"
+    },
+    "GAME-0838": {
+      "titleUk": "Зоряний контроль II",
+      "summaryEn": "Survey Mercury, collect minerals with the lander and bring its cargo and surviving crew back to orbit.",
+      "summaryUk": "Проскануй Меркурій, збери мінерали посадковим модулем і поверни вантаж та вцілілий екіпаж на орбіту.",
+      "playUrl": "https://www.digitpress.com/library/manuals/3do/star_control_2.pdf",
+      "linkLabelEn": "Read the 3DO manual",
+      "linkLabelUk": "Прочитати посібник для 3DO"
+    },
+    "GAME-0839": {
+      "titleUk": "Минуле всередині",
+      "summaryEn": "Pass the letter’s year to Future, then return the revealed grid pattern to open the box in Past.",
+      "summaryUk": "Передай рік із листа в Майбутнє, а отриманий візерунок — у Минуле, щоб відкрити скриньку.",
+      "playUrl": "https://apps.apple.com/us/app/the-past-within/id1642601792",
+      "linkLabelEn": "View the game on the App Store",
+      "linkLabelUk": "Переглянути гру в App Store"
+    },
+    "GAME-0840": {
+      "titleUk": "Гаррі з молотом",
+      "summaryEn": "Clear the street with a mallet and send the supervisor’s sacks back to earn the first stage’s time bonus.",
+      "summaryUk": "Розчисть вулицю молотом і відбий мішки бригадира, щоб завершити перший етап і отримати бонус за час.",
+      "playUrl": "https://flyers.arcade-museum.com/videogames/show/4058",
+      "linkLabelEn": "Read the original Irem flyer",
+      "linkLabelUk": "Прочитати оригінальний проспект Irem"
+    },
+    "GAME-0841": {
+      "titleUk": "Езотеричний відплив",
+      "summaryEn": "Follow the Cleric’s inner voices and choose a reply unlocked by Dexterity to gain experience in the opening conversation.",
+      "summaryUk": "Прислухайся до внутрішніх голосів Клірика й вибери репліку, відкриту Спритністю, щоб отримати досвід у першій розмові.",
+      "playUrl": "https://store.steampowered.com/app/2057760/Esoteric_Ebb/",
+      "linkLabelEn": "View the game on Steam",
+      "linkLabelUk": "Переглянути гру в Steam"
+    },
+    "GAME-0842": {
+      "titleUk": "Чарівна куля",
+      "summaryEn": "Upgrade the bouncing ball, then steer Catelite to falling red pigment and restore the first shade of Level 1.",
+      "summaryUk": "Поліпшуй керування кулею, а тоді спрямуй Кателіта до червоних крапель і віднови перший відтінок на рівні.",
+      "playUrl": "https://www.gamebox64.com/game/wizball-ocean-tape/scans/instructions",
+      "linkLabelEn": "Read the original Ocean instructions",
+      "linkLabelUk": "Прочитати оригінальний посібник Ocean"
+    },
+    "GAME-0843": {
+      "titleUk": "Металевий Едем",
+      "summaryEn": "Rip a core from one robot, then throw it into a group or consume it to prepare a punch against armour.",
+      "summaryUk": "Вилучи ядро з робота, кинь його в групу або поглинь, щоб підготувати удар по броні.",
+      "playUrl": "https://www.xbox.com/en-us/games/store/metal-eden/9PP1WHRP17BK",
+      "linkLabelEn": "View the game on Xbox",
+      "linkLabelUk": "Переглянути гру в крамниці Xbox"
+    },
+    "GAME-0844": {
+      "titleUk": "Гольф майстрів 3",
+      "summaryEn": "Time power and impact on Aloha Beach’s first hole, then read the slope, putt and check the score against par.",
+      "summaryUk": "Задай силу й момент удару на першій лунці Aloha Beach. Потім врахуй схил гріну, виконай пат і звір рахунок із паром.",
+      "playUrl": "https://sony.mediaroom.com/2002-03-12-Hot-Shots-Golf-3-Tees-Up-a-Hole-in-One-on-PlayStation-2",
+      "linkLabelEn": "Read Sony’s launch announcement",
+      "linkLabelUk": "Прочитати оголошення Sony про вихід гри"
+    },
+    "GAME-0845": {
+      "titleUk": "Марс після опівночі",
+      "summaryEn": "Crank open the inspection shutter, admit fitting visitors and clear the refreshment table before settling the opening meeting.",
+      "summaryUk": "Підніми оглядовий люк ручкою, запроси гостей за правилами й наведи лад на столі до завершення першої зустрічі.",
+      "playUrl": "https://play.date/games/mars-after-midnight/",
+      "linkLabelEn": "View the game in Playdate Catalog",
+      "linkLabelUk": "Переглянути гру в каталозі Playdate"
+    },
+    "GAME-0846": {
+      "titleUk": "Заєць Джаз 2",
+      "summaryEn": "Guide Jazz through Dungeon Dilemma: break a marked floor cap, bounce from the spring below and steer to the first dungeon exit.",
+      "summaryUk": "Проведи Джаза підземеллям. Пробий позначений блок у підлозі, відскочи від пружини під ним і дістанься виходу.",
+      "playUrl": "https://www.gog.com/en/game/jazz_jackrabbit_2_collection",
+      "linkLabelEn": "View the later collection on GOG",
+      "linkLabelUk": "Переглянути пізніше видання на GOG"
+    },
+    "GAME-0847": {
+      "titleUk": "Лодлонавт",
+      "summaryEn": "Collect litter in Home Cove and sort it into the matching recyclers. Get fifteen pieces accepted to finish the lesson.",
+      "summaryUk": "Збери сміття в Домашній бухті й розсортуй його між відповідними роботами. Здай п’ятнадцять предметів, щоб завершити навчання.",
+      "playUrl": "https://store.steampowered.com/app/1644940/Loddlenaut/",
+      "linkLabelEn": "View the game on Steam",
+      "linkLabelUk": "Переглянути гру в Steam"
+    },
+    "GAME-0848": {
+      "titleUk": "Пінбол із покемонами",
+      "summaryEn": "On the Red Field, uncover Pidgey at the upper bumpers, prepare the catch and make one more hit before the clock runs out.",
+      "summaryUk": "На Червоному столі відкрий Піджі ударами по верхніх бамперах. Підготуй упіймання й завдай ще одного удару до кінця відліку.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Game-Boy/Pokemon-Pinball-266087.html",
+      "linkLabelEn": "View the original game overview at Nintendo",
+      "linkLabelUk": "Переглянути огляд оригінальної гри на сайті Nintendo"
+    },
+    "GAME-0849": {
+      "titleUk": "Прокляття русалки",
+      "summaryEn": "Return to the early dive with a new direction from the Storyteller. Find the marked opening and reach the encounter beyond it.",
+      "summaryUk": "Повернися до першого занурення з новою підказкою Оповідача. Знайди позначене провалля й дістанься окремої сюжетної зустрічі.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/PARANORMASIGHT-The-Mermaid-s-Curse-3016608.html",
+      "linkLabelEn": "View the game on Nintendo eShop",
+      "linkLabelUk": "Переглянути гру в Nintendo eShop"
+    },
+    "GAME-0850": {
+      "summaryEn": "Pause the scene in Showdown. Give each of Cooper’s two slots a target and commit both choices to free McCoy.",
+      "summaryUk": "Призупини сцену в режимі Showdown. Признач ціль кожному з двох слотів Купера й виконай обидві дії разом, щоб звільнити Маккоя.",
+      "playUrl": "https://www.xbox.com/en-US/games/store/desperados-iii/brrc2x2gqgc7",
+      "linkLabelEn": "View the game on Xbox Store",
+      "linkLabelUk": "Переглянути гру в Xbox Store"
+    },
+    "GAME-0851": {
+      "summaryEn": "Drive the opening lap of Big Forest. Extend the race clock at each marked checkpoint and carry your recorded first lap into Lap 2.",
+      "summaryUk": "Проїдь перше коло Big Forest. Поповнюй запас часу на позначених контрольних точках і почни друге коло з уже зафіксованим результатом першого.",
+      "playUrl": "https://www.sega.jp/history/arcade/topics/6512/index.html",
+      "linkLabelEn": "View SEGA’s arcade history",
+      "linkLabelUk": "Переглянути історію аркадних ігор SEGA"
+    },
+    "GAME-0852": {
+      "summaryEn": "Check which argument Tiq will answer, play cards to protect Sal’s core or press his, then follow his disclosure to the buried-goods marker.",
+      "summaryUk": "Звір, на який аргумент Тік відповість. Зіграй карти, щоб захистити основний аргумент Сал або послабити аргумент Тіка. Після його підказки на мапі з’явиться місце зі схованим товаром.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Griftlands-1864803.html",
+      "linkLabelEn": "View the game on Nintendo eShop",
+      "linkLabelUk": "Переглянути гру в Nintendo eShop"
+    },
+    "GAME-0853": {
+      "titleUk": "Шенму II",
+      "summaryEn": "Read Wong’s sketch in Aberdeen and again in Green Market, follow the streets to the Come Over Guest House and enter your assigned room after check-in.",
+      "summaryUk": "Звірся зі схемою Вонґа в Абердині й ще раз у кварталі Зеленого ринку. Дійди до Come Over Guest House, отримай ключ і зайди до своєї кімнати.",
+      "playUrl": "https://store.steampowered.com/app/758330/Shenmue_I__II/",
+      "linkLabelEn": "View Shenmue I & II on Steam (later re-release) ↗",
+      "linkLabelUk": "Переглянути Shenmue I & II у Steam (пізніше перевидання) ↗"
+    },
+    "GAME-0854": {
+      "titleUk": "Самотні гори: Лижники",
+      "summaryEn": "Ski to the finish past rocks and ledges. After a fall, retry the section with the checkpoint time restored and the crash still counted.",
+      "summaryUk": "Спускайся до фінішу поміж камінням і виступами. Після падіння повтори ділянку. Час відновиться до контрольної точки, а падіння залишиться в лічильнику.",
+      "playUrl": "https://www.xbox.com/en-us/games/store/lonely-mountains-snow-riders/9PF3MC3V9Q27",
+      "linkLabelEn": "View the game in the Xbox store ↗",
+      "linkLabelUk": "Переглянути гру в магазині Xbox ↗"
+    },
+    "GAME-0855": {
+      "titleUk": "Неймовірна криза",
+      "summaryEn": "Press each arrow or button at the rhythm mark. Keep Taneo’s stress below the failure line, then switch to rapid cross presses for the two spins.",
+      "summaryUk": "Натискай показаний напрямок або кнопку біля позначки ритму. Стеж за стресом Танео, а у двох вставках з обертанням швидко натискай кнопку з хрестиком.",
+      "playUrl": "https://www.playstation.com/en-us/playstation-history/1994-ps-one/",
+      "linkLabelEn": "Read the official PlayStation history ↗",
+      "linkLabelUk": "Переглянути офіційну історію PlayStation ↗"
+    },
+    "GAME-0856": {
+      "titleUk": "Числові головоломки: Сумбріска",
+      "summaryEn": "Flip one bridge to swap its end values. Use the effect on both islands to make every sum match its target.",
+      "summaryUk": "Переверни міст, щоб його числа помінялися місцями. Враховуй зміну на обох островах, доки всі суми не збігатимуться з цілями.",
+      "playUrl": "https://apps.apple.com/us/app/number-puzzles-sumbriska/id6829238551",
+      "linkLabelEn": "View on the App Store ↗",
+      "linkLabelUk": "Переглянути в App Store ↗"
+    },
+    "GAME-0857": {
+      "titleUk": "Найманці",
+      "summaryEn": "Guide all four mercenaries to the exit. Read each pane to see who has left and who still needs a route.",
+      "summaryUk": "Виведи всіх чотирьох найманців. За їхніми вікнами видно, хто вже вийшов, а кому ще треба знайти шлях.",
+      "playUrl": "https://www.mocagh.org/miscgame/hiredguns-rules.pdf",
+      "linkLabelEn": "Read the original control guide ↗",
+      "linkLabelUk": "Прочитати оригінальний посібник із керування ↗"
+    },
+    "GAME-0858": {
+      "titleUk": "Крила Theve",
+      "summaryEn": "Find the marked reconnaissance aircraft among its escorts. Its destruction completes Jokers Wild and opens the next mission.",
+      "summaryUk": "Знайди позначений літак-розвідник серед винищувачів супроводу. Його знищення завершує Jokers Wild і відкриває наступну місію.",
+      "playUrl": "https://store.steampowered.com/app/2288340/",
+      "linkLabelEn": "View on Steam ↗",
+      "linkLabelUk": "Переглянути у Steam ↗"
+    },
+    "GAME-0859": {
+      "titleUk": "Біллі Гетчер і велетенське яйце",
+      "summaryEn": "Roll the golden egg over fruit until it gives a distinct glow. Hatch it to bring daylight back, then claim the emblem.",
+      "summaryUk": "Коти золоте яйце по фруктах, доки воно не засяє. Допоможи старійшині вилупитися, поверни день і забери емблему.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-GameCube/Billy-Hatcher-and-the-Giant-Egg-267796.html",
+      "linkLabelEn": "View the official Nintendo game page ↗",
+      "linkLabelUk": "Переглянути офіційну сторінку гри Nintendo ↗"
+    },
+    "GAME-0860": {
+      "titleUk": "Белла й Пан",
+      "summaryEn": "Choose 7 for 6 + 1 to move along the trail. Open a worked explanation when needed, then return to the same question.",
+      "summaryUk": "Обери 7 у задачі 6 + 1, щоб рушити далі стежкою. За потреби відкрий пояснення й повернися до того самого запитання.",
+      "playUrl": "https://apps.apple.com/us/app/bella-and-pan/id6795701835",
+      "linkLabelEn": "View on the App Store ↗",
+      "linkLabelUk": "Переглянути в App Store ↗"
+    },
+    "GAME-0861": {
+      "titleUk": "Злодій II: Доба металу",
+      "summaryEn": "Darken the doorway and read the patrol before crossing. Signal Basso only after preparing the route, then get out with both allies.",
+      "summaryUk": "Загаси смолоскип і простеж за вартою перед переходом. Коли шлях готовий, подай Бассо сигнал і вийди разом із ним та Дженівір.",
+      "playUrl": "https://store.steampowered.com/app/211740/Thief_II_The_Metal_Age/",
+      "linkLabelEn": "View on Steam ↗",
+      "linkLabelUk": "Переглянути у Steam ↗"
+    },
+    "GAME-0862": {
+      "titleUk": "Ремонт будинків 2",
+      "summaryEn": "Bag the litter and check the remaining count. Put the filled bag in the bin, then choose when to finish the job.",
+      "summaryUk": "Збери сміття в мішок і перевір залишок. Викинь повний мішок у бак, а тоді виріши, коли завершити замовлення.",
+      "playUrl": "https://store.playstation.com/en-us/product/UP5167-PPSA11332_00-HOUSEFLIPPER02US",
+      "linkLabelEn": "View on PlayStation Store ↗",
+      "linkLabelUk": "Переглянути в PlayStation Store ↗"
+    },
+    "GAME-0863": {
+      "titleUk": "Містер Бурильник",
+      "summaryEn": "In the first level of the Game Boy Color 2500ft Challenge, drill a connected patch to open space, move out of the way of falling blocks, collect air capsules and break the level block to pass 500 ft into Level 2.",
+      "summaryUk": "На першому рівні випробування «2500ft Challenge» для Game Boy Color пробурюй з’єднані групи блоків, щоб відкрити прохід, уникай падіння блоків і підбирай капсули з повітрям. Пробий блок на межі рівня, щоб пройти позначку 500 футів і перейти на другий рівень.",
+      "playUrl": "https://lib.msu.edu/rovi_game/12008",
+      "linkLabelEn": "View the Game Boy Color catalogue record ↗",
+      "linkLabelUk": "Переглянути запис про гру для Game Boy Color ↗"
+    },
+    "GAME-0864": {
+      "titleUk": "Зоряні війни: рота «Нуль»",
+      "summaryEn": "On the Serolonis landing pad, confirm Aurelio’s move to the crane console. The crane shifts the cargo, a scripted attack removes Aurelio, and a damaging shot by Hawks raises the squad’s Advantage and opens Trick’s next objective.",
+      "summaryUk": "На посадковому майданчику Серолоніса підтвердь рух Ауреліо до пульта крана. Кран переміщує вантаж, сценарна атака виводить Ауреліо із загону, а постріл Гокса, що завдає шкоди, додає спільну перевагу й відкриває наступну ціль для Тріка.",
+      "playUrl": "https://store.playstation.com/en-us/product/UP0006-PPSA18054_00-BRUNOSTANDGAME00",
+      "linkLabelEn": "View the Standard Edition on PlayStation Store ↗",
+      "linkLabelUk": "Переглянути стандартне видання в PlayStation Store ↗"
+    },
+    "GAME-0865": {
+      "titleUk": "Ритмічний рай: Лихоманка",
+      "summaryEn": "In the Wii game Hole in One, read the small monkey’s or mandrill’s cue and press A as the ball reaches the golfer. Follow the ball’s result, then finish the song for a grade that determines whether the next game opens.",
+      "summaryUk": "У вправі «Hole in One» для Wii розпізнай сигнал мавпочки або мандрила й натисни A, коли м’яч долетить до гольфіста. Стеж за результатом удару й дограй композицію до кінця. Від підсумкової оцінки залежить, чи відкриється наступна гра.",
+      "playUrl": "https://iwataasks.nintendo.com/interviews/wii/rhythmheavenfever/0/0/",
+      "linkLabelEn": "Read Nintendo’s developer interview ↗",
+      "linkLabelUk": "Прочитати інтерв’ю Nintendo з розробниками ↗"
+    },
+    "GAME-0866": {
+      "titleUk": "Полоскання рота",
+      "summaryEn": "Shine the scanner on the sign beside the locked cargo hatch. Enter the revealed digits on the separate keypad, open the way and step inside to reach an earlier scene.",
+      "summaryUk": "Спрямуй сканер на табличку біля замкненого вантажного люка. Введи прочитані цифри на окремій клавіатурі, дочекайся відкриття проходу й зайди всередину. Гра перенесе тебе до ранішої сцени.",
+      "playUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Mouthwashing-3225542.html?nsuid=70010000095446",
+      "linkLabelEn": "View on Nintendo eShop ↗",
+      "linkLabelUk": "Переглянути в Nintendo eShop ↗"
+    },
+    "GAME-0867": {
+      "titleUk": "Хроніки пароботів",
+      "summaryEn": "Steer the first Trotmobile with both sticks. Lift the boulder when the red marker appears, drive through the cleared beach path and confirm the trip to Egret Brook.",
+      "summaryUk": "Керуй першим тротмобілем двома стіками. Коли з’явиться червона позначка, підніми валун, проїдь звільненим шляхом із пляжу й підтвердь переїзд до Егрет-Брук.",
+      "playUrl": "https://steambot-chronicles.com/manual?page=4",
+      "linkLabelEn": "Read the original US instruction manual ↗",
+      "linkLabelUk": "Прочитати оригінальний посібник ↗"
+    },
+    "GAME-0868": {
+      "titleUk": "Фольклор",
+      "summaryEn": "Weaken two creatures until their Ids glow pink-red. Hold R1 to link them, then pull once with SIXAXIS to capture both and earn a joint experience bonus.",
+      "summaryUk": "Послаб двох істот до появи рожево-червоних духів. Утримуй R1, щоб причепити обох, і одним ривком контролера SIXAXIS захопи їх та отримай бонус до досвіду.",
+      "playUrl": "https://sony.mediaroom.com/2007-10-09-Folklore-Delivers-the-Perfect-Blend-of-Mystery-and-Adventure-on-PLAYSTATION-3-PS3",
+      "linkLabelEn": "Read Sony’s original release announcement ↗",
+      "linkLabelUk": "Прочитати оголошення Sony про випуск ↗"
+    },
+    "GAME-0869": {
+      "titleUk": "Кобальтове ядро",
+      "summaryEn": "Play Basic Dodge to gain an Evade point, then spend it to shift the whole ship one column right. End Turn and watch the forecast cannon fire through empty space.",
+      "summaryUk": "Зіграй «Basic Dodge», щоб отримати очко ухилення. Витрать його окремою командою, щоб зсунути весь корабель на один стовпець праворуч. Заверши хід: гармата вистрілить у позначений стовпець і промахнеться.",
+      "playUrl": "https://www.nintendo.com/en-ca/store/products/cobalt-core-switch/",
+      "linkLabelEn": "Open Cobalt Core on Nintendo eShop ↗",
+      "linkLabelUk": "Відкрити Cobalt Core у Nintendo eShop ↗"
+    },
+    "GAME-0870": {
+      "titleUk": "Рокет: робот на колесах",
+      "summaryEn": "Turn a sheep into a foothold: aim at the vines low enough to jump onto it. Climb to the top, jump into the HoverSplat and drive it off the pedestal.",
+      "summaryUk": "Перетвори вівцю на сходинку: прицілься в плющ досить низько, щоб застрибнути на неї. Піднімися на п’єдестал, застрибни в HoverSplat і з’їдь униз.",
+      "playUrl": "https://manuals.plus/m/dc78f76f5f2ea4a46318ef69ce79e54cf496fdbd11f6c2a2d828b2196262bd91.pdf#page=6",
+      "linkLabelEn": "Read the Nintendo 64 booklet ↗",
+      "linkLabelUk": "Посібник Nintendo 64 ↗"
+    },
+    "GAME-0871": {
+      "titleUk": "Маллет Медджек",
+      "summaryEn": "Start with ten seconds of life. Drop a robot for two more, use the finisher or soda for a bigger refill, and jump the last step to reach the checkpoint before zero.",
+      "summaryUk": "Почни з десятьма секундами життя. Знищ робота заради ще двох секунд, поповни запас добиванням або напоєм і перестрибни останній уступ, щоб устигнути до контрольної точки.",
+      "playUrl": "https://www.xbox.com/en-US/games/store/mullet-madjack/9PG8TV30NN9H",
+      "linkLabelEn": "Open MULLET MADJACK on Xbox ↗",
+      "linkLabelUk": "Відкрити MULLET MADJACK на Xbox ↗"
+    },
+    "GAME-0872": {
+      "titleUk": "Леді Сіа",
+      "summaryEn": "Climb to the chained griffin and ride it out of The Castle. Each prisoner freed contributes five points, and the exit accepts a clear even with no human rescues.",
+      "summaryUk": "Піднімися до прикутого грифона й залиш замок верхи на ньому. Кожен звільнений бранець дає п’ять балів. Вихід зараховується навіть без порятунку людей.",
+      "playUrl": "https://findmymanual.org/api/manuals/1111/file",
+      "linkLabelEn": "Read the instruction booklet ↗",
+      "linkLabelUk": "Читати посібник ↗"
+    },
+    "GAME-0873": {
+      "titleUk": "Убий принцесу: Повне видання",
+      "summaryEn": "Go downstairs without the blade and try to free the Princess. The rescue and resistance sequence leads back to the woodland path in Chapter II: The Damsel, with a new voice.",
+      "summaryUk": "Спустися до підвалу без клинка й спробуй звільнити принцесу. Спроба порятунку й опір повертають героя на лісову стежку в розділі «II. Панна», де лунає новий голос.",
+      "playUrl": "https://store.playstation.com/en-us/concept/10011143",
+      "linkLabelEn": "Open in PlayStation Store ↗",
+      "linkLabelUk": "Відкрити в PlayStation Store ↗"
+    },
+    "GAME-0874": {
+      "titleUk": "Моторшторм: Арктичний край",
+      "summaryEn": "Race ten entrants over two laps of Snowgod Canyon. Boost heats the engine, but deep snow cools it and turns the gauge blue. Read the surface and the gauge together to plan the next burst.",
+      "summaryUk": "Позмагайся з дев’ятьма суперниками на двох колах каньйону Снігового Бога. Прискорення нагріває двигун, а глибокий сніг охолоджує його й забарвлює індикатор у блакитний. Стеж і за покриттям, і за індикатором, щоб вибрати мить для наступного прискорення.",
+      "playUrl": "https://blog.playstation.com/2009/08/27/motorstorm-arctic-edge-lunatics-unite-on-psp-september-29/",
+      "linkLabelEn": "Read the PlayStation release announcement ↗",
+      "linkLabelUk": "Читати оголошення PlayStation про випуск ↗"
+    },
+    "GAME-0875": {
+      "titleUk": "Упорядниця: пригода з головоломками",
+      "summaryEn": "Jemma’s steps shift the movable things in her line. Bring a flowerpot from outside, slide it onto the foyer plate, and cross the passage that stays open while the pot holds the plate down.",
+      "summaryUk": "Разом із Джеммою зсуваються рухомі предмети в її ряду чи стовпці. Перемісти вазон із вулиці на плиту в передпокої й пройди далі, поки він тримає прохід відкритим.",
+      "playUrl": "https://apps.apple.com/us/app/arranger-netflix/id6450325217",
+      "linkLabelEn": "Open the Netflix edition in the App Store ↗",
+      "linkLabelUk": "Відкрити видання Netflix в App Store ↗"
+    },
+    "GAME-0876": {
+      "titleUk": "Металеві руки: Збій у системі",
+      "summaryEn": "Aim at a Mil robot’s data port until the green lock appears. Fire the Control Tether to take over the robot, use its weapon in the lab, then return to Glitch.",
+      "summaryUk": "Наведи трос керування на роз’єм робота Міл і дочекайся зеленого сигналу. Вистріль тросом, перехопи керування роботом і скористайся його зброєю в лабораторії. Потім повернися до Ґлітча.",
+      "playUrl": "https://vgpavilion.com/releases/2003/xbox/us/metal-arms-glitch-in-the-system/",
+      "linkLabelEn": "See the original Xbox release ↗",
+      "linkLabelUk": "Переглянути видання для оригінального Xbox ↗"
+    },
+    "GAME-0877": {
+      "titleUk": "Норко",
+      "summaryEn": "Duck’s answer adds a clue to Kay’s mind map. Read Blue’s thought about the mausoleum, then select the new destination on the separate world map.",
+      "summaryUk": "Відповідь Дака додає зачіпку до мапи думок Кей. Прочитай думку про Блу та мавзолей, а потім вибери новий пункт призначення на окремій мапі світу.",
+      "playUrl": "https://www.xbox.com/en-US/games/store/norco/9NZFZXDRZQLR",
+      "linkLabelEn": "Open NORCO on Xbox ↗",
+      "linkLabelUk": "Відкрити NORCO у крамниці Xbox ↗"
+    },
+    "GAME-0878": {
+      "titleUk": "Репер Параппа 2",
+      "summaryEn": "Answer the instructor’s sample with timed button presses. The current reply stays in the lower row as the next call appears above it. Keep a Good rating through the kitchen song to reach Stage 2.",
+      "summaryUk": "Відповідай на фразу наставника натисканнями в такт. Поточна відповідь лишається в нижньому рядку, а зверху вже з’являється наступна фраза. Заверши пісню на кухні з оцінкою «Добре», щоб перейти до другого етапу.",
+      "playUrl": "https://sony.mediaroom.com/2002-01-22-The-Creators-of-the-Music-Videogame-Genre-Return-With-Parappa-the-Rapper-2-Exclusively-on-PlayStation-2",
+      "linkLabelEn": "Read the original PlayStation 2 release announcement ↗",
+      "linkLabelUk": "Прочитати повідомлення про випуск для PlayStation 2 ↗"
+    },
+    "GAME-0879": {
+      "titleUk": "Фелвідек",
+      "summaryEn": "Choose each ally’s move before the round begins. Try Halfswording with Pavol and a basic attack on the same target with Matej. After the victory, the armorer offers to trade.",
+      "summaryUk": "Обери дію кожного союзника до початку раунду. Спрямуй особливий прийом Павола й звичайну атаку Матея проти однієї цілі. Після перемоги зброяр запропонує торгівлю.",
+      "playUrl": "https://store.steampowered.com/app/2299900/Felvidek/",
+      "linkLabelEn": "Open Felvidek on Steam ↗",
+      "linkLabelUk": "Відкрити Felvidek у Steam ↗"
+    },
+    "GAME-0880": {
+      "titleUk": "Воєнне божевілля",
+      "summaryEn": "On REVOLT, nearby allied formations can strengthen a tank attack by the bridge. In the recorded battle, a Charlie infantry group captures the prison camp while one opposing formation is still on the map.",
+      "summaryUk": "На карті «Повстання» сусідні загони можуть посилити атаку танків біля мосту. У записаному бою піхотний загін «Чарлі» захоплює табір полонених, поки на карті ще є один ворожий загін.",
+      "playUrl": "https://www.konami.com/games/pcemini/lineup/jp/en/",
+      "linkLabelEn": "See the official Military Madness line-up ↗",
+      "linkLabelUk": "Переглянути Military Madness у каталозі Konami ↗"
+    },
+    "GAME-0881": {
+      "titleUk": "Останній годинникар",
+      "summaryEn": "Record a reach, grip and release. A gardener repeats those movements on fruit that is actually within reach. A separate lever processes the loaded fruit into juice for the room selector.",
+      "summaryUk": "Запиши, як простягаєш руку, береш плід і відпускаєш його. Садівник повторює рухи й може взяти плід, тільки якщо той є поруч. Важіль переробляє завантажені плоди на сік для оплати доступу до кімнат.",
+      "playUrl": "https://www.meta.com/experiences/the-last-clockwinder/4837365566303714/",
+      "linkLabelEn": "Open The Last Clockwinder on Meta Quest ↗",
+      "linkLabelUk": "Переглянути The Last Clockwinder у крамниці Meta Quest ↗"
+    },
+    "GAME-0882": {
+      "titleUk": "Криза динозаврів 2",
+      "summaryEn": "Dylan keeps the shotgun ready as new raptors approach. Defeats in quick succession add points he can spend. At the exit ladder the game separately rewards enough defeats without taking damage.",
+      "summaryUk": "Ділан тримає дробовик напоготові, поки наближаються нові раптори. Перемоги поспіль дають додаткові очки для покупок. Біля вихідної драбини гра окремо винагороджує за достатню кількість перемог без ушкоджень.",
+      "playUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA38465_00-CLASSICDINO20001",
+      "linkLabelEn": "View the reissue on PlayStation Store ↗",
+      "linkLabelUk": "Відкрити перевидання в PlayStation Store ↗"
+    },
+    "GAME-0883": {
+      "titleUk": "Пригоди Мінішута",
+      "summaryEn": "Aim the ship’s new gun with the mouse or right stick while steering separately. Break enough of the dark growth to clear the passage, then guide the ship through the cave mouth into the settlement.",
+      "summaryUk": "Наводь нову гармату мишею або правим стіком і керуй рухом корабля окремо. Розбий темні нарости, щоб звільнити прохід, а тоді проведи корабель через вихід із печери до поселення.",
+      "playUrl": "https://store.steampowered.com/app/1634860/Minishoot_Adventures/",
+      "linkLabelEn": "View on Steam ↗",
+      "linkLabelUk": "Переглянути в Steam ↗"
+    },
+    "GAME-0884": {
+      "titleUk": "Попфул Мейл",
+      "summaryEn": "Switch to Tatt in Fossil Rock. Jump and fire his cane at Boney Rubbler’s head to split the mounted attacker. Watch the recovering Arms bar between passes, then walk right to the captives after victory.",
+      "summaryUk": "У Fossil Rock перемкни керування на Татта. Підстрибни й вистріли з посоха в голову Боні Раблера, щоб кінь розпався на частини. Між наскоками стеж, як відновлюється запас пострілів. Після перемоги руш праворуч до полонених.",
+      "playUrl": "https://www.sega.jp/mdmini2/soft/popful-mail.html",
+      "linkLabelEn": "View Sega’s archive for the Japanese edition ↗",
+      "linkLabelUk": "Переглянути японський випуск в архіві Sega ↗"
+    },
+    "GAME-0885": {
+      "titleUk": "Агенція маскотів «Проміс»",
+      "summaryEn": "Assign To-Fu to the first Peaceful Books job. When a doorway traps him, finish the mascot’s opening damage with matching Hero Cards. The job result then accounts for type fit and To-Fu’s share.",
+      "summaryUk": "Відправ То-Фу на першу роботу в Peaceful Books. Коли він застрягне у дверях, продовж його початкову атаку придатними картами героїв. У підсумку роботи гра врахує відповідність типу й частку То-Фу.",
+      "playUrl": "https://store.steampowered.com/app/2585830/Promise_Mascot_Agency/",
+      "linkLabelEn": "View on Steam ↗",
+      "linkLabelUk": "Переглянути в Steam ↗"
+    },
+    "GAME-0886": {
+      "titleUk": "Ліфтова операція: Повернення",
+      "summaryEn": "Use a lift to reach each of the three red doors in Red After Image. A missed visit can halt the downward route. Collect the last data and continue to the blue extraction van.",
+      "summaryUk": "Ліфтами дістанься до кожних із трьох червоних дверей у Red After Image. Пропущені двері можуть затримати спуск. Після останніх даних продовжуй рух до синього фургона евакуації.",
+      "playUrl": "https://taito.co.jp/egret2mini/title",
+      "linkLabelEn": "View Taito’s EGRET II mini catalogue ↗",
+      "linkLabelUk": "Переглянути каталог EGRET II mini від Taito ↗"
+    },
+    "GAME-0887": {
+      "titleUk": "Виганячі: Привиди Нового Едему",
+      "summaryEn": "In The Flesh Is Weak, follow a missing trapper into the mist, recover evidence of what happened, and use an object that binds the ghost to the hut. The final choice can punish the living or dismiss the dead.",
+      "summaryUk": "У справі The Flesh Is Weak вирушай у туман шукати зниклого мисливця, з’ясуй, що сталося, і знайди предмет, який прив’язує привида до хижі. Наприкінці можна покарати живого або відпустити чи вигнати духа.",
+      "playUrl": "https://store.playstation.com/en-us/product/UP4133-PPSA10054_00-NEWWORLDGAME0000/",
+      "linkLabelEn": "View on PlayStation Store ↗",
+      "linkLabelUk": "Переглянути в PlayStation Store ↗"
+    },
+    "GAME-0888": {
+      "titleUk": "Симулятор мурашиної колонії",
+      "summaryEn": "A hungry Yellow Ant eats at the source. A fed one can bring back one green ball, leaving a trail for other foragers. Enter the nest and put the food down for the colony.",
+      "summaryUk": "Голодна жовта мураха їсть на місці. Сита може принести одну зелену кульку й залишити слід для інших збирачів. Зайди до гнізда й поклади їжу для колонії.",
+      "playUrl": "https://www.digitalgamemuseum.org/collection/items/show/9",
+      "linkLabelEn": "View the boxed edition at the Digital Game Museum ↗",
+      "linkLabelUk": "Переглянути коробкове видання в Digital Game Museum ↗"
     }
   }
 }

@@ -18943,6 +18943,1375 @@
       "reviewed": "2026-12-02",
       "noteEn": "Defining genes cover planting, the transition from hybrid egg to harvest, infusion and service. Structural genes explain operations and cues. Supporting genes cover movement, items and dialogue.",
       "noteUk": "Основні гени охоплюють схему посадки, перехід від яйця до врожаю, заварювання й подачу. Структурні гени пояснюють роботу пристрою та підказок, а допоміжні охоплюють пересування, предмети й розмову."
+    },
+    "GAME-0823": {
+      "defining": [
+        "ACT-1004",
+        "SYS-2193",
+        "SYS-2194",
+        "SYS-2195"
+      ],
+      "structural": [
+        "ACT-460",
+        "CON-282",
+        "CON-604",
+        "INF-119",
+        "INF-268",
+        "INF-342",
+        "OBJ-026",
+        "SYS-798",
+        "TIM-003"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-089",
+        "ACT-161",
+        "ACT-190",
+        "ACT-436",
+        "ACT-438",
+        "SYS-215"
+      ],
+      "reviewed": "2026-12-02",
+      "noteEn": "Defining genes describe the style switch, reactive interruption, Mist and Ninjutsu stock. Structural genes explain Ki, the pressure and cues of the lesson, and the exit. Supporting genes cover movement, equipment and ordinary live fighting.",
+      "noteUk": "Основні гени описують зміну стилю, переривання атаки у відповідь, «Туман» і запас ніндзюцу. Структурні гени пояснюють кі, перебіг і підказки уроку та вихід. Допоміжні охоплюють пересування, спорядження й звичайну сутичку в реальному часі."
+    },
+    "GAME-0824": {
+      "defining": [
+        "ACT-1006",
+        "SYS-2196",
+        "OBJ-404"
+      ],
+      "structural": [
+        "CON-136",
+        "INF-711",
+        "SYS-680"
+      ],
+      "supporting": [
+        "ACT-1005"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Defining genes cover answer entry, the staged identity check and registered lead. Structural genes explain conditional discovery, available information and evidence processing. The supporting gene covers ordinary contextual command selection.",
+      "noteUk": "Основні гени описують введення відповідей, послідовну перевірку особи й зарахований доказ. Структурні пояснюють умови відкриття цілей, доступні відомості й опрацювання доказу. Допоміжний ген описує звичайний вибір контекстної команди."
+    },
+    "GAME-0825": {
+      "defining": [
+        "CON-933",
+        "INF-712"
+      ],
+      "structural": [
+        "ACT-007",
+        "CON-009",
+        "OBJ-006"
+      ],
+      "supporting": [
+        "INF-001"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Defining genes describe connected colour classes and visible conflicts. Structural genes explain assignments, givens and the valid finish. The supporting gene exposes the full decision state.",
+      "noteUk": "Основні гени описують зв’язність клітин кожного кольору й видимі порушення. Структурні пояснюють пробне заповнення, задані клітини й прийняття розв’язку. Допоміжний ген описує видимість повного стану поля."
+    },
+    "GAME-0826": {
+      "defining": [
+        "ACT-828",
+        "SYS-2197",
+        "OBJ-405"
+      ],
+      "structural": [
+        "ACT-290",
+        "ACT-308",
+        "SYS-515",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-205",
+        "INF-713",
+        "INF-208"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Defining genes explain the stunt, landing and local track pass. Structural genes cover driving, takeoff, rival and live timing. Supporting genes show the relative race state, recognised move and retained result.",
+      "noteUk": "Основні гени пояснюють трюк, приземлення й зарахування траси. Структурні описують керування, стрибок, суперника й перебіг гонки в реальному часі. Допоміжні показують розрив, розпізнаний рух і збережений результат."
+    },
+    "GAME-0827": {
+      "defining": [
+        "SYS-128",
+        "SYS-2198",
+        "CON-934"
+      ],
+      "structural": [
+        "ACT-787",
+        "SYS-127",
+        "SYS-1431"
+      ],
+      "supporting": [
+        "INF-046",
+        "OBJ-022"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Defining genes describe the change in scale, the contained key and its physical fit. Structural genes explain the tracked grab, matching placement and opened door. Supporting genes show both scales and the fixed exit.",
+      "noteUk": "Основні гени описують зміну масштабу, ключ усередині мушлі та його відповідність замку. Структурні пояснюють захоплення рукою, відповідне місце й відчинені двері. Допоміжні описують видимість обох масштабів і визначений вихід."
+    },
+    "GAME-0828": {
+      "defining": [
+        "ACT-048",
+        "CON-935"
+      ],
+      "structural": [
+        "SYS-036"
+      ],
+      "supporting": [
+        "INF-714"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "The defining decisions are how to carry one pellet and when to spend the limited stock. The pellet moves independently after release. The held indicator helps distinguish pickup from release.",
+      "noteUk": "Основні гени описують перенесення гранули та витрати обмеженого запасу. Після відпускання гранула рухається сама. Позначка предмета в руці допомагає відрізнити захоплення від відпускання."
+    },
+    "GAME-0829": {
+      "defining": [
+        "ACT-1007",
+        "CON-936",
+        "SYS-2199"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "OBJ-164"
+      ],
+      "supporting": [
+        "INF-375"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "The defining decisions use a kicked rock against a guarded enemy and a wall to gain height. The Prince crosses, follows up with the weapon and takes the exit. The protection cue marks the shift to ordinary combat.",
+      "noteUk": "Основні гени описують удар каменем по захищеному ворогу й підйом стіною. Далі Принц перестрибує яму, атакує зброєю та йде до виходу. Позначка аури показує, коли можна перейти до звичайного бою."
+    },
+    "GAME-0830": {
+      "defining": [
+        "ACT-1008",
+        "INF-715",
+        "OBJ-406"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-550"
+      ],
+      "supporting": [
+        "INF-299"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Pick the moving truck out of the street contacts, read its classification and aim the active weapon. The report verifies the mandatory interception separately from other objectives.",
+      "noteUk": "Вибери рухому вантажівку серед машин на вулиці, звір статус і прицілься з активної зброї. Звіт підтверджує перехоплення окремо від інших завдань."
+    },
+    "GAME-0831": {
+      "defining": [
+        "ACT-1009",
+        "SYS-2200",
+        "OBJ-407"
+      ],
+      "structural": [
+        "INF-716"
+      ],
+      "supporting": [
+        "INF-717",
+        "ACT-446"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Assign the recipe ingredients in order, brew the ready cup and decide when to serve it. The taste display, recipe reference and foam mark support those distinct steps.",
+      "noteUk": "Вибери інгредієнти в заданому порядку, приготуй чашку й виріши, коли її подати. Довідник, смакові шкали й малюнок із піни допомагають на різних етапах."
+    },
+    "GAME-0832": {
+      "defining": [
+        "ACT-087",
+        "SYS-1431",
+        "INF-718"
+      ],
+      "structural": [
+        "ACT-008",
+        "CON-788"
+      ],
+      "supporting": [
+        "ACT-606"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Choose the carried key, apply it to the locked door and read the result. Open the leaf separately, then walk through the cleared aperture.",
+      "noteUk": "Вибери ключ в інвентарі, застосуй його до замкнених дверей і прочитай підтвердження. Відчини двері окремою дією й пройди далі."
+    },
+    "GAME-0833": {
+      "defining": [
+        "ACT-1010",
+        "SYS-2201"
+      ],
+      "structural": [
+        "INF-719",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-720"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Prepare the high or low attack for the next note, commit it at the shared line and read the grade while later notes approach.",
+      "noteUk": "Підготуй верхній або нижній удар для наступної ноти, натисни біля спільної лінії удару й прочитай оцінку, поки наближаються інші ноти."
+    },
+    "GAME-0834": {
+      "defining": [
+        "ACT-1011",
+        "SYS-2202"
+      ],
+      "structural": [
+        "SYS-2203",
+        "INF-721"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use flame height and reach to choose a spray, follow the life detector and wait for Danny to finish the first rescue.",
+      "noteUk": "Обирай струмінь за висотою полум’я й відстанню, іди за сигналом детектора й дочекайся, поки Денні завершить перший порятунок."
+    },
+    "GAME-0835": {
+      "defining": [
+        "ACT-065",
+        "SYS-2204",
+        "SYS-358"
+      ],
+      "structural": [
+        "ACT-222",
+        "ACT-1012",
+        "SYS-2205",
+        "SYS-165"
+      ],
+      "supporting": [
+        "CON-043",
+        "INF-061",
+        "INF-142",
+        "OBJ-029",
+        "TIM-051"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Prepare a short riff arrangement against the visible intent, then time the attacks and response during their respective turns.",
+      "noteUk": "Склади коротку чергу рифів з огляду на намір ворога. Вчасно натискай під час атак і блоку у відповідні ходи."
+    },
+    "GAME-0836": {
+      "defining": [
+        "ACT-1013",
+        "CON-937",
+        "SYS-2206"
+      ],
+      "structural": [
+        "ACT-341",
+        "SYS-2208",
+        "INF-722",
+        "SYS-2207"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-019",
+        "CON-756",
+        "OBJ-029",
+        "TIM-033"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Check the recess for Muran, read the enemies’ arrival and use the matched helper before planning the normal round.",
+      "noteUk": "Оглянь заглибину, щоб знайти Муран. Визнач напрямок появи ворогів і пошли відповідного помічника перед вибором звичайних команд."
+    },
+    "GAME-0837": {
+      "defining": [
+        "ACT-1014",
+        "SYS-2209",
+        "CON-938"
+      ],
+      "structural": [
+        "ACT-1015",
+        "SYS-2210",
+        "SYS-2211",
+        "CON-269",
+        "INF-723"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-356",
+        "SYS-215",
+        "INF-119",
+        "OBJ-029",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Aim and land the die, then choose a safe route to recover it while sword hits charge the card.",
+      "noteUk": "Прицілься й кинь кубик. Обери безпечний шлях назад до нього, а ударами меча поповни заряд карти."
+    },
+    "GAME-0838": {
+      "defining": [
+        "ACT-1017",
+        "INF-724",
+        "SYS-2212"
+      ],
+      "structural": [
+        "ACT-1016",
+        "ACT-041",
+        "SYS-2213",
+        "CON-939",
+        "INF-725"
+      ],
+      "supporting": [
+        "ACT-008",
+        "SYS-037",
+        "CON-886",
+        "OBJ-021",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Survey from orbit and choose a landing. Retrieve the minerals before the remaining lander crew is lost.",
+      "noteUk": "Оглянь поверхню з орбіти й вибери посадку. Забери мінерали, поки не втрачено решту екіпажу модуля."
+    },
+    "GAME-0839": {
+      "defining": [
+        "INF-726",
+        "SYS-2214",
+        "SYS-2216"
+      ],
+      "structural": [
+        "ACT-099",
+        "SYS-2215",
+        "CON-151",
+        "CON-940"
+      ],
+      "supporting": [
+        "ACT-077",
+        "ACT-341",
+        "ACT-532",
+        "OBJ-031",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Pass clues in both directions. Confirm the opened box before retrieving the Future switch.",
+      "noteUk": "Передай підказки в обидва боки. Підтвердь відкриття скриньки, щоб забрати перемикач у Майбутньому."
+    },
+    "GAME-0840": {
+      "defining": [
+        "ACT-1018",
+        "SYS-2217",
+        "SYS-2174"
+      ],
+      "structural": [
+        "SYS-2218",
+        "SYS-2219",
+        "CON-941",
+        "OBJ-329",
+        "SYS-1029"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "SYS-037",
+        "INF-192",
+        "INF-453",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use a mallet to shift obstacles or open a stocked box. Return an incoming sack at the end of the street.",
+      "noteUk": "Зсувай перешкоди або розбивай ящики з вмістом. Наприкінці вулиці відбий мішок, який кинув бригадир."
+    },
+    "GAME-0841": {
+      "defining": [
+        "CON-942",
+        "SYS-2221",
+        "SYS-2220"
+      ],
+      "structural": [
+        "ACT-232",
+        "SYS-2222",
+        "INF-727"
+      ],
+      "supporting": [
+        "INF-321",
+        "OBJ-408",
+        "TIM-043"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Read the passive results, then choose the Dexterity follow-up when it is offered and check the experience total.",
+      "noteUk": "Прочитай результати пасивних перевірок. Вибери додаткове запитання Спритності, коли воно є, й звір суму досвіду."
+    },
+    "GAME-0842": {
+      "defining": [
+        "SYS-2223",
+        "ACT-1019",
+        "SYS-2225"
+      ],
+      "structural": [
+        "ACT-480",
+        "SYS-2224",
+        "CON-943",
+        "INF-728"
+      ],
+      "supporting": [
+        "ACT-161",
+        "SYS-037",
+        "INF-192",
+        "OBJ-409",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Unlock movement control and the cat, then shoot red spheres and move the cat into the falling pigment.",
+      "noteUk": "Відкрий керування рухом і виклич кота. Стріляй у червоні кулі й підводь кота до крапель барвника."
+    },
+    "GAME-0843": {
+      "defining": [
+        "SYS-2226",
+        "SYS-2227",
+        "SYS-2228"
+      ],
+      "structural": [
+        "ACT-1020",
+        "SYS-2229",
+        "SYS-2230",
+        "CON-944",
+        "INF-729"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-131",
+        "ACT-161",
+        "OBJ-410",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use nearby robots as core sources, then throw or consume the held core to meet different combat needs.",
+      "noteUk": "Вилучай ядра з близьких роботів. Кидай ядро для вибуху або поглинай, щоб підготувати удар по броні."
+    },
+    "GAME-0844": {
+      "defining": [
+        "ACT-1021",
+        "CON-945",
+        "ACT-1022"
+      ],
+      "structural": [
+        "SYS-2231",
+        "SYS-2232",
+        "SYS-2233",
+        "INF-730",
+        "INF-731"
+      ],
+      "supporting": [
+        "ACT-717",
+        "SYS-146",
+        "SYS-1490",
+        "OBJ-014",
+        "OBJ-294",
+        "TIM-001",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use the current lie to judge the swing and time impact. On the green, prepare line and pace for the putt.",
+      "noteUk": "Враховуй положення м’яча, коли задаєш силу й момент удару. На гріні вибери напрям і силу пату."
+    },
+    "GAME-0845": {
+      "defining": [
+        "ACT-1023",
+        "ACT-1024",
+        "ACT-1026"
+      ],
+      "structural": [
+        "CON-946",
+        "ACT-1025",
+        "SYS-2234",
+        "SYS-2235",
+        "INF-732",
+        "INF-733",
+        "OBJ-411"
+      ],
+      "supporting": [
+        "INF-003",
+        "CON-021"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use the shutter to inspect first. Invite eligible callers and lift, sweep and restore the table.",
+      "noteUk": "Спершу роздивися гостя крізь люк. Запроси тих, хто відповідає правилам. Змети крихти й поверни посуд на місце."
+    },
+    "GAME-0846": {
+      "defining": [
+        "ACT-1029",
+        "SYS-2236",
+        "ACT-1028"
+      ],
+      "structural": [
+        "ACT-1027",
+        "CON-947",
+        "CON-948",
+        "OBJ-026",
+        "INF-192"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "SYS-036",
+        "SYS-037",
+        "SYS-215",
+        "INF-299",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Break the marked cap with a downward stomp. Use the exposed spring and steer to the next shelf.",
+      "noteUk": "Пробий позначений блок ударом донизу. Відскочи від відкритої пружини й скеруй Джаза на наступний виступ."
+    },
+    "GAME-0847": {
+      "defining": [
+        "CON-949",
+        "SYS-2237",
+        "OBJ-412"
+      ],
+      "structural": [
+        "ACT-089",
+        "ACT-164",
+        "ACT-219",
+        "INF-735"
+      ],
+      "supporting": [
+        "ACT-008",
+        "INF-734"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Collect litter, select it near the matching recycler, and get fifteen pieces accepted.",
+      "noteUk": "Збери сміття, вибери його біля відповідного робота й здай п’ятнадцять предметів."
+    },
+    "GAME-0848": {
+      "defining": [
+        "CON-950",
+        "SYS-2238",
+        "SYS-2239"
+      ],
+      "structural": [
+        "ACT-895",
+        "CON-068",
+        "INF-736",
+        "OBJ-252"
+      ],
+      "supporting": [
+        "SYS-146",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Enter the timed catch, expose Pidgey with bumper hits and use one more contact after the cue fills.",
+      "noteUk": "Почни спробу, відкрий Піджі ударами по бамперах і влуч у нього ще раз після заповнення напису."
+    },
+    "GAME-0849": {
+      "defining": [
+        "INF-737",
+        "TIM-053",
+        "SYS-2240"
+      ],
+      "structural": [
+        "CON-460",
+        "INF-372",
+        "OBJ-413"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-03",
+      "noteEn": "Use the new directional clue when the story returns to the dive. Swim to the marked opening to start the encounter.",
+      "noteUk": "Після повернення до занурення скористайся підказкою про напрямок. Підпливи до позначеного провалля, щоб почати зустріч."
+    },
+    "GAME-0850": {
+      "defining": [
+        "ACT-1030",
+        "SYS-2241",
+        "TIM-054"
+      ],
+      "structural": [
+        "CON-951",
+        "INF-738",
+        "OBJ-414"
+      ],
+      "supporting": [
+        "ACT-008",
+        "INF-372",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Check both pending targets in Showdown and commit together. After the rescue, McCoy becomes selectable.",
+      "noteUk": "Звір обидві підготовлені цілі в Showdown і виконай дії разом. Після порятунку можна вибрати Маккоя."
+    },
+    "GAME-0851": {
+      "defining": [
+        "SYS-1204",
+        "SYS-2242",
+        "OBJ-415"
+      ],
+      "structural": [
+        "CON-068",
+        "INF-739",
+        "TIM-003"
+      ],
+      "supporting": [
+        "ACT-290",
+        "ACT-609",
+        "SYS-320",
+        "INF-204",
+        "INF-205"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Keep enough time to reach each gate. The first recorded lap starts a new lap clock while the race continues.",
+      "noteUk": "Зберігай час до наступної контрольної точки. Коли гра зарахує перше коло, почнеться відлік другого, а заїзд триватиме."
+    },
+    "GAME-0852": {
+      "defining": [
+        "SYS-2243",
+        "INF-740",
+        "OBJ-416"
+      ],
+      "structural": [
+        "SYS-165",
+        "SYS-2244",
+        "SYS-2245",
+        "CON-094",
+        "TIM-005"
+      ],
+      "supporting": [
+        "ACT-107",
+        "ACT-125",
+        "ACT-126",
+        "ACT-128",
+        "SYS-087",
+        "SYS-163",
+        "SYS-164",
+        "CON-174"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Read which argument will receive each reply. Protect Sal’s core and settle Tiq’s to reveal the next destination.",
+      "noteUk": "Звір, на який аргумент спрямована кожна відповідь. Захисти основний аргумент Сал і зламай аргумент Тіка, щоб відкрити наступне місце."
+    },
+    "GAME-0853": {
+      "defining": [
+        "SYS-2246",
+        "INF-498",
+        "OBJ-417"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-107",
+        "ACT-341",
+        "SYS-1280"
+      ],
+      "supporting": [
+        "INF-179",
+        "INF-372",
+        "INF-393"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Orient yourself with the same sketch on both sides of the crossing. The lodging lead ends in the assigned room.",
+      "noteUk": "Звір напрям за тією самою схемою по обидва боки переходу. Пошук житла завершується в призначеній кімнаті."
+    },
+    "GAME-0854": {
+      "defining": [
+        "SYS-2247",
+        "INF-741",
+        "OBJ-418"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-1031",
+        "SYS-1181",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-179",
+        "INF-742",
+        "INF-743"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Pick your line after the return. A lost section’s time disappears, but its crash stays recorded.",
+      "noteUk": "Обери лінію після повернення. Час невдалої ділянки скинеться, а падіння залишається в лічильнику."
+    },
+    "GAME-0855": {
+      "defining": [
+        "ACT-1032",
+        "SYS-1013",
+        "ACT-1033"
+      ],
+      "structural": [
+        "SYS-2248",
+        "OBJ-419",
+        "TIM-003"
+      ],
+      "supporting": [
+        "INF-744",
+        "SYS-1414"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Follow the mixed cues, manage stress and switch to repeated cross presses at the spin prompts.",
+      "noteUk": "Влучай у ритм, стеж за стресом і швидко натискай кнопку з хрестиком під час обертання."
+    },
+    "GAME-0856": {
+      "defining": [
+        "ACT-1034",
+        "CON-952"
+      ],
+      "structural": [
+        "OBJ-006",
+        "INF-745"
+      ],
+      "supporting": [
+        "INF-001",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Flip fixed bridges to swap paired values. Every marked island has to meet its own sum.",
+      "noteUk": "Перевертай мости, щоб міняти місцями числа. Сума кожного острова має збігтися з його ціллю."
+    },
+    "GAME-0857": {
+      "defining": [
+        "SYS-2249",
+        "OBJ-022"
+      ],
+      "structural": [
+        "INF-746"
+      ],
+      "supporting": [
+        "ACT-008",
+        "INF-179"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Bring the crew to the fixed exit one at a time. The depot stays active until the last mercenary leaves.",
+      "noteUk": "Веди найманців до визначеного виходу по одному. Склад лишається активним, доки не вийде останній."
+    },
+    "GAME-0858": {
+      "defining": [
+        "INF-662",
+        "OBJ-406"
+      ],
+      "structural": [
+        "ACT-392",
+        "INF-489",
+        "SYS-215"
+      ],
+      "supporting": [
+        "ACT-161",
+        "CON-578",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Distinguish the required reconnaissance aircraft from selectable escorts and confirm its credited elimination.",
+      "noteUk": "Відрізни обов’язковий літак-розвідник від літаків супроводу й дочекайся, доки його знищення буде зараховано."
+    },
+    "GAME-0859": {
+      "defining": [
+        "SYS-2250",
+        "SYS-2251"
+      ],
+      "structural": [
+        "ACT-1035",
+        "INF-747",
+        "OBJ-025"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-341"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Roll the same egg over food until it glows. Address it with a separate call, then collect the emblem.",
+      "noteUk": "Коти те саме яйце по фруктах, доки воно не засяє. Виконай окремий поклик і підбери емблему."
+    },
+    "GAME-0860": {
+      "defining": [
+        "ACT-1036",
+        "SYS-2252"
+      ],
+      "structural": [
+        "SYS-2253",
+        "SYS-2254"
+      ],
+      "supporting": [
+        "INF-001",
+        "OBJ-006"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Choose the exact result from the offered numbers. Open help or retry if needed.",
+      "noteUk": "Обери точний результат із запропонованих чисел. За потреби відкрий довідку або повтори спробу."
+    },
+    "GAME-0861": {
+      "defining": [
+        "SYS-1451",
+        "SYS-2255",
+        "OBJ-420"
+      ],
+      "structural": [
+        "ACT-1037",
+        "SYS-797",
+        "INF-316",
+        "SYS-373",
+        "CON-794"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-202",
+        "ACT-341",
+        "ACT-708",
+        "CON-077",
+        "CON-335",
+        "INF-115",
+        "INF-480",
+        "INF-498",
+        "SYS-1452"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Change doorway visibility and wait for the patrol to turn. Signal Basso once the route is ready.",
+      "noteUk": "Затемни двері й дочекайся, доки вартовий відвернеться. Подай Бассо сигнал, коли шлях готовий."
+    },
+    "GAME-0862": {
+      "defining": [
+        "SYS-2256",
+        "OBJ-421"
+      ],
+      "structural": [
+        "ACT-1038",
+        "SYS-2257"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-164",
+        "SYS-735",
+        "INF-480"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Gather loose rubbish into the bag, then dispose of it. Finish requires a separate decision after enough credited work.",
+      "noteUk": "Збери розкидане сміття в мішок і викинь його. Коли набереш потрібну оцінку, окремо заверши замовлення."
+    },
+    "GAME-0863": {
+      "defining": [
+        "SYS-2258",
+        "SYS-2259",
+        "SYS-2261",
+        "OBJ-422"
+      ],
+      "structural": [
+        "ACT-1039",
+        "SYS-2260",
+        "SYS-2262"
+      ],
+      "supporting": [
+        "ACT-008",
+        "CON-183",
+        "INF-748",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Open the passage by clearing a colour group. Avoid its falling neighbours and refill air on the way to the breakable level floor.",
+      "noteUk": "Відкрий прохід, розбивши одноколірну групу. Оминай сусідні блоки, що падають, і поповнюй запас повітря на шляху до підлоги, яку треба пробити."
+    },
+    "GAME-0864": {
+      "defining": [
+        "ACT-1040",
+        "SYS-2263",
+        "SYS-2264",
+        "OBJ-423"
+      ],
+      "structural": [
+        "SYS-534",
+        "INF-749"
+      ],
+      "supporting": [
+        "ACT-014",
+        "ACT-019",
+        "CON-011",
+        "INF-043"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Send the assigned operator to the crane. After the authored loss, use Hawks’s hit to earn a shared Advantage point for the remaining squad.",
+      "noteUk": "Відправ призначеного бійця до крана. Після сценарної втрати влучання Гокса додає спільне очко переваги решті загону."
+    },
+    "GAME-0865": {
+      "defining": [
+        "ACT-791",
+        "INF-750",
+        "OBJ-258"
+      ],
+      "structural": [
+        "SYS-736",
+        "SYS-1755"
+      ],
+      "supporting": [
+        "SYS-822",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Read the current thrower’s cue and press A at contact. Keep playing to earn the passing grade that opens the next level.",
+      "noteUk": "Розпізнай сигнал подавача й натисни A в момент контакту. Дограй вправу й отримай прохідну оцінку, щоб відкрити наступну."
+    },
+    "GAME-0866": {
+      "defining": [
+        "INF-035",
+        "ACT-532",
+        "SYS-2265"
+      ],
+      "structural": [
+        "CON-953",
+        "SYS-112",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-072",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Reveal the plate with the scanner. Confirm the code at the keypad, then walk into the hold to reach the earlier scene.",
+      "noteUk": "Прочитай табличку за допомогою сканера. Підтвердь код на клавіатурі, а потім зайди у відсік, щоб перейти до ранішої сцени."
+    },
+    "GAME-0867": {
+      "defining": [
+        "ACT-1041",
+        "ACT-048",
+        "SYS-2266"
+      ],
+      "structural": [
+        "CON-954",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "INF-751"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Steer to the obstacle and lift it. The next area becomes available through the cleared route and its separate travel confirmation.",
+      "noteUk": "Підведи машину до перешкоди й підніми її. Проїдь звільненим шляхом і підтвердь переїзд до наступної місцевості."
+    },
+    "GAME-0868": {
+      "defining": [
+        "ACT-1043",
+        "SYS-2268"
+      ],
+      "structural": [
+        "ACT-1042",
+        "SYS-2267",
+        "INF-752"
+      ],
+      "supporting": [
+        "SYS-1365",
+        "CON-269"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Prepare the targets separately. Their visible links determine which spirits one controller pull will take.",
+      "noteUk": "Підготуй цілі окремо. За світними лініями видно, яких духів підтягне один ривок контролера."
+    },
+    "GAME-0869": {
+      "defining": [
+        "ACT-1044",
+        "INF-753",
+        "SYS-2269"
+      ],
+      "structural": [
+        "ACT-125",
+        "CON-094",
+        "TIM-005"
+      ],
+      "supporting": [
+        "SYS-087",
+        "SYS-163",
+        "SYS-940",
+        "INF-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Prepare the step by gaining Evade. Spend it to move every ship part clear of the forecast before the enemy phase.",
+      "noteUk": "Підготуй зсув, отримавши очко ухилення. Витрать його, щоб до фази ворога вивести всі деталі корабля з позначеного стовпця."
+    },
+    "GAME-0870": {
+      "defining": [
+        "SYS-2270",
+        "OBJ-026"
+      ],
+      "structural": [
+        "ACT-048",
+        "ACT-201"
+      ],
+      "supporting": [
+        "INF-754"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Choose a lower foothold and turn a failed first jump into a two-jump route.",
+      "noteUk": "Розмісти вівцю нижче, щоб замість невдалого стрибка подолати підйом у два прийоми."
+    },
+    "GAME-0871": {
+      "defining": [
+        "CON-068",
+        "SYS-2271",
+        "OBJ-424"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-1045",
+        "SYS-1556",
+        "TIM-003"
+      ],
+      "supporting": [
+        "SYS-215",
+        "SYS-369",
+        "SYS-578",
+        "SYS-2272",
+        "INF-179",
+        "INF-755"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Earn enough lifetime to clear the jump and reach the credited checkpoint.",
+      "noteUk": "Здобудь достатньо секунд, щоб перестрибнути уступ і дістатися контрольної точки."
+    },
+    "GAME-0872": {
+      "defining": [
+        "SYS-2273",
+        "SYS-2274",
+        "OBJ-425"
+      ],
+      "structural": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-341",
+        "ACT-759",
+        "SYS-112",
+        "SYS-755",
+        "SYS-1363"
+      ],
+      "supporting": [
+        "SYS-037",
+        "SYS-215",
+        "SYS-369",
+        "SYS-935",
+        "CON-269",
+        "INF-119",
+        "INF-179",
+        "INF-756",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Take a rescue detour for rating points, then release and depart on the rooftop griffin.",
+      "noteUk": "Відхилися від маршруту заради порятунку й балів, а тоді звільни грифона на даху та залиш замок."
+    },
+    "GAME-0873": {
+      "defining": [
+        "SYS-2275",
+        "SYS-2276",
+        "OBJ-426"
+      ],
+      "structural": [
+        "ACT-232",
+        "ACT-341",
+        "CON-336"
+      ],
+      "supporting": [
+        "CON-788",
+        "INF-757",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Leave the blade, try to free the Princess and see how the opening return changes.",
+      "noteUk": "Залиш клинок, спробуй звільнити принцесу й подивися, як зміниться повернення на стежку."
+    },
+    "GAME-0874": {
+      "defining": [
+        "SYS-2277",
+        "SYS-1421",
+        "INF-758",
+        "OBJ-257"
+      ],
+      "structural": [
+        "ACT-290",
+        "ACT-695",
+        "CON-784",
+        "SYS-320",
+        "SYS-515",
+        "SYS-516",
+        "INF-491",
+        "TIM-003"
+      ],
+      "supporting": [
+        "ACT-293",
+        "ACT-308",
+        "ACT-350",
+        "ACT-694",
+        "SYS-1424",
+        "INF-205",
+        "INF-208"
+      ],
+      "reviewed": "2026-12-04",
+      "noteEn": "Brake for the icy curve and watch the gauge as the snow cools the engine.",
+      "noteUk": "Пригальмуй перед крижаним поворотом і стеж за індикатором, коли сніг охолоджує двигун."
+    },
+    "GAME-0875": {
+      "defining": [
+        "ACT-1046",
+        "SYS-2278",
+        "SYS-061"
+      ],
+      "structural": [
+        "CON-011",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "INF-179",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Slide the potted flower onto the fixed plate, then step through the open passage.",
+      "noteUk": "Зсунь вазон на нерухому плиту й пройди відкритим проходом."
+    },
+    "GAME-0876": {
+      "defining": [
+        "ACT-052",
+        "CON-955",
+        "SYS-2279"
+      ],
+      "structural": [
+        "INF-759",
+        "ACT-161"
+      ],
+      "supporting": [
+        "ACT-008",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Wait for the tether lock, take over the Grunt and fire its weapon before returning to Glitch.",
+      "noteUk": "Дочекайся захоплення цілі, перехопи керування піхотинцем, вистріль його зброєю й повернися до Ґлітча."
+    },
+    "GAME-0877": {
+      "defining": [
+        "ACT-107",
+        "SYS-2280",
+        "ACT-1047"
+      ],
+      "structural": [
+        "SYS-1280",
+        "INF-571"
+      ],
+      "supporting": [
+        "INF-043",
+        "TIM-002"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Read the new thought under Blue to open the mausoleum as a separate map destination.",
+      "noteUk": "Прочитай нову думку в профілі Блу, щоб відкрити мавзолей як окремий пункт призначення на мапі."
+    },
+    "GAME-0878": {
+      "defining": [
+        "ACT-533",
+        "SYS-1058",
+        "INF-760"
+      ],
+      "structural": [
+        "SYS-1059",
+        "OBJ-233"
+      ],
+      "supporting": [
+        "INF-396",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Read the current answer below and the upcoming call above. Keep Good until the song ends.",
+      "noteUk": "Читай поточну відповідь унизу, а наступну фразу — вгорі. Утримуй оцінку «Добре» до кінця пісні."
+    },
+    "GAME-0879": {
+      "defining": [
+        "ACT-019",
+        "SYS-2281"
+      ],
+      "structural": [
+        "CON-756",
+        "TIM-033"
+      ],
+      "supporting": [
+        "OBJ-329"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Queue a move for each ally, then see how the bout turns the opponent into your trading contact.",
+      "noteUk": "Задай по дії кожному союзнику й подивися, як після бою супротивник відкриває торгівлю."
+    },
+    "GAME-0880": {
+      "defining": [
+        "SYS-2282",
+        "OBJ-427"
+      ],
+      "structural": [
+        "ACT-014",
+        "ACT-019",
+        "CON-034",
+        "CON-702",
+        "TIM-018"
+      ],
+      "supporting": [
+        "CON-001",
+        "INF-409"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Read where the supporting formation stands, then keep a Charlie free to take the camp.",
+      "noteUk": "Зверни увагу, звідки надходить підтримка, й залиш «Чарлі» шлях до табору."
+    },
+    "GAME-0881": {
+      "defining": [
+        "ACT-1048",
+        "SYS-2283"
+      ],
+      "structural": [
+        "SYS-2284",
+        "OBJ-428"
+      ],
+      "supporting": [
+        "ACT-787"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Follow one recorded hand from the planter to the receiver, then check the juice available after harvesting.",
+      "noteUk": "Простеж за рукою садівника від рослини до приймача й перевір, скільки соку доступно після перероблення."
+    },
+    "GAME-0882": {
+      "defining": [
+        "SYS-2285",
+        "SYS-2286",
+        "SYS-2287"
+      ],
+      "structural": [
+        "ACT-1049",
+        "ACT-161",
+        "CON-285",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-341",
+        "INF-179"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Read individual defeat credit during the fight and the separate no-damage award after the ladder.",
+      "noteUk": "Порівняй очки за окремі перемоги в бою з окремим бонусом за вихід без ушкоджень після спуску драбиною."
+    },
+    "GAME-0883": {
+      "defining": [
+        "ACT-810",
+        "SYS-755"
+      ],
+      "structural": [
+        "SYS-398",
+        "OBJ-026"
+      ],
+      "supporting": [
+        "ACT-008",
+        "INF-179"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Watch the space the shots open, then follow the ship’s separate movement through it.",
+      "noteUk": "Зверни увагу, де постріли утворюють отвір і як корабель окремим рухом пролітає крізь нього."
+    },
+    "GAME-0884": {
+      "defining": [
+        "ACT-228",
+        "ACT-161",
+        "SYS-2288"
+      ],
+      "structural": [
+        "SYS-1365",
+        "OBJ-080"
+      ],
+      "supporting": [
+        "ACT-008",
+        "INF-119",
+        "INF-179"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Watch the mounted sword pass and the split silhouette. The first successful hit can change the next pass before the fight is won.",
+      "noteUk": "Зверни увагу на наскок із мечем і на те, як розділяються частини коня. Влучання може змінити наступний наскок задовго до перемоги."
+    },
+    "GAME-0885": {
+      "defining": [
+        "ACT-743",
+        "SYS-2289",
+        "SYS-2290"
+      ],
+      "structural": [
+        "SYS-2291",
+        "SYS-2292",
+        "CON-020",
+        "OBJ-429"
+      ],
+      "supporting": [
+        "ACT-125",
+        "CON-174",
+        "INF-761",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Watch what the mascot does before the first card, then compare the support result with the final job ledger.",
+      "noteUk": "Зверни увагу, що маскот робить до першої карти. Потім зістав результат допомоги з остаточним розрахунком за роботу."
+    },
+    "GAME-0886": {
+      "defining": [
+        "ACT-648",
+        "ACT-341",
+        "SYS-2293"
+      ],
+      "structural": [
+        "CON-593",
+        "OBJ-026",
+        "INF-762"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "SYS-755",
+        "INF-179",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Read the red-door cue first, then check the position of a usable lift and the route down after the last visit.",
+      "noteUk": "Спочатку прочитай підказку біля червоних дверей, потім перевір, де стоїть доступний ліфт і куди спускатися після останнього входу."
+    },
+    "GAME-0887": {
+      "defining": [
+        "ACT-228",
+        "SYS-2294",
+        "INF-763",
+        "OBJ-430"
+      ],
+      "structural": [
+        "ACT-232",
+        "ACT-341",
+        "SYS-680",
+        "CON-188",
+        "CON-282",
+        "CON-403",
+        "INF-393"
+      ],
+      "supporting": [
+        "ACT-008",
+        "ACT-161",
+        "ACT-245",
+        "SYS-755",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Follow the clues and compare what each rite makes accessible before settling the case with one response.",
+      "noteUk": "Збери підказки, перевір, що відкриває кожен обряд, а тоді вибери, як завершити справу."
+    },
+    "GAME-0888": {
+      "defining": [
+        "SYS-2295",
+        "SYS-2296",
+        "OBJ-431"
+      ],
+      "structural": [
+        "ACT-048",
+        "ACT-096",
+        "ACT-1050",
+        "SYS-123",
+        "SYS-549",
+        "CON-177",
+        "INF-764",
+        "INF-765"
+      ],
+      "supporting": [
+        "INF-179",
+        "TIM-003"
+      ],
+      "reviewed": "2026-12-05",
+      "noteEn": "Compare a food ball consumed in the field, a visible load on the return path and a ball left in the nest.",
+      "noteUk": "Зістав кульку, з’їдену на поверхні, вантаж дорогою додому й кульку, покладену в гнізді."
     }
   }
 }

@@ -1,5 +1,369 @@
 # Objective Genes
 
+## OBJ-431 — Land an acquired food unit inside the live colony supply
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In a bounded colony supply trace, secure physical nourishment outside the home volume, transport it to the colony and leave it available there independently of the controlled carrier. The local supply transition ends the traced loop while simulation control continues.
+- Includes: Acquire a green food ball with a nourished Yellow Ant and release it inside the black nest in the opening SimAnt Tutorial Game.
+- Excludes: Consuming the item at its source, crossing the nest lip with no deposit, reaching a campaign resource quota, or ending an expedition at a conversion screen.
+- Parameters: Live colony, reachable food, carrier, home volume, deposited resource, continued control
+- Evidence: [The first food return](../games/s-z/simant.md), SA-003, SA-006.
+- Novelty: first isolated for `GAME-0888`. See [Taxonomy Change 626](../../research/taxonomy-changes/TAXONOMY_CHANGE_626.md). No external novelty claim.
+
+## OBJ-430 — Close a discovered case with one offered disposition for its subjects
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The accepted endpoint of a bounded case is a committed disposition of its involved subjects, offered after the case is sufficiently investigated. There is one settlement per case path. More than one disposition can end the case, and the selected result determines the subjects’ local fates.
+- Includes: Closing The Flesh Is Weak by blaming Jacob or by releasing or banishing Benedict, with the case settled and ordinary control restored.
+- Excludes: A verdict graded against a single required correct answer, a verdict made by a separate authority, finding evidence with no closure, or reaching the whole campaign ending.
+- Parameters: Case, involved subjects, investigation state, eligible dispositions, confirmation, local outcome, completion receipt
+- Evidence: [The Flesh Is Weak case](../games/a-f/banishers-ghosts-of-new-eden.md), BG-006–BG-007.
+- Novelty: first isolated for `GAME-0887`. See [Taxonomy Change 625](../../research/taxonomy-changes/TAXONOMY_CHANGE_625.md). No external novelty claim.
+
+## OBJ-429 — Complete a supported assignment and receive its net settlement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: For one accepted autonomous worker assignment, clear the offered in-job obstacle through support and reach the settlement that credits the original job’s separate agency and worker outcomes.
+- Includes: Dispatch To-Fu for the first bookshop assignment, clear Normal Sized Door with Hero Cards, then reach the job results with the type match and To-Fu share.
+- Excludes: Ending at the support success screen, running an unassisted job, ending after the employee is hired, or reaching a campaign-wide profit threshold.
+- Parameters: Accepted assignment, committed worker, active incident, support clearance, net agency proceeds and worker progress.
+- Evidence: [To-Fu’s first shop job](../games/m-r/promise-mascot-agency.md), PMA-005–PMA-007.
+- Novelty: first isolated for `GAME-0885`. See [Taxonomy Change 623](../../research/taxonomy-changes/TAXONOMY_CHANGE_623.md). No external novelty claim.
+
+## OBJ-428 — Open a keyed destination by paying its displayed charge from processed stock
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At a destination selector, supply the matching physical access key and commit a displayed payment from processed resources to enter the opened destination.
+- Includes: Insert the Storage Locker key at the globe and pay the Blusher juice charge before entering the locker.
+- Excludes: Opening a key-only exit, reaching a nonspending tally, delivering a mandatory object directly into the exit, or optimising an optional production rate.
+- Parameters: Destination selector, matching access key, processed resource, quoted charge, commit and entry.
+- Evidence: [Recorded harvesting in Blusher Garden](../games/s-z/the-last-clockwinder.md), CLK-005.
+- Novelty: first isolated for `GAME-0881`. See [Taxonomy Change 620](../../research/taxonomy-changes/TAXONOMY_CHANGE_620.md). No external novelty claim.
+
+## OBJ-427 — Win by eligible infantry occupying the opposing camp or by eliminating the force
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle a bounded battle when eligible infantry occupies the opposing designated camp, even with enemy formations remaining. Complete elimination of the opposing force is a separate sufficient terminal.
+- Includes: On Military Madness’s REVOLT map Charlie enters the opposing prison camp with one Axis formation remaining, which immediately credits freeing the prisoners. The booklet documents elimination as the other winning route.
+- Excludes: Only eliminating all required foes, capturing a factory for reinforcements, using any vehicle to accumulate timed capture progress, or merely reaching a neighbouring hex.
+- Parameters: Opposing camp, eligible infantry, committed occupancy, remaining opposition and terminal result.
+- Evidence: [REVOLT bridge support and the camp](../games/m-r/military-madness.md), MMAD-005.
+- Novelty: first isolated for `GAME-0880`. See [Taxonomy Change 619](../../research/taxonomy-changes/TAXONOMY_CHANGE_619.md). No external novelty claim.
+
+## OBJ-426 — Settle one opening route into a named successor chapter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete one sequence of authored dialogue and scene actions through its closing consequence. Success for this bounded episode is entry to its named playable successor, even when the protagonist fails at the in-fiction goal.
+- Includes: Follow the unarmed rescue branch and reach the woodland choice in Chapter II: The Damsel after the failed escape.
+- Excludes: Successfully escaping the cabin itself, a terminal ending, finishing an intermediate exchange or earning a performance grade.
+- Parameters: Opening route, committed replies and actions, closing consequence, named successor and playable continuation.
+- Evidence: [Chapter I branch and Chapter II return](../games/s-z/slay-the-princess-the-pristine-cut.md), STP-006.
+- Novelty: first isolated for `GAME-0873`. See [Taxonomy Change 612](../../research/taxonomy-changes/TAXONOMY_CHANGE_612.md). No external novelty claim.
+
+## OBJ-425 — Release a captive exit mount and depart on it to settle the stage
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reach the restrained creature designated as the stage's transport. Complete its release and use the same creature to leave, triggering the stage result. Other captive credits remain independent of this exit sequence.
+- Includes: Sia frees and boards the rooftop griffin in The Castle. Its departure settles the rating and returns to stage selection even with zero credited human prisoners.
+- Excludes: Releasing a captive and then walking to a different exit, merely taking optional rescue credit, mounting an already available vehicle, or using the later free-flight controls.
+- Parameters: Restrained mount, release encounter, boarding, departure, separately credited rescues and stage result.
+- Evidence: [The Castle rescue, exit and rating](../games/g-l/lady-sia.md), LS-006–LS-007.
+- Novelty: first isolated for `GAME-0872`. See [Taxonomy Change 611](../../research/taxonomy-changes/TAXONOMY_CHANGE_611.md). No external novelty claim.
+
+## OBJ-424 — Credit a combat-corridor exit before the replenishable lifetime expires
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Guide the controlled avatar through an authored combat corridor and cross its declared exit with positive remaining lifetime. The terminal acknowledges completion; earning time along the way keeps the opportunity open.
+- Includes: Reach the marked Floor 01 door past the raised step. The checkpoint screen and Xbox tutorial credit settle the timed leg.
+- Excludes: Merely defeating an enemy, waiting out a survival timer, stopping at a refill or inferring that every hostile must be removed from a witnessed route.
+- Parameters: Authored corridor, live lifetime, route traversal, exit crossing and terminal credit.
+- Evidence: [Timed tutorial corridor and checkpoint](../games/m-r/mullet-madjack.md), MMJ-006–MMJ-007.
+- Novelty: first isolated for `GAME-0871`. See [Taxonomy Change 610](../../research/taxonomy-changes/TAXONOMY_CHANGE_610.md). No external novelty claim.
+
+## OBJ-423 — Advance a fixture tutorial through a credited response by another unit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The authored objective credit moves from a designated actor’s fixture use to a named survivor’s successful response. An expressly credited response unlocks the next tutorial instruction while the larger mission continues.
+- Includes: Aurelio operates the crane. After his scripted loss the current instruction asks for a damaging shot by Hawks, then advances to Use Trick’s Rocket Strike on the credited hit.
+- Excludes: Treating fixture arrival by itself as completion, clearing every hostile before any objective advances, or treating the next instruction as proof its action already resolved.
+- Parameters: Designated operator, fixture result, active target, survivor, credited response and successor prompt
+- Evidence: [Operate the crane and respond](../games/s-z/star-wars-zero-company.md), ZC-002, ZC-003, ZC-005.
+- Novelty: first isolated for `GAME-0864`. See [TAXONOMY_CHANGE_603](../../research/taxonomy-changes/TAXONOMY_CHANGE_603.md). No external novelty claim.
+
+## OBJ-422 — Break the depth-boundary block to clear and enter the next drilling level
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Descend to the current depth boundary and remove its dedicated level block. This resolves the current level and exposes the next section, rather than ending the entire continuing challenge at an intermediate boundary.
+- Includes: Break the distinct floor at the first 500 ft boundary, see LEVEL CLEAR and enter Level 2 in the 2500ft Challenge.
+- Excludes: A clear from score alone, touching the still-intact boundary, recovering one life, or treating the intermediate floor as the mode’s final goal.
+- Parameters: Mode, current depth, level block, clear feedback, successor section and final course depth
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-006.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## OBJ-421 — End a job on request after reaching its minimum live rating
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a bounded job by accumulating enough credited work for its first qualifying rating and explicitly choosing to settle. The job can remain active while the player does extra work for a higher rating. The result reports the grade and earned pay.
+- Includes: In the first House Flipper 2 story job, one star permits finishing. The PS5 capture continues after the Finish job prompt and later records two stars and a payout.
+- Excludes: Automatic closure on a final pickup, requiring every available task, ranking a completed timer run and winning by score alone without a separate finish action.
+- Parameters: Task contributions, live rating, eligibility threshold, voluntary settlement, final grade and payment.
+- Evidence: [Bag the entrance litter](../games/g-l/house-flipper-2.md), HF2-005 and HF2-006.
+- Novelty: first isolated for `GAME-0862`. See [TAXONOMY_CHANGE_601](../../research/taxonomy-changes/TAXONOMY_CHANGE_601.md). No external novelty claim.
+
+## OBJ-420 — Extract the designated autonomous rescue pair and player together
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Resolve a mission only after both a designated helper and their released companion reach a safe exterior while the controlled actor also reaches or remains at that extraction location. Unlocking the captive’s room or leaving without the pair does not settle the mission.
+- Includes: Running Interference requires Garrett, Basso and Jenivere outside the manor. Garrett can wait at the exit while the two other characters finish their return.
+- Excludes: A single rescue acknowledged before only the player extracts, directly controlling every exiting actor, settling on the initial signal and counting interchangeable evacuees toward a quota.
+- Parameters: Controlled actor, named helper, released companion, exterior boundary, joint settlement and other mission predicates.
+- Evidence: [Prepare Basso’s basement route](../games/s-z/thief-ii-the-metal-age.md), T2-007.
+- Novelty: first isolated for `GAME-0861`. See [TAXONOMY_CHANGE_600](../../research/taxonomy-changes/TAXONOMY_CHANGE_600.md). No external novelty claim.
+
+## OBJ-419 — Clear the live dance routine and advance to the scripted successor scene
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reach the declared endpoint of a live dance routine without first crossing its failure boundary. The game confirms the clear and advances to the scripted successor scene.
+- Includes: Taneo Dance Fever reaches Game Clear after the two spin windows. The story then moves to the construction scene before Bowling Inferno.
+- Excludes: A five-star report, a judgement-count or letter-rank threshold, repeating the failed dance and completing later minigames.
+- Parameters: Routine, survival state, authored endpoint, clear and successor scene.
+- Evidence: [Taneo Dance Fever](../games/g-l/incredible-crisis.md), IC-004 and IC-006.
+- Novelty: first isolated for `GAME-0855`. See [TAXONOMY_CHANGE_595](../../research/taxonomy-changes/TAXONOMY_CHANGE_595.md). No external novelty claim.
+
+## OBJ-418 — Finish a segmented descent and settle a separate time and crash record
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Ski through one designated ordered descent to its finish and obtain the recorded sectional and total times alongside the crash count. The result can stand despite crashes or missing a challenge threshold.
+- Includes: Blue Eisige Allee reports six sections and 2:03.52 with four crashes. The time result exists separately from the marks and route unlocks in the challenge tab.
+- Excludes: A competitor placing first, one mandatory time limit that ends the run in failure, a tutorial checklist alone and recording the end of only one section.
+- Parameters: Designated course, current section, accepted finish, sectional times, total time, crashes and separately reported challenge outcomes.
+- Evidence: [Solo Blue Eisige Allee](../games/g-l/lonely-mountains-snow-riders.md), LM-006 and LM-007.
+- Novelty: first isolated for `GAME-0854`. See [TAXONOMY_CHANGE_594](../../research/taxonomy-changes/TAXONOMY_CHANGE_594.md). No external novelty claim.
+
+## OBJ-417 — Turn the lodging directions into access to the assigned room
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Follow a retained lodging lead to the specified establishment and complete its local admission so the assigned room is accessible and reached. Learning the name of the lodging or entering the street is only intermediate progress.
+- Includes: Follow Wong’s sketch, reach the Come Over Guest House, receive the key and enter room 203 during Disc 1.
+- Excludes: Reading a route without travelling, a free exploration detour, finding unrelated accommodation, and paying a later charge or completing work after checking in.
+- Parameters: Retained directions, local establishment, admission scene, assigned room and first arrival in that room.
+- Evidence: [Wong's directions to Room 203](../games/s-z/shenmue-ii.md), SII-002–SII-006.
+- Novelty: first isolated for `GAME-0853`. See [TAXONOMY_CHANGE_593](../../research/taxonomy-changes/TAXONOMY_CHANGE_593.md). No external novelty claim.
+
+## OBJ-416 — Defeat the opposing core argument and register the requested destination
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reduce the opposing core argument to its terminal state, settle the successful negotiation and complete the resulting disclosure so the requested destination is actionable on the map. Ordinary opposing arguments need not all be removed.
+- Includes: Defeat Tiq’s core in Convince Tiq, settle the reward, then continue the dialogue until the Buried Goods location appears on the travel map.
+- Excludes: Removing an auxiliary argument alone, acquiring a destination through a physical fight, receiving only ordinary flavour dialogue and completing the later job at that destination.
+- Parameters: Opposing core, negotiation result, subsequent disclosure, recorded fact and map access.
+- Evidence: [Convince Tiq negotiation](../games/g-l/griftlands.md), GL-006 and GL-007.
+- Novelty: first isolated for `GAME-0852`. See [TAXONOMY_CHANGE_592](../../research/taxonomy-changes/TAXONOMY_CHANGE_592.md). No external novelty claim.
+
+## OBJ-415 — Credit the opening circuit lap before the deadline and continue into the next
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Within an ongoing timed circuit, complete the first full loop with time remaining and reach the successor play state with its first lap recorded and the next lap active. The intermediate credit does not require a particular place.
+- Includes: Cross START after the first Big Forest loop and get a recorded lap time while still in the field, in fifth place in the observed trace.
+- Excludes: Crossing an intermediate checkpoint with no completed lap, ending the full race, an isolated time trial with no next lap and requiring a victory in the field.
+- Parameters: Opening lap, run deadline, valid return to the line, recorded duration, next lap and current place.
+- Evidence: [Big Forest opening lap](../games/s-z/virtua-racing.md), VR-004.
+- Novelty: first isolated for `GAME-0851`. See [TAXONOMY_CHANGE_591](../../research/taxonomy-changes/TAXONOMY_CHANGE_591.md). No external novelty claim.
+
+## OBJ-414 — Resolve a local guarding encounter and make the named ally selectable
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle the scoped encounter around a guarded named ally and reach the successor playable state in the same mission with that ally now selectable.
+- Includes: After Cooper clears the two guards in the lesson and the rescue interlude plays, the character selector includes McCoy.
+- Excludes: Starting a new mission after extraction, protecting an already selectable ally and freeing captives who remain background characters.
+- Parameters: Guarding encounter, named ally, authored transition, roster membership and successor control.
+- Evidence: [Byers Pass Dual Shot lesson](../games/a-f/desperados-iii.md), D3-005.
+- Novelty: first isolated for `GAME-0850`. See [TAXONOMY_CHANGE_590](../../research/taxonomy-changes/TAXONOMY_CHANGE_590.md). No external novelty claim.
+
+## OBJ-413 — Reach and settle the alternative narrative encounter in a replayed activity
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Within an earlier playable activity reached again after a narrative dead end, use a disclosed lead to reach an alternative encounter and settle the successor scene. The activity’s ordinary success and failure labels can diverge from this story objective.
+- Includes: After returning to the Southern Sea, swim toward the marked opening and reach the post-encounter menu. The scripted dive failure follows the story advance.
+- Excludes: Maximising the ordinary activity rating, reading the hint without trying the alternative, and repeatedly applying an undo input within a live simulation.
+- Parameters: Repeated activity, lead, alternate encounter, ordinary result and evidenced successor scene.
+- Evidence: [Southern Sea dive return](../games/m-r/paranormasight-the-mermaids-curse.md), PM-002, PM-004 and PM-005.
+- Novelty: first isolated for `GAME-0849`. See [TAXONOMY_CHANGE_589](../../research/taxonomy-changes/TAXONOMY_CHANGE_589.md). No external novelty claim.
+
+## OBJ-412 — Fulfil one shared quota through multiple matching intakes
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a local task by getting enough carried objects accepted at their compatible fixed intakes. Accepted units across the receivers count toward a shared threshold. Reaching it settles the task and can activate the next assignment.
+- Includes: Get fifteen pieces accepted at the Home Cove recyclers in total, then receive the Ripple Reef assignment.
+- Excludes: Collecting the required quantity without delivering it, filling an independent quota for every receiver and loading all the required pieces into one designated receiver.
+- Parameters: Eligible delivered unit, class-specific intake, shared threshold, settlement and successor assignment.
+- Evidence: [Home Cove recycling tutorial](../games/g-l/loddlenaut.md), LD-005.
+- Novelty: first isolated for `GAME-0847`. See [TAXONOMY_CHANGE_587](../../research/taxonomy-changes/TAXONOMY_CHANGE_587.md). No external novelty claim.
+
+## OBJ-411 — Conclude the advertised session with its attendee help assessment
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Run one advertised meeting through admissions, service and the meeting itself, then reach its completed attendee-help assessment. Admitting a caller advances attendance, while the later assessment records whether the meeting helped those who attended.
+- Includes: Invite eligible cyclopes for the opening meeting, reach the end of the session and observe the HELPED counter and SESSION CLEAR.
+- Excludes: An unlimited throughput score, equating any invitation with completed help and an inferred requirement that every nominal seat is filled.
+- Parameters: Advertised session, admission results, table service, session progress, attendee help and completion.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-006 and MA-007.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## OBJ-410 — Complete the extraction quota and apply a core against armour in training
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Credit the declared extraction quota from eligible living opponents in the first lesson. In the subsequent armour lesson, spend an extracted core to prepare and land a powered punch against a protected target.
+- Includes: Fill the three-extraction counter, then practise spending a core and landing the powered blow in the later training bay.
+- Excludes: Winning the entire mission, merely throwing three cores, and clearing the later armoured encounter without demonstrating the spend-and-strike sequence.
+- Parameters: Extraction count, required quota, later armour lesson, consumed core, delivered blow and scoped terminal.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-003, ME-006 and ME-007.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## OBJ-409 — Settle the first landscape shade and resume the partly restored route
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the first colour recipe using its eligible collector and pass the resulting interlude into the same route with that shade restored. Other required shades can remain incomplete.
+- Includes: Use Catelite to fill the first red shade and pass the closing bonus and lab into Level 1 with its first red terrain band.
+- Excludes: Filling any stock without matching the target, clearing every shade and leaving the level, or maximizing bonus-wave score.
+- Parameters: Initial landscape, current shade, credited recipe, required interlude and renewed control.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-007 and WB-008.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## OBJ-408 — End the awakening exchange by identifying the job and recovering direct control
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle the initial internal exchange by finding the immediate assignment and advancing through its required closing prompts. The playable character is then released into direct field control in the same room.
+- Includes: Recognise the tea shop assignment and dismiss the internal voices to move around the chamber. Optional experience can be collected before leaving the dialogue.
+- Excludes: Taking every branch before exit, entering a successor room, winning a fight and a claim about the saved state after a reload.
+- Parameters: Entering dialogue, identified assignment, terminal reply, optional response rewards and release of field control.
+- Evidence: [Day 1 Lichhouse awakening](../games/a-f/esoteric-ebb.md), EE-002 and EE-006.
+- Novelty: first isolated for `GAME-0841`. See [TAXONOMY_CHANGE_581](../../research/taxonomy-changes/TAXONOMY_CHANGE_581.md). No external novelty claim.
+
+## OBJ-407 — Fulfil one authored drink request through explicit service and acknowledgement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A bounded customer order is successfully fulfilled when the player explicitly serves the matching prepared cup and the resumed conversation acknowledges it.
+- Includes: Serve the green tea latte to Baileys on the first story day and read his thanks in the dialogue.
+- Excludes: Inspecting an unserved cup, requiring a particular decorative drawing, closing a whole shift, or asserting that a mismatched cup cannot be served.
+- Parameters: Active customer, authored order, matching cup, service decision and customer acknowledgement.
+- Evidence: [Baileys’s opening-day latte order](../games/a-f/coffee-talk.md), CT-006.
+- Novelty: first isolated for `GAME-0831`. See [TAXONOMY_CHANGE_571](../../research/taxonomy-changes/TAXONOMY_CHANGE_571.md). No external novelty claim.
+
+## OBJ-406 — Credit destruction of a previously identified mandatory interception target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After a mission discloses a required moving target, its destruction satisfies a separate primary objective from the prior search or inspection. Where the other primary requirements are met, the successful interception settles to a report without an additional player-operated extraction.
+- Includes: The first G-Police debrief credits destruction of the smuggler separately from the crate scan and from secondary protection of Ground Team Epsilon.
+- Excludes: Merely identifying or hitting the contact, destroying any nearby hostile, satisfying optional protection instead, or settling by operating a distinct extraction point.
+- Parameters: Prior identification, admitted target, destruction, required and secondary credits, terminal report.
+- Evidence: [First mission smuggler interception](../games/g-l/g-police.md), GP-005.
+- Novelty: first isolated for `GAME-0830`. See [TAXONOMY_CHANGE_570](../../research/taxonomy-changes/TAXONOMY_CHANGE_570.md). No external novelty claim.
+
+## OBJ-405 — Beat the tour rival and check off one sprint at the chosen tier
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Finish one selected point-to-point tour race ahead of the computer rival and register that track as complete at the current tier while the other tour events remain separate.
+- Includes: Win Bronze Dragster against Bronson, observe the retained finishing time and return to the Crawler track list with Dragster checked.
+- Excludes: An isolated race with no retained track qualification, a cumulative Cup points result, finishing the whole tour, and a stunt-score threshold.
+- Parameters: Tour, tier, race route, rival, first finish, retained track mark and scoped exit.
+- Evidence: [Bronze Dragster sprint](../games/s-z/uniracers.md), UR-002 and UR-006.
+- Novelty: first isolated for `GAME-0826`. See [TAXONOMY_CHANGE_566](../../research/taxonomy-changes/TAXONOMY_CHANGE_566.md). No external novelty claim.
+
+## OBJ-404 — Register an examined local object as identified evidence
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Finish a bounded inquiry when analysis of an addressed scene object has uncovered its authored evidence identity and the game acknowledges the object as acquired evidence.
+- Includes: After reaching Gibson’s study, investigate the bottle and stop once its sunscreen identity is known and Metal Gear confirms its storage.
+- Excludes: Merely identifying an object without acquisition, collecting an unrelated supply, preparing and lifting an attached trace, and reaching a full case verdict.
+- Parameters: Inquiry, eligible object, analysis result, acquisition acknowledgement and scoped stopping point.
+- Evidence: [Gibson’s house inquiry](../games/s-z/snatcher.md), SN-005 and W1.
+- Novelty: first isolated for `GAME-0824`. See [TAXONOMY_CHANGE_564](../../research/taxonomy-changes/TAXONOMY_CHANGE_564.md). No external novelty claim.
+
 ## OBJ-403 — Complete a drink lesson at the accepted served-cup handoff
 
 - Lifecycle: `Active`

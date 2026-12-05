@@ -130,6 +130,1358 @@
 - Evidence: [Sunset Riders decomposition](../games/s-z/sunset-riders.md), SR-003. The original operator booklet and bounded recordings support these rules.
 - Novelty: first isolated for `GAME-0799`. See [TAXONOMY_CHANGE_539](../../research/taxonomy-changes/TAXONOMY_CHANGE_539.md). No external novelty claim.
 
+## SYS-2209 — Use the face of a thrown die to resolve damage in its landing area
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the thrown combat die lands and its face resolves, the rolled value modifies the damage to eligible targets in the localized area. The die remains a world object after the area effect.
+- Includes: Fortune lands near the red-bladed group, damages a hostile and lies apart from the player after impact.
+- Excludes: A face used to buy a skill, an accuracy roll without a landing area, a damage table without a die and any inferred universal distribution or multiplier.
+- Parameters: Landing area, eligible targets, rolled face, damage scaling and settled die position.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-003 and LED-004.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## SYS-2210 — Use weapon hits to supply the equipped card attack reserve
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An eligible weapon hit produces collectible energy for the separate reserve spent by equipped card attacks. Spending that reserve on an available card decreases its displayed charge.
+- Includes: Sword hits produce Energy Shards that feed Energy Charges. Orb of Voids spends that separate reserve.
+- Excludes: Passive charge recovery, paying with weapon ammunition, a meter charged only by time alive and assuming every hit generates the same amount.
+- Parameters: Eligible weapon hit, emitted shard, collection, separate card pool and cast cost.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-005.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## SYS-2212 — Rejoin the surviving lander crew and settle the cargo on recall
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Successful lander recall ends local surface control. Surviving crew rejoin the flagship crew and the acquired minerals are unloaded into eligible ship cargo before orbit control resumes.
+- Includes: Return from Mercury with five surviving crew. The flagship’s crew count rises from 38 to 43 and the manual specifies offloading minerals.
+- Excludes: Restarting with the full original crew, selling cargo at a station, reaching a fixed ground exit and transferring all possessions to a permanent base after player defeat.
+- Parameters: Surviving lander, crew remaining, acquired minerals, flagship hold and orbital return.
+- Evidence: [First Mercury lander sortie](../games/s-z/star-control-ii.md), SC2-006.
+- Novelty: first isolated for `GAME-0838`. See [TAXONOMY_CHANGE_578](../../research/taxonomy-changes/TAXONOMY_CHANGE_578.md). No external novelty claim.
+
+## SYS-2220 — Resolve passive attribute thresholds with explicit success or failure dialogue
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An authored conversation node compares a current attribute score with a declared passive threshold. Either outcome can contribute attributed dialogue without the player selecting a dice roll.
+- Includes: During the awakening, failed Wisdom produces uncertainty and a passing Dexterity check supplies its own advice for the job.
+- Excludes: An active roll against a threshold, commentary on success alone, and an unlabelled hint that ignores the character’s faculties.
+- Parameters: Dialogue node, tested attribute, threshold, success contribution and failure contribution.
+- Evidence: [Day 1 Lichhouse awakening](../games/a-f/esoteric-ebb.md), EE-002 and EE-005.
+- Novelty: first isolated for `GAME-0841`. See [TAXONOMY_CHANGE_581](../../research/taxonomy-changes/TAXONOMY_CHANGE_581.md). No external novelty claim.
+
+## SYS-2221 — Credit experience after committing an eligible authored reply
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A selected eligible reply credits experience in the current exchange. Where the reply calls for a passive comparison, only the qualifying result earns the award. The accumulated experience persists into the next visible dialogue state.
+- Includes: Choose the opening job reply and pass its Dexterity check, then choose the separate high-Dexterity follow-up to receive another five experience.
+- Excludes: Receiving experience just for seeing the offer, an award only on combat victory and automatic attribute increases from an otherwise unrecorded comment.
+- Parameters: Reply, eligibility, required result, experience amount, confirmation and new total.
+- Evidence: [Day 1 Lichhouse awakening](../games/a-f/esoteric-ebb.md), EE-003 and EE-006.
+- Novelty: first isolated for `GAME-0841`. See [TAXONOMY_CHANGE_581](../../research/taxonomy-changes/TAXONOMY_CHANGE_581.md). No external novelty claim.
+
+## SYS-2223 — Convert spin at bounce contact until movement upgrades replace the response
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The unassisted body keeps bouncing, and a change in spin affects horizontal travel at a bounce contact. A first movement upgrade lets the stick influence horizontal motion without waiting for contact. A further upgrade stops automatic bouncing and grants direct vertical motion.
+- Includes: Commit Thrust and then Anti Grav at the first upgrade slot to move the ball horizontally, then in both axes.
+- Excludes: A charged spin released as a dash, an ordinary jump initiated by an input and a temporary bounce surface that leaves the underlying steering rule unchanged.
+- Parameters: Spin, bounce contact, horizontal response, first upgrade, second upgrade and vertical authority.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-002 and WB-004.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## SYS-2224 — Release local pigment as separate falling drops from a shot colour sphere
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A qualifying hit on a colour sphere produces independent falling drops of the landscape’s pigment at the struck target. A separate collection event must happen before the ingredient enters the supply.
+- Includes: Shoot a colour sphere in the starting landscape. Red drops then fall where the companion can intercept them.
+- Excludes: Direct ingredient credit on a hit, an upgrade pearl from an ordinary enemy and a target whose impact directly paints the terrain.
+- Parameters: Colour sphere, qualifying hit, current landscape, drop position and falling interval.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-006.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## SYS-2226 — Defeat a live source and transfer its core to the held slot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Successful extraction immediately defeats its living source and makes that source’s core the carried resource for the next core decision. The acquired unit is available before choosing either spend.
+- Includes: Extract from an unarmoured training robot. The robot goes down, the counter advances and a red core appears in the left hand.
+- Excludes: A scripted plot transfer alone, a defeat that needs a second attack, and a physically loose pickup that must be retrieved after the action.
+- Parameters: Source state, accepted extraction, defeat, held slot, available use and objective credit.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-002 and ME-003.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## SYS-2227 — Spend an extracted core on impact area damage and an ammo drop
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Throwing the held core clears its slot and makes a projectile. Its impact deals local area damage and can leave ammunition in the world for a separate pickup.
+- Includes: Throw a red core toward other training robots. The impact flashes and rounds can subsequently be collected.
+- Excludes: A carried charge that only heals its user, direct refilling on the original extraction, and a reusable throwing tool.
+- Parameters: Held core, trajectory, impact, affected area, ammunition pickup and empty slot.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-004.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## SYS-2228 — Exchange a held core for recovery and a separately committed powered punch
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Consuming a held core spends it, restores health and primes a subsequent melee action. The empowered strike remains a separate commitment, and the consumed unit can no longer be thrown.
+- Includes: Hold the core input after the consume lesson appears. Recover part of lost health and see the separate super-punch prompt.
+- Excludes: Healing on extraction alone, a punch that happens automatically as the item is consumed, and an unlimited duration powered melee mode.
+- Parameters: Held unit, consume input, recoverable health, armed punch and empty held slot.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-006.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## SYS-2229 — Recover extraction readiness through elapsed combat time or a charge pickup
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Extracting the core spends the action’s readiness. Elapsed live time restores it, and a matching field charge can contribute to that recovery separately from thrown or consumed cores.
+- Includes: Read the cooldown after a rip and wait for the readiness indicator or collect the tutorial’s core charge during combat.
+- Excludes: Regaining readiness simply by throwing the held core, a shared reserve for unrelated weapon actions, and permanently adding another extraction slot.
+- Parameters: Extraction, spent state, elapsed live time, matching field pickup and restored readiness.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-005.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## SYS-2231 — Resolve a club shot using separate power and impact commitments
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: For a shot driven by a swing gauge, the selected club and committed power determine the base launch. Impact timing separately affects the quality and departure from the intended shot. The lie can modify the available transfer to the actual launch.
+- Includes: A tee drive and a 7-iron recovery both require power and impact stops even though their club distances and lies differ.
+- Excludes: A single-pace putt, an exact destination declared before flight, and treating the displayed nominal club distance as the resolved carry.
+- Parameters: Selected club, base power, timed impact, launch direction, lie adjustment and ball departure.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-002, HG-003 and HG-004.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## SYS-2232 — Roll a meter-paced putt under the green’s surface slope
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A committed meter-paced putt rolls from its settled lie with the chosen initial pace and line. The green’s surface changes rolling speed and direction before the ball stops or enters the cup. The full-shot wind input is absent from this resolution.
+- Includes: A putt can pass the cup and leave a short return putt or finish in the cup when the line and pace are sufficient.
+- Excludes: A fixed output distance per meter value, an airborne drive, a direct post-commit aim adjustment and a tracked contact gesture.
+- Parameters: Starting lie, bearing, committed pace, surface slope, travel, legal rest and cup entry.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-005 and HG-006.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## SYS-2234 — Resolve an invited visitor’s self-service as a changed table state
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An invited visitor may stop at the service table and take refreshments without a manual delivery. The visit can decrease the food remaining, displace service objects and add residue that remains when control returns to the player.
+- Includes: The first accepted cyclops takes pie. Later frames show fewer slices and dirty or rearranged tabletop objects that the player has to reset.
+- Excludes: One manual transfer from an inventory to a requester, a recipe resolving before service and an abstract food debit with no changed work surface.
+- Parameters: Invited visitor, refreshment supply, autonomous stop, consumed portion, displaced objects and persistent residue.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-004 and MA-006.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## SYS-2258 — Break a connected ordinary block group by drilling one member
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An effective drill strike on one ordinary coloured block removes the entire orthogonally connected group of that colour, including a group of one.
+- Includes: Clear the selected cyan block and its same-colour edge neighbours with the same drill strike.
+- Excludes: Diagonal-only connection, a board-wide colour clear, a minimum match length for direct drilling, and the falling-group clear without a strike.
+- Parameters: Target type, ordinary colour, shared cell edge, connected group and removal
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-002.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## SYS-2259 — Let unsupported blocks fall, settle on compatible support and crush the driller on contact
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After local support is removed, unsupported blocks fall in real time. Connection to an already supported block of the same colour can arrest a falling block. A falling block landing on the avatar costs a life.
+- Includes: Drilling a support can release the blocks over a passage, while same-colour supported neighbours can hold some of them out of the drop.
+- Excludes: A board that waits for every collapse before letting the avatar act, a freely launched object, a rock with a separate warning-and-release trigger, or a kill from a supported block merely touching the avatar.
+- Parameters: Support, motion, compatible colour, adjacent supported block, drop path and contact
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-003, MD-005.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## SYS-2260 — Clear a newly formed same-colour group at the falling-match threshold
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When falling blocks join compatible blocks and form a connected group of at least the declared size, the entire new group is removed automatically. The opened space can trigger further falls.
+- Includes: Let falling ordinary blocks join the same colour to form a group of four or more and disappear without another drill strike.
+- Excludes: Clearing any existing connected group before it moves, requiring a straight row, spending a second drill action, or applying the same minimum size to a direct drill clear.
+- Parameters: Falling members, compatible colour, edge connectivity, threshold and resulting support loss
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-003.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## SYS-2261 — Drain a live bounded air reserve and refill it by touching a capsule
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Air drains while the attempt is active, including during ordinary movement and waits. Contact consumes an air capsule and adds its restore amount up to the reserve cap. Exhaustion costs a life.
+- Includes: Start with 100% air, walk into a capsule for up to 20 percentage points, and keep drilling with that same live reserve.
+- Excludes: A fixed countdown unaffected by pickups, an inventory item saved for later, and renewable breathing at a surface or stationary supply action.
+- Parameters: Live air, cap, drain, contact, one-use capsule, restore amount and exhaustion
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-004, MD-005.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## SYS-2263 — Interrupt fixture progress with an authored hostile entry and squad loss
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A completed mandatory fixture interaction triggers an authored hostile entry and attack that removes the assigned operator. Surviving operators retain tactical control for the next instruction.
+- Includes: After the crane moves its cargo, a Separatist Striker enters behind Aurelio, the tutorial records his death and commands return to the surviving squad.
+- Excludes: An ordinary enemy phase after End Turn, a prepared Overwatch shot, the entire squad losing the mission, and deriving ordinary campaign permadeath rules from this scripted event.
+- Parameters: Fixture completion, authored arrival, affected unit, defeat flag and remaining squad control
+- Evidence: [Operate the crane and respond](../games/s-z/star-wars-zero-company.md), ZC-003.
+- Novelty: first isolated for `GAME-0864`. See [TAXONOMY_CHANGE_603](../../research/taxonomy-changes/TAXONOMY_CHANGE_603.md). No external novelty claim.
+
+## SYS-2267 — Make a damaged hostile’s spirit separately capturable
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Damage to a compatible hostile progresses that target toward an exposed spirit state. The exposed, ready spirit permits a separate capture action before capture is credited.
+- Includes: In the opening Faery Realm, each of the two ordinary enemies is attacked until its own ready Id becomes visible. An attack that exposes one does not attach it or credit its capture.
+- Excludes: Enemy damage that immediately awards capture, a fallen foe merely dropping a transferable object, or effects that immediately convert the hostile into a controlled ally.
+- Parameters: Compatible hostile, damage readiness transition, independently exposed target and separate capture.
+- Evidence: [First ordinary two-Id pull](../games/a-f/folklore.md), FLK-003–FLK-004.
+- Novelty: first isolated for `GAME-0868`. See [Taxonomy Change 607](../../research/taxonomy-changes/TAXONOMY_CHANGE_607.md). No external novelty claim.
+
+## SYS-2271 — Credit defeated hostiles by finish class against the same capped life clock
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a hostile defeat is credited, add an amount to the current survival countdown according to the credited finish class. Keep the timer live and cap the remaining time at the current maximum.
+- Includes: The scoped Normal tutorial shows two seconds for an ordinary pistol defeat and a larger item-finisher award. Further recovery never raised the witnessed clock past ten.
+- Excludes: A designated bonus target among unrewarded ordinary hostiles, a floor reward earned at the exit, a separate score award, or applying the same full reset after every defeat.
+- Parameters: Remaining life, time cap, defeated hostile, credited finish class and immediate time award.
+- Evidence: [Timed tutorial corridor and checkpoint](../games/m-r/mullet-madjack.md), MMJ-002–MMJ-003.
+- Novelty: first isolated for `GAME-0871`. See [Taxonomy Change 610](../../research/taxonomy-changes/TAXONOMY_CHANGE_610.md). No external novelty claim.
+
+## SYS-2273 — Credit a severed prisoner restraint and grant a life at the rescue milestone
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A compatible strike that cuts an authored prisoner's bindings frees that person and immediately increments the local rescue count. Reaching the declared rescue milestone awards one extra life while the route remains live.
+- Includes: Slash the first bound person’s ropes in The Castle for one credited rescue. The North American booklet specifies an extra life at five freed prisoners.
+- Excludes: Picking up an abstract token, escorting the captive to the exit, opening a keyed cell alone, or an unconditional life award for every rescue.
+- Parameters: Bound actor, binding, eligible strike, distinct rescue credit, milestone and extra-life award.
+- Evidence: [The Castle rescue, exit and rating](../games/g-l/lady-sia.md), LS-004.
+- Novelty: first isolated for `GAME-0872`. See [Taxonomy Change 611](../../research/taxonomy-changes/TAXONOMY_CHANGE_611.md). No external novelty claim.
+
+## SYS-2295 — Food return lays a spatial cue that guides later autonomous collectors
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An eligible carrier returning home with gathered food automatically deposits a spatial trail. Other allied foragers can sense the retained cue and use it to locate the source without following the original carrier or receiving a new destination order.
+- Includes: A food-laden black-colony ant in SimAnt lays trail scent on the surface return path. Subsequent foragers can use it to reach the food patch.
+- Excludes: A fixed player-painted path order, an alarm that holds defenders near a point, a carrier’s cosmetic trace and followers bound to the moving leader.
+- Parameters: Carrier, load predicate, homeward path, deposited cue, sensing agent and resource site
+- Evidence: [The first food return](../games/s-z/simant.md), SA-004.
+- Novelty: first isolated for `GAME-0888`. See [Taxonomy Change 626](../../research/taxonomy-changes/TAXONOMY_CHANGE_626.md). No external novelty claim.
+
+## SYS-2296 — Hunger resolves the same food interaction as eating or carrying
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The same eligible food contact resolves as immediate consumption and personal recovery below a current hunger or health setpoint, or as a separately carried world item when the actor is sufficiently nourished and has capacity.
+- Includes: A low-health Yellow Ant eats a green ball at the source. After recovery another qualifying food ball can be lifted and deposited in the nest.
+- Excludes: Two separate eat and collect verbs, an automatic health pickup that is never portable, or loading a carried item after a separate purchase.
+- Parameters: Actor, current health or hunger, comparison setpoint, eligible food, carry capacity, consumption or portable state
+- Evidence: [The first food return](../games/s-z/simant.md), SA-002–SA-003.
+- Novelty: first isolated for `GAME-0888`. See [Taxonomy Change 626](../../research/taxonomy-changes/TAXONOMY_CHANGE_626.md). No external novelty claim.
+
+## SYS-2294 — Resolve a site-bound rite into a past trace or a present interlocutor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An accepted local rite uses its declared trace or identifying object and required materials to expose a fixed past event or make the corresponding entity present for a new interaction. The historical reveal and the present encounter are distinct outputs.
+- Includes: The ravine Harkening reconstruction and the hut Make-Manifest conversation in The Flesh Is Weak, at different registered sites with different inputs.
+- Excludes: A passive cutscene, any cloth or tool that only improves visibility, an ordinary crafting output or merely selecting the later fate of a summoned entity.
+- Parameters: Local rite, site, trace or identifying tie, material vector, emitted scene or interlocutor, follow-up interaction
+- Evidence: [The Flesh Is Weak case](../games/a-f/banishers-ghosts-of-new-eden.md), BG-004–BG-005.
+- Novelty: first isolated for `GAME-0887`. See [Taxonomy Change 625](../../research/taxonomy-changes/TAXONOMY_CHANGE_625.md). No external novelty claim.
+
+## SYS-2293 — Hold an authored scroll frontier for an untreated mandatory fixture
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While a declared nearby fixture remains untreated, the current route’s advancing camera frontier does not admit the next region. Ordinary control in the present area continues. An accepted interaction with the outstanding fixture releases the frontier independently of the final exit result.
+- Includes: In Red After Image, leaving a red data door unvisited holds downward continuation at that part of the building. The player can still move locally, return to the required door and enter it before descending further.
+- Excludes: A locked door that blocks only its own aperture, automatic camera travel for a cinematic, a final exit that simply checks a complete set, or a camera limited only by the actor’s current position.
+- Parameters: Live section, camera frontier, required fixture, accepted visit, retained local input and released continuation.
+- Evidence: [The Red After Image route](../games/a-f/elevator-action-returns.md), EAR-003–EAR-004.
+- Novelty: first isolated for `GAME-0886`. See [Taxonomy Change 624](../../research/taxonomy-changes/TAXONOMY_CHANGE_624.md). No external novelty claim.
+
+## SYS-2292 — Apply the assigned worker’s opening contribution before support
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At intervention entry, the assigned worker’s own current attributes and the obstacle-specific suitability factor determine an opening reduction to obstacle health. This resolves before the player’s spendable support operations begin and does not debit their allowance.
+- Includes: To-Fu’s happiness, popularity and motivation contribute damage against the door along with the displayed Environment factor. The game leaves two support actions available after the opening.
+- Excludes: The first manually purchased support action, a guaranteed full clear from assigning a matching worker, or increasing the player’s action balance before a card is drawn.
+- Parameters: Worker attributes, obstacle and type, starting health, suitability modifier, opening damage and intact support allowance.
+- Evidence: [To-Fu’s first shop job](../games/m-r/promise-mascot-agency.md), PMA-004.
+- Novelty: first isolated for `GAME-0885`. See [Taxonomy Change 623](../../research/taxonomy-changes/TAXONOMY_CHANGE_623.md). No external novelty claim.
+
+## SYS-2291 — Settle a job’s incident, fit and worker share into net credit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At the accepted job’s settlement, combine its base offer with the incident result and eligible worker-fit adjustments. Deduct the previously agreed worker share from agency proceeds and report distinct retained results for both parties.
+- Includes: The first Peaceful Books job shows its offer and occurred incident, good mascot type match, To-Fu cut and buffs before the total agency money and mascot gains.
+- Excludes: Taking the incident screen’s successful bonus as the net job payment, paying a fixed recruitment fee on entering the job, or treating type fit and employee compensation as the same adjustment.
+- Parameters: Base offer, intervention result, worker fit, negotiated share, other adjustments, net agency credit and worker outcomes.
+- Evidence: [To-Fu’s first shop job](../games/m-r/promise-mascot-agency.md), PMA-007.
+- Novelty: first isolated for `GAME-0885`. See [Taxonomy Change 623](../../research/taxonomy-changes/TAXONOMY_CHANGE_623.md). No external novelty claim.
+
+## SYS-2290 — Resolve only the chosen card’s matching obstacle effect
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A played support card offers distinct effect magnitudes for different obstacle types. Compare the active obstacle’s type with those fields and apply only its matching value to that obstacle’s remaining health.
+- Includes: Normal Sized Door shows Environment footprints. Pinky applies 14 and Shiori applies 10 in that category without adding the other values printed on either card.
+- Excludes: Summing all the printed type values, scaling one base attack by an elemental multiplier, playing one card per object occupied by an effect, or changing the obstacle type to fit a card.
+- Parameters: Active obstacle, type marker, displayed health, committed card, type-specific values and applied reduction.
+- Evidence: [To-Fu’s first shop job](../games/m-r/promise-mascot-agency.md), PMA-005.
+- Novelty: first isolated for `GAME-0885`. See [Taxonomy Change 623](../../research/taxonomy-changes/TAXONOMY_CHANGE_623.md). No external novelty claim.
+
+## SYS-2289 — Offer a support intervention within a running assignment
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A dispatched worker remains committed to its advancing job. A problem in that job opens a separately actionable support opportunity referencing the same worker and original rewards. An accepted intervention resolves the problem before that job is settled.
+- Includes: During Turning Over a New Page, the assigned To-Fu becomes the subject of an incident entry. Helping opens the door challenge while the original bookshop job is the one at stake.
+- Excludes: Directly steering the worker through ordinary work, replacing a job with an unrelated quest, or treating a favourable worker type as immunity to trouble.
+- Parameters: Worker, original assignment, timed committed state, incident, affected rewards, offered intervention and later job result.
+- Evidence: [To-Fu’s first shop job](../games/m-r/promise-mascot-agency.md), PMA-002–PMA-003.
+- Novelty: first isolated for `GAME-0885`. See [Taxonomy Change 623](../../research/taxonomy-changes/TAXONOMY_CHANGE_623.md). No external novelty claim.
+
+## SYS-2288 — Temporarily split a hostile assembly and suppress its joined attack
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An eligible hit temporarily separates linked hostile body sections. The remaining sections can keep moving, but the intact assembly’s attack is unavailable until the sections rejoin. The opponent can survive the split and repeat it.
+- Includes: In Popful Mail an eligible head shot against Boney Rubbler breaks the mounted assembly, suppressing the joined sword pass while its sections are apart. The mounted form can return before victory.
+- Excludes: An ordinary flinch without separate bodies, permanently destroying a scored component, exposing a broader damage region without loss of an attack, or replacing a defeated boss with an independent phase.
+- Parameters: Compatible impact, joined hostile body, separated sections, continuing movement, unavailable combined attack and reassembly.
+- Evidence: [Tatt against Boney Rubbler](../games/m-r/popful-mail.md), PM-004.
+- Novelty: first isolated for `GAME-0884`. See [Taxonomy Change 622](../../research/taxonomy-changes/TAXONOMY_CHANGE_622.md). No external novelty claim.
+
+## SYS-2287 — Award separate point credit when an ordinary hit counters an active attack
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a valid ordinary attack hits a hostile during the hostile’s own eligible attack interval, the game qualifies it as a counter and credits an additional point award independently of any active defeat sequence.
+- Includes: In the first jungle route, an orange Counter event appears alongside the active purple Combo display after a shotgun attack.
+- Excludes: A dedicated reaction prompt, merely reorienting to an attacker, an interruption that never affects rewards, or advancing a combo solely because a defeat occurred.
+- Parameters: Player hit, hostile attack phase, counter eligibility, separate award and independent combo state.
+- Evidence: [Raptor credit and the next jungle route](../games/a-f/dino-crisis-2.md), DC2-004.
+- Novelty: first isolated for `GAME-0882`. See [Taxonomy Change 621](../../research/taxonomy-changes/TAXONOMY_CHANGE_621.md). No external novelty claim.
+
+## SYS-2286 — Award an exit bonus for meeting a defeat minimum without taking damage
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At an area boundary, the game checks the number of credited defeats and whether the player took damage within the area. If the minimum is met and no damage occurred, it awards an additional amount separately from ordinary defeat credit.
+- Includes: Leaving Jungle/North Route 1 with no damage and enough defeats reveals 6,000 No Damage points in the room result.
+- Excludes: A health-remaining threshold that permits healed damage, temporarily equipping a stronger tier during a kill streak, and a reward that requires defeating every hostile before exit.
+- Parameters: Local defeat count, minimum quota, damage history, area exit and additional award.
+- Evidence: [Raptor credit and the next jungle route](../games/a-f/dino-crisis-2.md), DC2-005.
+- Novelty: first isolated for `GAME-0882`. See [Taxonomy Change 621](../../research/taxonomy-changes/TAXONOMY_CHANGE_621.md). No external novelty claim.
+
+## SYS-2285 — Credit spendable points for defeats and add a bonus for successive defeats
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A qualifying defeat credits spendable points. Another qualifying defeat during the live credit interval advances the sequence and adds combo bonus points to the defeat award.
+- Includes: Dylan defeats one raptor for visible point credit, then defeats two more to show Combo 02 and Combo 03. The resulting points buy supplies at a save/shop.
+- Excludes: Counting individual hits on a surviving target, awarding experience multipliers or extra lifetime, extending a series by a separate noncombat token, or waiting until a room is left to credit the defeat.
+- Parameters: Eligible defeat, point award, live credit interval, sequence length, added bonus and spendable balance.
+- Evidence: [Raptor credit and the next jungle route](../games/a-f/dino-crisis-2.md), DC2-003.
+- Novelty: first isolated for `GAME-0882`. See [Taxonomy Change 621](../../research/taxonomy-changes/TAXONOMY_CHANGE_621.md). No external novelty claim.
+
+## SYS-2284 — Process buffered physical produce into spendable stock on separate actuation
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Accept eligible produce into a fixed physical receiver as pending input. A distinct local actuation processes the received produce into spendable stock.
+- Includes: The Blusher receiver counts deposited fruit. Its harvest lever processes a load into the juice used by the room selector.
+- Excludes: Immediate purchase credit on placement, direct picking into an inventory, a passive score counter, or an exact-shape progression quota.
+- Parameters: Eligible crop, receiver, pending quantity, actuation, processed resource and destination account.
+- Evidence: [Recorded harvesting in Blusher Garden](../games/s-z/the-last-clockwinder.md), CLK-004.
+- Novelty: first isolated for `GAME-0881`. See [Taxonomy Change 620](../../research/taxonomy-changes/TAXONOMY_CHANGE_620.md). No external novelty claim.
+
+## SYS-2283 — Loop recorded inputs through an embodied agent in the live world
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An independent simulated actor repeatedly executes its finite recorded input against current world state. The outcome of each grip or other interaction depends on the object then present.
+- Includes: The Blusher gardener repeats a reach and release, moving a new fruit only when its simulated hand successfully grasps one.
+- Excludes: A ghost with no live interactions, duplicated outcomes from a past performance, or an agent autonomously planning a different route.
+- Parameters: Input clip, repeating actor, current object, spatial contact, release and repeat boundary.
+- Evidence: [Recorded harvesting in Blusher Garden](../games/s-z/the-last-clockwinder.md), CLK-003.
+- Novelty: first isolated for `GAME-0881`. See [Taxonomy Change 620](../../research/taxonomy-changes/TAXONOMY_CHANGE_620.md). No external novelty claim.
+
+## SYS-2282 — Apply eligible nearby allied formation support to a direct exchange
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a direct attack is committed, the system uses the existing positions of other eligible allied formations to adjust the acting or defending formation’s combat strength. A supporting formation contributes without issuing a separate attack.
+- Includes: On Military Madness’s REVOLT bridge approach, an adjacent allied formation contributes during the first Turn 2 Bison exchange. The attack reading rises from 400 to 600 during Support Effect before the separate terrain display.
+- Excludes: Terrain bonuses alone, suppressing an opponent through the separate encirclement rule, stacking several units on one cell, or initiating a second attack with the supporting formation.
+- Parameters: Committed direct target, acting and defending formations, support eligibility, position and contribution.
+- Evidence: [REVOLT bridge support and the camp](../games/m-r/military-madness.md), MMAD-003–MMAD-004.
+- Novelty: first isolated for `GAME-0880`. See [Taxonomy Change 619](../../research/taxonomy-changes/TAXONOMY_CHANGE_619.md). No external novelty claim.
+
+## SYS-2281 — Enable trade with the same character after a victorious bout
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Winning a bounded encounter makes the defeated opponent available as its own trading contact. Subsequent interaction with that character opens the trade interface.
+- Includes: After the early armorer bout in Felvidek, the same armorer returns to conversation and offers trade. The Buy/Sell menu opens after the offer.
+- Excludes: Receiving only a victory reward, removing a foe to reach a different trader, restoring a service through a separate currency threshold, recruiting the opponent and requiring an actual purchase.
+- Parameters: Opponent identity, victory state, post-bout dialogue and access to the trade interface.
+- Evidence: [The armorer's challenge](../games/a-f/felvidek.md), FEL-004–FEL-005.
+- Novelty: first isolated for `GAME-0879`. See [Taxonomy Change 618](../../research/taxonomy-changes/TAXONOMY_CHANGE_618.md). No external novelty claim.
+
+## SYS-2280 — Register a read investigation lead as a selectable destination in a separate map
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A contextual inquiry makes an authored lead available in the retained record. Explicitly reading that lead adds its named place to a separate travel map so it can receive a subsequent visit command. Opening the lead does not itself move the player.
+- Includes: After Duck’s funeral answer, read the mausoleum thought under Blue. NORCO reports that the Mausoleum was added to the map, then offers its marker for a separate choice.
+- Excludes: A dialogue line that immediately relocates the player, travel to an already available location, a player-created map marker, or exposing only another text entry.
+- Parameters: Inquiry state, record identity, readable lead, named place, map registration notice and separate selection.
+- Evidence: [From Blue's thought to the Mausoleum](../games/m-r/norco.md), NOR-002–NOR-005.
+- Novelty: first isolated for `GAME-0877`. See [Taxonomy Change 616](../../research/taxonomy-changes/TAXONOMY_CHANGE_616.md). No external novelty claim.
+
+## SYS-2279 — Return control when a link ends beyond its original anchor or on release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Once a portable link transfers direct control, the recipient moves and uses its own action profile in the shared scene. Its permitted travel remains bounded relative to the connection origin. Leaving that range or explicitly releasing the link restores control to the original body.
+- Includes: Operate the connected Mil Grunt in Metal Arms, then hold the Xbox exit input or let the manual’s range boundary sever the tether.
+- Excludes: Continuing transfer on a chain of hosts whose reach recalculates at each host, permanent allegiance conversion, an unlimited-range takeover or automatic restoration of unrelated resources on return.
+- Parameters: Original body, persistent target, acquisition position, allowed tether reach, recipient capability profile, release input and fallback body.
+- Evidence: [One Control Tether handoff](../games/m-r/metal-arms-glitch-in-the-system.md), MAS-003–MAS-005.
+- Novelty: first isolated for `GAME-0876`. See [Taxonomy Change 615](../../research/taxonomy-changes/TAXONOMY_CHANGE_615.md). No external novelty claim.
+
+## SYS-2278 — Carry an aligned loose prop across a linked room threshold by shifting the grid
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: If a move aligns an eligible loose prop with a passable threshold, successive avatar-driven grid shifts move the same prop across the seam into the adjoining room as a local object. Admission does not require pickup or inventory transfer.
+- Includes: Bring the street flowerpot through the foyer entrance in Arranger and continue shifting the same pot inside.
+- Excludes: Avatar-only screen scroll, a newly spawned lookalike prop in the destination, moving a carried inventory item, or passing through a closed boundary.
+- Parameters: Prop, axis, aligned doorway, incoming and receiving cells, permitted shift and preserved object identity.
+- Evidence: [Mayor foyer flowerpot delivery](../games/a-f/arranger-a-role-puzzling-adventure.md), ARR-004.
+- Novelty: first isolated for `GAME-0875`. See [Taxonomy Change 614](../../research/taxonomy-changes/TAXONOMY_CHANGE_614.md). No external novelty claim.
+
+## SYS-2277 — Apply driving-surface cooling to the active engine-heat budget
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a racing vehicle traverses a designated cold medium, the terrain contributes cooling to its current engine heat. This changes its boost margin without requiring collection of a stored charge and can offset heat while boost is active.
+- Includes: In Arctic Edge deep snow provides a cooling interval and permits a longer acceleration burst. The handbook also specifies cold water as an eligible medium.
+- Excludes: Ordinary passive cooling independent of contact, a consumable turbo refill, reduced traction without a thermal consequence or a garage service.
+- Parameters: Surface predicate, exposure interval, existing heat, terrain cooling contribution, ongoing boost and later thermal margin.
+- Evidence: [Snowgod Canyon thermal route](../games/m-r/motorstorm-arctic-edge.md), MAE-004.
+- Novelty: first isolated for `GAME-0874`. See [Taxonomy Change 613](../../research/taxonomy-changes/TAXONOMY_CHANGE_613.md). No external novelty claim.
+
+## SYS-2275 — Return to a familiar opening in a successor chapter chosen by prior decisions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a bounded chapter settles, evaluate the retained decisions and launch the corresponding authored successor from the familiar opening. Its active participants or available continuation differ according to that result.
+- Includes: An unarmed first descent, rescue sequence and resistance lead back to the woodland approach in The Damsel with the Voice of the Smitten.
+- Excludes: Reloading a manual save, retrying the same scene with the same menu and participants, or choosing a named chapter directly from a level list.
+- Parameters: Settled chapter, route decisions, successor identifier, reused location, changed participants and continuation.
+- Evidence: [Chapter I branch and Chapter II return](../games/s-z/slay-the-princess-the-pristine-cut.md), STP-006–STP-007.
+- Novelty: first isolated for `GAME-0873`. See [Taxonomy Change 612](../../research/taxonomy-changes/TAXONOMY_CHANGE_612.md). No external novelty claim.
+
+## SYS-2276 — Usurp a committed intent while admitting a contrary response
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After the player commits to one course, an authored actor redirects the protagonist to the contrary action. The following choice still admits a distinct intervention that can oppose this imposed course.
+- Includes: After committing to free the Princess, the Narrator redirects the protagonist and presents a restricted menu with a warning option amid repeated hostile actions.
+- Excludes: A cutscene with no response, an ordinary unsuccessful action that leaves the intent unchanged, or a new decision freely replacing the player's last selection.
+- Parameters: Committed intent, control source, forced action, constrained choice set and distinct counteraction.
+- Evidence: [Chapter I branch and Chapter II return](../games/s-z/slay-the-princess-the-pristine-cut.md), STP-005.
+- Novelty: first isolated for `GAME-0873`. See [Taxonomy Change 612](../../research/taxonomy-changes/TAXONOMY_CHANGE_612.md). No external novelty claim.
+
+## SYS-2274 — Weight rescued people, collected objects and remaining resources in the clear rating
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After the stage exit settles, add separate weighted contributions from rescued people, collected objects and specified remaining resources. Preserve elapsed time as its own result instead of adding it to those points.
+- Includes: The Castle gives one point per diamond and magic unit, five per freed prisoner and remaining health unit. The same three full components and one missing diamond change perfect to 99.
+- Excludes: A mandatory score quota for leaving the stage, time-based scoring by itself, awarding only a boss or vitality bonus, or tracking only the last collected object.
+- Parameters: Collected object count, freed person count, remaining resource units, per-unit weights, aggregate rating and separate elapsed time.
+- Evidence: [The Castle rescue, exit and rating](../games/g-l/lady-sia.md), LS-007.
+- Novelty: first isolated for `GAME-0872`. See [Taxonomy Change 611](../../research/taxonomy-changes/TAXONOMY_CHANGE_611.md). No external novelty claim.
+
+## SYS-2272 — Add a short defeat-chain bonus to the live lifetime reserve
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A credited hostile defeat can extend a rapid chain of recent defeats. Continuing the chain credits a separate amount on the survival clock in addition to the finish-class award.
+- Includes: Two closely spaced defeats in the tutorial show a one-second second-link bonus alongside the normal close-attack award.
+- Excludes: An experience multiplier, a kill total across a floor, a multi-hit combo against the same still-live target or the finish-class award alone.
+- Parameters: Prior defeat, continuation interval, chain count, separate time credit and current cap.
+- Evidence: [Timed tutorial corridor and checkpoint](../games/m-r/mullet-madjack.md), MMJ-005.
+- Novelty: first isolated for `GAME-0871`. See [Taxonomy Change 610](../../research/taxonomy-changes/TAXONOMY_CHANGE_610.md). No external novelty claim.
+
+## SYS-2270 — Retain a thrown body on a compatible face as intermediate footing
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a thrown body contacts a compatible structure, it remains where it attaches and supplies a standable surface. The player still has to reach the attached body from the previous surface.
+- Includes: In Paint Misbehavin’, send a sheep into the ivy. A high placement misses the reach of the witnessed first jump, while a lower one supports contact and a second jump.
+- Excludes: A springy impact without a retained body, attachment of the player avatar itself, support that appears only after a switch, or an automatic climb on contact.
+- Parameters: Thrown body, compatible surface, attached height, standing contact and approach reach.
+- Evidence: [First HoverSplat foothold](../games/m-r/rocket-robot-on-wheels.md), RRW-003–RRW-004.
+- Novelty: first isolated for `GAME-0870`. See [Taxonomy Change 609](../../research/taxonomy-changes/TAXONOMY_CHANGE_609.md). No external novelty claim.
+
+## SYS-2269 — Resolve a straight cannon shot against the opposing ship’s occupied columns
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a pending cannon shot fires, it projects from the firing part along its column. Check the opposing ship's current part positions. The shot can hit a part in the column or pass through empty space.
+- Includes: The Cicada cannon retains its column through the player’s sideways shift. End Turn fires along it while the player’s whole ship sits to one side.
+- Excludes: A homing effect that follows the target, a probabilistic miss while aligned, a single damage pool without part geometry, or shield absorption after a confirmed hit.
+- Parameters: Firing part, column, current receiving part footprint and resolution boundary.
+- Evidence: [First five-damage cannon lane](../games/a-f/cobalt-core.md), COB-003.
+- Novelty: first isolated for `GAME-0869`. See [Taxonomy Change 608](../../research/taxonomy-changes/TAXONOMY_CHANGE_608.md). No external novelty claim.
+
+## SYS-2268 — Resolve an attached spirit group with one pull and credit a group bonus
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One qualified extraction resolves the spirits attached to that pull as a group. The joint result receives an experience adjustment for capturing multiple spirits in that event.
+- Includes: A single pull brings both attached Ids to Ellen and the scoped encounter displays an experience multiplier of 1.2.
+- Excludes: Independent captures later summed on a results page, repeated failures and retries, granting an unrelated reward on clearing a region, or inferring the full payout curve from one observed group.
+- Parameters: Current attachments, one valid pull, group size and credited experience adjustment.
+- Evidence: [First ordinary two-Id pull](../games/a-f/folklore.md), FLK-004–FLK-005.
+- Novelty: first isolated for `GAME-0868`. See [Taxonomy Change 607](../../research/taxonomy-changes/TAXONOMY_CHANGE_607.md). No external novelty claim.
+
+## SYS-2266 — Confirm named vehicle travel and restore control without a loosely held obstacle
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At a reached travel threshold, an explicit confirmation transfers the occupied vehicle to a named destination and resumes ordinary control. A loose world obstruction carried in the active grip at confirmation is no longer attached after arrival.
+- Includes: At the Seagull Beach outlet, confirm Egret Brook while holding the boulder. Observe the same occupied Trotmobile with its hands free after the transition.
+- Excludes: Automatic travel on first proximity, unloading a scored freight item, retaining a carried obstacle as a mounted vehicle part and claiming the old area permanently deletes it.
+- Parameters: Reached threshold, displayed destination, confirmation, occupied vehicle and loose-prop attachment state
+- Evidence: [Clear the beach road and confirm departure](../games/s-z/steambot-chronicles.md), STC-005.
+- Novelty: first isolated for `GAME-0867`. See [TAXONOMY_CHANGE_606](../../research/taxonomy-changes/TAXONOMY_CHANGE_606.md). No external novelty claim.
+
+## SYS-2265 — Start a fixed earlier story scene when the player enters a newly opened interior
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After a local opening has resolved, walking through the newly traversable threshold settles the current scene and starts an authored earlier episode with its own active situation.
+- Includes: Enter the newly opened cargo hold as Jimmy, see the stocked interior and arrive at Curly’s earlier conversation with Anya.
+- Excludes: A cut that plays when the lock is released without entering, a user-selected replay, a reversible period switch and editing an earlier event.
+- Parameters: Unlocked boundary, entry, departure scene, authored earlier episode and successor actor state
+- Evidence: [Read the cargo credential and cross the threshold](../games/m-r/mouthwashing.md), MOU-003–MOU-004.
+- Novelty: first isolated for `GAME-0866`. See [TAXONOMY_CHANGE_605](../../research/taxonomy-changes/TAXONOMY_CHANGE_605.md). No external novelty claim.
+
+## SYS-2264 — Credit a damaging hit to a shared special-action reserve
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A successful damaging action by one member earns a declared increment in the encounter’s shared reserve. The reserve is available to eligible members for special abilities, separately from each unit’s ordinary action allowance.
+- Includes: Hawks spends his own Action Point on the blaster shot. Its damage raises the squad’s Advantage from nine to ten, making the same reserve available when the tutorial selects Trick.
+- Excludes: Earning the reserve only on a defeat, charging it on a miss, assigning the earned point only to the shooter, or equating it with the shooter’s ordinary Action Points.
+- Parameters: Damage event, shared meter, increment, current reserve and eligible special ability
+- Evidence: [Operate the crane and respond](../games/s-z/star-wars-zero-company.md), ZC-004, ZC-005.
+- Novelty: first isolated for `GAME-0864`. See [TAXONOMY_CHANGE_603](../../research/taxonomy-changes/TAXONOMY_CHANGE_603.md). No external novelty claim.
+
+## SYS-2262 — Remove a resistant obstacle after repeated strikes and charge air at breakage
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A marked resistant obstacle persists through a fixed number of strikes short of its break threshold. The threshold strike removes it and directly spends part of the active air reserve.
+- Includes: Strike one brown X-block five times. Opening that cell costs 20 percentage points of air, independent of the ordinary time drain.
+- Excludes: An ordinary one-hit group, a charge paid on each strike, paying from score instead of air, or a resource tax on every ordinary drill strike.
+- Parameters: Obstacle mark, accumulated strikes, break threshold, removed obstacle, air reserve and break charge
+- Evidence: [Break the first 500 ft level](../games/m-r/mr-driller.md), MD-004.
+- Novelty: first isolated for `GAME-0863`. See [TAXONOMY_CHANGE_602](../../research/taxonomy-changes/TAXONOMY_CHANGE_602.md). No external novelty claim.
+
+## SYS-2257 — Accept a closed waste package in a compatible bin after collection credit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A closed waste bag can be transported independently of the collection tool. A compatible open bin accepts and removes the package. Bin disposal follows the credited pickup of the loose contents and does not re-credit those individual pickups.
+- Includes: Carry or toss a closed bag into an open bin at the first property after the yard’s loose rubbish has already decreased the Trash counter.
+- Excludes: Securing valuable loot for its first task credit, consuming loose objects as soon as they touch a bin, selling a bag and crediting all job objectives on disposal.
+- Parameters: Closed bag, carrier, compatible receiving container, open state and separate collection credit.
+- Evidence: [Bag the entrance litter](../games/g-l/house-flipper-2.md), HF2-004.
+- Novelty: first isolated for `GAME-0862`. See [TAXONOMY_CHANGE_601](../../research/taxonomy-changes/TAXONOMY_CHANGE_601.md). No external novelty claim.
+
+## SYS-2256 — Credit waste collection as a finite bag fills
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Collecting eligible loose waste removes its scene instance, adds to the current bag’s fill and updates the local cleanup count before bin delivery. An open bag has limited capacity. Closing a filled bag separates the accumulated waste as a transportable package.
+- Includes: The entry path Trash count falls while the player still holds the open bag. When the bag is filled, holding R2 closes it for transport.
+- Excludes: Keeping separately recoverable inventory identities, recording a score-only pickup, automatic deletion at a distance and delaying all credit until a load reaches its destination.
+- Parameters: Loose object, open carrier, count, fill, capacity, closure and portable package.
+- Evidence: [Bag the entrance litter](../games/g-l/house-flipper-2.md), HF2-003 and HF2-004.
+- Novelty: first isolated for `GAME-0862`. See [TAXONOMY_CHANGE_601](../../research/taxonomy-changes/TAXONOMY_CHANGE_601.md). No external novelty claim.
+
+## SYS-2255 — Send an autonomous helper to release a captive and guide the return
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A waiting helper who receives an eligible signal traverses a configured route, operates the captive’s locked fixture and then leads or accompanies the released actor back toward safety. The player can prepare the path but need not steer either actor. A guard or blocked route can interrupt their movement.
+- Includes: Basso enters the manor on receiving the Birdcall, picks Jenivere’s door lock and returns with her along the route toward the outside rendezvous.
+- Excludes: Automatically marking the captive rescued at the signal, taking direct control of either actor, a captive spontaneously fleeing from a disturbance and a civilian who only follows the player.
+- Parameters: Signal receipt, helper, route, locked fixture, freed actor, safe boundary and interruption risk.
+- Evidence: [Prepare Basso’s basement route](../games/s-z/thief-ii-the-metal-age.md), T2-006 and T2-007.
+- Novelty: first isolated for `GAME-0861`. See [TAXONOMY_CHANGE_600](../../research/taxonomy-changes/TAXONOMY_CHANGE_600.md). No external novelty claim.
+
+## SYS-2254 — Keep retry clearance while a failed first attempt disqualifies pace credit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Track regular questions with distinct accuracy, resource and pace credits. A later correct answer clears the item and earns some accuracy and resource credit. Pace depends on answering correctly on the first attempt and on the measured answering time for that attempt.
+- Includes: In the iPad Adventure, a correct retry earns Math credit and one Adventure Coin. Pace credit applies only to correct first attempts on regular questions.
+- Excludes: A timeout that blocks clearance, reducing only one pooled reward, forfeiting all progress after a mistake and a result based entirely on speed.
+- Parameters: Question type, attempt count, correctness, measured answering time, accuracy credit, resource credit and pace eligibility.
+- Evidence: [Answer the River Crossing question](../games/a-f/bella-and-pan.md), BP-004.
+- Novelty: first isolated for `GAME-0860`. See [TAXONOMY_CHANGE_599](../../research/taxonomy-changes/TAXONOMY_CHANGE_599.md). No external novelty claim.
+
+## SYS-2253 — Show replayable working for the current item and restore its unsubmitted state
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Open optional worked steps tied to the unanswered prompt. Allow replay or review of those steps. Returning restores the same unanswered item with its attempt history, earned resources and progression unchanged. Time spent in this help does not count toward answering time.
+- Includes: The chalk button opens the working for the current calculation. Replay or use the scrubber, then choose Try it or Close to return to that calculation.
+- Excludes: Spending a hint coin for a fixed tier, issuing a generic tutorial, completing the question from its help view and refunding a submitted error.
+- Parameters: Current prompt, working steps, review controls, return state, attempt history and excluded time.
+- Evidence: [Answer the River Crossing question](../games/a-f/bella-and-pan.md), BP-005.
+- Novelty: first isolated for `GAME-0860`. See [TAXONOMY_CHANGE_599](../../research/taxonomy-changes/TAXONOMY_CHANGE_599.md). No external novelty claim.
+
+## SYS-2252 — Check a submitted arithmetic value and advance travel on a match
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Compare the submitted value with the result required by the current arithmetic prompt. A mismatch leaves the question unresolved and counts an attempt. A matching value clears the local question and resumes the linked travel progression, including on a retry.
+- Includes: For 6 + 1 the matching answer is 7. The developer documents that correct answers advance the trail and that wrong answers and successful retries are tracked separately.
+- Excludes: Validating a drawn answer region, checking a complete grid or multiple-number arrangement, using speed as a pass condition, and revealing a solution that has not been submitted.
+- Parameters: Expression, required value, attempt status, local solvability and linked progression.
+- Evidence: [Answer the River Crossing question](../games/a-f/bella-and-pan.md), BP-002 and BP-003.
+- Novelty: first isolated for `GAME-0860`. See [TAXONOMY_CHANGE_599](../../research/taxonomy-changes/TAXONOMY_CHANGE_599.md). No external novelty claim.
+
+## SYS-2251 — Release a mature container’s fixed occupant with a separate addressed call
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A fully grown, still-intact world container remains closed until an eligible nearby actor faces it and commits its dedicated release command. The container then opens and creates or frees its predetermined occupant in the local world.
+- Includes: Face the fully grown golden egg and use Rooster Call. Oma-Oma appears where the closed egg was, and his arrival restores daylight to Forest Village.
+- Excludes: A timed hatch, opening an ordinary damaged shell by force, replacing an object automatically on growth, and a call that merely summons a free companion.
+- Parameters: Container growth threshold, intact state, addressed facing, command, fixed occupant and local release effect.
+- Evidence: [Hatch Oma-Oma’s golden egg](../games/a-f/billy-hatcher-and-the-giant-egg.md), BH-004 and BH-005.
+- Novelty: first isolated for `GAME-0859`. See [TAXONOMY_CHANGE_598](../../research/taxonomy-changes/TAXONOMY_CHANGE_598.md). No external novelty claim.
+
+## SYS-2250 — Consume contacted pickups into one rolled object’s bounded growth
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a guided rolling object contacts a compatible food pickup, consume the pickup and advance that object’s own growth. The shell grows and can reach a capped ready state, without retaining the individual pickup as an attached object.
+- Includes: Rolling the golden egg over village fruit increases its size and fills its own growth gauge. The egg remains closed after it becomes ready.
+- Excludes: A terrain-cell change without a separate pickup, objects adhering and remaining on the rolling body, a score-only pickup, and automatic opening on reaching the cap.
+- Parameters: Object identity, compatible food, pickup size, growth amount, capped maturity and contact path.
+- Evidence: [Hatch Oma-Oma’s golden egg](../games/a-f/billy-hatcher-and-the-giant-egg.md), BH-003 and BH-004.
+- Novelty: first isolated for `GAME-0859`. See [TAXONOMY_CHANGE_598](../../research/taxonomy-changes/TAXONOMY_CHANGE_598.md). No external novelty claim.
+
+## SYS-2249 — Stage evacuated actors out individually while the area stays active
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When one required body crosses an enabled exit, credit that body and withdraw its ordinary local control. Keep the area active for the other required actors until the collective exit condition is met.
+- Includes: In Abandoned Depot three panes show EXIT while the fourth actor can still move and open Store. The map returns after the fourth reaches the threshold.
+- Excludes: Taking every body out together in one transition, clearing the area at the first exit, and presenting individual credit without a change to the credited body’s normal control.
+- Parameters: Required roster, local crossing, per-body exit state, optional return control and full-area settlement.
+- Evidence: [Abandoned Depot](../games/g-l/hired-guns.md), HG-003, HG-004 and HG-005.
+- Novelty: first isolated for `GAME-0857`. See [TAXONOMY_CHANGE_597](../../research/taxonomy-changes/TAXONOMY_CHANGE_597.md). No external novelty claim.
+
+## SYS-2248 — Replace the scrolling cues with a temporary silhouette that fills from repeated presses
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At a scheduled point in a rhythm routine, replace the ordinary mixed-symbol stream with a short repeated-input window. Accepted taps build a separate silhouette fill, after which the window ends and the choreography advances.
+- Includes: The closing pair of spin prompts in the office routine shows the silhouette filling separately from the head-shaped stress gauge and plays the ensuing dance animation.
+- Excludes: A new rhythm song, a continuous hold bar, using the overall stress state as the silhouette fill, an exact fill quota and claiming that a full silhouette is mandatory for ordinary clear.
+- Parameters: Start cue, repeat button, accumulated local fill, separate stress state, end of window and ensuing animation.
+- Evidence: [Taneo Dance Fever](../games/g-l/incredible-crisis.md), IC-005 and IC-006.
+- Novelty: first isolated for `GAME-0855`. See [TAXONOMY_CHANGE_595](../../research/taxonomy-changes/TAXONOMY_CHANGE_595.md). No external novelty claim.
+
+## SYS-2247 — Reset the failed section clock while retaining the accumulated crashes
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After a crash in a live segmented timed descent, accepting recovery restores the last credited split position and accumulated elapsed time at the split. The current segment clock starts again while the crash count remains incremented within the same run.
+- Includes: An Eisige Allee crash in section 3 returns to the section 3 start with about 26 seconds of credited run time and the additional crash registered.
+- Excludes: A full course restart, keeping time spent in the failed segment, consuming a limited stock to make a checkpoint, and a successful return that removes the crash from the result.
+- Parameters: Last credited split, persisted earlier elapsed time, reset segment clock, credited crash count and continued run.
+- Evidence: [Solo Blue Eisige Allee](../games/g-l/lonely-mountains-snow-riders.md), LM-003, LM-004 and LM-007.
+- Novelty: first isolated for `GAME-0854`. See [TAXONOMY_CHANGE_594](../../research/taxonomy-changes/TAXONOMY_CHANGE_594.md). No external novelty claim.
+
+## SYS-2246 — Resurface the retained directions on entering the named district
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Crossing the gateway into the district named by a retained route clue triggers a scripted inspection of the same drawing and presents a local reminder. The character resumes free movement in the district after the inspection.
+- Includes: On entering Green Market, Ryo takes out the sketch Wong gave him in Aberdeen and notes that the guesthouse is just ahead.
+- Excludes: Generating a replacement route, reopening a map through a normal player command without a location trigger, and advice shown only as an inventory acquisition notice.
+- Parameters: Retained sketch, arrival trigger, named district, local reminder and return to traversal.
+- Evidence: [Wong's directions to Room 203](../games/s-z/shenmue-ii.md), SII-003 and SII-004.
+- Novelty: first isolated for `GAME-0853`. See [TAXONOMY_CHANGE_593](../../research/taxonomy-changes/TAXONOMY_CHANGE_593.md). No external novelty claim.
+
+## SYS-2245 — Use a persistent negotiation stack to strengthen newly deployed pressure
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Direct`
+- Confidence: `High`
+- Definition: An enduring opponent stack modifies the deployment of later negotiation intents and arguments. Its current magnitude increases their declared damage and gives newly deployed auxiliary arguments additional Resolve.
+- Includes: Tiq’s Impatience at three stacks reports three extra damage on intents and arguments and three extra Resolve on arguments.
+- Excludes: Applying a one-off buff to an already selected card, boosting one current character attack only and changing global difficulty before the encounter.
+- Parameters: Persistent stack, deployment timing, added damage, added argument Resolve and affected side.
+- Evidence: [Convince Tiq negotiation](../games/g-l/griftlands.md), GL-005.
+- Novelty: first isolated for `GAME-0852`. See [TAXONOMY_CHANGE_592](../../research/taxonomy-changes/TAXONOMY_CHANGE_592.md). No external novelty claim.
+
+## SYS-2244 — Carry remaining core Resolve out of a negotiation separately from Health
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a negotiation settles, its surviving player core Resolve is retained as the player’s available Resolve. The separate Health resource does not absorb the uncovered negotiation losses in this settlement.
+- Includes: Sal enters Convince Tiq at 30 Resolve and 58 Health, and returns to dialogue with 22 Resolve and the same 58 Health.
+- Excludes: Resetting Resolve after the local result, paying the loss from the same Health resource as battle, and temporary Composure that only protects an addressed argument.
+- Parameters: Prior core Resolve, net uncovered loss, post-negotiation Resolve, independent Health and settlement.
+- Evidence: [Convince Tiq negotiation](../games/g-l/griftlands.md), GL-004, GL-006 and GL-007.
+- Novelty: first isolated for `GAME-0852`. See [TAXONOMY_CHANGE_592](../../research/taxonomy-changes/TAXONOMY_CHANGE_592.md). No external novelty claim.
+
+## SYS-2243 — Resolve auxiliary arguments separately from the core
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A negotiation can deploy ordinary arguments alongside its core. Each ordinary argument can be protected, attacked and depleted independently; losing one removes that argument without depleting or removing its owner’s core.
+- Includes: Tiq’s two first-turn replies remove Sal’s pet argument while Sal’s core remains at 30 Resolve.
+- Excludes: A generic combat proxy, one shared vitality pool, an unaddressable passive bonus and settling the negotiation by removing every auxiliary argument.
+- Parameters: Side, core, deployed argument, target-specific Resolve and Composure, depletion and surviving core.
+- Evidence: [Convince Tiq negotiation](../games/g-l/griftlands.md), GL-003 and GL-006.
+- Novelty: first isolated for `GAME-0852`. See [TAXONOMY_CHANGE_592](../../research/taxonomy-changes/TAXONOMY_CHANGE_592.md). No external novelty claim.
+
+## SYS-2242 — Record the completed lap and restart the lap timer inside the live race
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An eligible intermediate circuit crossing stores the elapsed time for the lap just completed and starts a fresh elapsed timer for the next lap. The race retains its separate deadline, car and field.
+- Includes: After the first Big Forest circuit, the lap time of 41.03 is recorded and the Lap 2 clock starts while the cars continue moving.
+- Excludes: Ending the race and opening a results menu, globally restarting the attempt, and renewing remaining time at a checkpoint without completing a lap.
+- Parameters: Lap boundary, elapsed result, next lap index, restarted lap stopwatch, continuous position and remaining allowance.
+- Evidence: [Big Forest opening lap](../games/s-z/virtua-racing.md), VR-004.
+- Novelty: first isolated for `GAME-0851`. See [TAXONOMY_CHANGE_591](../../research/taxonomy-changes/TAXONOMY_CHANGE_591.md). No external novelty claim.
+
+## SYS-2241 — Dispatch independently targeted pending actions with one execution command
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One explicit execution command releases the pending slot actions toward their separately assigned targets in the same resolution interval. Preparing the targets alone does not dispatch either action.
+- Includes: Both selected targets in the Dual Shot lesson are affected within the displayed joint execution before the rescue scene.
+- Excludes: Independent per-slot execution, a general end turn that only advances enemy behaviour and firing an untargeted chain along one automatic list.
+- Parameters: Pending assignments, shared execution command, addressed targets, resolution interval and successor state.
+- Evidence: [Byers Pass Dual Shot lesson](../games/a-f/desperados-iii.md), D3-004 and D3-005.
+- Novelty: first isolated for `GAME-0850`. See [TAXONOMY_CHANGE_590](../../research/taxonomy-changes/TAXONOMY_CHANGE_590.md). No external novelty claim.
+
+## SYS-2240 — Hand off free movement to an authored sequence on reaching a marked approach
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reaching an eligible neighbourhood around a local marker hands framing and movement from free navigation to an authored encounter. The scripted result can follow even while the prior active mode still has its ordinary budget.
+- Includes: Approaching the marked Southern Sea opening takes over the dive view, reveals a likeness of the diver, plays the opening titles and reaches the scripted Dive Failed result.
+- Excludes: Merely exposing a target from a wider camera angle, an ordinary depletion failure and entering a separate mode from a list of named destinations.
+- Parameters: Approach marker, eligible neighbourhood, prior control, takeover, scripted scene and released successor state.
+- Evidence: [Southern Sea dive return](../games/m-r/paranormasight-the-mermaids-curse.md), PM-004 and PM-005.
+- Novelty: first isolated for `GAME-0849`. See [TAXONOMY_CHANGE_589](../../research/taxonomy-changes/TAXONOMY_CHANGE_589.md). No external novelty claim.
+
+## SYS-2239 — Ready an exposed creature with contact hits and credit one further hit as capture
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Eligible ball contacts advance the exposed creature’s readiness. The threshold leaves the creature available for a separate final contact, which records the capture and closes the local encounter.
+- Includes: Three contacts with Pidgey fill the catch cue. The fourth credits the creature and returns the Red Field to its normal state.
+- Excludes: Capturing on the same hit that reaches readiness, registering a sighting without capture, or resolving a probabilistic capture test with a separately thrown device.
+- Parameters: Exposed target, valid ball contacts, preparation threshold, finishing contact, registration and local settlement.
+- Evidence: [Red Field Catch encounter](../games/m-r/pokemon-pinball.md), PP-005 and PP-006.
+- Novelty: first isolated for `GAME-0848`. See [TAXONOMY_CHANGE_588](../../research/taxonomy-changes/TAXONOMY_CHANGE_588.md). No external novelty claim.
+
+## SYS-2238 — Reveal a segmented portrait with bumper hits and activate the revealed target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a staged ball encounter, each qualifying bumper contact uncovers one section of the target portrait. Completing the reveal exposes a separate hittable target at the portrait zone.
+- Includes: The six upper Voltorb contacts reveal Pidgey’s portrait on the lower field. Pidgey then becomes the ball’s next contact target.
+- Excludes: Directly hitting a creature that is already present, removing concealment by destroying its carrier, and uncovering a picture that never becomes an interactive target.
+- Parameters: Eligible bumper set, reveal count, portrait segments, target position and active target transition.
+- Evidence: [Red Field Catch encounter](../games/m-r/pokemon-pinball.md), PP-004.
+- Novelty: first isolated for `GAME-0848`. See [TAXONOMY_CHANGE_588](../../research/taxonomy-changes/TAXONOMY_CHANGE_588.md). No external novelty claim.
+
+## SYS-2237 — Eject wrongly deposited inventory as a recoverable world item
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: If an addressed intake receives an incompatible carried item, it expels the submitted piece back into the local world. The piece can be collected again and the rejected operation credits no delivery.
+- Includes: A metal recycler ejects a plastic ring into the water. The diver can take the ring back into inventory while the accepted-item tally stays fixed.
+- Excludes: Preventing submission without removing an inventory item, returning the item to the same inventory slot, discarding it permanently and deliberately dropping it without addressing an intake.
+- Parameters: Receiver, attempted carried item, incompatibility predicate, local ejection, recovery and delivery credit.
+- Evidence: [Home Cove recycling tutorial](../games/g-l/loddlenaut.md), LD-004.
+- Novelty: first isolated for `GAME-0847`. See [TAXONOMY_CHANGE_587](../../research/taxonomy-changes/TAXONOMY_CHANGE_587.md). No external novelty claim.
+
+## SYS-2236 — Launch the actor upward on landing contact with a fixed spring
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Downward contact with an eligible fixed spring redirects the actor into an upward launch. Subsequent lateral input can direct the flight toward neighbouring ledges or allow another bounce if the actor falls back onto the same spring.
+- Includes: Drop to the teal springs in a recessed dungeon shaft and rebound above the lip.
+- Excludes: A speed pad followed by a manual jump, crouch-triggered launch without a fixture and a passive solid floor that merely arrests descent.
+- Parameters: Spring position, descending contact, upward impulse, lateral steering, lip height and repeated contact.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-004 and JJ-005.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## SYS-2235 — Settle refreshment and session contributions at separate stages
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An admitted visitor can respond to table service before the meeting and to the meeting after it concludes. The service response can use whether the visited table is suitably set and clean. Help from the meeting has its own later contribution rather than being settled by the invitation or snack alone.
+- Includes: The visitor can leave a contribution at the REFRESHED counter on the way in; attendees pass the HELPED counter after the session.
+- Excludes: A single automatic payment on invitation, a room rating attributed only to cleaning and an immediate wrong-verdict citation.
+- Parameters: Table readiness, visit response, eligible session attendance, stage of visit and separately settled contribution.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-006 and MA-007.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## SYS-2233 — Count an eligible short concession as the final stroke
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the short-putt concession is enabled for this format, the game can resolve a sufficiently close ball as holed and adds the conceded stroke to the recorded result. Distance and score eligibility are evaluated before dispensing with a manual putt.
+- Includes: With the three-foot assistance rule active, the fifth stroke stops 2.2 feet away and the conceded sixth stroke records double bogey on par four.
+- Excludes: Waiving the stroke entirely, allowing a conceded birdie, and ordinary cup capture from a manually committed putt.
+- Parameters: Format, assistance setting, current lie distance, next stroke’s score eligibility, increment and settled result.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-007.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## SYS-2230 — Break susceptible enemy armour with one prepared punch
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An accepted powered melee hit can shatter an eligible opponent’s intact armour in one strike. The armour loss removes its extraction protection separately from the damage and the target’s eventual defeat.
+- Includes: Close on the green-armoured training target and apply the punch prepared by consuming a core.
+- Excludes: Claiming that every opponent’s armour breaks, treating the punch as the extraction itself, and a timer that opens the target without a hit.
+- Parameters: Armed punch, target eligibility, intact armour, hit, armour loss and remaining target state.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-006 and ME-007.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## SYS-2225 — Match stored pigments to a target shade and automatically enter its bonus phase
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Credit each stored base pigment only up to its share of the target recipe. Filling the target sends the game to a separate bonus phase and then a reward room before play resumes with that shade restored.
+- Includes: Fill the first red target using only red drops. See colour completion, pass the bonus wave and Wiz-Lab, and resume in a partly recoloured landscape.
+- Excludes: A freely mixed recipe with optional submission, a score-only bonus threshold and whole-level completion after one of several required shades.
+- Parameters: Red, green and blue stores, target recipe, credited fill, bonus entry, reward room and resumed palette.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-007 and WB-008.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## SYS-2222 — Spend rolled vitality during a convergent noncombat interruption
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Different authored replies can converge on a fixed narrative interruption that deducts a rolled amount of health. The conversation proceeds after the deduction without requiring a separate combat encounter.
+- Includes: The first job conversation pauses at the moment of dizziness, applies the shown health loss, then continues into further faculty dialogue.
+- Excludes: Failure damage from the immediately preceding chosen check, ongoing environmental damage and an encounter that starts combat as its only result.
+- Parameters: Converging replies, interruption timing, damage amount, vitality readout and resumed conversation.
+- Evidence: [Day 1 Lichhouse awakening](../games/a-f/esoteric-ebb.md), EE-004.
+- Novelty: first isolated for `GAME-0841`. See [TAXONOMY_CHANGE_581](../../research/taxonomy-changes/TAXONOMY_CHANGE_581.md). No external novelty claim.
+
+## SYS-2217 — Displace a movable lane prop by hitting it with the held tool
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A direct tool strike pushes or launches a compatible unheld prop out of its current position. The displaced prop remains present and can obstruct a different position or affect later contacts.
+- Includes: Move a yellow street barrier or a compatible loose crate by striking it on the approach to the first shopfront.
+- Excludes: Picking up and placing an object, opening a hinged door, immediate removal with no displaced prop and an assumed physical damage formula.
+- Parameters: Prop, initial position, strike, displacement, later position and local obstruction.
+- Evidence: [Stage 1 street and supervisor](../games/g-l/hammerin-harry.md), HH-004.
+- Novelty: first isolated for `GAME-0840`. See [TAXONOMY_CHANGE_580](../../research/taxonomy-changes/TAXONOMY_CHANGE_580.md). No external novelty claim.
+
+## SYS-2218 — Expose a stocked route box’s independent pickup by breaking it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A compatible impact breaks the stocked route box occupying the lane and exposes its item. The exposed object remains available for a later acquisition action independently of the break.
+- Includes: Hit an eligible coloured box near the shopfront, then touch the exposed item.
+- Excludes: An award credited immediately on break, a switch crate that enables remote geometry, and drops said to be random without evidence.
+- Parameters: Occupied position, stocked box class, qualifying impact, displaced obstruction and exposed pickup.
+- Evidence: [Stage 1 street and supervisor](../games/g-l/hammerin-harry.md), HH-004.
+- Novelty: first isolated for `GAME-0840`. See [TAXONOMY_CHANGE_580](../../research/taxonomy-changes/TAXONOMY_CHANGE_580.md). No external novelty claim.
+
+## SYS-2219 — Transmit a ground strike as a local tremor with equipment-dependent effects
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A hammer strike against the ground transmits a tremor to eligible enemies beyond direct hammer contact. The resulting stun or damage depends on the current hammer form.
+- Includes: Strike the street to stun nearby eligible workers. The giant hammer can deal damage through its vibration.
+- Excludes: A hit only from overlap with the hammer head, a blast from a thrown bomb and a claimed universal radius or stun duration.
+- Parameters: Ground contact, eligible enemies, transmitted tremor, hammer form and resulting stun or damage.
+- Evidence: [Stage 1 street and supervisor](../games/g-l/hammerin-harry.md), HH-003.
+- Novelty: first isolated for `GAME-0840`. See [TAXONOMY_CHANGE_580](../../research/taxonomy-changes/TAXONOMY_CHANGE_580.md). No external novelty claim.
+
+## SYS-2214 — Release a spatial instruction after accepting a relayed year
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An addressed device accepts a year supplied by the other role and reveals a spatial instruction intended for an object controlled by that role.
+- Includes: Future submits 1926 and the Cubical Device shows the box pattern for Past.
+- Excludes: A numeric lock that only opens its own door, an optional hint, and an authored dialogue choice without a submitted value.
+- Parameters: Accepted year, receiving device, released positions, clue recipient and target object.
+- Evidence: [Chapter 1 Butterfly opening](../games/s-z/the-past-within.md), TPW-002 and TPW-003.
+- Novelty: first isolated for `GAME-0839`. See [TAXONOMY_CHANGE_579](../../research/taxonomy-changes/TAXONOMY_CHANGE_579.md). No external novelty claim.
+
+## SYS-2215 — Open a container by matching positions on its button field
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The container opens and exposes its contents when the current button pattern matches the indicated arrangement. The resulting object remains available for a separate pickup.
+- Includes: Matching the transmitted three-by-three arrangement opens the box in Past and exposes the matches.
+- Excludes: Matching the order of presses without matching their positions, choosing a single keyed lock and automatically acquiring the contents on opening.
+- Parameters: Button positions, target arrangement, latch transition and separately accessible contents.
+- Evidence: [Chapter 1 Butterfly opening](../games/s-z/the-past-within.md), TPW-003.
+- Novelty: first isolated for `GAME-0839`. See [TAXONOMY_CHANGE_579](../../research/taxonomy-changes/TAXONOMY_CHANGE_579.md). No external novelty claim.
+
+## SYS-2216 — Release a local object after confirming the partner’s progress
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A device asks its operator whether a separate role completed a task. The operator answers affirmatively on the device and a usable local object appears.
+- Includes: Future confirms the Past box opening and receives a matchbox containing a removable switch.
+- Excludes: Automatic presentation upon the other player’s input alone, automatic network synchronisation as an inferred prerequisite and options that only end a conversation.
+- Parameters: Remote task, local confirmation, accepted answer and resulting interactable object.
+- Evidence: [Chapter 1 Butterfly opening](../games/s-z/the-past-within.md), TPW-004.
+- Novelty: first isolated for `GAME-0839`. See [TAXONOMY_CHANGE_579](../../research/taxonomy-changes/TAXONOMY_CHANGE_579.md). No external novelty claim.
+
+## SYS-2213 — Reduce deployed crew with surface hazards and lose the load at zero
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Surface hazard exposure can remove personnel from the lander’s allocated crew while the rest of the crew remain in orbit. Losing the last deployed crew member forfeits the lander and its acquired load.
+- Includes: Mercury hot spots threaten the lander’s personnel. The first sortie returns with fewer crew; total loss is documented by the 3DO booklet.
+- Excludes: Reducing a single shared flagship health pool, a scheduled trip fee, losing cargo without losing the deployed craft and an asserted exact per-hit loss.
+- Parameters: Active hazard, deployed crew, orbital crew, terminal threshold and forfeited cargo.
+- Evidence: [First Mercury lander sortie](../games/s-z/star-control-ii.md), SC2-005.
+- Novelty: first isolated for `GAME-0838`. See [TAXONOMY_CHANGE_578](../../research/taxonomy-changes/TAXONOMY_CHANGE_578.md). No external novelty claim.
+
+## SYS-2211 — Announce and extend a hazardous floor spike group during live play
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A floor trap group changes from retracted holes to visible warning marks, then extends its hazardous spikes into those positions before retracting. Movement remains available in the live arena.
+- Includes: Floor holes near the ruined room’s columns show red circles before the spikes extend, and the group later returns to an unset state.
+- Excludes: Permanent spikes, an enemy’s targeted swing, a fixed turn-boundary environmental event and guessing a trigger or period from the observed state order.
+- Parameters: Floor group, warning marks, extension, hazardous positions and retraction.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-006.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## SYS-2208 — Retain a hidden environmental recruit as an available support type
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Checking an authored hiding place reveals an eligible helper and adds its identity to a persistent typed support roster. That type becomes available for future openings and remains available after use.
+- Includes: Check the Desire Mine recess to recruit Muran. A Succubus icon appears and returns with dungeon movement after the encounter.
+- Excludes: A one-use immediate environmental strike, hiring an ally for a fee, recruiting a defeated combatant and establishing a separate helper progression level.
+- Parameters: Authored hiding place, discoverable identity, support type, recruitment state and retained availability.
+- Evidence: [Muran and the Desire Mine encounter](../games/s-z/shining-the-holy-ark.md), SHA-002 and SHA-006.
+- Novelty: first isolated for `GAME-0836`. See [TAXONOMY_CHANGE_576](../../research/taxonomy-changes/TAXONOMY_CHANGE_576.md). No external novelty claim.
+
+## SYS-2207 — Credit a helper’s gold and experience on supported victory
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At settlement of an encounter with credited support, the reward output attributes additional gold and experience to the helper contribution beside the ordinary victory amounts.
+- Includes: The mine result reports 31 gold and 5 experience, and separate pixie lines of 2 gold and 5 experience.
+- Excludes: Ordinary unlabelled victory loot, a helper-only advancement bar, a resource paid to summon assistance and a guessed multiplier for all support groups.
+- Parameters: Won encounter, credited support, ordinary gold and experience, and separate support proceeds.
+- Evidence: [Muran and the Desire Mine encounter](../games/s-z/shining-the-holy-ark.md), SHA-006.
+- Novelty: first isolated for `GAME-0836`. See [TAXONOMY_CHANGE_576](../../research/taxonomy-changes/TAXONOMY_CHANGE_576.md). No external novelty claim.
+
+## SYS-2206 — Resolve a qualified helper launch as opening damage
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One accepted helper launch resolves before ordinary round commands. It damages eligible combatants in the opening group while leaving any survivors to enter the normal battle.
+- Includes: Muran deals 9 to Bat and 9 to Ghost before the first Fight menu, after which the party still fights both.
+- Excludes: A free party command after the normal round starts, a start-of-battle modifier chosen by a random roll and an asserted universal target count or damage formula.
+- Parameters: Accepted launch, arrival, matched helper type, affected group and per-target damage.
+- Evidence: [Muran and the Desire Mine encounter](../games/s-z/shining-the-holy-ark.md), SHA-003 and SHA-004.
+- Novelty: first isolated for `GAME-0836`. See [TAXONOMY_CHANGE_576](../../research/taxonomy-changes/TAXONOMY_CHANGE_576.md). No external novelty claim.
+
+## SYS-2205 — Mitigate an incoming hit after accepting a timed block
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the reactive block input arrives inside the pending attack’s window, the hit resolves with reduced damage that may still deplete health. The reduction does not spend a prebuilt shield.
+- Includes: The opening Percushroom attack shows intent 5. When Blocked appears in the taught reply, Rob loses 2 health with no shield active.
+- Excludes: A perfect-block tier inferred from a partial result, an automatic damaging counter, a persistent shield buffer and full invulnerability.
+- Parameters: Pending attack, input window, accepted block, ordinary damage and residual health loss.
+- Evidence: [Opening Percushroom encounter](../games/a-f/fretless-the-wrath-of-riffson.md), FR-004.
+- Novelty: first isolated for `GAME-0835`. See [TAXONOMY_CHANGE_575](../../research/taxonomy-changes/TAXONOMY_CHANGE_575.md). No external novelty claim.
+
+## SYS-2204 — Resolve a committed riff arrangement through timed actions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Committing the draft starts the selected riffs in arrangement order. Their attacks and support effects resolve against the current state and can contain live timing inputs. A lethal effect can end the encounter before a trailing action resolves.
+- Includes: Acoustic Blast, Harmonic Guard and Bounding Impact execute from one Shred submission. A later damaging riff finishes the encounter before the final guard is shown.
+- Excludes: Immediate resolution upon selecting each riff, uninterrupted playback without timing windows, exact state projection while editing and a guarantee that the queue completes after victory.
+- Parameters: Drafted riffs, staged targets, arrangement order, commit, timing windows, effect application and terminal interruption.
+- Evidence: [Opening Percushroom encounter](../games/a-f/fretless-the-wrath-of-riffson.md), FR-002, FR-005 and FR-006.
+- Novelty: first isolated for `GAME-0835`. See [TAXONOMY_CHANGE_575](../../research/taxonomy-changes/TAXONOMY_CHANGE_575.md). No external novelty claim.
+
+## SYS-2203 — Hand a visible casualty to the autonomous partner for rescue
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An eligible survivor entering view triggers the partner’s rescue. Direct movement and camera scrolling are interrupted during the exchange. The survivor leaves the active scene and ordinary control resumes after the rescue.
+- Includes: In the first Metrotech rescue Danny approaches the injured person while Pete waits. The survivor is removed and Pete moves again as the stage timer resumes.
+- Excludes: A player carrying the casualty to an exit, a resource-paid teleport, a rescue achieved by striking the survivor and an interaction that settles the entire stage.
+- Parameters: Visible eligible survivor, autonomous partner, movement hold, rescue transition, removal and control handback.
+- Evidence: [First-floor suppression and rescue](../games/s-z/the-firemen.md), TF-005.
+- Novelty: first isolated for `GAME-0834`. See [TAXONOMY_CHANGE_574](../../research/taxonomy-changes/TAXONOMY_CHANGE_574.md). No external novelty claim.
+
+## SYS-2202 — Suppress fire with a compatible hose footprint
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A live hose spray suppresses a flame within the spray direction and reach when the target height is compatible. A patch below or above the current spray can persist and require a different mode or approach.
+- Includes: The long spray leaves a low Metrotech fire patch. Pete approaches, directs the short fan at the floor and the patch disappears.
+- Excludes: Flooding a surface from a released container, extinguishing light to hide a character, a radial bomb and guaranteed clearance of unrelated flames.
+- Parameters: Fire patch, compatible height, spray direction and reach, overlapping area and extinguished state.
+- Evidence: [First-floor suppression and rescue](../games/s-z/the-firemen.md), TF-002 and TF-003.
+- Novelty: first isolated for `GAME-0834`. See [TAXONOMY_CHANGE_574](../../research/taxonomy-changes/TAXONOMY_CHANGE_574.md). No external novelty claim.
+
+## SYS-2201 — Judge an approaching tap by strike channel and time
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: For a single advancing tap cue, evaluate the selected strike channel and the response timing at the judgement line. An accepted strike earns local judgement and contributes to the consecutive hit sequence.
+- Includes: The first lower note receives Good and x1. The later upper notes return Perfect and continue the streak.
+- Excludes: Grading a complete song, measuring the game’s unpublished timing cutoffs, selecting a separate instrument and resolving a note that requires holding or a pair of strikes.
+- Parameters: Authored tap, lane or channel, due time, grade and consecutive accepted-hit count.
+- Evidence: [Ground Zero opening hits](../games/s-z/unbeatable.md), UB-003, UB-004 and UB-005.
+- Novelty: first isolated for `GAME-0833`. See [TAXONOMY_CHANGE_573](../../research/taxonomy-changes/TAXONOMY_CHANGE_573.md). No external novelty claim.
+
+## SYS-2200 — Resolve a filled drink recipe into an unserved cup
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the player commits a fully staged drink recipe, the station resolves the ordered ingredients into a prepared cup that remains pending for an independent serving decision.
+- Includes: Commit the green tea, milk and milk sequence. The resulting green tea latte is ready while the service action is still available.
+- Excludes: Reading or automatically filling a reference, crafting into persistent inventory, output taking effect as it is cooked, and service acceptance.
+- Parameters: Filled recipe, ordered ingredient roles, brew confirmation, prepared drink and pending service.
+- Evidence: [Baileys’s opening-day latte order](../games/a-f/coffee-talk.md), CT-004 and CT-005.
+- Novelty: first isolated for `GAME-0831`. See [TAXONOMY_CHANGE_571](../../research/taxonomy-changes/TAXONOMY_CHANGE_571.md). No external novelty claim.
+
+## SYS-2199 — Support directed wall running on a backing plane
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the avatar is airborne alongside a compatible surface behind the movement plane, the wall-run action lets directional input carry the avatar along that surface. Reaching the wall edge or leaving the run lets the avatar continue its route with ordinary movement.
+- Includes: Run upward with the Zagros wall behind the Prince to reach the approach to the raised bridge. The earlier wall-run lesson also demonstrates traversing a side-to-side gap with a backing surface.
+- Excludes: Sliding down a side wall, a single wall jump away from a contact point, travel constrained to a declared rail and sustaining wall travel through open air.
+- Parameters: Backing surface, occupancy, wall-run input, travel direction, continuation edge and available landing.
+- Evidence: [Zagros Village aura lesson and exit](../games/s-z/the-rogue-prince-of-persia.md), RPP-005.
+- Novelty: first isolated for `GAME-0829`. See [TAXONOMY_CHANGE_569](../../research/taxonomy-changes/TAXONOMY_CHANGE_569.md). No external novelty claim.
+
+## SYS-2198 — Preserve a retrievable contained prop across its carrier’s scale change
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When the player moves a portable container into a different linked world scale, its carried content is available inside the corresponding container at the destination scale. The content can then be gripped separately and used at that scale.
+- Includes: Put the crab’s shell into the model cabin and take the hand-sized key from the larger corresponding shell by the ordinary table.
+- Excludes: Resizing an empty container, selecting a detached loose key before transfer, opening static loot with no scale change, and changing a display size without exposing a usable prop.
+- Parameters: Container, contained prop, scale levels, retaining relation, resulting placement, retrieval and usable size.
+- Evidence: [Chapter I shell and cabin lock](../games/a-f/a-fishermans-tale.md), AF-003, AF-004, W1 and the route in S1.
+- Novelty: first isolated for `GAME-0827`. See [TAXONOMY_CHANGE_567](../../research/taxonomy-changes/TAXONOMY_CHANGE_567.md). No external novelty claim.
+
+## SYS-2197 — Resolve a completed unicycle stunt through wheel-first contact
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When an aerial unicycle manoeuvre returns to the route, a completed stunt with eligible wheel-first contact converts to forward speed. Contact in a disallowed attitude can wipe out and forfeit that stunt gain.
+- Includes: Finish a Roll over Dragster and touch down wheel first to continue riding faster. An unsuccessful return can produce Wipeout instead.
+- Excludes: A speed-pad pickup, an airtime-only award, banking a separately spendable reserve, and a landing bonus determined only by touching down with all tyres aligned.
+- Parameters: Completed stunt, vehicle attitude, wheel contact, successful speed outcome and wipeout.
+- Evidence: [Bronze Dragster sprint](../games/s-z/uniracers.md), UR-003, UR-004 and W1 around 0:45–0:51.
+- Novelty: first isolated for `GAME-0826`. See [TAXONOMY_CHANGE_566](../../research/taxonomy-changes/TAXONOMY_CHANGE_566.md). No external novelty claim.
+
+## SYS-2196 — Turn a shown credential into a staged fact check before granting access
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Recognising the displayed credential starts an authored sequence of fact prompts instead of directly opening access. The person controlling access acknowledges each eligible answer and grants access after the required sequence is accepted.
+- Includes: Katrina recognises the JUNKER ID and still checks Gibson’s age and successive facts about her mark before opening the door.
+- Excludes: Using a consumed key, changing into a disguise, automatically checking faction rank, submitting contradictory trial evidence, and validating a single typed password without the separate displayed credential.
+- Parameters: Credential, observer, ordered questions, accepted and rejected response states and access result.
+- Evidence: [Gibson’s house inquiry](../games/s-z/snatcher.md), SN-002–SN-004, P1, W1 and S2.
+- Novelty: first isolated for `GAME-0824`. See [TAXONOMY_CHANGE_564](../../research/taxonomy-changes/TAXONOMY_CHANGE_564.md). No external novelty claim.
+
+## SYS-2195 — Replenish limited technique uses through attacks and evasions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The techniques have limited displayed uses. Invoking a technique spends an available use, while eligible attacks and eligible evasions charge the associated gauge from which uses are replenished.
+- Includes: The separately displayed Ninjutsu Gauge and technique uses during the Edo Castle Ninja lesson.
+- Excludes: An ordinary exertion bar, direct-strike-only replenishment, a rest-only refill, passive cooldown or one-time consumables from inventory.
+- Parameters: Technique, uses, gain by qualifying attack or evasion, refill threshold, maximum availability and eligible style.
+- Evidence: [The Fall of Edo Castle](../games/m-r/nioh-3.md), N3-005, P5, P6 and W1.
+- Novelty: first isolated for `GAME-0823`. See [TAXONOMY_CHANGE_563](../../research/taxonomy-changes/TAXONOMY_CHANGE_563.md). No external novelty claim.
+
+## SYS-2194 — Make a free post-attack evasion that distracts nearby enemies
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After an eligible attack in the appropriate style, the player’s evasive step draws no exertion from the shared reserve. If taken near an enemy, it leaves a temporary decoy that draws attention away from the actor.
+- Includes: Ninja Mist after attacking during the Edo Castle lesson, with the nearby-enemy decoy explained in the tutorial and official manual.
+- Excludes: An exertion-priced ordinary roll, a timed refund or purification, a manually placed lure unrelated to evasion or a permanently active ally.
+- Parameters: Active style, preceding attack, input window, proximity, decoy lifetime and eligible enemy attention.
+- Evidence: [The Fall of Edo Castle](../games/m-r/nioh-3.md), N3-004, P5 and W1.
+- Novelty: first isolated for `GAME-0823`. See [TAXONOMY_CHANGE_563](../../research/taxonomy-changes/TAXONOMY_CHANGE_563.md). No external novelty claim.
+
+## SYS-2193 — Turn a correctly timed style change into a damaging interruption
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With the combined command enabled, an eligible incoming attack and a correctly timed style change resolve as an interruption that damages the attacker’s health and current exertion reserve. An attacker of the authored class also loses part of its maximum reserve.
+- Includes: Burst Break on a red-cued attack in the Edo Castle packet; the maximum-Ki reduction applies to a yokai attacker.
+- Excludes: An ordinary change outside the attack window, damage after a separately issued follow-up attack, held guard, an unrelated timed weapon parry or a universal reserve-cap reduction on all enemies.
+- Parameters: Attack eligibility, cue, timing window, source and destination style, interruption, health and reserve damage, target class and maximum reduction.
+- Evidence: [The Fall of Edo Castle](../games/m-r/nioh-3.md), N3-006, P3 and W1.
+- Novelty: first isolated for `GAME-0823`. See [TAXONOMY_CHANGE_563](../../research/taxonomy-changes/TAXONOMY_CHANGE_563.md). No external novelty claim.
+
 ## SYS-2192 — Infuse a tea base and harvested flavoring into the retained drink
 
 - Lifecycle: `Active`

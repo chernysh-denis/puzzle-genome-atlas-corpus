@@ -1,5 +1,304 @@
 # Constraint Genes
 
+## CON-955 — Require a completed aim lock on an eligible port before connecting
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A portable takeover tool can establish a link only after sustained aim acquires a compatible target component at an eligible position. The player can commit the link after the ready state appears.
+- Includes: Glitch equips the Control Tether and aims at a Mil Grunt’s rear data port until the green lock. Firing then creates an eligible link.
+- Excludes: A generic hostile aim assist, a remote console with an assigned target, shooting an unmarked body part, or the distance bound after a link already exists.
+- Parameters: Tool, target component, component eligibility, sightline, aiming interval, acquisition range and explicit commit.
+- Evidence: [One Control Tether handoff](../games/m-r/metal-arms-glitch-in-the-system.md), MAS-002–MAS-003.
+- Novelty: first isolated for `GAME-0876`. See [Taxonomy Change 615](../../research/taxonomy-changes/TAXONOMY_CHANGE_615.md). No external novelty claim.
+
+## CON-954 — Require a compatible loose prop in forward handling reach
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A ridden machine can take a loose world prop into its handling grip only if the prop is compatible and within front reach of its current grab interaction.
+- Includes: Approach the Seagull Beach debris or the large boulder until it is within the Trotmobile’s lift reach.
+- Excludes: Colliding with a prop, collecting an inventory token by touch, choosing a distant board position, and assuming a universal mass or distance threshold.
+- Parameters: Machine, prop class, current relative position, facing and available grab
+- Evidence: [Clear the beach road and confirm departure](../games/s-z/steambot-chronicles.md), STC-003.
+- Novelty: first isolated for `GAME-0867`. See [TAXONOMY_CHANGE_606](../../research/taxonomy-changes/TAXONOMY_CHANGE_606.md). No external novelty claim.
+
+## CON-953 — Require the exact ordered credential at an explicit submission
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An addressed receiver admits the operation only when the submitted symbol sequence exactly matches its fixed credential. Editing or reading a candidate sequence does not by itself submit it.
+- Includes: In the first Cargo Hold scene, enter the four displayed digits in order and confirm with the green keypad control before the door opens.
+- Excludes: Using an automatically registered learned flag, matching a carried key by object identity, accepting several equivalent layouts and inferring exact wrong-input feedback or scanner ownership requirements.
+- Parameters: Receiver, expected sequence, pending buffer, submission control and gate
+- Evidence: [Read the cargo credential and cross the threshold](../games/m-r/mouthwashing.md), MOU-002–MOU-005.
+- Novelty: first isolated for `GAME-0866`. See [TAXONOMY_CHANGE_605](../../research/taxonomy-changes/TAXONOMY_CHANGE_605.md). No external novelty claim.
+
+## CON-952 — Match the incident endpoint-value sum at each marked vertex
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A marked vertex must equal its target using the values currently assigned to its ends of all incident edges. The other end of each edge contributes its paired value to the neighbour. A final solution satisfies all marked vertices simultaneously.
+- Includes: Fern must receive 4 and 2 to make 6 on Lantern Harbor board 2. The orientation that gives Fern 4 also gives Gull 1, leaving a further obligation at Gull and Reed.
+- Excludes: Counting incident links or parallel bridge copies, choosing one independent number from each bank with no linked neighbour, and matching a single target while other targets can remain wrong.
+- Parameters: Fixed marked vertices, endpoint contribution pair, current orientation, per-vertex target and exact simultaneous equality.
+- Evidence: [Lantern Harbor board 2](../games/m-r/number-puzzles-sumbriska.md), SUM-002, SUM-004 and SUM-005.
+- Novelty: first isolated for `GAME-0856`. See [TAXONOMY_CHANGE_596](../../research/taxonomy-changes/TAXONOMY_CHANGE_596.md). No external novelty claim.
+
+## CON-951 — Limit each compatible pending action slot to one addressed target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The shared plan allocates a separate target entry to each compatible action slot. A slot accounts for one pending target. Preparing another concurrent pairing requires another available slot.
+- Includes: Cooper’s two firearm slots settle two pairings in the lesson: one addressed target for each firearm.
+- Excludes: One shared untyped list of pending targets, the area reached by a single effect and the size of an equipped inventory.
+- Parameters: Compatible slot, actor, pending target capacity and concurrent assignment.
+- Evidence: [Byers Pass Dual Shot lesson](../games/a-f/desperados-iii.md), D3-004.
+- Novelty: first isolated for `GAME-0850`. See [TAXONOMY_CHANGE_590](../../research/taxonomy-changes/TAXONOMY_CHANGE_590.md). No external novelty claim.
+
+## CON-950 — Meet a repeated-loop minimum before a separate receiver starts the encounter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Repeat passages through the same authored loop can fill sequential qualification marks. The required minimum makes a separate entry receiver eligible before every mark is filled. Enter the receiver with the moving ball to start the local encounter.
+- Includes: Two capture arrows qualify the Bellsprout mouth in Red Field. A third arrow can change which encounter is drawn but is unnecessary for entering the mouth.
+- Excludes: Completing all distinct lane flags, entering immediately on the qualifying lap and opening a mouth by hitting that same mouth repeatedly.
+- Parameters: Revisited loop, prior marks, minimum count, optional extra mark, receiver entry and local encounter.
+- Evidence: [Red Field Catch encounter](../games/m-r/pokemon-pinball.md), PP-003.
+- Novelty: first isolated for `GAME-0848`. See [TAXONOMY_CHANGE_588](../../research/taxonomy-changes/TAXONOMY_CHANGE_588.md). No external novelty claim.
+
+## CON-949 — Match a carried material class to the addressed fixed intake
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Fixed intakes recognise separate material classes. For a deposit to count, the selected carried item must have a compatible class for the addressed intake.
+- Includes: Select a tin for the metal robot, a bottle for the glass robot, or plastic rings for the corresponding plastics robot.
+- Excludes: Simultaneously submitting an unsorted load for automatic routing, dropping loose pieces into open jars without a carried selection and requiring a unique named item rather than its material class.
+- Parameters: Fixed intake, material class, selected carried item, compatibility and credited deposit.
+- Evidence: [Home Cove recycling tutorial](../games/g-l/loddlenaut.md), LD-003 and LD-004.
+- Novelty: first isolated for `GAME-0847`. See [TAXONOMY_CHANGE_587](../../research/taxonomy-changes/TAXONOMY_CHANGE_587.md). No external novelty claim.
+
+## CON-948 — Gate an optional in-level teleport by the collected coin threshold
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A local bonus teleport accepts an avatar only when its visible coin balance meets that fixture’s threshold. Insufficient coins leave the destination unavailable while the main route can continue.
+- Includes: Beside a twenty-coin bonus warp in Dungeon Dilemma, the observed approach reports fourteen more required, and the player continues along the dungeon floor.
+- Excludes: A compulsory exit toll, a separate stage purchase that unlocks a menu destination and assuming how much currency is debited without a witnessed successful transfer.
+- Parameters: Coin balance, required threshold, approached fixture, shortfall, optional destination and main route.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-006.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## CON-947 — Require a downward stomp to break a marked floor cap
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A marked cap remains solid under ordinary support contact. It opens its underlying lane when struck with the qualifying downward stomp, as specified by the block’s destruction class.
+- Includes: The exclamation-mark blocks over the narrow spring shafts break under a stomp, opening access to the springs below.
+- Excludes: Cracking a block by accumulated shot damage, destroying it at running speed and a fall-through platform that requires no destructive contact.
+- Parameters: Block class and glyph, downward attack state, collision and resulting access.
+- Evidence: [Dungeon Dilemma on Hard](../games/g-l/jazz-jackrabbit-2.md), JJ-003 and JJ-005.
+- Novelty: first isolated for `GAME-0846`. See [TAXONOMY_CHANGE_586](../../research/taxonomy-changes/TAXONOMY_CHANGE_586.md). No external novelty claim.
+
+## CON-946 — Use the posted conjunction of visible traits to qualify a visitor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Count a visitor as suited to the advertised session when their observed bodily traits and expression satisfy its posted requirements together. This qualification is distinct from whether the player can physically extend an invitation.
+- Includes: For the opening session, match the posted frowning one-eyed face. The crossed-out examples reject extra eyes and a smile.
+- Excludes: A document validity conjunction, one admirable trait compensating for a disqualifying trait and a hard door lock that makes an incorrect invitation impossible.
+- Parameters: Active session, visible trait set, posted accepted and rejected classes, qualifier and invitation.
+- Evidence: [Cyclops Anger Management opening session](../games/m-r/mars-after-midnight.md), MA-002 and MA-003.
+- Novelty: first isolated for `GAME-0845`. See [TAXONOMY_CHANGE_585](../../research/taxonomy-changes/TAXONOMY_CHANGE_585.md). No external novelty claim.
+
+## CON-945 — Bound shot power transfer by the current lie’s displayed band
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The current playable lie establishes a bounded range for how much of the selected full-shot power can reach the ball. An otherwise legal swing can be weakened even when the chosen power on the gauge is unchanged.
+- Includes: The observed sand lie shows 80–100% and the rough shows 75–100%, while the initial tee shows 99–100%.
+- Excludes: A prohibition on attempting the shot, a universal reduction for every surface, a fixed penalty stroke, and changing the club’s nominal distance.
+- Parameters: Current lie, displayed lower and upper transfer, selected force and resolved transfer.
+- Evidence: [Aloha Beach Resort Hole 1](../games/g-l/hot-shots-golf-3.md), HG-003 and HG-004.
+- Novelty: first isolated for `GAME-0844`. See [TAXONOMY_CHANGE_584](../../research/taxonomy-changes/TAXONOMY_CHANGE_584.md). No external novelty claim.
+
+## CON-944 — Intact enemy armour rejects core extraction from its bearer
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A nearby living enemy that carries intact protective armour cannot be extracted from even with the ability ready. Removing that armour permits the ordinary range and readiness evaluation again.
+- Includes: Obtain a core from a less protected opponent and use its charged punch to remove the green armour from another.
+- Excludes: A spatial range gate alone, a hostile stagger timer, and armour that only reduces damage without blocking extraction.
+- Parameters: Armour type, intact state, extraction refusal, armour break and remaining eligibility.
+- Evidence: [Mission 0 core and armour lessons](../games/m-r/metal-eden.md), ME-007.
+- Novelty: first isolated for `GAME-0843`. See [TAXONOMY_CHANGE_583](../../research/taxonomy-changes/TAXONOMY_CHANGE_583.md). No external novelty claim.
+
+## CON-943 — Only the companion can collect airborne pigment for the restoration supply
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The pigment drop can enter the ingredient stock only through contact with the companion collector. The primary body’s ability to release pigment or pick up other rewards does not grant that collection role.
+- Includes: The Wizball shoots a sphere and collects green upgrade pearls. Catelite must touch the fallen pigment while it is available.
+- Excludes: Any actor collecting the same drop, automatic reward on a hit and one character’s ownership of all pickups.
+- Parameters: Drop type, eligible collector, primary body, contact and credited stock.
+- Evidence: [Solo Level 1 through the first red shade](../games/s-z/wizball.md), WB-003 and WB-006.
+- Novelty: first isolated for `GAME-0842`. See [TAXONOMY_CHANGE_582](../../research/taxonomy-changes/TAXONOMY_CHANGE_582.md). No external novelty claim.
+
+## CON-942 — Gate the presence of a follow-up reply on a separate attribute threshold
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An optional reply appears when a current attribute reaches its own authored threshold. A previously displayed or successful passive check can have a different threshold and does not itself grant the reply.
+- Includes: The Dexterity response about propaganda is available at 17. A Dexterity 16 character can pass the previous difficulty 16 check and receive a different optional response.
+- Excludes: A visible check that can always be attempted, a single shared prerequisite across all choices and a condition that permanently blocks leaving the scene.
+- Parameters: Optional reply, qualifying score, previous check threshold, alternative options and repeat offer state.
+- Evidence: [Day 1 Lichhouse awakening](../games/a-f/esoteric-ebb.md), EE-005 and EE-006.
+- Novelty: first isolated for `GAME-0841`. See [TAXONOMY_CHANGE_581](../../research/taxonomy-changes/TAXONOMY_CHANGE_581.md). No external novelty claim.
+
+## CON-941 — Spend worn protection to prevent one otherwise lethal hit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A worn protective item is available for one otherwise lethal event. Resolving that event removes the item while the current controllable actor remains active.
+- Includes: The acquired safety helmet cancels a knockout and is no longer worn after the impact.
+- Excludes: Recharging armour, permanent damage reduction, the spare life consumed when the body is removed, and indefinite invulnerability.
+- Parameters: Worn item, eligible lethal event, single-use capacity, item loss and continued control.
+- Evidence: [Stage 1 street and supervisor](../games/g-l/hammerin-harry.md), HH-005.
+- Novelty: first isolated for `GAME-0840`. See [TAXONOMY_CHANGE_580](../../research/taxonomy-changes/TAXONOMY_CHANGE_580.md). No external novelty claim.
+
+## CON-940 — Coordinate the same solution variant on separate copies
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before jointly solving a puzzle, each participant selects the same named solution variant in a separate copy. The selected variant determines which authored solution data is relevant.
+- Includes: Both eras choose Butterfly before entering Chapter 1.
+- Excludes: One host unilaterally selecting a networked level, a cosmetic toggle and claiming an observed error on mismatch.
+- Parameters: Variant names, independent selection, equality and affected clue contents.
+- Evidence: [Chapter 1 Butterfly opening](../games/s-z/the-past-within.md), TPW-001.
+- Novelty: first isolated for `GAME-0839`. See [TAXONOMY_CHANGE_579](../../research/taxonomy-changes/TAXONOMY_CHANGE_579.md). No external novelty claim.
+
+## CON-939 — Limit sortie pickups and flagship storage through separate holds
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Acquired minerals fill the deployed lander’s local hold up to its capacity. Further pickup needs local space, while unloading the accepted load is separately constrained by the flagship’s installed hold capacity.
+- Includes: A full lander must return and unload before taking more minerals. Adding storage bays changes the flagship limit rather than the local load that can be carried at once.
+- Excludes: One shared inventory across both craft, a typed equipment socket, no persistent destination hold and a claim that the two capacities are numerically equal.
+- Parameters: Temporary load, local capacity, current flagship stock, installed cargo bays and transfer.
+- Evidence: [First Mercury lander sortie](../games/s-z/star-control-ii.md), SC2-004 and SC2-006.
+- Novelty: first isolated for `GAME-0838`. See [TAXONOMY_CHANGE_578](../../research/taxonomy-changes/TAXONOMY_CHANGE_578.md). No external novelty claim.
+
+## CON-938 — Require possession of the same die before another combat throw
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One reusable combat die is either carried and eligible for a throw or deployed in the arena and unavailable. Recovery restores possession of that same object before a later eligible throw.
+- Includes: Move to the marked Fortune on the floor and recover it before throwing again during the same fight.
+- Excludes: A conjured fresh projectile, waiting for a cooldown on an inexhaustible ability, a manual reroll of a face still in inventory and a general claim that no alternative recall exists.
+- Parameters: One die, held state, deployed point, recovery rule and throw eligibility.
+- Evidence: [First hostile room in The Eternal Die](../games/g-l/lost-in-random-the-eternal-die.md), LED-003 and LED-004.
+- Novelty: first isolated for `GAME-0837`. See [TAXONOMY_CHANGE_577](../../research/taxonomy-changes/TAXONOMY_CHANGE_577.md). No external novelty claim.
+
+## CON-937 — Gate the single helper opener by arrival direction and timing
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Only one available helper type may resolve an opening strike. It must match an eligible arrival direction relative to the party and be launched during encounter onset, before ordinary planning.
+- Includes: A prepared Succubus is eligible for an arrival from the left, while another type requires its own corresponding direction.
+- Excludes: A permanent weakness based on an opponent’s final facing, a successful launch after the opening or sequentially resolving multiple support types for one arrival.
+- Parameters: Arrival sectors, prepared type, matching requirement, live window and one-launch limit.
+- Evidence: [Muran and the Desire Mine encounter](../games/s-z/shining-the-holy-ark.md), SHA-003.
+- Novelty: first isolated for `GAME-0836`. See [TAXONOMY_CHANGE_576](../../research/taxonomy-changes/TAXONOMY_CHANGE_576.md). No external novelty claim.
+
+## CON-936 — Break a direct-kick-resistant aura with a launched body
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A foe under the declared aura resists ordinary attacks and cannot be displaced by a direct kick. Impact from an eligible separately launched object or unprotected foe can remove the aura and leave the guarded foe available for normal follow-up.
+- Includes: The rock sent over the spike pit in the Zagros prologue breaks the first guard’s blue aura before the Prince crosses.
+- Excludes: Physical armour on a specified body part, a damage threshold on a normal health bar, a shield that expires only by waiting and a weapon swing directly removing the demonstrated aura.
+- Parameters: Protection state, incoming attack type, eligible launched body, collision and exposed target.
+- Evidence: [Zagros Village aura lesson and exit](../games/s-z/the-rogue-prince-of-persia.md), RPP-002, RPP-003 and RPP-004.
+- Novelty: first isolated for `GAME-0829`. See [TAXONOMY_CHANGE_569](../../research/taxonomy-changes/TAXONOMY_CHANGE_569.md). No external novelty claim.
+
+## CON-935 — Limit feeding from a fixed starting supply of individual portions
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The starting feed store contains a fixed number of separate portions. Taking one removes it from the store and repeated taking can exhaust this initial supply. Continued feeding then requires obtaining food elsewhere.
+- Includes: The eleven start-of-habitat food pellets in Seaman’s storage matrix before the alternate food source.
+- Excludes: An automatically refilling feeder, a carried stat meter, an unlimited dispenser and the later acquisition or transfer of more food.
+- Parameters: Feed type, starting quantity, active storage, current remaining portions and other supply routes.
+- Evidence: [Storage matrix pellet transfer](../games/s-z/seaman.md), SEAM-003 and SEAM-004.
+- Novelty: first isolated for `GAME-0828`. See [TAXONOMY_CHANGE_568](../../research/taxonomy-changes/TAXONOMY_CHANGE_568.md). No external novelty claim.
+
+## CON-934 — Require a recursive key to match the physical scale of its lock
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `Medium`
+- Definition: A lock accepts the designated portable key only when the key’s effective physical scale fits the addressed lock. Another scale of the same key can be visible and graspable yet fail the size requirement.
+- Includes: Retrieve the larger version of the crab’s key from the enlarged shell before applying it to the ordinary cabin door.
+- Excludes: Finding any key of an abstract class, a purely numeric ownership flag, restrictions on whether a hand can lift the key, and scaling the actor to fit through a doorway.
+- Parameters: Key identity, occupied world scale, lock scale, handled key representation and acceptance outcome.
+- Evidence: [Chapter I shell and cabin lock](../games/a-f/a-fishermans-tale.md), AF-004, AF-005, W1 and S2.
+- Novelty: first isolated for `GAME-0827`. See [TAXONOMY_CHANGE_567](../../research/taxonomy-changes/TAXONOMY_CHANGE_567.md). No external novelty claim.
+
+## CON-933 — Connect each of two assigned colour classes through shared cell edges
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In a complete two-colour cell assignment, each colour induces one connected region under shared-edge adjacency. Both tests apply to the same assignment.
+- Includes: The final First Echoes Logic Grid accepts a fully coloured board when every dark cell can reach every other dark cell and every light cell can reach every other light cell by side steps within its own colour.
+- Excludes: Diagonal contact, connecting specified endpoints only, choosing explicit links between fixed vertices, and connecting one colour while leaving the other unconstrained.
+- Parameters: Field topology, two values, assigned cell set, given cells and side adjacency.
+- Evidence: [First Echoes Logic Grid](../games/g-l/islands-of-insight.md), II-002, II-003 and II-005.
+- Novelty: first isolated for `GAME-0825`. See [TAXONOMY_CHANGE_565](../../research/taxonomy-changes/TAXONOMY_CHANGE_565.md). No external novelty claim.
+
 ## CON-932 — Qualify a living hybrid by the local seed pattern
 
 - Lifecycle: `Active`
