@@ -776,6 +776,7 @@ Flooz у Pipe Dream виходить зі стартової деталі, за�
 - [`GAME-0121` — "Cities: Skylines"](../games/a-f/cities-skylines.md)
 - [`GAME-0037` — Cosmic Express](../games/a-f/cosmic-express.md)
 - [`GAME-0018` — Mini Metro](../games/m-r/mini-metro.md)
+- [`GAME-0989` — "SimTower: The Vertical Empire"](../games/s-z/simtower-the-vertical-empire.md)
 - [`GAME-0498` — Transport Fever 2](../games/s-z/transport-fever-2.md)
 
 ## SYS-032
@@ -912,10 +913,12 @@ Dorfromantik додає плитки до стосу за завершені з�
 - [`GAME-0167` — Geometry Dash](../games/g-l/geometry-dash.md)
 - [`GAME-0468` — Gravity Rush](../games/g-l/gravity-rush.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
+- [`GAME-0896` — Gunstar Super Heroes](../games/g-l/gunstar-super-heroes.md)
 - [`GAME-0112` — Human: Fall Flat](../games/g-l/human-fall-flat.md)
 - [`GAME-0215` — It Takes Two](../games/g-l/it-takes-two.md)
 - [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
+- [`GAME-0987` — Jet Moto](../games/g-l/jet-moto.md)
 - [`GAME-0464` — "Jet Set Radio Future"](../games/g-l/jet-set-radio-future.md)
 - [`GAME-0350` — "Jet Set Radio"](../games/g-l/jet-set-radio.md)
 - [`GAME-0552` — Jusant](../games/g-l/jusant.md)
@@ -923,12 +926,15 @@ Dorfromantik додає плитки до стосу за завершені з�
 - [`GAME-0785` — "Kid Icarus: Of Myths and Monsters"](../games/g-l/kid-icarus-of-myths-and-monsters.md)
 - [`GAME-0408` — Kirby's Adventure](../games/g-l/kirbys-adventure.md)
 - [`GAME-0692` — "Klonoa 2: Lunatea's Veil"](../games/g-l/klonoa-2-lunateas-veil.md)
+- [`GAME-0919` — "Klonoa: Door to Phantomile"](../games/g-l/klonoa-door-to-phantomile.md)
 - [`GAME-0717` — "LocoRoco 2"](../games/g-l/locoroco-2.md)
 - [`GAME-0482` — LocoRoco](../games/g-l/locoroco.md)
 - [`GAME-0095` — Manifold Garden](../games/m-r/manifold-garden.md)
 - [`GAME-0096` — Maquette](../games/m-r/maquette.md)
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
+- [`GAME-0943` — "Metal Storm"](../games/m-r/metal-storm.md)
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0500` — Pacific Drive](../games/m-r/pacific-drive.md)
@@ -1260,6 +1266,7 @@ Walker у Lemmings іде вперед, повертає біля блокува
 - [`GAME-0490` — Comix Zone](../games/a-f/comix-zone.md)
 - [`GAME-0324` — Contra Force](../games/a-f/contra-force.md)
 - [`GAME-0326` — Crash Bandicoot](../games/a-f/crash-bandicoot.md)
+- [`GAME-0956` — "Crying Suns"](../games/a-f/crying-suns.md)
 - [`GAME-0459` — Daxter](../games/a-f/daxter.md)
 - [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0495` — Donkey Kong Country Returns](../games/a-f/donkey-kong-country-returns.md)
@@ -1282,14 +1289,17 @@ Walker у Lemmings іде вперед, повертає біля блокува
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0408` — Kirby's Adventure](../games/g-l/kirbys-adventure.md)
 - [`GAME-0692` — "Klonoa 2: Lunatea's Veil"](../games/g-l/klonoa-2-lunateas-veil.md)
+- [`GAME-0919` — "Klonoa: Door to Phantomile"](../games/g-l/klonoa-door-to-phantomile.md)
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
 - [`GAME-0638` — "Lemmings 2: The Tribes"](../games/g-l/lemmings-2-the-tribes.md)
 - [`GAME-0025` — Lemmings](../games/g-l/lemmings.md)
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
 - [`GAME-0509` — MechAssault](../games/m-r/mechassault.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
 - [`GAME-0462` — Metal Slug 3](../games/m-r/metal-slug-3.md)
 - [`GAME-0474` — Metroid Fusion](../games/m-r/metroid-fusion.md)
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
 - [`GAME-0734` — "Nex Machina"](../games/m-r/nex-machina.md)
 - [`GAME-0445` — "NiGHTS into Dreams"](../games/m-r/nights-into-dreams.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
@@ -1299,6 +1309,7 @@ Walker у Lemmings іде вперед, повертає біля блокува
 - [`GAME-0342` — "PAC-MAN"](../games/m-r/pac-man.md)
 - [`GAME-0139` — Palworld](../games/m-r/palworld.md)
 - [`GAME-0731` — "Pengo"](../games/m-r/pengo.md)
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0035` — Pikmin 4](../games/m-r/pikmin-4.md)
 - [`GAME-0479` — Pitfall!](../games/m-r/pitfall.md)
 - [`GAME-0371` — Pokémon Snap](../games/m-r/pokemon-snap.md)
@@ -1331,10 +1342,12 @@ Walker у Lemmings іде вперед, повертає біля блокува
 - [`GAME-0458` — The Legend of Zelda: Link's Awakening](../games/s-z/the-legend-of-zelda-links-awakening.md)
 - [`GAME-0363` — "The Legend of Zelda: Ocarina of Time"](../games/s-z/the-legend-of-zelda-ocarina-of-time.md)
 - [`GAME-0325` — The Legend of Zelda](../games/s-z/the-legend-of-zelda.md)
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
 - [`GAME-0805` — The Typing of the Dead](../games/s-z/the-typing-of-the-dead.md)
 - [`GAME-0370` — Theme Hospital](../games/s-z/theme-hospital.md)
 - [`GAME-0031` — Timelie](../games/s-z/timelie.md)
 - [`GAME-0030` — Tin Hearts](../games/s-z/tin-hearts.md)
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 - [`GAME-0409` — 'Twisted Metal: Black'](../games/s-z/twisted-metal-black.md)
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
@@ -1367,6 +1380,8 @@ Lemmings самостійно лізуть, планерують, блокуют
 - [`GAME-0638` — "Lemmings 2: The Tribes"](../games/g-l/lemmings-2-the-tribes.md)
 - [`GAME-0025` — Lemmings](../games/g-l/lemmings.md)
 - [`GAME-0480` — Populous](../games/m-r/populous.md)
+- [`GAME-0966` — "Rusty's Retirement"](../games/m-r/rustys-retirement.md)
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
 
 ## SYS-047
 
@@ -1487,12 +1502,15 @@ World of Goo утворює попередньо показані нитки н�
 - [`GAME-0324` — Contra Force](../games/a-f/contra-force.md)
 - [`GAME-0209` — Cossacks 3](../games/a-f/cossacks-3.md)
 - [`GAME-0138` — Dota 2](../games/a-f/dota-2.md)
+- [`GAME-0945` — "Dragon Force"](../games/a-f/dragon-force.md)
 - [`GAME-0573` — Dungeon Keeper](../games/a-f/dungeon-keeper.md)
 - [`GAME-0126` — Dwarf Fortress](../games/a-f/dwarf-fortress.md)
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 - [`GAME-0119` — Factorio](../games/a-f/factorio.md)
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
 - [`GAME-0483` — "Oddworld: Stranger's Wrath"](../games/m-r/oddworld-strangers-wrath.md)
 - [`GAME-0139` — Palworld](../games/m-r/palworld.md)
 - [`GAME-0407` — Plants vs. Zombies](../games/m-r/plants-vs-zombies.md)
@@ -1642,6 +1660,7 @@ World of Goo утворює попередньо показані нитки н�
 - [`GAME-0271` — Far Cry 5](../games/a-f/far-cry-5.md)
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
 - [`GAME-0381` — GoldenEye 007](../games/g-l/goldeneye-007.md)
+- [`GAME-0931` — "Haunting Ground"](../games/g-l/haunting-ground.md)
 - [`GAME-0248` — HITMAN World of Assassination](../games/g-l/hitman-world-of-assassination.md)
 - [`GAME-0484` — Impossible Mission](../games/g-l/impossible-mission.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
@@ -1856,6 +1875,7 @@ Tim розчавлює monstar у Braid стрибком згори, але за
 
 ### Ігри-носії
 
+- [`GAME-0980` — American Arcadia](../games/a-f/american-arcadia.md)
 - [`GAME-0034` — Braid, Anniversary Edition](../games/a-f/braid.md)
 - [`GAME-0302` — "Captain Toad: Treasure Tracker"](../games/a-f/captain-toad-treasure-tracker.md)
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
@@ -1885,6 +1905,7 @@ Tim розчавлює monstar у Braid стрибком згори, але за
 ### Ігри-носії
 
 - [`GAME-0543` — Keeper](../games/g-l/keeper.md)
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0035` — Pikmin 4](../games/m-r/pikmin-4.md)
 
 ## SYS-067
@@ -1906,6 +1927,7 @@ Tim розчавлює monstar у Braid стрибком згори, але за
 
 ### Ігри-носії
 
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0035` — Pikmin 4](../games/m-r/pikmin-4.md)
 
 ## SYS-068
@@ -1927,6 +1949,7 @@ Tim розчавлює monstar у Braid стрибком згори, але за
 
 ### Ігри-носії
 
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0035` — Pikmin 4](../games/m-r/pikmin-4.md)
 
 ## SYS-069
@@ -2310,6 +2333,7 @@ Snakebird з’їдає один фрукт і отримує один пост�
 ### Ігри-носії
 
 - [`GAME-0597` — "Duck Detective: The Ghost of Glamping"](../games/a-f/duck-detective-the-ghost-of-glamping.md)
+- [`GAME-0992` — Tangle Tower](../games/s-z/tangle-tower.md)
 - [`GAME-0046` — The Case of the Golden Idol](../games/s-z/the-case-of-the-golden-idol.md)
 - [`GAME-0538` — The Rise of the Golden Idol](../games/s-z/the-rise-of-the-golden-idol.md)
 
@@ -2333,11 +2357,13 @@ Fights in Tight Spaces після ворожого розв’язання за�
 ### Ігри-носії
 
 - [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
 - [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0155` — Slay the Spire 2](../games/s-z/slay-the-spire-2.md)
 - [`GAME-0120` — Slay the Spire](../games/s-z/slay-the-spire.md)
+- [`GAME-0960` — "StarVaders"](../games/s-z/starvaders.md)
 
 ## SYS-088
 
@@ -2930,6 +2956,7 @@ Hexcells Infinite приймає правильну класифікацію к�
 - [`GAME-0566` — Elite Beat Agents](../games/a-f/elite-beat-agents.md)
 - [`GAME-0372` — "Guitar Hero III: Legends of Rock"](../games/g-l/guitar-hero-iii-legends-of-rock.md)
 - [`GAME-0855` — Incredible Crisis](../games/g-l/incredible-crisis.md)
+- [`GAME-0912` — Spin Rhythm XD](../games/s-z/spin-rhythm-xd.md)
 
 ## SYS-1014
 
@@ -5378,6 +5405,7 @@ Simon приймає точне відтворення префікса, збі�
 ### Ігри-носії
 
 - [`GAME-0423` — "Banjo-Kazooie: Nuts & Bolts"](../games/a-f/banjo-kazooie-nuts-and-bolts.md)
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
 
 ## SYS-1119
 
@@ -5419,15 +5447,19 @@ The Room відкриває особливий ключ, металеву пла
 
 ### Ігри-носії
 
+- [`GAME-0936` — A Normal Lost Phone](../games/a-f/a-normal-lost-phone.md)
 - [`GAME-0257` — "Alien: Isolation"](../games/a-f/alien-isolation.md)
 - [`GAME-0312` — ASTRO BOT](../games/a-f/astro-bot.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
 - [`GAME-0256` — "BioShock™ Remastered"](../games/a-f/bioshock-remastered.md)
+- [`GAME-0950` — "Botany Manor"](../games/a-f/botany-manor.md)
 - [`GAME-0490` — Comix Zone](../games/a-f/comix-zone.md)
 - [`GAME-0254` — CONTROL Ultimate Edition](../games/a-f/control-ultimate-edition.md)
+- [`GAME-0928` — "Crow Country"](../games/a-f/crow-country.md)
 - [`GAME-0259` — "Dead Space (2023 remake)"](../games/a-f/dead-space-2023.md)
 - [`GAME-0495` — Donkey Kong Country Returns](../games/a-f/donkey-kong-country-returns.md)
 - [`GAME-0699` — "Dungeon Master"](../games/a-f/dungeon-master.md)
+- [`GAME-0977` — Escape from Monkey Island](../games/a-f/escape-from-monkey-island.md)
 - [`GAME-0702` — "Escaping Wonderland"](../games/a-f/escaping-wonderland.md)
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
 - [`GAME-0680` — "Ghost Town"](../games/g-l/ghost-town.md)
@@ -5438,6 +5470,7 @@ The Room відкриває особливий ключ, металеву пла
 - [`GAME-0583` — "Kunitsu-Gami: Path of the Goddess"](../games/g-l/kunitsu-gami-path-of-the-goddess.md)
 - [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0974` — Lost in Play](../games/g-l/lost-in-play.md)
 - [`GAME-0086` — Machinarium](../games/m-r/machinarium.md)
 - [`GAME-0686` — "Maniac Mansion"](../games/m-r/maniac-mansion.md)
 - [`GAME-0678` — "Metroid Prime 4: Beyond"](../games/m-r/metroid-prime-4-beyond.md)
@@ -5448,6 +5481,7 @@ The Room відкриває особливий ключ, металеву пла
 - [`GAME-0502` — South of Midnight](../games/s-z/south-of-midnight.md)
 - [`GAME-0636` — "The Dig"](../games/s-z/the-dig.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
+- [`GAME-0948` — "The House of Da Vinci 3"](../games/s-z/the-house-of-da-vinci-3.md)
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
 - [`GAME-0761` — "The Room: Old Sins"](../games/s-z/the-room-old-sins.md)
 - [`GAME-0085` — The Room](../games/s-z/the-room.md)
@@ -7544,6 +7578,7 @@ Echochrome переносить Walker між розділеними у світ
 
 ### Ігри-носії
 
+- [`GAME-0971` — Crush](../games/a-f/crush.md)
 - [`GAME-0092` — Echochrome](../games/a-f/echochrome.md)
 
 ## SYS-1210
@@ -8011,7 +8046,9 @@ Metal Bugs в оригінальній Daxter для PSP залишають зо
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
 - [`GAME-0747` — "Monument Valley 3"](../games/m-r/monument-valley-3.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
+- [`GAME-0916` — Paper Trail](../games/m-r/paper-trail.md)
 - [`GAME-0888` — SimAnt](../games/s-z/simant.md)
+- [`GAME-0917` — Syndicate](../games/s-z/syndicate.md)
 
 ## SYS-1230
 
@@ -9286,6 +9323,7 @@ CT оригінальної Final Fantasy Tactics із меншим віднім
 
 ### Ігри-носії
 
+- [`GAME-0937` — Final Fantasy Tactics Advance](../games/a-f/final-fantasy-tactics-advance.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
 
 ## SYS-1285
@@ -9820,6 +9858,7 @@ JP поточної професії та спільне часткове зар
 
 - [`GAME-0489` — Golden Sun](../games/g-l/golden-sun.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
+- [`GAME-0909` — Sakura Wars](../games/s-z/sakura-wars.md)
 - [`GAME-0535` — Skies of Arcadia](../games/s-z/skies-of-arcadia.md)
 
 ## SYS-1308
@@ -10727,6 +10766,7 @@ Barrel Cannons і автоматичні Blast Barrels у Jungle Hijinxs спо�
 
 ### Ігри-носії
 
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0497` — Wario Land 4](../games/s-z/wario-land-4.md)
 
 ## SYS-1347
@@ -11135,6 +11175,7 @@ Cloudstone, який рухається туди й назад і допомаг
 - [`GAME-0558` — Moss](../games/m-r/moss.md)
 - [`GAME-0561` — Psychonauts 2](../games/m-r/psychonauts-2.md)
 - [`GAME-0739` — "Ratchet & Clank: Rift Apart"](../games/m-r/ratchet-and-clank-rift-apart.md)
+- [`GAME-0955` — "Sutte Hakkun"](../games/s-z/sutte-hakkun.md)
 - [`GAME-0593` — "The Legend of Zelda: The Minish Cap"](../games/s-z/the-legend-of-zelda-the-minish-cap.md)
 - [`GAME-0499` — Vagrant Story](../games/s-z/vagrant-story.md)
 
@@ -11179,6 +11220,7 @@ MP у Wine Cellar, які витрачаються на вивчені закл�
 ### Ігри-носії
 
 - [`GAME-0719` — "Alisia Dragoon"](../games/a-f/alisia-dragoon.md)
+- [`GAME-0986` — Eternal Strands](../games/a-f/eternal-strands.md)
 - [`GAME-0868` — Folklore](../games/a-f/folklore.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
 - [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
@@ -12268,6 +12310,7 @@ Hazel застосовує вивчену здатність Wall Run на за�
 ### Ігри-носії
 
 - [`GAME-0587` — Panzer Dragoon II Zwei](../games/m-r/panzer-dragoon-ii-zwei.md)
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
 - [`GAME-0505` — Panzer Dragoon](../games/m-r/panzer-dragoon.md)
 - [`GAME-0526` — Rez](../games/m-r/rez.md)
 - [`GAME-0817` — SkyGunner](../games/s-z/skygunner.md)
@@ -12291,6 +12334,7 @@ Hazel застосовує вивчену здатність Wall Run на за�
 
 ### Ігри-носії
 
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
 - [`GAME-0505` — Panzer Dragoon](../games/m-r/panzer-dragoon.md)
 
 ## SYS-1413
@@ -12738,8 +12782,10 @@ Hazel застосовує вивчену здатність Wall Run на за�
 ### Ігри-носії
 
 - [`GAME-0827` — A Fisherman's Tale](../games/a-f/a-fishermans-tale.md)
+- [`GAME-0918` — Assassin’s Creed Nexus VR](../games/a-f/assassins-creed-nexus-vr.md)
 - [`GAME-0686` — "Maniac Mansion"](../games/m-r/maniac-mansion.md)
 - [`GAME-0508` — Ready or Not](../games/m-r/ready-or-not.md)
+- [`GAME-0908` — SIGNALIS](../games/s-z/signalis.md)
 - [`GAME-0599` — "Sword of the Sea"](../games/s-z/sword-of-the-sea.md)
 - [`GAME-0528` — The Neverhood](../games/s-z/the-neverhood.md)
 - [`GAME-0832` — "Ultima Underworld: The Stygian Abyss"](../games/s-z/ultima-underworld-the-stygian-abyss.md)
@@ -13401,10 +13447,13 @@ Hazel застосовує вивчену здатність Wall Run на за�
 
 - [`GAME-0704` — "Alien Crush"](../games/a-f/alien-crush.md)
 - [`GAME-0110` — Angry Birds Classic](../games/a-f/angry-birds-classic.md)
+- [`GAME-0947` — "Battle Golfer Yui"](../games/a-f/battle-golfer-yui.md)
 - [`GAME-0254` — CONTROL Ultimate Edition](../games/a-f/control-ultimate-edition.md)
 - [`GAME-0672` — "Devil's Crush"](../games/a-f/devils-crush.md)
+- [`GAME-0999` — "Gimmick!"](../games/g-l/gimmick.md)
 - [`GAME-0212` — Half-Life 2](../games/g-l/half-life-2.md)
 - [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
+- [`GAME-0969` — Metroid Prime Pinball](../games/m-r/metroid-prime-pinball.md)
 - [`GAME-0114` — Peggle Deluxe](../games/m-r/peggle-deluxe.md)
 - [`GAME-0848` — Pokémon Pinball](../games/m-r/pokemon-pinball.md)
 - [`GAME-0571` — Virtua Tennis](../games/s-z/virtua-tennis.md)
@@ -14126,6 +14175,7 @@ Hazel застосовує вивчену здатність Wall Run на за�
 
 ### Ігри-носії
 
+- [`GAME-0947` — "Battle Golfer Yui"](../games/a-f/battle-golfer-yui.md)
 - [`GAME-0844` — Hot Shots Golf 3](../games/g-l/hot-shots-golf-3.md)
 - [`GAME-0547` — Walkabout Mini Golf](../games/s-z/walkabout-mini-golf.md)
 - [`GAME-0752` — "WHAT THE GOLF?"](../games/s-z/what-the-golf.md)
@@ -17045,6 +17095,7 @@ Chibi-Robo! зараховує щастя в будиночку Чібі-Роб�
 ### Ігри-носії
 
 - [`GAME-0556` — Sayonara Wild Hearts](../games/s-z/sayonara-wild-hearts.md)
+- [`GAME-0912` — Spin Rhythm XD](../games/s-z/spin-rhythm-xd.md)
 
 ## SYS-1614
 
@@ -17193,6 +17244,7 @@ Chibi-Robo! зараховує щастя в будиночку Чібі-Роб�
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 - [`GAME-0119` — Factorio](../games/a-f/factorio.md)
+- [`GAME-0933` — "The Settlers II: Veni, Vidi, Vici"](../games/s-z/the-settlers-ii-veni-vidi-vici.md)
 - [`GAME-0133` — Timberborn](../games/s-z/timberborn.md)
 
 ## SYS-1620
@@ -17425,6 +17477,7 @@ Force і Fire дають Exploding Fireball, а два компоненти Fire
 ### Ігри-носії
 
 - [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
 - [`GAME-0852` — "Griftlands"](../games/g-l/griftlands.md)
 - [`GAME-0782` — Monster Train 2](../games/m-r/monster-train-2.md)
 - [`GAME-0788` — "Potionomics: Masterwork Edition"](../games/m-r/potionomics-masterwork-edition.md)
@@ -19951,6 +20004,7 @@ Elite Beat Agents автоматично зберігає очки й оцінк
 
 ### Ігри-носії
 
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 
 ## SYS-1739
@@ -19972,6 +20026,7 @@ Elite Beat Agents автоматично зберігає очки й оцінк
 
 ### Ігри-носії
 
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 
 ## SYS-174
@@ -20774,6 +20829,7 @@ Ray 01 і Splendor потрапляють на арену як куби. У пе
 ### Ігри-носії
 
 - [`GAME-0602` — "Pilotwings 64"](../games/m-r/pilotwings-64.md)
+- [`GAME-0967` — Sky Odyssey](../games/s-z/sky-odyssey.md)
 
 ## SYS-1774
 
@@ -22434,6 +22490,7 @@ Dosa Divas показує звичайні блоки й ідеальний бл
 ### Ігри-носії
 
 - [`GAME-0639` — "Rollerdrome"](../games/m-r/rollerdrome.md)
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
 
 ## SYS-1846
 
@@ -23827,6 +23884,7 @@ Warp Star може набрати заряд прискорення на пря�
 ### Ігри-носії
 
 - [`GAME-0663` — "Gitaroo Man"](../games/g-l/gitaroo-man.md)
+- [`GAME-0912` — Spin Rhythm XD](../games/s-z/spin-rhythm-xd.md)
 
 ## SYS-1906
 
@@ -24120,6 +24178,7 @@ Warp Star може набрати заряд прискорення на пря�
 
 ### Ігри-носії
 
+- [`GAME-0893` — Puzzling Places](../games/m-r/puzzling-places.md)
 - [`GAME-0669` — "Wilmot Works It Out"](../games/s-z/wilmot-works-it-out.md)
 
 ## SYS-1919
@@ -25248,6 +25307,7 @@ Warp Star може набрати заряд прискорення на пря�
 ### Ігри-носії
 
 - [`GAME-0692` — "Klonoa 2: Lunatea's Veil"](../games/g-l/klonoa-2-lunateas-veil.md)
+- [`GAME-0919` — "Klonoa: Door to Phantomile"](../games/g-l/klonoa-door-to-phantomile.md)
 
 ## SYS-1967
 
@@ -29341,6 +29401,7 @@ Warp Star може набрати заряд прискорення на пря�
 
 ### Ігри-носії
 
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
 - [`GAME-0794` — "OPUS: Prism Peak"](../games/m-r/opus-prism-peak.md)
 
 ## SYS-2142
@@ -29531,6 +29592,7 @@ Warp Star може набрати заряд прискорення на пря�
 ### Ігри-носії
 
 - [`GAME-0233` — 7 Days to Die](../games/0-9/7-days-to-die.md)
+- [`GAME-0940` — "Ace Combat 7: Skies Unknown"](../games/a-f/ace-combat-7-skies-unknown.md)
 - [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0779` — "ActRaiser"](../games/a-f/actraiser.md)
 - [`GAME-0179` — Age of Empires II: Definitive Edition](../games/a-f/age-of-empires-ii-definitive-edition.md)
@@ -29541,6 +29603,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0132` — Anno 1800](../games/a-f/anno-1800.md)
 - [`GAME-0154` — Apex Legends](../games/a-f/apex-legends.md)
 - [`GAME-0143` — ARC Raiders](../games/a-f/arc-raiders.md)
+- [`GAME-0949` — "Armed Police Batrider"](../games/a-f/armed-police-batrider.md)
 - [`GAME-0312` — ASTRO BOT](../games/a-f/astro-bot.md)
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0791` — Bangai-O](../games/a-f/bangai-o.md)
@@ -29558,6 +29621,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0198` — Brawlhalla](../games/a-f/brawlhalla.md)
 - [`GAME-0546` — Burning Rangers](../games/a-f/burning-rangers.md)
 - [`GAME-0222` — "Call of Juarez: Gunslinger"](../games/a-f/call-of-juarez-gunslinger.md)
+- [`GAME-0927` — "Cannon Fodder"](../games/a-f/cannon-fodder.md)
 - [`GAME-0347` — "Castlevania: Symphony of the Night"](../games/a-f/castlevania-symphony-of-the-night.md)
 - [`GAME-0490` — Comix Zone](../games/a-f/comix-zone.md)
 - [`GAME-0397` — 'Command & Conquer: Red Alert 2'](../games/a-f/command-and-conquer-red-alert-2.md)
@@ -29571,6 +29635,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0326` — Crash Bandicoot](../games/a-f/crash-bandicoot.md)
 - [`GAME-0359` — "Crimson Skies: High Road to Revenge"](../games/a-f/crimson-skies-high-road-to-revenge.md)
 - [`GAME-0246` — Crysis Remastered](../games/a-f/crysis-remastered.md)
+- [`GAME-0890` — "Cubivore: Survival of the Fittest"](../games/a-f/cubivore-survival-of-the-fittest.md)
 - [`GAME-0277` — Cuphead](../games/a-f/cuphead.md)
 - [`GAME-0596` — "Custom Robo"](../games/a-f/custom-robo.md)
 - [`GAME-0146` — Cyberpunk 2077](../games/a-f/cyberpunk-2077.md)
@@ -29602,7 +29667,9 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0650` — Einhänder](../games/a-f/einhander.md)
 - [`GAME-0152` — Elden Ring](../games/a-f/elden-ring.md)
 - [`GAME-0491` — Elite](../games/a-f/elite.md)
+- [`GAME-0981` — Enemy Zero](../games/a-f/enemy-zero.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
+- [`GAME-0929` — "E.V.O.: Search for Eden"](../games/a-f/evo-search-for-eden.md)
 - [`GAME-0405` — Fable II](../games/a-f/fable-ii.md)
 - [`GAME-0327` — Fable](../games/a-f/fable.md)
 - [`GAME-0231` — Fallout 4](../games/a-f/fallout-4.md)
@@ -29618,6 +29685,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
 - [`GAME-0263` — God of War](../games/g-l/god-of-war.md)
 - [`GAME-0381` — GoldenEye 007](../games/g-l/goldeneye-007.md)
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
 - [`GAME-0468` — Gravity Rush](../games/g-l/gravity-rush.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
@@ -29646,6 +29714,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
 - [`GAME-0837` — 'Lost in Random: The Eternal Die'](../games/g-l/lost-in-random-the-eternal-die.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
+- [`GAME-0935` — Magical Chase](../games/m-r/magical-chase.md)
 - [`GAME-0147` — Marvel Rivals](../games/m-r/marvel-rivals.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
@@ -29717,16 +29786,19 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0643` — "Rocket Knight Adventures"](../games/m-r/rocket-knight-adventures.md)
 - [`GAME-0549` — Roto Force](../games/m-r/roto-force.md)
 - [`GAME-0141` — Rust](../games/m-r/rust.md)
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
 - [`GAME-0667` — "SAROS"](../games/s-z/saros.md)
 - [`GAME-0319` — Sea of Thieves](../games/s-z/sea-of-thieves.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 - [`GAME-0272` — Serious Sam 4](../games/s-z/serious-sam-4.md)
 - [`GAME-0237` — "Serious Sam HD: The First Encounter"](../games/s-z/serious-sam-hd-the-first-encounter.md)
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 - [`GAME-0487` — Sid Meier's Pirates!](../games/s-z/sid-meiers-pirates.md)
 - [`GAME-0303` — Sifu](../games/s-z/sifu.md)
 - [`GAME-0330` — Silent Hill 2 (2024 remake)](../games/s-z/silent-hill-2-2024.md)
 - [`GAME-0430` — Silent Hill](../games/s-z/silent-hill.md)
+- [`GAME-0995` — Sin and Punishment](../games/s-z/sin-and-punishment.md)
 - [`GAME-0690` — "Sonic Advance"](../games/s-z/sonic-advance.md)
 - [`GAME-0472` — Sonic Adventure](../games/s-z/sonic-adventure.md)
 - [`GAME-0333` — "Sonic the Hedgehog"](../games/s-z/sonic-the-hedgehog.md)
@@ -29745,6 +29817,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0172` — Street Fighter 6](../games/s-z/street-fighter-6.md)
 - [`GAME-0351` — "Street Fighter II: The World Warrior"](../games/s-z/street-fighter-ii-the-world-warrior.md)
 - [`GAME-0466` — Streets of Rage 2](../games/s-z/streets-of-rage-2.md)
+- [`GAME-0994` — Sumerian Six](../games/s-z/sumerian-six.md)
 - [`GAME-0799` — Sunset Riders](../games/s-z/sunset-riders.md)
 - [`GAME-0337` — Super Metroid](../games/s-z/super-metroid.md)
 - [`GAME-0567` — SUPERHOT VR](../games/s-z/superhot-vr.md)
@@ -29764,6 +29837,7 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
 - [`GAME-0805` — The Typing of the Dead](../games/s-z/the-typing-of-the-dead.md)
 - [`GAME-0205` — "The Witcher 3: Wild Hunt"](../games/s-z/the-witcher-3-wild-hunt.md)
+- [`GAME-0941` — "The World Ends with You"](../games/s-z/the-world-ends-with-you.md)
 - [`GAME-0513` — Thief: The Dark Project](../games/s-z/thief-the-dark-project.md)
 - [`GAME-0443` — Time Crisis](../games/s-z/time-crisis.md)
 - [`GAME-0253` — "Titanfall 2"](../games/s-z/titanfall-2.md)
@@ -29772,9 +29846,11 @@ Warp Star може набрати заряд прискорення на пря�
 - [`GAME-0451` — Tomb Raider (1996)](../games/s-z/tomb-raider-1996.md)
 - [`GAME-0250` — Tomb Raider (2013)](../games/s-z/tomb-raider-2013.md)
 - [`GAME-0191` — "Total War: WARHAMMER III"](../games/s-z/total-war-warhammer-iii.md)
+- [`GAME-0922` — "Towerborne"](../games/s-z/towerborne.md)
 - [`GAME-0409` — 'Twisted Metal: Black'](../games/s-z/twisted-metal-black.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
 - [`GAME-0197` — Valheim](../games/s-z/valheim.md)
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
 - [`GAME-0328` — "Warcraft III: Reign of Chaos"](../games/s-z/warcraft-iii-reign-of-chaos.md)
 - [`GAME-0168` — Warframe](../games/s-z/warframe.md)
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
@@ -30356,6 +30432,7 @@ Warp Star може набрати заряд прискорення на пря�
 
 - [`GAME-0812` — Absolum](../games/a-f/absolum.md)
 - [`GAME-0840` — Hammerin’ Harry](../games/g-l/hammerin-harry.md)
+- [`GAME-0995` — Sin and Punishment](../games/s-z/sin-and-punishment.md)
 
 ## SYS-2175
 
@@ -31007,6 +31084,7 @@ Piledriver із непритомним ворогом по першому ста
 
 ### Ігри-носії
 
+- [`GAME-0970` — Nuclear Blaze](../games/m-r/nuclear-blaze.md)
 - [`GAME-0834` — The Firemen](../games/s-z/the-firemen.md)
 
 ## SYS-2203
@@ -31683,6 +31761,7 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 - [`GAME-0210` — DayZ](../games/a-f/dayz.md)
 - [`GAME-0368` — Dead Rising](../games/a-f/dead-rising.md)
 - [`GAME-0186` — "Don’t Starve Together"](../games/a-f/dont-starve-together.md)
+- [`GAME-0959` — "Koudelka"](../games/g-l/koudelka.md)
 - [`GAME-0129` — Minecraft](../games/m-r/minecraft.md)
 - [`GAME-0500` — Pacific Drive](../games/m-r/pacific-drive.md)
 - [`GAME-0139` — Palworld](../games/m-r/palworld.md)
@@ -31983,6 +32062,7 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 ### Ігри-носії
 
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
 - [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
 
 ## SYS-2243
@@ -33225,6 +33305,69 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 
+## SYS-2297
+
+- Назва: Переносити колір з’їденої пластини в поточну форму тіла
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Колір з’їденої придатної пластини входить до поєднання кольорів на тілі керованої істоти. Якщо це поєднання відповідає правилу певної форми, істота одразу набуває її та лишається під керуванням.
+
+### Включає
+
+Звичайне блідо-жовте м’ясо перетворює безбарвного Mighty Mite з однією пластиною на Tirejack Pale.
+
+### Виключає
+
+Відкриття частини тіла в редакторі, вселення в інше тіло, обмежене часом перетворення й отримання окремої здібності від боса.
+
+### Ігри-носії
+
+- [`GAME-0890` — "Cubivore: Survival of the Fittest"](../games/a-f/cubivore-survival-of-the-fittest.md)
+
+## SYS-2298
+
+- Назва: Шукати точний запис за розпізнаним візуальним ідентифікатором
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Коли гра розпізнає вибраний ідентифікатор на збільшеному фрагменті зображення, вона передає його до відповідного пошукового інструмента й відкриває запис із цим ключем.
+
+### Включає
+
+Вибір читабельного переднього номера на збільшеному зображенні автомобіля зі справи в барі відкриває відповідний запис у CarDB.
+
+### Виключає
+
+Введення текстового запиту, створення фрагмента без збігу, відкриття запису за багатокомпонентною адресою сцени й надсилання отриманого факту в розмові.
+
+### Ігри-носії
+
+- [`GAME-0891` — The Operator](../games/s-z/the-operator.md)
+
+## SYS-2299
+
+- Назва: Нараховувати бали за стиль і штрафи за водіння під час заїзду на час
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Поки триває заїзд на час, гра оцінює саме водіння. Вона нараховує бали за стиль і віднімає штрафні бали незалежно від того, чи встигне гравець до фінішу.
+
+### Включає
+
+Бали за чисті кола або зараховані заноси та штрафи за зіткнення чи тертя об стіну за правилами Metropolis Street Racer. У зафіксованому заїзді за стиль і штрафи відповідають окремі рядки.
+
+### Виключає
+
+Нагороду лише за час або місце на фініші, пошкодження без впливу на рахунок, бонус за серію маневрів або перенесення тимчасових балів за стиль у збережений рахунок після короткої паузи.
+
+### Ігри-носії
+
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
+
 ## SYS-230
 
 - Назва: Запускати сценарну послідовність міських подій і застосовувати обраний наслідок
@@ -33247,6 +33390,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 - [`GAME-0504` — Frostpunk 2](../games/a-f/frostpunk-2.md)
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
 
+## SYS-2300
+
+- Назва: Підсумовувати бали за майстерність, стиль і штрафи після заїзду
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Після заїзду гра нараховує бали за майстерність за результатом цілі. Виконання цілі за коротший обраний час може підвищити нагороду. Бали за стиль і штрафи окремо входять до підсумку етапу, який оновлює рейтинг для відкриття нових етапів.
+
+### Включає
+
+У першому заїзді на час першого розділу бали за майстерність і стиль за вирахуванням штрафу дають 119,0 бала Kudos. Вони збільшують попередній рейтинг і відкривають новий заїзд.
+
+### Виключає
+
+Лише запис найшвидшого кола, таблицю медалей тільки за часом, закріплений під час їзди бонус за серію маневрів без оцінки основної цілі та припущення про заміну результатів на підставі першої спроби.
+
+### Ігри-носії
+
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
+
+## SYS-2301
+
+- Назва: Позначати завершення об’ємної моделі й залишати її для огляду
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Останнє зараховане з’єднання об’ємної моделі запускає окремий ефект завершення. Зібраний об’єкт залишається в робочому просторі, де його можна переміщати або оглядати до виходу з головоломки.
+
+### Включає
+
+Після останнього з’єднання 25 деталей моделі Гегарда завершення позначають частинки й зміна кольору. Цілу модель можна повернути й роздивитися перед поверненням до бібліотеки.
+
+### Виключає
+
+Відгук на звичайне проміжне з’єднання, автоматичний перехід до наступного об’єкта, негайну заміну зібраної моделі екраном результату та непідтверджене збереження прогресу.
+
+### Ігри-носії
+
+- [`GAME-0893` — Puzzling Places](../games/m-r/puzzling-places.md)
+
+## SYS-2302
+
+- Назва: Визначати вид і кількість атак за класом та рядом
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Клас бійця та його фактичний ряд разом визначають доступну атаку й кількість дій у звичайному автоматичному бою. Розташування під час бою залежить від підготовленої розстановки й напрямку зіткнення на карті.
+
+### Включає
+
+Перед виходом на рівнину Тенні переглянь атаки класу для переднього, середнього й заднього рядів. У бою застосовуються атаки й кількість дій, що відповідають підготовленій розстановці.
+
+### Виключає
+
+Загальне зменшення шкоди для переднього ряду без окремих правил дій за класом і рядом, пріоритет цілі та витрати очок дій чи реакцій за умовами тактичних налаштувань.
+
+### Ігри-носії
+
+- [`GAME-0894` — "Ogre Battle 64: Person of Lordly Caliber"](../games/m-r/ogre-battle-64.md)
+
+## SYS-2303
+
+- Назва: Визначати переможця за отриманою шкодою й відтісняти того, хто програв
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Якщо після автоматичного обміну ударами вціліли обидва підрозділи, перемагає той, що сумарно отримав менше шкоди. Після повернення на карту підрозділ, який програв, відступає на невелику відстань.
+
+### Включає
+
+Заверши зіткнення на рівнині Тенні, після якого є вцілілі з обох боків, і продовж гру зі змінених позицій на карті.
+
+### Виключає
+
+Установлення контролю над поселенням після входу, добровільний відступ і перемогу через знищення всіх супротивників до звичайного підрахунку.
+
+### Ігри-носії
+
+- [`GAME-0894` — "Ogre Battle 64: Person of Lordly Caliber"](../games/m-r/ogre-battle-64.md)
+
+## SYS-2304
+
+- Назва: Розрізняти звільнення й захоплення за схильністю бійців і мораллю поселення
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Коли підрозділ бере доступне поселення під контроль, система зіставляє середню схильність його бійців до порядку чи хаосу з мораллю поселення й визначає, чи відбулося звільнення, чи захоплення. Нейтральне поселення можна лише захопити. В обох випадках воно переходить під контроль гравця.
+
+### Включає
+
+На рівнині Тенні Маґнус захоплює нейтральне Білні після прибуття підрозділу. Оригінальний посібник також показує, як Діо звільняє Бурде.
+
+### Виключає
+
+Заповнення шкали через присутність команд у зоні, перехід поселення під контроль лише за перемогу в бою поблизу та завершення завдання через поразку ватажка.
+
+### Ігри-носії
+
+- [`GAME-0894` — "Ogre Battle 64: Person of Lordly Caliber"](../games/m-r/ogre-battle-64.md)
+
+## SYS-2305
+
+- Назва: Зберігати окремий запас для посиленого пострілу кожної зброї
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Кожна доступна зброя зберігає власний запас заряду, отриманий за бойові дії, що поповнюють шкалу. Звичайні атаки доступні й за малого заряду. Коли вибрана зброя накопичує достатньо заряду, окрема команда витрачає її запас на посилену атаку з властивостями цієї зброї.
+
+### Включає
+
+Окремі шкали заряду, посилені постріли й предмети для поповнення заряду в Gunstar Super Heroes. Вибір іншої зброї зберігає запас попередньої.
+
+### Виключає
+
+Спільний запас для спеціальних атак, пасивне відновлення звичайних набоїв, блокування через перегрів від звичайних пострілів або витрата одного запасу на кожну атаку.
+
+### Ігри-носії
+
+- [`GAME-0896` — Gunstar Super Heroes](../games/g-l/gunstar-super-heroes.md)
+
+## SYS-2306
+
+- Назва: Різними способами відволікати персонажа, щоб він випустив той самий інструмент
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Дві чи більше різних допустимих дій спричиняють різні передбачені грою реакції, через які персонаж випускає той самий інструмент. Інструмент лишається окремим предметом у сцені, і його ще треба підібрати.
+
+### Включає
+
+Відьма йде готувати гриб або реагує на мотузку Біса. В обох випадках мітлу треба підібрати окремо.
+
+### Виключає
+
+Одна фіксована дія з накривання, прямий обмін із передачею інструмента в інвентар, випадково викинуте спорядження або створення іншого інструмента на заміну.
+
+### Ігри-носії
+
+- [`GAME-0897` — Pilgrims](../games/m-r/pilgrims.md)
+
+## SYS-2307
+
+- Назва: Витрачати відновлюваний запас поточної форми на зміну швидкості
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Допустимі короткі прискорення й сповільнення витрачають спільний запас руху, який відновлюється з часом. Керована форма визначає місткість і доступність цих дій. Коли запас вичерпано або дія недоступна, звичайний політ триває без додаткової команди руху.
+
+### Включає
+
+Зміна швидкості у формах Base Wing і Glide Wing у Panzer Dragoon Orta. Glide Wing має більший запас, а Heavy Wing не може виконувати цю дію.
+
+### Виключає
+
+Необмежене керування тягою, витрату спільної енергії на кожен звичайний постріл, відновлення запасу лише після перемог над ворогами або зміну швидкості, що назавжди змінює маршрут.
+
+### Ігри-носії
+
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
+
+## SYS-2308
+
+- Назва: Разом із формою змінювати правила польоту й наведення
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Вибрана форма тіла одночасно змінює допустимі рухи, поведінку прицілу й набір доступних атак. Після перемикання змінюються спосіб наведення та його обмеження, а той самий бій у польоті триває.
+
+### Включає
+
+Base Wing захоплює більше цілей для самонавідної атаки. Heavy Wing завдає більшої шкоди по меншій кількості захоплених цілей і не може змінювати швидкість. Маневрова Glide Wing має зброю з ширшим прицілом без лазера, який захоплює кілька цілей під час утримання кнопки.
+
+### Виключає
+
+Суто візуальне перетворення, заміну лише оснащеної зброї, збільшення сили зі збереженням усіх дій або вибір форми в окремому сценарії.
+
+### Ігри-носії
+
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
+
+## SYS-2309
+
+- Назва: Породити рухомого носія локальної дії з поставленої кімнати
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Збережена особлива кімната на початку своєї активної фази породжує рухомого виконавця. Він може самостійно переходити до інших кімнат і застосовувати визначену дію там, де перебуває.
+
+### Включає
+
+Дзвіниця породжує відьму, яка ходить між кімнатами й підвищує напругу відвідувачів у кімнаті, де зараз перебуває.
+
+### Виключає
+
+Нерухома дія аури кімнати, разова пастка при вході, істота, яку ставлять окремою картою бою, і прямий напад на обраного відвідувача.
+
+### Ігри-носії
+
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
+
 ## SYS-231
 
 - Назва: Споживати пайки й поглиблювати голод населення
@@ -33267,6 +33620,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
+
+## SYS-2310
+
+- Назва: Витратити накопичену напругу цілі для посилення втрати розсудку
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Ціль може накопичити видимий підсилювальний стан до того, як зазнає дії. Дозволена дія зі зменшення розсудку посилюється за поточним станом цілі й витрачає цей стан під час застосування.
+
+### Включає
+
+Напруга дослідника, який тікає, підсилює наступну втрату розсудку в Deck of Haunts і витрачається, коли вона відбувається.
+
+### Виключає
+
+Постійна вразливість, яка не змінюється після застосування, опір, що блокує удар, або бонус, який залежить лише від залишку ресурсів у джерела дії.
+
+### Ігри-носії
+
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
+
+## SYS-2311
+
+- Назва: Нарахувати будівельний ресурс за способом знешкодження відвідувача
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Відвідувач, який перестав діяти після одного з кількох способів знешкодження, поповнює спільний ресурс для будівництва на визначену суму. Підсумок сутички обліковує спосіб нарахування окремо.
+
+### Включає
+
+Під час другої ночі за загибель і втрату розсудку окремо нараховують есенцію, а підсумок розрізняє ці надходження.
+
+### Виключає
+
+Нарахування балів без витратного запасу, вибір окремого предмета за видом зброї або фіксована нагорода наприкінці раунду, яка не залежить від способу знешкодження.
+
+### Ігри-носії
+
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
+
+## SYS-2312
+
+- Назва: Звірити групу символів поточної кімнати й відкрити прохід
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Подану повну групу звіряють із символами, потрібними в поточній кімнаті, без урахування їхніх позицій у полі введення. Після прийняття коду через відповідний прохід можна пройти.
+
+### Включає
+
+Японська версія Zillion підтверджує відкриття після введення всіх чотирьох символів поточної кімнати. Нижній прохід стає доступним.
+
+### Виключає
+
+Зіставлення точної послідовності за позиціями, прийняття неповної групи, відкриття від самого розкриття символів або пряме витрачання фізичного ключа на двері.
+
+### Ігри-носії
+
+- [`GAME-0900` — Zillion](../games/s-z/zillion.md)
+
+## SYS-2313
+
+- Назва: Дати змогу чаклувати з точки зв’язаного предмета залежно від його матеріалу
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Поки персонаж зв’язаний із предметом оточення, матеріал предмета визначає доступне закляття, а дальність і зону ураження відраховують від цього предмета.
+
+### Включає
+
+Зв’язок із книжковою шафою дає змогу здійняти вибух трісок біля неї. Той самий містик може скувати ціль, якщо зв’яжеться з металевим предметом.
+
+### Виключає
+
+Вивчене закляття, яке завжди діє від заклинача, постійна навичка, отримана від предмета, і безпосереднє керування зв’язаним предметом як рухомим персонажем.
+
+### Ігри-носії
+
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
+
+## SYS-2314
+
+- Назва: Зруйнувати зв’язаний предмет і застосувати вибух трісок довкола нього
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Підтверджене руйнівне закляття ламає зв’язаний предмет і застосовує атаку по ділянці біля нього. Влучання може завдати шкоди цілям і зняти броню. Зруйнований предмет більше не дає застосовувати це закляття.
+
+### Включає
+
+Вибух трісок руйнує зв’язану книжкову шафу на спостережному пункті, хоча Рейджер переживає перше влучання.
+
+### Виключає
+
+Просте розірвання зв’язку, витрачання умовного запасу заклинача без змін оточення і звичайна атака по предмету без окремої цілі біля нього.
+
+### Ігри-носії
+
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
+
+## SYS-2315
+
+- Назва: Набрати один заряд завдяки власному розгону
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Достатній розгін персонажа дає один готовий заряд для подальшої команди. Його можна набрати тривалим бігом або допустимою дією зі швидким розгоном.
+
+### Включає
+
+У Pulseman біг або блискавичний ривок дає помітний стан заряду перед Вольтекером.
+
+### Виключає
+
+Утримування кнопки атаки для її подальшого запуску, відновлення за самим лише плином часу й дотик до спеціальної поверхні заряджання.
+
+### Ігри-носії
+
+- [`GAME-0902` — Pulseman](../games/m-r/pulseman.md)
+
+## SYS-2316
+
+- Назва: Перетворити персонажа на час короткого польоту
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після успішного запуску персонаж тимчасово набуває іншої форми й летить уже заданою траєкторією. Коли політ закінчується або його переривають, персонаж повертається до звичайної форми в точці, якої досяг.
+
+### Включає
+
+Під час перельоту над міським розривом Пульсмен стає електричною кулею й повертається до звичайної форми ще над наступним майданчиком, перед приземленням.
+
+### Виключає
+
+Перетворення лише під час приземлення, запуск окремого снаряда без переміщення персонажа й тривалий політ із вільним керуванням.
+
+### Ігри-носії
+
+- [`GAME-0902` — Pulseman](../games/m-r/pulseman.md)
+
+## SYS-2317
+
+- Назва: Під час розпізнаного трюку ворожі кулі не влучають
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Поки триває допустимий стрибок упір, ковзання, біг по стіні чи подібний акробатичний рух, кулі ігрових супротивників за правилом оминають керованого персонажа. Захист діє завдяки розпізнаному трюку.
+
+### Включає
+
+У навчанні Severed Steel цей захист діє під час стрибка впір, ковзання та бігу по стіні.
+
+### Виключає
+
+Уникнення влучання лише через зміну позиції, коротка невразливість лише на початку ухилення, відбиття снарядів і захист від усіх джерел пошкодження.
+
+### Ігри-носії
+
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
+
+## SYS-2318
+
+- Назва: Зчитати знайдений запис і відкрити план та умову відбудови
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Сумісний редактор поселення зчитує дані з принесеної знахідки. Це відкриває в поселенні схему виготовлення й показує пов’язану умову відбудови, яку ще потрібно виконати.
+
+### Включає
+
+У Dark Cloud 2 Карпентеріон зчитує перший геокамінь, відкриває виготовлення секцій русла й показує умову відновлення лісового озера.
+
+### Виключає
+
+Збирання готової деталі, оплата дослідження без принесеного запису, відкриття схеми без показу умови відбудови й автоматичне виконання умови після зчитування.
+
+### Ігри-носії
+
+- [`GAME-0904` — Dark Cloud 2](../games/a-f/dark-cloud-2.md)
+
+## SYS-2319
+
+- Назва: Перетворювати призначене пальне на енергію маневру зі спадною віддачею
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+За незмінної маси корабля й ефективності двигуна кожна додаткова одиниця пального дає дедалі менший приріст енергії для одного маневру. Під час запуску витрачається все призначене пальне, зокрема й надлишок понад вимогу маршруту.
+
+### Включає
+
+У записі The Banished Vault корабель має 18,8 енергії за 13 одиниць пального й 19,5 за 14. На старті витрачаються всі 14 одиниць.
+
+### Виключає
+
+Фіксована витрата на відрізок, лінійна залежність дальності від пального, окрема вимога тяги без її витрачання й повернення невикористаної частини пального.
+
+### Ігри-носії
+
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
 
 ## SYS-232
 
@@ -33289,6 +33852,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
 
+## SYS-2320
+
+- Назва: На початку ходу відновлювати дії кожного персонажа за його місцем
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Під час допустимої зміни ролі персонаж зберігає залишок власних дій. На початку наступного ходу місце перебування визначає, скільки дій він отримає для пересування чи роботи.
+
+### Включає
+
+У The Banished Vault Альдо прибуває з однією дією, витрачає її в ролі працівника й починає наступний хід на поверхні із шістьма діями.
+
+### Виключає
+
+Спільний запас на весь екіпаж, негайне поповнення після зміни ролі, відновлення внаслідок атаки й пасивне поповнення до завершення ходу.
+
+### Ігри-носії
+
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
+
+## SYS-2321
+
+- Назва: Витратити дію працівника й отримати порцію ресурсу в місцевому запасі
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Явний запуск видобувної споруди з призначеним працівником витрачає доступну дію та додає порцію визначеного ресурсу до запасу цієї ділянки без витрати матеріалів.
+
+### Включає
+
+За командою запуску установка для видобутку води в навчальному сценарії додає дві одиниці води до запасу на поверхні.
+
+### Виключає
+
+Перероблення матеріалів в іншій споруді, автоматичне повторне виробництво, підбирання наявних запасів і зарахування ресурсів до спільного інвентарю.
+
+### Ігри-носії
+
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
+
+## SYS-2322
+
+- Назва: Витрачати й відновлювати спільний запас сил для атак, захисту й обраного ухилення
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Серії ударів зброєю, захист і викликане ухилення витрачають один особистий запас сил. Коли дії не витрачають запас і умови дозволяють, він відновлюється під час двобою незалежно від шкоди, якої вже зазнав кожен боєць.
+
+### Включає
+
+Ґрадріель витрачає фіолетовий запас сил на удари, захист чи захисний маневр і відновлює його між обмінами ударами без відповідного відновлення здоров’я.
+
+### Виключає
+
+Окремий час відновлення кожного прийому, непідтверджена витрата сил на біг, пряме перетворення завданої шкоди на запас сил і відновлення здоров’я від звичайного перепочинку.
+
+### Ігри-носії
+
+- [`GAME-0906` — Princess Crown](../games/m-r/princess-crown.md)
+
+## SYS-2323
+
+- Назва: Тимчасово втрачати звичні дії після виснажливого завершального удару
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Виконаний сильний завершальний удар спричиняє задишку. Поки особистий запас сил відновлюється, звичайний рух і удари зброєю тимчасово недоступні. Дозволене використання наявних предметів лишається окремою дією.
+
+### Включає
+
+У Princess Crown удар знизу вгору відкидає Квейна. Ґрадріель відновлює малий запас сил, а її здоров’я лишається тим самим. Під час відновлення можна вибрати предмет.
+
+### Виключає
+
+Приголомшення від удару суперника, втрата здоров’я, час відновлення лише одного прийому за доступності решти дій і неперевірена точна тривалість.
+
+### Ігри-носії
+
+- [`GAME-0906` — Princess Crown](../games/m-r/princess-crown.md)
+
+## SYS-2324
+
+- Назва: Зменшувати шкоду від удару, що влучив, якщо спрацював тривалий захист
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Якщо придатний удар влучає, ціль втрачає здоров’я й реагує відповідно до прийому. Вчасний захист у напрямку від суперника зменшує шкоду та змінює реакцію. Решта шкоди знімається з того самого запасу здоров’я.
+
+### Включає
+
+У показаному двобої навіть після захисту від удару Квейна Ґрадріель втрачає два очки здоров’я. Незаблокований удар знизу вгору завдає помітної шкоди й відкидає ціль.
+
+### Виключає
+
+Окремі очки блоку, які витрачаються перед здоров’ям, парирування без шкоди, ухилення без контакту та ототожнення приголомшення із завершенням двобою.
+
+### Ігри-носії
+
+- [`GAME-0906` — Princess Crown](../games/m-r/princess-crown.md)
+
+## SYS-2325
+
+- Назва: Розділяти гонщика й мотоцикл після падіння, поки заїзд триває
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після падіння, з якого можна оговтатися, гонщик опиняється окремо від того самого мотоцикла й переходить під піше керування. Біля справного мотоцикла повертається керування їздою, а швидкість треба набрати заново. Час, суперники й поточний заїзд тим часом ідуть далі.
+
+### Включає
+
+На Алясці гонщик біжить до червоного мотоцикла за нульової швидкості й розганяється після посадки в тому самому заїзді. За цей час він може втратити місце.
+
+### Виключає
+
+Повернення на контрольну точку, автоматична заміна розбитої машини, очікування появи без руху гонщика або повернення до живої істоти, яка сама тікає.
+
+### Ігри-носії
+
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
+
+## SYS-2326
+
+- Назва: Окремо враховувати стан гонщика й пошкодження мотоцикла
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Під час ближніх сутичок може погіршуватися фізичний стан гонщика. Падіння можуть також пошкоджувати сам мотоцикл. Ці показники лишаються окремими після повернення до придатного до їзди мотоцикла. Повне руйнування мотоцикла завершує заїзд.
+
+### Включає
+
+У Road Rash II стан гонщика й мотоцикла показано різними шкалами. Втрата місця під час повернення до мотоцикла не скидає цих шкал.
+
+### Виключає
+
+Спільний запас для пошкоджень і прискорення, тимчасова невразливість після заміни транспорту або втрата кола без окремого стану гонщика й мотоцикла.
+
+### Ігри-носії
+
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
+
+## SYS-2327
+
+- Назва: Перевіряти код сейфа перед окремою дією відкривання
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Звіряй підтверджену послідовність цифр із чинним кодом сейфа. Правильний код дозволяє повернути окрему ручку й відкрити доступ до предмета всередині.
+
+### Включає
+
+Сейф у класі 4B приймає код із посібника. Після підтвердження поверни ручку сейфа й забери ключ від класу.
+
+### Виключає
+
+Відкривання фізичним ключем, автоматичне відкривання дверцят після правильного вводу або видача вмісту без відкривання сейфа.
+
+### Ігри-носії
+
+- [`GAME-0908` — SIGNALIS](../games/s-z/signalis.md)
+
+## SYS-2328
+
+- Назва: Застосовувати довіру окремих персонажів до бойових можливостей
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Вибрана репліка або пропуск відповіді змінює довіру окремих бійців. Довіра за поточний епізод впливає на бойові можливості відповідних машин на початку бою. Довгострокові стосунки можуть накопичуватися окремо.
+
+### Включає
+
+У Sakura Wars наказ загону «Квіти» вирушити в бій підвищує довіру Сакури, Суміре й Марії. Посібник для Saturn пов’язує більшу довіру за епізод із кращими бойовими можливостями.
+
+### Виключає
+
+Репліка, що змінює лише наступний рядок, спільний досвід загону за перемогу над ворогом або рівень стосунків, потрібний лише для вибору фіналу.
+
+### Ігри-носії
+
+- [`GAME-0909` — Sakura Wars](../games/s-z/sakura-wars.md)
+
+## SYS-2329
+
+- Назва: Вводити в бій ворожого командира після знищення першої групи
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Сценарій перевіряє, чи вибули всі вороги з початкової групи. Після цього сюжетна подія вводить у той самий бій командира, який до того спостерігав.
+
+### Включає
+
+У парку Уено після знищення машин вакідзі Аой Сатан вступає в бій на «Камуї». Вцілілі союзники залишаються на тій самій мапі.
+
+### Виключає
+
+Бос, доступний для атаки з першої команди, підкріплення після фіксованої кількості ходів або окремий бій на іншій мапі.
+
+### Ігри-носії
+
+- [`GAME-0909` — Sakura Wars](../games/s-z/sakura-wars.md)
+
 ## SYS-233
 
 - Назва: Застосовувати правило підписаного закону й закривати взаємовиключні альтернативи
@@ -33309,6 +34082,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
+
+## SYS-2330
+
+- Назва: Окремо визначати рідкісність поведінки й оцінювати якість знімка
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Під час оцінювання після маршруту експерт визначає рівень за поведінкою розпізнаної істоти на фото й окремо підсумовує бали за якість кадру. Колір зірок залежить від суми балів, а їхня кількість позначає рівень поведінки.
+
+### Включає
+
+У New Pokémon Snap фото Комфі з денного парку має одну золоту зірку й 3575 балів. Поза, розмір, напрямок погляду й розташування в кадрі дають окремі бали.
+
+### Виключає
+
+Єдина оцінка, за якої більша сума дає більше зірок, миттєва винагорода після натискання затвора або оцінювання рідкісності самого виду замість показаної поведінки.
+
+### Ігри-носії
+
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
+
+## SYS-2331
+
+- Назва: Зберігати оцінений знімок за видом і рівнем поведінки
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Оцінений знімок заповнює комірку постійної колекції для конкретного виду й рівня поведінки. Заповнення однієї комірки не замінює фото того самого виду з іншою кількістю зірок.
+
+### Включає
+
+Перший однозірковий знімок Комфі потрапляє до відповідної комірки Фотодексу. Для знімка того самого виду з іншою кількістю зірок є окрема комірка.
+
+### Виключає
+
+Єдиний рекорд для всього виду, довільний альбом без зв’язку з оцінюванням експерта або подання кількох знімків одного виду з тієї самої експедиції.
+
+### Ігри-носії
+
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
+
+## SYS-2332
+
+- Назва: Зараховувати бали експедиції до рівня дослідження цього маршруту
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після оцінювання придатні бали експедиції додаються до прогресу пройденого маршруту. Після досягнення порога відкривається новий рівень дослідження цього маршруту, де зустрічі можуть змінитися.
+
+### Включає
+
+За першу денну експедицію в парку на записі для Switch гра зараховує 44 803 бали й відкриває другий рівень дослідження.
+
+### Виключає
+
+Бали лише за натискання затвора, спільний для всіх маршрутів рівень персонажа, заповнення окремої комірки без балів маршруту або зміна складності вже завершеного маршруту.
+
+### Ігри-носії
+
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
+
+## SYS-2333
+
+- Назва: Запам’ятовувати ключові слова для розмов з іншими співрозмовниками
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Коли в репліці з’являється позначене слово, гра зберігає його як тему, яку можна вибрати в діалозі. Запитання лишається доступним після завершення розмови, а інший співрозмовник може відповісти на нього інакше.
+
+### Включає
+
+У Shadowrun тема «найманці» з’являється в розмові з першим свідком. Згодом керівник клубу відповідає на це запитання й додає до того самого списку тему «шедоуранери».
+
+### Виключає
+
+Стенограма без можливості вибрати запитання, читання речового доказу без доступної теми або варіанти відповідей, доступні лише в розмові, у якій вони з’явилися.
+
+### Ігри-носії
+
+- [`GAME-0911` — Shadowrun](../games/s-z/shadowrun.md)
+
+## SYS-2334
+
+- Назва: Обривати серію нот і знижувати множник очок поетапно
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Пропущена нота обнуляє лічильник послідовних влучень, але множник очок може лишитися вище мінімуму. Наступні помилки можуть знижувати множник сходинками, а правильне виконання наступних нот може знову його підвищити.
+
+### Включає
+
+У композиції New Game на складності «Звичайна» серія вже обнулилась, а множник ще показує проміжні 3× і 2× перед подальшими 1×.
+
+### Виключає
+
+Скидання обох значень до мінімуму за кожної помилки, визначення множника лише на екрані підсумку або втрата всіх набраних за композицію очок.
+
+### Ігри-носії
+
+- [`GAME-0912` — Spin Rhythm XD](../games/s-z/spin-rhythm-xd.md)
+
+## SYS-2335
+
+- Назва: Перетворювати відправленого пікміна на паросток іншого типу
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Рослина приймає пікміна із загону. Він зникає в попередньому вигляді, а натомість з’являється паросток іншого типу. Після висмикування новий пікмін має властивості свого типу. Загальна кількість від цього не зростає.
+
+### Включає
+
+Фіолетова квітка перетворює до п’яти червоних пікмінів на фіолетові паростки. Після висмикування кожен фіолетовий пікмін додає десять одиниць сили для перенесення.
+
+### Виключає
+
+Вирощування додаткових пікмінів без заміни жодного з наявних, тимчасова здібність від предмета або пряма заміна керованого героя без проміжного паростка, який треба висмикнути.
+
+### Ігри-носії
+
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
+
+## SYS-2336
+
+- Назва: Переносити робочий переклад у розмову про контекст
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Коли гравець завершує складання перекладу, запропоновані слова з’являються в поточній розмові. Переклад підказує, що запитати, а гра фіксує саму знахідку окремо від підтвердження значень.
+
+### Включає
+
+Алія запитує Хуана, чи має сенс її переклад уривка. Розмова про роботів порушує питання про цю епоху, але не підтверджує переклад.
+
+### Виключає
+
+Оцінювання відповіді, вимога точної фрази для відчинення дверей, запис лише стенограми або приховане розкриття правильної відповіді.
+
+### Ігри-носії
+
+- [`GAME-0914` — Heaven's Vault](../games/g-l/heavens-vault.md)
+
+## SYS-2337
+
+- Назва: Перетворювати тривалість утримання кнопки на силу випущеної хвилі
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Поки кнопку основної зброї утримують, заряд проходить послідовні ступені сили. Коли кнопку відпускають, летить один посилений снаряд відповідної сили, і цей цикл заряджання завершується. Хвиля може проходити крізь слабких ворогів.
+
+### Включає
+
+Аркадна листівка описує чотири ступені сили. Після відпускання A замість кулі заряду біля носа видно окрему хвилю, що летить уперед.
+
+### Виключає
+
+Звичайна черга, пасивне відновлення після пострілу, прискорення руху, ривок після єдиного порога заряду або витрата фіксованого запасу бомб.
+
+### Ігри-носії
+
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
+
+## SYS-2338
+
+- Назва: Приєднувати бічні модулі, що додають вогонь і взаємодіють із загрозами
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після підбирання відповідного предмета до корабля приєднуються бічні модулі. Вони тримаються по боках і додають крайні постріли до звичайного вогню. Модуль може перехопити сумісний ворожий снаряд або пошкодити ворога при контакті.
+
+### Включає
+
+Два модулі летять поруч із кораблем, дають три лінії звичайного вогню разом із центральною та залишаються поруч під час першого бою з босом.
+
+### Виключає
+
+Незалежний напарник, окрема самонавідна бомба, другий керований корабель, шкала невразливості або інший ракурс того самого пострілу.
+
+### Ігри-носії
+
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
+
+## SYS-2339
+
+- Назва: Витрачати окрему бомбу й застосовувати ефект її типу
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Під час застосування бомби один предмет зникає з обмеженого запасу. Залежно від типу виникає рухома стіна, зона, що розширюється, або група самонавідних снарядів. Запас поповнюють відповідні предмети.
+
+### Включає
+
+Червона позначка запасу зникає, коли стіна вогню рухається вперед. Зелена самонавідна бомба й синя хвиля діють за іншими правилами.
+
+### Виключає
+
+Одне однакове очищення всього екрана, витрата заряду основної зброї або автоматичне відновлення бомб усіх кольорів за таймером.
+
+### Ігри-носії
+
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
 
 ## SYS-234
 
@@ -33331,6 +34314,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
 
+## SYS-2340
+
+- Назва: З’єднувати прохідні поверхні, складаючи зворот аркуша в поточну сцену
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після згину зворот приєднаної ділянки стає видимим у віддзеркаленій позиції. Його сумісні стежки можуть зійтися з видимою лицьовою частиною й утворити один прохід.
+
+### Включає
+
+Кам’яний проліт між східним і західним берегами стає прохідним, коли верхній згин суміщує його з підходами до мосту.
+
+### Виключає
+
+Візуальне накладання без проходу, зміну проєкції камери, миттєве перенесення через зображення або одночасну доступність усіх перекритих поверхонь.
+
+### Ігри-носії
+
+- [`GAME-0916` — Paper Trail](../games/m-r/paper-trail.md)
+
+## SYS-2341
+
+- Назва: Зберігати відновлений міст після розгортання навчального аркуша
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Після переходу на дальній берег і розгортання аркуша навчальна сцена може залишитися відновленою. Пейдж лишається на дальньому березі, а міст у розгорнутій сцені залишається прохідним.
+
+### Включає
+
+Після переходу мостом Джиммі знову видно. Пейдж згодом повертається по відновленому мосту без нового згину.
+
+### Виключає
+
+Звичайний прохід, який і далі вимагає згину, перенесення персонажа під час згинання, глобальне скасування дії або постійна зміна аркуша від кожного згину.
+
+### Ігри-носії
+
+- [`GAME-0916` — Paper Trail](../games/m-r/paper-trail.md)
+
+## SYS-2342
+
+- Назва: Підпорядкувати вразливого персонажа поблизу носія пристрою
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Коли активний пристрій опиняється в межах дії щодо вразливого самостійного персонажа, той переходить на бік носія й сам іде за ним.
+
+### Включає
+
+У місії The Milk Run науковець іде за агентом, який наблизився з активним Persuadertron.
+
+### Виключає
+
+Наказ уже союзній зграї, удар, що лише приголомшує ціль, поява нового супутника або прямі команди переміщення супутнику.
+
+### Ігри-носії
+
+- [`GAME-0917` — Syndicate](../games/s-z/syndicate.md)
+
+## SYS-2343
+
+- Назва: Перевести сигнал на наступну ціль після підпорядкування поточної
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Гра позначає одну поточну ціль. Щойно вона почне йти слідом, сигнал переходить на наступну потрібну ціль. Коли всі потрібні персонажі підпорядковані, сигнал вказує на місце виходу.
+
+### Включає
+
+У The Milk Run сигнал спершу переходить з одного науковця на другого, а потім указує на місце евакуації.
+
+### Виключає
+
+Одночасне розкриття всіх цілей, зміна позначки за розкладом, завершення місії самим вибором цілі або зарахування стороннього підпорядкованого цивільного.
+
+### Ігри-носії
+
+- [`GAME-0917` — Syndicate](../games/s-z/syndicate.md)
+
+## SYS-2344
+
+- Назва: Поповнювати спільний запас есенцій різних типів із початком ходів загонів
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+На початку ходу придатного союзного загону спільний запас носія поповнюється визначеною кількістю есенції кожного типу, який дає загін. Невитрачені есенції зберігаються між ходами загонів у цьому бою. Після застосування закляття із запасу списується потрібна кількість кожного типу.
+
+### Включає
+
+У бою за золоту копальню загони дають есенції носійці. Закляття, що обмежує дальність стрільби, витрачає по три одиниці Порядку й Творення.
+
+### Виключає
+
+Особистий запас, який поповнюється наприкінці ходу, мана за використані грані кубиків, взаємозамінні типи, втрата звичайної мани наприкінці фази або поповнення лише після завдання шкоди.
+
+### Ігри-носії
+
+- [`GAME-0920` — "Songs of Conquest"](../games/s-z/songs-of-conquest.md)
+
+## SYS-2345
+
+- Назва: Зарахувати порятунок дотиком до живого й окремо облікувати загибель
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Коли керований рятівник торкається живого персонажа, долю якого ще не визначено, гра зараховує порятунок. Смертельне влучання до дотику натомість зараховується як загибель. Кожен із цих наслідків одноразово прибирає персонажа з переліку тих, чия доля ще не визначена в цьому проході.
+
+### Включає
+
+Підведи Джуно впритул до живого трайбла в початковій області Голдвуда. Оригінальний посібник відрізняє такий дотик від загибелі через смертельне влучання до нього.
+
+### Виключає
+
+Удар як умова звільнення, предмет без стану загибелі, супровід із посадкою до окремого транспорту, оживлення непритомного керованого союзника або зарахування загибелі як порятунку.
+
+### Ігри-носії
+
+- [`GAME-0921` — "Jet Force Gemini"](../games/g-l/jet-force-gemini.md)
+
+## SYS-2346
+
+- Назва: Передати прохання пасажира через персонал і спричинити візит
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Задане грою прохання в місці запланованої зустрічі передають визначені посередники. Останній із них сам іде до місця призначення, навіть якщо керований персонаж в іншому місці або ще готується.
+
+### Включає
+
+Повідомлення Шмідта через метрдотеля й начальника потяга доходить до Мертенса, який іде до купе № 1.
+
+### Виключає
+
+Зміна присутності лише за годинником, пряме повідомлення від самого пасажира, таймер, який тільки показує підказку, або маршрут доставки, який обирає гравець.
+
+### Ігри-носії
+
+- [`GAME-0923` — "The Last Express"](../games/s-z/the-last-express.md)
+
+## SYS-2347
+
+- Назва: Забруднити одяг під час взаємодії з доказом і переодягнутися
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Взаємодія із заданим грою речовим доказом змінює вигляд одягу персонажа. Доступна чиста заміна прибирає викривальну ознаку й дає змогу провести розмову під потрібним іменем.
+
+### Включає
+
+Піднявши Тайлера, Кет забруднює власний піджак. Перед зустріччю він одягає чистий зелений піджак Тайлера.
+
+### Виключає
+
+Суто зовнішня зміна, перевірка впізнання лише за спогадами свідка або перевдягання без видимої зміни, спричиненої попередньою взаємодією з доказом.
+
+### Ігри-носії
+
+- [`GAME-0923` — "The Last Express"](../games/s-z/the-last-express.md)
+
+## SYS-2348
+
+- Назва: Розпізнавати рух і фіксувати сигнал після відпускання
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Поки гравець утримує керування, гра розпізнає один із вивчених сигналів. Інший допустимий рух може змінити розпізнаний сигнал. Відпускання фіксує отриманий код.
+
+### Включає
+
+У трюку «Пляшка каору» гра розпізнає один із чотирьох рухів як масть і передає її графові після відпускання.
+
+### Виключає
+
+Миттєве передавання першого руху, реакція на одну наперед задану підказку лише за швидкістю або автоматичний вибір за попередньо побаченими картами без сигналу гравця.
+
+### Ігри-носії
+
+- [`GAME-0924` — "Card Shark"](../games/a-f/card-shark.md)
+
+## SYS-2349
+
+- Назва: Нарощувати підозру за столом незалежно від точності сигналу
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Під час трюку наростає підозра суперника. Затримка чи помітна помилка під час обслуговування може збільшити ризик незалежно від того, чи правильний сигнал. На межі підозри трюк можуть викрити до підсумку раунду.
+
+### Включає
+
+Надто довге виконання трюку або помилка під час першого наливання може привернути увагу суперника.
+
+### Виключає
+
+Таймер, який змінює лише очки, спільна перевірка масті й викриття, автоматичне виявлення через перетин поля зору або обов’язковий бій після викриття.
+
+### Ігри-носії
+
+- [`GAME-0924` — "Card Shark"](../games/a-f/card-shark.md)
+
 ## SYS-235
 
 - Назва: Спрямовувати вільних містян до будівництва й завершувати заплановані споруди
@@ -33351,6 +34544,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0130` — Frostpunk](../games/a-f/frostpunk.md)
+
+## SYS-2350
+
+- Назва: Перекрити шлях після помилки в послідовності й відкрити його на підході
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+На кожній наступній ділянці переходу гра приймає одну з доріжок за наперед заданою послідовністю. Крок на хибну доріжку створює перешкоду й перекриває подальший шлях. Окремий доступний перемикач на підході відновлює випробування.
+
+### Включає
+
+Уві сні Венделла кам’яні плити перекривають прохід після вибору хибної доріжки. Крок на перемикачі на підході підіймає їх.
+
+### Виключає
+
+Поворотний міст із тим самим робочим перемикачем, перешкода, яка завдає шкоди й не перекриває прохід, примусовий повний перезапуск або скидання через завантаження давнішого збереження.
+
+### Ігри-носії
+
+- [`GAME-0925` — "Alundra"](../games/a-f/alundra.md)
+
+## SYS-2351
+
+- Назва: Після правильної відповіді просунутися далі, після помилки повторити фразу
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Звір склад і порядок відтворених груп, зокрема сигнали, які треба подати одночасно. Правильна відповідь завершує етап і просуває зустріч. У разі помилки гра повторює поточну фразу й зберігає перебіг зустрічі та пройдені етапи.
+
+### Включає
+
+У розділі «Танець із Троммсом» гра послідовно зараховує чотири етапи й повторює поточну фразу після хибної відповіді гітариста.
+
+### Виключає
+
+Послідовність, до якої в кожному раунді додається один випадковий сигнал, втрата очок із завершенням зустрічі, відгалуження сцени після помилки або повернення до входу з повним перезапуском зустрічі.
+
+### Ігри-носії
+
+- [`GAME-0926` — "The Artful Escape"](../games/s-z/the-artful-escape.md)
+
+## SYS-2352
+
+- Назва: Рухатися слідом за командиром загону
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Наказ рухатися скеровує командира активного загону до позначеної точки. Решта бійців ідуть за ним один за одним. Окремих точок руху й призначених місць у строю для них немає.
+
+### Включає
+
+Джопс іде слідом за Джулсом, коли початковий загін Cannon Fodder отримує один наказ рухатися.
+
+### Виключає
+
+Вибір геометричного строю з окремими позиціями, окремі напрямки руху для кожного персонажа або рух слідом за незалежною колоною, командир якої не отримує наказу від гравця.
+
+### Ігри-носії
+
+- [`GAME-0927` — "Cannon Fodder"](../games/a-f/cannon-fodder.md)
+
+## SYS-2353
+
+- Назва: Підвищити в званні вцілілих бійців після завершення місії
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Боєць із власним ім’ям здобуває право на нове звання, якщо переживає етап. Гра присвоює звання вцілілому бійцеві, який лишається в загоні, після завершення всієї місії.
+
+### Включає
+
+У версії Cannon Fodder для Amiga вцілілі бійці отримують нові звання після першої місії, яка має один етап.
+
+### Виключає
+
+Очки за кількість усунених противників для всього загону, купівля бійця на заміну, миттєве підвищення за влучання або заміна всіх бійців після місії незалежно від того, хто вижив.
+
+### Ігри-носії
+
+- [`GAME-0927` — "Cannon Fodder"](../games/a-f/cannon-fodder.md)
+
+## SYS-2354
+
+- Назва: Увімкнути окремий фільтр, поки тиск падає
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Вентиль підвищує тиск, а з часом тиск падає. Окремий пульт запускає фільтр і очищує рідину, якщо стрілка в позначеному діапазоні. Спроба поза цим діапазоном може запустити небезпечний процес, який можна вимкнути окремо.
+
+### Включає
+
+Підвищити тиск біля ставу фей, підійти до насоса й увімкнути його, поки стрілка в білій зоні.
+
+### Виключає
+
+Нетермінова послідовність дій із вентилями, миттєве очищення одним пультом, дія на час без діапазону тиску або припущення про точну тривалість чи кількість поворотів.
+
+### Ігри-носії
+
+- [`GAME-0928` — "Crow Country"](../games/a-f/crow-country.md)
+
+## SYS-2355
+
+- Назва: Влучити в позначену ціль, щоб з’явився носій ключа
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Коли гравець влучає в ціль загадки, з’являється персонаж, який тримає ключ. Щоб забрати ключ, потрібно окремо взаємодіяти з цим персонажем.
+
+### Включає
+
+Влучити в ціль, яку видно у відображенні ставу фей, а потім взаємодіяти з Великою феєю, щоб отримати бронзовий ключ.
+
+### Виключає
+
+Автоматична видача ключа після влучання, здобич після перемоги над противником, повторний постріл для отримання ключа або твердження про точні межі влучання без заміру.
+
+### Ігри-носії
+
+- [`GAME-0928` — "Crow Country"](../games/a-f/crow-country.md)
+
+## SYS-2356
+
+- Назва: Перетворити здобич на їжу, яка дає очки розвитку й відновлює здоров’я
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Після перемоги над придатною здобиччю на її місці з’являється їжа. Коли істота її ковтає, вона отримує очки розвитку, які можна витратити, і відновлює втрачене здоров’я в межах, визначених для цієї їжі.
+
+### Включає
+
+В Океані зародження життя їжа з переможеної медузи дає 10 очок еволюції й відновлює до 2 одиниць здоров’я.
+
+### Виключає
+
+Очки одразу за перемогу, ріст тіла від самого дотику, спорядження як здобич або автоматичне приєднання частини тіла здобичі.
+
+### Ігри-носії
+
+- [`GAME-0929` — "E.V.O.: Search for Eden"](../games/a-f/evo-search-for-eden.md)
+
+## SYS-2357
+
+- Назва: Витратити очки розвитку, замінити частину тіла й відновити здоров’я
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Обери в меню рівня частину тіла з указаною ціною. Гра списує очки, замінює попередню частину в цій категорії та відновлює здоров’я. Відразу після повернення до гри доступна нова можливість. Якщо очок бракує, частина тіла лишається та сама.
+
+### Включає
+
+Витратити 200 очок еволюції на щелепи кураселаха в Океані зародження життя й одразу зробити сильніший укус.
+
+### Виключає
+
+Автоматична зміна після досягнення нового рівня, збереження просторової будови тіла, надягання знайденого спорядження або тимчасова заміна всього тіла після підбирання предмета.
+
+### Ігри-носії
+
+- [`GAME-0929` — "E.V.O.: Search for Eden"](../games/a-f/evo-search-for-eden.md)
+
+## SYS-2358
+
+- Назва: Оцінити поодинокі й серійні знімки під час пісні
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Гра звіряє кожне натискання або пропуск із часом відповідного знімка й визначає його результат. Наступні моменти для знімків настають за розкладом навіть після помилки.
+
+### Включає
+
+Оцінити поодинокі й швидкі послідовні знімки у сольній «Фотосесії тюленя», навіть якщо нова підказка лунає під час попередньої серії.
+
+### Виключає
+
+Оцінювання композиції вільно зробленого кадру, зупинка до вдалого натискання або остаточна оцінка всієї спроби за одним знімком.
+
+### Ігри-носії
+
+- [`GAME-0930` — "Bits & Bops"](../games/a-f/bits-and-bops.md)
+
+## SYS-2359
+
+- Назва: Дати супутнику затримати погоню з ризиком видати схованку
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Супутник може ненадовго затримати переслідувача, поки персонаж тікає. Реакція на команду залежить від стану супутника й стосунків із ним. Якщо супутника видно біля схованки, він може видати її.
+
+### Включає
+
+Г’юї відволікає Дебілітаса, поки Фіона тікає. Якщо пес лишиться на видноті біля шафи, він може видати Фіону.
+
+### Виключає
+
+Безпосереднє керування атакою супутника, гарантований захист після входу в схованку або остаточна перемога над переслідувачем.
+
+### Ігри-носії
+
+- [`GAME-0931` — "Haunting Ground"](../games/g-l/haunting-ground.md)
 
 ## SYS-236
 
@@ -33373,6 +34776,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 
+## SYS-2360
+
+- Назва: Застосувати одне закляття до цілей на вигнутій траєкторії
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Гра застосовує ефект окремо до кожної допустимої цілі, яку перетинає підтверджена траєкторія. Цілі поза нею лишаються неушкодженими. Влучання в одну ціль не обов’язково зупиняє закляття.
+
+### Включає
+
+Одна траєкторія перетинає Грошове дерево й золотий плід, тож одне закляття може пошкодити обидві цілі.
+
+### Виключає
+
+Вибух довкола першої цілі, ланцюговий перехід на цілі поза траєкторією або окреме закляття з оплатою за кожну ціль.
+
+### Ігри-носії
+
+- [`GAME-0932` — "FANTASIAN"](../games/a-f/fantasian.md)
+
+## SYS-2361
+
+- Назва: Передати вантаж між носіями на відтинках із прапорцями
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Вантаж проходить послідовними відтинками дороги, кожен із яких обслуговує свій носій. Біля проміжного прапорця той самий вантаж чекає на носія наступного відтинку. Якщо далі бракує пропускної здатності, біля прапорця утворюється черга вантажів, поки інші відтинки можуть працювати.
+
+### Включає
+
+Колода від дроворуба чекає біля прапорця, а потім інший носій підхоплює її на відтинку до лісопильні.
+
+### Виключає
+
+Один носій на всьому шляху від відправника до одержувача, миттєве переміщення між запасами або створення нового предмета під час кожної передачі.
+
+### Ігри-носії
+
+- [`GAME-0933` — "The Settlers II: Veni, Vidi, Vici"](../games/s-z/the-settlers-ii-veni-vidi-vici.md)
+
+## SYS-2362
+
+- Назва: Рухати тіло в протилежний бік від контролера під час хвату
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Поки рука тримається за нерухомий виступ, рух її контролера зміщує тіло й точку огляду в протилежний бік. Вільною рукою можна взятися за наступний виступ.
+
+### Включає
+
+Потягнути вниз контролер руки, що тримається за скелю, щоб піднятися. Потім підтягнутися за вищий виступ і стати на уступ.
+
+### Виключає
+
+Автоматична анімація підйому під час наближення, пересування предмета без руху тіла або вільне падіння від сили тяжіння.
+
+### Ігри-носії
+
+- [`GAME-0934` — "Horizon Call of the Mountain"](../games/g-l/horizon-call-of-the-mountain.md)
+
+## SYS-2363
+
+- Назва: Окремо утримувати розташування й напрям пострілів двох супутників
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Супутники рухаються разом із героїнею. Їхнє розташування відносно неї можна зафіксувати окремо. Без фіксації напряму супутники стріляють у бік, протилежний руху героїні. Кожна фіксація діє незалежно й залишає героїні змогу рухатися.
+
+### Включає
+
+Зберегти вибране розташування зірок під час руху Ріпл або втримати їхні постріли назад після зміни напряму польоту.
+
+### Виключає
+
+Гармати, які після підбору завжди стріляють разом із героїнею в одному напрямку, окреме керування кожним супутником, самонаведення або зупинка героїні.
+
+### Ігри-носії
+
+- [`GAME-0935` — Magical Chase](../games/m-r/magical-chase.md)
+
+## SYS-2364
+
+- Назва: Перехоплювати придатні ворожі снаряди при зіткненні із супутником
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Супутник на траєкторії ворожого снаряда перехоплює його при зіткненні, якщо цей тип снаряда можна заблокувати.
+
+### Включає
+
+Поставити зірку на шляху снаряда з темним контуром. Снаряд іншого типу або той, що пролетить повз зірку, вона не зупинить.
+
+### Виключає
+
+Невразливість, блокування всіх близьких снарядів без зіткнення, шкода від контакту з тілом ворога або очищення всього екрана.
+
+### Ігри-носії
+
+- [`GAME-0935` — Magical Chase](../games/m-r/magical-chase.md)
+
+## SYS-2365
+
+- Назва: Карати за результат тактичної дії за чинним законом
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Суддя звіряє результат виконаної дії з чинною для бою забороною. Дія може мати звичайний ефект, після чого за заборонений результат боєць отримує попередження або вибуває з бою.
+
+### Включає
+
+Якщо влучати мечами заборонено, успішне влучання звичайним мечем може призвести до покарання. Перегляд атаки, промах або самолікування без удару не відповідають умові порушення.
+
+### Виключає
+
+Повне блокування команди, покарання лише за її вибір у меню, обов’язкова доповідь свідка або зміна закону після вибору дії.
+
+### Ігри-носії
+
+- [`GAME-0937` — Final Fantasy Tactics Advance](../games/a-f/final-fantasy-tactics-advance.md)
+
+## SYS-2366
+
+- Назва: Окремо оцінити накриті клітинки й сумарну вартість фігурок
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Після прийняття розкладки гра перевіряє, які позначені клітинки залишилися відкритими, і додає вартість викладених фігурок. Усі позначки можна накрити й водночас перевищити цільову суму. Відкрита позначка має наслідок навіть тоді, коли сума нижча за цільову.
+
+### Включає
+
+Після обіду може лишитися відкрита позначка голоду, навіть якщо денний лічильник нижчий за цільове значення. Накриття всіх позначок може коштувати більше за цільову суму.
+
+### Виключає
+
+Обов’язкове заповнення всієї сітки, вартість лише за кількістю зайнятих клітинок або заборона викласти фігурку через майбутнє перевищення цільової суми.
+
+### Ігри-носії
+
+- [`GAME-0938` — Consume Me](../games/a-f/consume-me.md)
+
+## SYS-2367
+
+- Назва: Витратити денний запас вільного часу на вибрані справи
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+У період вільного часу є кілька необов’язкових справ із зазначеною витратою часу. Виконана справа зменшує спільний запас часу для інших доступних занять. Подальший вибір залежить від тривалості справ і залишку часу цього дня.
+
+### Включає
+
+Витратити вільний час на хатню справу або вправи й перевірити, чи вистачить залишку на друге заняття.
+
+### Виключає
+
+Завершення періоду після будь-якого одного вибору, очікування в реальному часі, справа, що потребує лише грошей, або строк, визначений переходом до наступного дня.
+
+### Ігри-носії
+
+- [`GAME-0938` — Consume Me](../games/a-f/consume-me.md)
+
+## SYS-2368
+
+- Назва: Автоматично захопити вибрану ціль, коли рамка збігається з позначкою наведення
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Коли допустима вибрана ціль опиняється в межах дії зброї та її рамка збігається з позначкою наведення, гра автоматично захоплює ціль і показує підтвердження. Після окремої команди пуску сумісна ракета може наводитися на цю ціль.
+
+### Включає
+
+Вибраний бомбардувальник наближається. Його рамка червоніє, коли збігається з позначкою наведення. Після цього стандартна ракета може переслідувати ціль.
+
+### Виключає
+
+Сам вибір цілі, фіксація камери, накопичення кількох цілей перед залпом, підтвердження влучання лише за позначкою або припущення про точний час утримання наведення за червоною рамкою.
+
+### Ігри-носії
+
+- [`GAME-0940` — "Ace Combat 7: Skies Unknown"](../games/a-f/ace-combat-7-skies-unknown.md)
+
+## SYS-2369
+
+- Назва: Відновити готовність пускового каналу без поповнення боєзапасу
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Для пуску потрібні повна шкала каналу й сумісна ракета зі скінченного боєзапасу. Після пуску використана шкала спорожнюється та поступово заповнюється. Інший заряджений канал може дозволити пуск. Заповнення шкали повертає готовність, а витрачена ракета до запасу не повертається.
+
+### Включає
+
+Після пуску однієї стандартної ракети одна з двох шкал вибраної зброї порожніє. Коли вона заповнюється, лічильник MSL не зростає.
+
+### Виключає
+
+Відновлення запасу з часом, один спільний час відновлення обох каналів, заміна магазина або пуск без сумісного боєзапасу.
+
+### Ігри-носії
+
+- [`GAME-0940` — "Ace Combat 7: Skies Unknown"](../games/a-f/ace-combat-7-skies-unknown.md)
+
 ## SYS-237
 
 - Назва: Витрачати й поповнювати запас енергії ядра меха
@@ -33393,6 +35006,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
+
+## SYS-2370
+
+- Назва: Передавати тимчасовий бонус завершальним ударом його власника
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Один боєць має видимий тимчасовий бонус до атаки. Коли він завдає відповідного завершального удару, бонус переходить до напарника. Той може передати його назад. Послідовні вчасні передачі можуть посилювати бонус.
+
+### Включає
+
+Світлова шайба переходить на інший екран після відповідного завершального удару того, хто зараз її має.
+
+### Виключає
+
+Постійний спільний множник шкоди, ланцюжок атак одного бійця без зміни отримувача, автоматична передача після кожного влучання або окрема шкала спеціальної атаки.
+
+### Ігри-носії
+
+- [`GAME-0941` — "The World Ends with You"](../games/s-z/the-world-ends-with-you.md)
+
+## SYS-2371
+
+- Назва: Зменшувати спільний запас здоров’я від влучань по кожному з напарників
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Двоє керованих напарників діють одночасно в окремих бойових ракурсах. Влучання зі шкодою по будь-кому з них зменшує той самий запас здоров’я. Виживання обох у бою залежить від цього запасу.
+
+### Включає
+
+Влучання по Неку на нижньому екрані та влучання по Шікі на верхньому зменшують ту саму шкалу здоров’я пари.
+
+### Виключає
+
+Окремі шкали здоров’я, спільний бюджет дій, пасивний бонус супутника або два зображення одного керованого персонажа.
+
+### Ігри-носії
+
+- [`GAME-0941` — "The World Ends with You"](../games/s-z/the-world-ends-with-you.md)
+
+## SYS-2372
+
+- Назва: Вичерпувати заряд однієї спорядженої здібності й відновлювати його під час бою
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Кожна така споряджена здібність має власну шкалу заряду, яку витрачає гравець. Коли заряд закінчується, здібність недоступна до завершення відновлення. Бій триває, інші готові здібності можна застосовувати, а вичерпана лишається спорядженою.
+
+### Включає
+
+Тривалий вогняний слід витрачає заряд пірокінезу. Поки той відновлюється, можна скористатися готовою ударною хвилею.
+
+### Виключає
+
+Спільний запас одиниць здібностей, запуск відновлення після кожного застосування незалежно від залишку, відновлення тільки після зняття спорядження або витрата непоповнюваного боєзапасу.
+
+### Ігри-носії
+
+- [`GAME-0941` — "The World Ends with You"](../games/s-z/the-world-ends-with-you.md)
+
+## SYS-2373
+
+- Назва: Повертати мешканців і послуги до розпорядку відповідної пори
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Повторюваний місцевий розпорядок визначає, де перебувають мешканці та які послуги вони надають у кожну пору. З початком нового циклу повертається звичний розпорядок. У відповідну пору до мешканця знову можна звернутися там, де він працює.
+
+### Включає
+
+Під час нічної розмови крамниця зачинена. Після відпочинку до завтра Флору знову можна застати вдень за прилавком.
+
+### Виключає
+
+Одноразова сюжетна сцена, обов’язкове скидання всіх станів світу й інвентарю, цілодобово доступна послуга або припущення про такий самий цикл для мешканців зі зміненим розпорядком.
+
+### Ігри-носії
+
+- [`GAME-0942` — "Kulebra and the Souls of Limbo"](../games/g-l/kulebra-and-the-souls-of-limbo.md)
+
+## SYS-2374
+
+- Назва: Обертати спільну вертикальну гравітацію зі збереженням геометрії рівня
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Одна зміна напрямку гравітації діє і на керованого персонажа, і на рухомих учасників, чутливих до неї. Нерухомі частини рівня залишаються на місці. Коли персонаж або інший учасник торкається опорної поверхні в новому напрямку падіння, він може знову рухатися нею.
+
+### Включає
+
+Після обертання гравітації робот і чутливі до неї патрулі падають до протилежної опори. Виступи й шипи на підлозі лишаються на місці.
+
+### Виключає
+
+Зміна гравітації лише для керованого персонажа, поворот рівня чи камери, миттєве переміщення до поверхні або припущення, що зміна діє на всі об’єкти.
+
+### Ігри-носії
+
+- [`GAME-0943` — "Metal Storm"](../games/m-r/metal-storm.md)
+
+## SYS-2375
+
+- Назва: Завершувати продаж рекомендованої книжки за реакцією читача
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра зіставляє запропоновану книжку з уподобаннями читача. Якщо він погоджується, продаж відбувається. Після відмови цю книжку за рекомендацією не продано.
+
+### Включає
+
+Позитивна чи нейтральна реакція на рекомендацію може завершитися купівлею. Негативна реакція залишає пропозицію без продажу.
+
+### Виключає
+
+Самостійна купівля під час перегляду полиці, торг за ціну, автоматичне передавання названого предмета або нове відкриття зі збереженням унікального зразка.
+
+### Ігри-носії
+
+- [`GAME-0944` — "Tiny Bookshop"](../games/s-z/tiny-bookshop.md)
+
+## SYS-2376
+
+- Назва: Ламати сумісну перешкоду ударом під час перекату
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час активного перекату в сумісній формі зіткнення руйнує перешкоду, яку звичайна дія в початковій формі не прибирає. Результат залежить від поточної здібності й типу предмета.
+
+### Включає
+
+У формі броненосця вдар перекатом у цілу дерев’яну підпірку, щоб зламати її.
+
+### Виключає
+
+Перевірка швидкості звичайного бігу, руйнування будь-якої поверхні дотиком, руйнування здалеку або прохід повз небезпеку без пошкодження.
+
+### Ігри-носії
+
+- [`GAME-0946` — "Hirogami"](../games/g-l/hirogami.md)
+
+## SYS-2377
+
+- Назва: Робити цілий пандус прохідним, зламавши підпірку
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли гравець прибирає визначену підпірку під поверхнею, піднятий край стає доступним із підходу. Пандус лишається цілим, і ним можна піднятися до наступної ділянки.
+
+### Включає
+
+Зламай дерев’яну підпірку правого пандуса й піднімися поверхнею, що стала доступною.
+
+### Виключає
+
+Обвал усієї конструкції з небезпечними уламками, зникнення перешкоди без окремої поверхні, підйом ліфта перемикачем або руйнування самої поверхні для ходьби.
+
+### Ігри-носії
+
+- [`GAME-0946` — "Hirogami"](../games/g-l/hirogami.md)
+
+## SYS-2378
+
+- Назва: Формувати звичайний удар за ключкою, точкою контакту й однією зупинкою шкали
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час удару гра враховує типову дальність вибраної ключки, задану точку контакту й положення, у якому гравець зупинив шкалу. Вибраний контакт може викривити політ відносно початкового напрямку без другої дії на точність.
+
+### Включає
+
+Порівняй удар по центру та збоку м’яча однією ключкою за однакової сили й дочекайся, доки м’яч зупиниться.
+
+### Виключає
+
+Лише зміна напрямку, керування вже в польоті, окрема зупинка шкали на точність або гарантоване приземлення на вказаній у меню дальності.
+
+### Ігри-носії
+
+- [`GAME-0947` — "Battle Golfer Yui"](../games/a-f/battle-golfer-yui.md)
+
+## SYS-2379
+
+- Назва: Випрямляти встановлену деталь у відповідно налаштованому пресі
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Прес можна налаштувати під різні форми. Коли обрана форма відповідає встановленій пошкодженій деталі, окремий рух важеля випрямляє її. Після цього гравець може забрати придатну деталь.
+
+### Включає
+
+Вистав квадрат на пластинах преса, помісти погнуту напрямну й потягни важіль. Забери випрямлену рейку.
+
+### Виключає
+
+Зміна форми інструмента в руках, використання витратного набору для ремонту, повторна автоматична переробка або запуск уже відремонтованої лебідки.
+
+### Ігри-носії
+
+- [`GAME-0948` — "The House of Da Vinci 3"](../games/s-z/the-house-of-da-vinci-3.md)
 
 ## SYS-238
 
@@ -33415,6 +35238,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 
+## SYS-2380
+
+- Назва: Зберігати заданий натисканнями темп, поки кнопку пострілу утримують
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра визначає темп звичайної стрільби за повторними натисканнями основної кнопки. Якщо після них утримувати кнопку, звичайні постріли продовжуються в цьому темпі.
+
+### Включає
+
+Кілька разів натисни A без заряду, а потім утримуй A, щоб зберегти темп.
+
+### Виключає
+
+Незмінний темп автоматичної стрільби незалежно від натискань, посилена стрільба після заряду або окремий перемикач скорострільності.
+
+### Ігри-носії
+
+- [`GAME-0949` — "Armed Police Batrider"](../games/a-f/armed-police-batrider.md)
+
+## SYS-2381
+
+- Назва: Перетворювати заряд без стрільби на ауру зблизька або посилений вогонь
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Поки кнопку основного пострілу відпущено, накопичується заряд. Навпроти носа виникає коротка аура, яка пошкоджує близькі цілі. Якщо знову натиснути й утримувати кнопку, певний час триває посилена стрільба вперед.
+
+### Включає
+
+Відпусти A перед машиною. Поки кнопку відпущено, готова аура діє зблизька. Щоб натомість увімкнути посилений вогонь, знову натисни й утримуй A.
+
+### Виключає
+
+Захисний щит, заряджання одночасно зі звичайною стрільбою, постріл у мить відпускання кнопки або бомба з окремого запасу.
+
+### Ігри-носії
+
+- [`GAME-0949` — "Armed Police Batrider"](../games/a-f/armed-police-batrider.md)
+
+## SYS-2382
+
+- Назва: Нараховувати очки за знищення цілі залежно від джерела шкоди
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли ціль знищено, гра бере її вартість із таблиці за типом цілі та зарахованим джерелом шкоди. Різні джерела можуть дати різні очки за ціль того самого типу без множника серії.
+
+### Включає
+
+За таблицею звичайна машина в Manhattan City дає 100 очок за постріл або пробивну стрільбу й 1 000 за ауру.
+
+### Виключає
+
+Загальний множник за таймером чи серією, шкода без нарахування очок або бонус лише за сумарну кількість знищених цілей.
+
+### Ігри-носії
+
+- [`GAME-0949` — "Armed Police Batrider"](../games/a-f/armed-police-batrider.md)
+
+## SYS-2383
+
+- Назва: Підтверджувати повний набір підказок окремо від результату досліду
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли всі потрібні підказки правильно зіставлено зі зразком, гра закріплює повний набір на його сторінці в гербарії. Це підтверджує добірку. Сам дослід має окремі умови.
+
+### Включає
+
+Додай до сторінки квітки-вітрячка листівку, плакат про польові квіти й таблицю температур. Перевір підтвердження в гербарії.
+
+### Виключає
+
+Автоматичне завершення після знаходження будь-якого документа, перевірка введеної температури або запуск цвітіння.
+
+### Ігри-носії
+
+- [`GAME-0950` — "Botany Manor"](../games/a-f/botany-manor.md)
+
+## SYS-2384
+
+- Назва: Пророщувати насінину й викликати цвітіння паростка за відповідних умов
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Ґрунт, вибрана насінина й вода дають паросток, який можна перенести в горщику. Якщо поставити його біля потрібного пристрою й подати умови, що відповідають рослині, той самий паросток зацвіте.
+
+### Включає
+
+Полий насінину квітки-вітрячка. Постав горщик із паростком на блюдце біля решітки, вистав на котлі 60 °C і відкрий заслінку.
+
+### Виключає
+
+Автоматичне дозрівання за днями, збирання вже вирощеної рослини, створення предмета через абстрактний рецепт або підтвердження запису як умова цвітіння.
+
+### Ігри-носії
+
+- [`GAME-0950` — "Botany Manor"](../games/a-f/botany-manor.md)
+
+## SYS-2385
+
+- Назва: Витрачати запас на карту, а після його вичерпання — здоров’я
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли спільного запасу достатньо, звичайне застосування карти забирає з нього її вартість. Якщо запас порожній, звичайне застосування може натомість зменшити здоров’я персонажа.
+
+### Включає
+
+За достатнього запасу витрать три магічні камені на Man Trap. Порівняй зі звичайним застосуванням карти за порожньої шкали.
+
+### Виключає
+
+Окремий боєзапас на карту, заборона дії за нульового запасу, очікування відновлення або витрата здоров’я незалежно від залишку каменів.
+
+### Ігри-носії
+
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
+
+## SYS-2386
+
+- Назва: Заповнювати вільну комірку й розділяти строки повернення карт
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли комірка звільняється, її займає показана наперед карта. Скинута карта повертається до колоди після бою, а повністю витрачена залишається недоступною до іншої місії.
+
+### Включає
+
+Простеж, що сталося з наступною картою після скидання. Порівняй строк повернення скинутої карти з повністю витраченою.
+
+### Виключає
+
+Ручний добір з обраної колоди, повністю нова рука після кожного ходу або повернення всіх карт в один момент.
+
+### Ігри-носії
+
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
+
+## SYS-2387
+
+- Назва: Поповнювати запас для карт каменями, що випали від ударів
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Влучання у ворога або руйнування предмета може залишити в ігровому світі камінь певного розміру. Після підбирання його значення додається до спільного запасу для карт.
+
+### Включає
+
+Підбери магічний камінь, що з’явився під час бою, і перевір, як змінилася шкала.
+
+### Виключає
+
+Автоматична енергія за кожен удар, здобич лише за останній удар, пасивне поповнення або предмет, який зберігається в інвентарі.
+
+### Ігри-носії
+
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
+
+## SYS-2388
+
+- Назва: Застосовувати перевагу стихії під час влучання істоти в бою
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли самостійна істота влучає, гра враховує співвідношення її стихії та стихії цілі. Перевага впливає на результат удару без окремої команди гравця.
+
+### Включає
+
+Випусти Man Trap стихії дерева проти скелета стихії землі й дай рослині наблизитися для укусу.
+
+### Виключає
+
+Покрокова атака певної стихії, автоматичний вибір цілі лише за стихією або безумовне підвищення сили удару.
+
+### Ігри-носії
+
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
+
+## SYS-2389
+
+- Назва: Перетворювати положення куліси на висоту ноти
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра визначає висоту звуку й вертикальне положення позначки за тим, наскільки висунута куліса. Рух від себе знижує висоту, рух до себе підвищує. Це правило діє і під час звучання.
+
+### Включає
+
+Зруш кулісу до натискання спуску й простеж за позначкою. Зруш її під час звуку, щоб змінити висоту.
+
+### Виключає
+
+Вибір пронумерованого ладу, моделювання подиху чи положення губ або початок звуку від самого руху куліси.
+
+### Ігри-носії
+
+- [`GAME-0952` — "Trombone Champ: Unflattened!"](../games/s-z/trombone-champ-unflattened.md)
+
 ## SYS-239
 
 - Назва: Зіставляти запити логістичних станцій і відправляти вантажних перевізників
@@ -33435,6 +35468,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
+
+## SYS-2390
+
+- Назва: Оцінювати ноту за часом звучання та збігом висоти
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра зіставляє відрізок звучання та керовану висоту з рухомою нотною смугою. На оцінку впливають і час, і висота.
+
+### Включає
+
+Порівняй утриману ноту на потрібній висоті з нотою, зіграною вчасно, але на іншій висоті.
+
+### Виключає
+
+Оцінювання лише за натисканням у потрібний момент, вибір дискретного акорду або твердження про виміряний допуск для оцінки.
+
+### Ігри-носії
+
+- [`GAME-0952` — "Trombone Champ: Unflattened!"](../games/s-z/trombone-champ-unflattened.md)
+
+## SYS-2391
+
+- Назва: Обмежувати тривалість звуку запасом подиху
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Тривале звучання виснажує запас подиху. Коли він закінчується, звук може перерватися ще до того, як гравець відпустить спуск.
+
+### Включає
+
+Потримай звук довше за першу нотну смугу й простеж, що станеться після вичерпання подиху.
+
+### Виключає
+
+Увімкнення звуку мікрофоном, непідтверджений час відновлення або зупинка всієї пісні через запас витривалості.
+
+### Ігри-носії
+
+- [`GAME-0952` — "Trombone Champ: Unflattened!"](../games/s-z/trombone-champ-unflattened.md)
+
+## SYS-2392
+
+- Назва: Нарощувати множник нот і окрему шкалу виконання
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Послідовні вдалі ноти збільшують множник очок і поповнюють окрему шкалу виконання. Ця шкала може додатково збільшити результат.
+
+### Включає
+
+Простеж за множником очок і шкалою CHAMP під час серії точних нот.
+
+### Виключає
+
+Точний штраф за промах, підсумкова оцінка пісні або окрема команда для активації підсилення.
+
+### Ігри-носії
+
+- [`GAME-0952` — "Trombone Champ: Unflattened!"](../games/s-z/trombone-champ-unflattened.md)
+
+## SYS-2393
+
+- Назва: Заповнювати допоміжні місця проєкту вільними працівниками
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли проєкт потрапляє на кастинг, гра може автоматично призначити вільних найнятих працівників на потрібні допоміжні місця. Виконавців головних ролей і режисера гравець вибирає сам.
+
+### Включає
+
+Відкрий перший фільм на кастингу, звір місця технічних працівників і статистів та признач головного актора й режисера.
+
+### Виключає
+
+Наймання працівників, автоматичний вибір головних виконавців, залучення зайнятих працівників або створення тимчасового юніта без кадрового резерву.
+
+### Ігри-носії
+
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
+
+## SYS-2394
+
+- Назва: Готувати фільм до зйомок через репетицію
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли потрібних людей призначено, актори й група репетирують, поки на студії йде час. Після репетиції гравець може дати окрему команду на зйомки.
+
+### Включає
+
+Дочекайся кінця репетиції першого сценарію й виріши, коли перенести його до кімнати початку зйомок.
+
+### Виключає
+
+Початок зйомок одразу після призначення, вибір дати прокату, фіксований строк або твердження про точну тривалість першої репетиції.
+
+### Ігри-носії
+
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
+
+## SYS-2395
+
+- Назва: Починати зйомку, коли команда зібралася на доступному майданчику
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Після команди на зйомки потрібний майданчик має бути придатним, а призначена група — зібратися на ньому. Відсутній, пошкоджений або зайнятий майданчик може затримати відповідний етап.
+
+### Включає
+
+Спрямуй відрепетируваний проєкт і простеж, чи готовий майданчик та чи зібралися актори й знімальна група.
+
+### Виключає
+
+Миттєвий результат після команди, доступний майданчик без групи або будівництво декорації як завершення фільму.
+
+### Ігри-носії
+
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
+
+## SYS-2396
+
+- Назва: Передавати готовий фільм до виробничого офісу перед прокатом
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли потрібні зйомки завершено, той самий проєкт стає готовим фільмом у виробничому офісі. Для перегляду й виходу в прокат є окремі дії.
+
+### Включає
+
+Після завершення першої зйомки знайди фільм у виробничому офісі й відкрий його в кімнаті перегляду.
+
+### Виключає
+
+Готовність після репетиції, збирання інгредієнтів після таймера, автоматичний прокат або розрахунок касових зборів.
+
+### Ігри-носії
+
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
+
+## SYS-2397
+
+- Назва: Міняти напрям шкали режиму після посилення боса
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+У звичайному стані отримана босом шкода заповнює шкалу режиму. У посиленому режимі наступні влучання зменшують ту саму шкалу. На нулі бос тимчасово слабшає.
+
+### Включає
+
+Заповни шкалу режиму Квакодила ударами, ухиляйся від його посилених атак і завдавай шкоди, доки його стійкість не зламається.
+
+### Виключає
+
+Поразка за нульового здоров’я, окрема шкала оглушення, яка лише заповнюється, або завершення посиленого стану тільки через плин часу.
+
+### Ігри-носії
+
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
+
+## SYS-2398
+
+- Назва: Відкривати спільну атаку після заповнення шкали оглушення
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Завдане ворогові оглушення накопичується на його окремій шкалі. Повна шкала дає коротку нагоду почати спільну атаку загону.
+
+### Включає
+
+Заповнюй синю шкалу Квакодила, доки не з’явиться підказка спільної атаки.
+
+### Виключає
+
+Спустошення шкали режиму до зламу стійкості, загальний рівень зв’язку загону, фіксована кількість ударів або атака без команди гравця.
+
+### Ігри-носії
+
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
+
+## SYS-2399
+
+- Назва: Спрямовувати спільну атаку загону по вибраній цілі
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Після прийняття команди на спільну атаку доступні учасники загону узгоджено б’ють по тій самій цілі.
+
+### Включає
+
+Почни спільну атаку Квакодила й відрізни узгоджений удар загону від звичайних самостійних атак союзників.
+
+### Виключає
+
+Одиночне добивання, неузгоджені одночасні удари, особливий стан за повного рівня зв’язку або ланцюжок особливих прийомів.
+
+### Ігри-носії
+
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
 
 ## SYS-240
 
@@ -33457,6 +35700,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 
+## SYS-2400
+
+- Назва: Запускати зворотний рух блока від точки фарбування
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Якщо нанести відповідну фарбу на нерухомий блок, він повторює рух від місця фарбування й назад. Напрям залежить від кольору.
+
+### Включає
+
+Червоний блок піднімається на висоту двох блоків від точки фарбування й повертається. Хаккун може піднятися на ньому.
+
+### Виключає
+
+Платформа, що завжди рухається заданим маршрутом незалежно від місця запуску, пряме керування засобом пересування або політ краплі фарби.
+
+### Ігри-носії
+
+- [`GAME-0955` — "Sutte Hakkun"](../games/s-z/sutte-hakkun.md)
+
+## SYS-2401
+
+- Назва: Зупиняти пофарбований блок на місці й запускати з нової точки
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Якщо забрати фарбу з рухомого блока, він стає прозорим і зупиняється там, де був. Повторне фарбування запускає новий цикл від цієї точки.
+
+### Включає
+
+Забери червону фарбу, поки перший блок угорі. Поверни її на новій висоті й піднімися вище.
+
+### Виключає
+
+Пауза всієї гри, зупинка з поверненням у початкову позицію або ліфт із незмінними кінцевими точками.
+
+### Ігри-носії
+
+- [`GAME-0955` — "Sutte Hakkun"](../games/s-z/sutte-hakkun.md)
+
+## SYS-2402
+
+- Назва: Застосовувати циклічну перевагу класів ескадрилей
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+У звичайній сутичці трьох основних класів ближнього бою типи ескадрилей впливають на результат. Винищувачі мають перевагу проти дронів, дрони — проти фрегатів, фрегати — проти винищувачів.
+
+### Включає
+
+Спрямуй звичайні винищувачі проти окремого дрона за зіставного стану обох ескадрилей.
+
+### Виключає
+
+Гарантована перемога незалежно від пошкоджень, рівня, підкріплення чи особливих здібностей або одноразове віднімання кількості бійців.
+
+### Ігри-носії
+
+- [`GAME-0956` — "Crying Suns"](../games/a-f/crying-suns.md)
+
+## SYS-2403
+
+- Назва: Окремо обробляти атаки секцій корабля й ескадрилей
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Ескадрилья може атакувати секцію в межах досяжності, а корабельна зброя — якщо підходить для цієї цілі. Удар може завдати шкоди або нагріти секцію. Міцність корпусу зменшується окремо від втрат на полі.
+
+### Включає
+
+Спрямуй вцілілу ескадрилью до ворожого корпусу й за нагоди використай заряджений пробивний лазер по ньому.
+
+### Виключає
+
+Автоматична поразка корабля після втрати ескадрильї, підміна шкоди корпусу нагрівом системи або припущення, що кожна зброя вражає всі типи цілей.
+
+### Ігри-носії
+
+- [`GAME-0956` — "Crying Suns"](../games/a-f/crying-suns.md)
+
+## SYS-2404
+
+- Назва: Додавати другого суперника до заїзду за порогом запасу
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли запас першого суперника доходить до заданого порога, до того самого заїзду приєднується його напарник. Після короткого переходу й нового відліку обидва суперники отримують повні запаси.
+
+### Включає
+
+Коли очки духу Rolling Guy No. 1 падають до половини, приєднується No. 2. Обидві смуги суперників повні, а відлік часу заїзду починається заново.
+
+### Виключає
+
+Серія окремих дуелей, звичайний транспорт на дорозі або відродження суперника після завершеного заїзду.
+
+### Ігри-носії
+
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
+
+## SYS-2405
+
+- Назва: Відтворювати запис руху того самого персонажа з нової позиції
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час відтворення застосуй записаний маршрут від поточної позиції того самого персонажа. Вільна ділянка маршруту може перенести його над порожнім простором. Після відтворення повертається звичайне керування.
+
+### Включає
+
+Почни відтворення записаного руху рівною поверхнею на піднятому краї й проведи Река через перший розрив під знаком PLAY.
+
+### Виключає
+
+Рух іншого персонажа, повернення рівня до минулого стану, миттєве переміщення до збереженої точки або спорудження мосту.
+
+### Ігри-носії
+
+- [`GAME-0958` — "MotionRec"](../games/m-r/motionrec.md)
+
+## SYS-2406
+
+- Назва: Розігрувати карту понад межу нагріву, спалювати її й завершувати хід
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Вартість кожної розіграної карти додається до спільного показника нагріву. Якщо він точно сягає межі, карта діє звичайно. Дозволена карта, що перевищує межу, також діє. Потім вона згорає до кінця бою, і хід гравця завершується.
+
+### Включає
+
+Після переміщення й двох звичайних пострілів нагрів Роксі сягає трьох із трьох. Вона може завершити хід вручну. Ще одна дозволена карта вартістю в одну одиницю нагріву спричиняє перегрів.
+
+### Виключає
+
+Жорсткий ліміт, що відхиляє дію понад межу, охолодження зброї з плином часу, затримка через перегрів окремої зброї та явні винятки, що відновлюють доступ до спалених карт.
+
+### Ігри-носії
+
+- [`GAME-0960` — "StarVaders"](../games/s-z/starvaders.md)
+
+## SYS-2407
+
+- Назва: Зупиняти кулю на першому ворогові в колонці й враховувати його щит
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Звичайна куля летить колонкою від клітинки стрільця в заданому напрямку й зупиняється на першому ворогові. Якщо він має щит, куля знімає щит, і сам ворог лишається цілим.
+
+### Включає
+
+Роксі стріляє вгору з четвертої колонки. Перший постріл знімає щит найближчого загарбника. Окремий постріл влучає в цього ворога без щита й на ньому зупиняється.
+
+### Виключає
+
+Ручний вибір цілі, вибух по площі, пробивна куля, що летить далі, куля, що розділяється, та поведінка інших об’єктів на шляху пострілу поза цим розбором.
+
+### Ігри-носії
+
+- [`GAME-0960` — "StarVaders"](../games/s-z/starvaders.md)
+
+## SYS-2408
+
+- Назва: Визначати мінімальний розмір групи за спільною верхньою гранню
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Кількість крапок на верхній грані визначає і які кубики збігаються, і скільки таких кубиків треба з’єднати через спільні сторони клітинок, щоб група почала зникати. Дотик кутами групу не з’єднує.
+
+### Включає
+
+На рівні 001 у Devil Dice пара трійок лишається на полі. Коли наступне перекочування додає третю трійку зі спільною стороною клітинки, всі три кубики починають занурюватися, навіть якщо група має форму літери Г.
+
+### Виключає
+
+Спільний мінімум у три елементи для всіх значень, точна кількість клітинок у нерухомій області з числовою підказкою, довільне видалення вибраних кубиків і окреме правило для одиниць.
+
+### Ігри-носії
+
+- [`GAME-0961` — "Devil Dice"](../games/a-f/devil-dice.md)
+
+## SYS-2409
+
+- Назва: Витрачати запас під час вселення й виходити після його вичерпання
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Поки персонаж керує чужим тілом або предметом, обмежений запас витрачається зі швидкістю, що залежить від цілі й виконуваних дій. Коли запас вичерпується, вселення завершується, і керування повертається до персонажа. Вийти можна й раніше.
+
+### Включає
+
+Кокос витрачає запас душі повільніше, ніж тривалий політ птахом. Під час уроку біля Аемоона вселення завершується кидком, і вичерпання запасу в цьому фрагменті не показане.
+
+### Виключає
+
+Разова витрата витривалості лише при вході, таймер звичайного руху, запас повітря, що після вичерпання завдає шкоди без повернення до свого тіла, і режим із невичерпним запасом.
+
+### Ігри-носії
+
+- [`GAME-0962` — "Tchia"](../games/s-z/tchia.md)
+
 ## SYS-241
 
 - Назва: Будувати заплановану сферу Дайсона ракетами й сонячними вітрилами
@@ -33477,6 +35930,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
+
+## SYS-2410
+
+- Назва: Виконувати задані пріоритети захоплення й бою після висадки
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Після висадки підрозділ діє за отриманим наказом. Наказ на захоплення враховує, яка доступна база найближча, і визначає, що має перевагу: рух до бази чи бій із ворогом.
+
+### Включає
+
+Піхотинець із наказом AT-101 рухається до найближчої доступної бази, якщо ворог не перехоплює його. За наказом AT-101H рух до бази має перевагу над боєм.
+
+### Виключає
+
+Пряме керування піхотинцем, заздалегідь позначена точка призначення, утримання позиції або зміна власника ще до входу бійця.
+
+### Ігри-носії
+
+- [`GAME-0963` — "Herzog Zwei"](../games/g-l/herzog-zwei.md)
+
+## SYS-2411
+
+- Назва: Передавати проміжну базу після входу потрібної кількості піхотинців
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра зараховує придатних піхотинців одного боку, коли вони входять до тієї самої проміжної бази. Власник змінюється, коли їх набирається потрібна кількість.
+
+### Включає
+
+На Abgrund нейтральна база лишається нейтральною після входу трьох бійців одного боку. Четвертий захоплює її для свого боку.
+
+### Виключає
+
+Захоплення за час перебування поруч, зачистка околиці, захоплення одним бійцем або знищення ворожого штабу, що завершує матч.
+
+### Ігри-носії
+
+- [`GAME-0963` — "Herzog Zwei"](../games/g-l/herzog-zwei.md)
+
+## SYS-2412
+
+- Назва: Закрашувати літери слова й відкривати його додаткову дію
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Гра зараховує впізнане слово, закрашує його літери й відкриває дію цього слова. Спершу заверши її, тоді переходь до наступного слова.
+
+### Включає
+
+На рівні 1‑5 слово LOK закрашує три свої клітинки й дозволяє вибрати ще одну світлу клітинку.
+
+### Виключає
+
+Зарахування відповіді без зміни поля, відкриття прихованого шляху відповіді або додавання окремої клітинки до самого слова.
+
+### Ігри-носії
+
+- [`GAME-0964` — "LOK Digital"](../games/g-l/lok-digital.md)
+
+## SYS-2413
+
+- Назва: Здолати всіх ворогів лігва, щоб активувати його плитку
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+З одного лігва виходить визначена група ворогів. Лише після перемоги над усіма ворогами саме цього лігва його плитка стає готовою до активації кроком.
+
+### Включає
+
+З другого лігва в Підземному замку виходять шість ґоблінів. Після перемоги над останнім плитка стає зеленою.
+
+### Виключає
+
+Виживання до завершення відліку, безперервна поява ворогів поза лігвом, знищення самого джерела до виходу ворогів або автоматичне відновлення після останньої перемоги.
+
+### Ігри-носії
+
+- [`GAME-0965` — "Soul Blazer"](../games/s-z/soul-blazer.md)
+
+## SYS-2414
+
+- Назва: Запечатувати лігво кроком і відновлювати пов’язане місце
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли герой стає на готову плитку лігва, вона спрацьовує один раз і відновлює у віддаленій місцевості визначеного мешканця, споруду або обох. Сцена може показати результат, перш ніж керування повернеться до героя.
+
+### Включає
+
+Стань на другу зелену плитку на заході Підземного замку. У Трав’яній долині з’являться літня жінка та її будинок, а керування повернеться до героя в замку.
+
+### Виключає
+
+Відновлення відразу після перемоги, утримання натискної плити, супровід звільненого мешканця або перенесення будівлі вручну.
+
+### Ігри-носії
+
+- [`GAME-0965` — "Soul Blazer"](../games/s-z/soul-blazer.md)
+
+## SYS-2415
+
+- Назва: Відновлювати ріст культури після кожного потрібного поливу
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Посіяна культура росте з плином часу до наступного потрібного поливу. Без нього ріст зупиняється. Після поливу рослина знову росте до наступної потреби у воді або до дозрівання.
+
+### Включає
+
+Пшениця, редиска й порей на початковій фермі в Rusty’s Retirement. Кожен потрібний полив виконує Расті або робот-поливальник.
+
+### Виключає
+
+Безперервна зміна вологості ґрунту без окремої дії поливу, ріст лише після зміни дня, збирання без стадії росту або дозрівання за таймером без поливу.
+
+### Ігри-носії
+
+- [`GAME-0966` — "Rusty's Retirement"](../games/m-r/rustys-retirement.md)
+
+## SYS-2416
+
+- Назва: Перетворювати партію різних культур на біопаливо
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Перетворювач запускається, коли в комірках є потрібна кількість різних придатних видів урожаю. Після обробки він витрачає завантажені культури й додає суму їхніх паливних значень. Дозволена культура з нульовим значенням усе одно може зайняти одну комірку.
+
+### Включає
+
+Расті кладе по одній культурі в кожну комірку першого перетворювача. Пшениця займає одну з трьох комірок для різних видів, а редиска й порей дають біопаливо.
+
+### Виключає
+
+Наперед заданий рецепт із фіксованими видами, партія з однієї культури, прямий продаж однієї рослини або винагорода за збирання.
+
+### Ігри-носії
+
+- [`GAME-0966` — "Rusty's Retirement"](../games/m-r/rustys-retirement.md)
+
+## SYS-2417
+
+- Назва: Збирати фрагменти реконструкції утриманням вказаних кнопок
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Прилад послідовно приймає утримання лівої кнопки, правої або обох разом за підказками. Після завершення послідовності фрагменти складаються в запис, який можна прокручувати в часі.
+
+### Включає
+
+У вежі Ґріна утримуй LT, RT або обидві кнопки разом, як показують смуги. Коли фрагменти зібрано, можна переглянути запис події біля генератора.
+
+### Виключає
+
+Повторення послідовності з пам’яті, запуск готового запису одним натисканням, зміна минулої події або непідтверджений штраф за помилку.
+
+### Ігри-носії
+
+- [`GAME-0968` — Nobody Wants to Die](../games/m-r/nobody-wants-to-die.md)
+
+## SYS-2418
+
+- Назва: Запускати показане випробування входом кульки в приймач
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Влучання в певні елементи стола змінюють випробування, показане біля приймача. Випробування починається на тому самому столі, коли кулька потрапляє в приймач, поки біля нього показано відповідну пропозицію.
+
+### Включає
+
+На столі Pirate Frigate влучання в бампер може змінити голограму. Коли приймач пропонує винищення паразитів, спрямуй у нього кульку, щоб запустити випробування й відлік.
+
+### Виключає
+
+Звичайне влучання заради очок, вибір у меню, просте захоплення кульки, запалювання всіх потрібних індикаторів для окремого захоплення або завершення самого випробування.
+
+### Ігри-носії
+
+- [`GAME-0969` — Metroid Prime Pinball](../games/m-r/metroid-prime-pinball.md)
+
+## SYS-2419
+
+- Назва: Витрачати воду з переносного бака й поповнювати його на стаціонарній точці
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Шланг витрачає воду з бака, навіть коли струмінь не влучає в активну ціль. Біля стаціонарної точки подачі води можна знову наповнити той самий бак до його місткості. Точка подачі залишається на маршруті.
+
+### Включає
+
+На складі «Об’єкт 16» поповни бак нагорі, а тоді гаси вогонь у нижньому коридорі водою, яку приніс із собою.
+
+### Виключає
+
+Необмежений струмінь, одноразовий предмет, звичайна затримка до наступного використання або віддалений насос без переносного запасу.
+
+### Ігри-носії
+
+- [`GAME-0970` — Nuclear Blaze](../games/m-r/nuclear-blaze.md)
 
 ## SYS-242
 
@@ -33499,6 +36162,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
 
+## SYS-2420
+
+- Назва: Покривати різницю у вартості товарів цілими одиницями рідини з інвентарю
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Підтверджений обмін передає вибрані товари й покриває різницю у вартості рідиною, що слугує валютою. Дробову суму переводять у цілу кількість одиниць до сплати або отримання. Оплата потребує придатної рідини й місця в посудинах того, хто її отримує.
+
+### Включає
+
+У Тама ціна 71,95 драма перетворюється на оплату 72 драмами прісної води. Чотири вибрані позиції переходять в інвентар покупця, у якого лишається 24 драми з початкових 96.
+
+### Виключає
+
+Монети без обмеження посудинами, передача цілої посудини як товару, відкладений внесок або обмін без окремої рідини для розрахунку.
+
+### Ігри-носії
+
+- [`GAME-0972` — Caves of Qud](../games/a-f/caves-of-qud.md)
+
+## SYS-2421
+
+- Назва: Змінювати керування між наземним роботом і винищувачем
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Та сама керована машина змінює форму прямо під час завдання. Замість руху й стрибка на землі винищувач дає керувати нахилом і швидкістю польоту. Позиція та поступ завдання зберігаються.
+
+### Включає
+
+У Bulk Slash робот рухається вулицею й стрибає. Винищувач змінює нахил і швидкість. Повернення до форми робота відновлює наземне керування без нового пошуку цілей.
+
+### Виключає
+
+Вибір окремого льотного рівня, політ заданим коридором, зміна лише зброї чи вигляду або перемикання між формами, які весь час літають.
+
+### Ігри-носії
+
+- [`GAME-0973` — Bulk Slash](../games/a-f/bulk-slash.md)
+
+## SYS-2422
+
+- Назва: Випускати підсилення коридором після знищення противника
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Після знищення придатного противника з’являється окреме підсилення, яке рухається коридором до краю. Керований корабель отримує відповідний ефект, коли торкається підсилення. Саме знищення лише робить підсилення доступним.
+
+### Включає
+
+На першій сітці Tempest 2000 підсилення рухається до корабля. Дотик активує Particle Laser і посилює наступні постріли.
+
+### Виключає
+
+Миттєве посилення зброї за знищення, купівля зброї в меню, отримання бонусу пострілом по ньому або додавання нерухомої зброї до інвентарю.
+
+### Ігри-носії
+
+- [`GAME-0975` — Tempest 2000](../games/s-z/tempest-2000.md)
+
+## SYS-2423
+
+- Назва: Замінювати перше підсилення наступного рівня бонусом, перехопленим під час переходу
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Дотик до підсилення, яке залишилося на очищеному рівні, під час переходу зберігає одноразову заміну. Порядок рівнів не змінюється. Перше підібране підсилення на наступному рівні дає ефект заміни.
+
+### Включає
+
+У Tempest 2000 дотик під час вильоту із сітки підтверджується написом Yes! Yes! Yes! Перше підсилення на наступній сітці дає бойового дроїда.
+
+### Виключає
+
+Збереження помічника з попереднього рівня, перенесення звичайного рівня зброї, пропуск рівня або миттєва видача нового ефекту без наступного підбору.
+
+### Ігри-носії
+
+- [`GAME-0975` — Tempest 2000](../games/s-z/tempest-2000.md)
+
+## SYS-2424
+
+- Назва: Окремо нараховувати винагороду за кадр і зараховувати фотозавдання
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Підтверджений кадр отримує оцінку й грошову винагороду. Окремо гра перевіряє умову завдання. Кадр може принести гроші, не закривши завдання.
+
+### Включає
+
+Знімок одного магнітофона в Umurangi Generation VR приносить гроші, але завдання на два магнітофони лишається відкритим.
+
+### Виключає
+
+Прохід за єдиним порогом балів за фото або нагорода, яку видають тільки після передачі збереженого фото отримувачу.
+
+### Ігри-носії
+
+- [`GAME-0976` — Umurangi Generation VR](../games/s-z/umurangi-generation-vr.md)
+
+## SYS-2425
+
+- Назва: Відкрити скриню сканування після останньої перемоги й забрати бонус окремо
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Під час активного сканування остання потрібна перемога завершує бій і відкриває визначену скриню. Винагорода з’являється у світі, і її треба підібрати окремо.
+
+### Включає
+
+Після завершення сканування в Грибному саду Echo Point Nova скриня відкривається, а гра пропонує підібрати здібність «Адреналін». Здобуття зараховується після окремого підбирання.
+
+### Виключає
+
+Автоматичне здобуття здібності за останню перемогу, випадкова здобич із будь-якого противника, відкриття скрині із самим запуском сканування або дія здібності без потрібного спорядження.
+
+### Ігри-носії
+
+- [`GAME-0978` — Echo Point Nova](../games/a-f/echo-point-nova.md)
+
+## SYS-2426
+
+- Назва: Наповнювати шкалу люті бійця, який зазнав ушкодження
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли боєць зазнає ушкодження, він втрачає частину запасу здоров’я, а його окрема шкала люті наближається до максимуму.
+
+### Включає
+
+Ертквейк влучає в Хаомару в Samurai Shodown. Хаомару втрачає частину здоров’я, а його власна шкала POW заповнюється.
+
+### Виключає
+
+Поповнення шкали за власне влучання, відновлення втраченого здоров’я, витрата запасу на спеціальний прийом і поповнення лише з плином часу.
+
+### Ігри-носії
+
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
+
+## SYS-2427
+
+- Назва: Тимчасово посилювати звичайні удари, щойно лють сягає максимуму
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли шкала люті заповнюється, звичайні удари одразу стають сильнішими. Стан закінчується з плином часу незалежно від влучань.
+
+### Включає
+
+У Samurai Shodown боєць із повною шкалою входить у видимий стан люті. Звичайний удар може влучити, поки діє цей стан, і він триває після влучання.
+
+### Виключає
+
+Окрема команда для активації люті, заміна набору дій, посилення лише одного спеціального прийому через витрату запасу та зарахування видимого сигналу як влучання.
+
+### Ігри-носії
+
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
+
+## SYS-2428
+
+- Назва: Утримувати готовність пострілу лише від повного заряду до його втрати
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Утримання кнопки атаки накопичує заряд. Якщо відпустити кнопку до готовності, пострілу не буде. Відпускання в короткий період готовності дає постріл, а задовге утримання скидає заряд.
+
+### Включає
+
+В Enemy Zero заряди енергетичну зброю й відпусти кнопку, поки заряд повний. Якщо готовність минула, підготуй новий заряд.
+
+### Виключає
+
+Необмежене зберігання готового пострілу, автоматичний постріл за повного заряду, слабший постріл за кожного раннього відпускання та поповнення окремого запасу енергії на станції.
+
+### Ігри-носії
+
+- [`GAME-0981` — Enemy Zero](../games/a-f/enemy-zero.md)
+
+## SYS-2429
+
+- Назва: Визначати правила наступного раунду за карткою кожного суперника
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Між раундами гра враховує обидві вибрані картки й за ними визначає готовий варіант поточної мінігри. Обидва суперники переходять на нове поле з його правилами. Уже виграні раунди зберігаються.
+
+### Включає
+
+У WHAT THE CLASH? картка гравця ICE і картка суперника LONG дають варіант «Керлінг». Доріжка замінює стіл із сіткою в тому самому матчі.
+
+### Виключає
+
+Два незалежні особисті посилення, зміна приватних правил перед матчем, скидання рахунку матчу й постійне поліпшення спорядження.
+
+### Ігри-носії
+
+- [`GAME-0982` — "WHAT THE CLASH?"](../games/s-z/what-the-clash.md)
+
 ## SYS-243
 
 - Назва: Накопичувати промислову загрозу й спричиняти хвилі ворожих атак
@@ -33519,6 +36392,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 ### Ігри-носії
 
 - [`GAME-0131` — Dyson Sphere Program](../games/a-f/dyson-sphere-program.md)
+
+## SYS-2430
+
+- Назва: Зараховувати очко супернику, коли спільна куля виходить за торець
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Якщо спільна куля проходить за відкритий торець, який гравець не зміг захистити, очко отримує суперник. Якщо раунд триває, куля повертається у стартову позицію, а очко лишається в рахунку.
+
+### Включає
+
+У «Керлінгу» у WHAT THE CLASH? червона шайба штовхає білу кулю за ближній край. Червона сторона отримує очко, а куля повертається на середину доріжки.
+
+### Виключає
+
+Очко за кожен контакт, очко за вихід кольорової шайби, оцінка відстані нерухомих шайб до мішені й скидання матчу після одного очка.
+
+### Ігри-носії
+
+- [`GAME-0982` — "WHAT THE CLASH?"](../games/s-z/what-the-clash.md)
+
+## SYS-2431
+
+- Назва: Виконати призначений удар через снеп і встановлення м’яча
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Після команди на удар центр передає м’яч назад, призначений гравець ставить його на газон, а гравець, що б’є, завдає удару з цієї позиції.
+
+### Включає
+
+Під час звичайного удару на додаткове очко центр віддає м’яч із лінії, партнер навколішки ставить його на газон, а призначений гравець б’є.
+
+### Виключає
+
+М’яч, уже встановлений на підставці, окремий удар по вільному м’ячу в русі або ручне перемикання керування між учасниками.
+
+### Ігри-носії
+
+- [`GAME-0983` — ESPN NFL 2K5](../games/a-f/espn-nfl-2k5.md)
+
+## SYS-2432
+
+- Назва: Зарахувати додаткове очко й призначити окремий початковий удар
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Під час удару після тачдауну м’яч, що пролітає між стійками над перекладиною, приносить команді одне очко. Гра записує результат і призначає цій команді окремий початковий удар із визначеної правилами позиції.
+
+### Включає
+
+Oakland влучає з двоярдової лінії Denver, збільшує рахунок із шести до семи очок і переходить до вибору початкового удару зі своєї 30-ярдової лінії.
+
+### Виключає
+
+Очки за попередній тачдаун, звичайний удар на три очки, спроба на два очки, просування до наступної спроби або виконання наступного початкового удару.
+
+### Ігри-носії
+
+- [`GAME-0983` — ESPN NFL 2K5](../games/a-f/espn-nfl-2k5.md)
+
+## SYS-2433
+
+- Назва: Утримувати вантаж за ручку на жорсткому важелі
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли важіль проходить крізь доступну ручку вільного предмета, підняття важеля дає предмету опору. Вантаж лишається окремим фізичним тілом, поки ручка спирається на важіль.
+
+### Включає
+
+Підніми лійку за ручку й довези її до теплиці, утримуючи ручку на одному важелі.
+
+### Виключає
+
+Автоматичне збирання до інвентарю, магнітне кріплення, засувка чи зімкнуті щелепи, штовхання вантажу по землі або зарахування доставки.
+
+### Ігри-носії
+
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
+
+## SYS-2434
+
+- Назва: Нарахувати винагороду за прийнятий вантаж і відкрити наступний контракт
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли приймач зараховує потрібний вантаж, він прибирає доставлений предмет із поля, нараховує винагороду за завершений контракт і відкриває наступний.
+
+### Включає
+
+Теплиця приймає лійку з важеля, гра показує 30 зароблених коштів і пропонує доставити ящик.
+
+### Виключає
+
+Винагорода за прибуття порожнього ровера, повторний продаж у торговому терміналі, розвантаження без оплати або винагорода за пізніший контракт.
+
+### Ігри-носії
+
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
+
+## SYS-2435
+
+- Назва: Додавати вивчений вислів як багаторазову фізичну дію
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Під час навчальної розмови гра додає вислів до словника як доступну дію. Після виходу з місця навчання її можна обрати біля придатної цілі.
+
+### Включає
+
+Розмова з Арні біля валуна додає дію гризіння, яку згодом можна застосувати до мотузки на причалі.
+
+### Виключає
+
+Збереження стенограми, отримання лише теми для запитання, одноразовий предмет або дія, доступна тільки в навчальній розмові.
+
+### Ігри-носії
+
+- [`GAME-0985` — "Hamtaro: Ham-Ham Heartbreak"](../games/g-l/hamtaro-ham-ham-heartbreak.md)
+
+## SYS-2436
+
+- Назва: Після розриву мотузки відпускати човен за течією
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли причальна мотузка рветься, човен відпливає за заданою течією. Він може рушити без пасажира й без додаткової команди руху.
+
+### Включає
+
+Порожній червоний човен відпливає після того, як Хамтаро перегризає мотузку з берега.
+
+### Виключає
+
+Посадка чи керування моторним човном, падіння підвішеного вантажу, миттєвий перехід між точками мапи або перенесення персонажа, що лишився на березі.
+
+### Ігри-носії
+
+- [`GAME-0985` — "Hamtaro: Ham-Ham Heartbreak"](../games/g-l/hamtaro-ham-ham-heartbreak.md)
+
+## SYS-2437
+
+- Назва: Утворити твердий лід, на який можна ступити
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Спрямований мороз утворює тверді брили льоду на ділянці, куди влучив. Лід зберігається достатньо довго, щоб підняти персонажа над поверхнею стежки.
+
+### Включає
+
+«Крижана стіна» нарощує брили на палаючій стежці. Брінн ступає на них або переступає через них дорогою далі.
+
+### Виключає
+
+Зміна кольору поверхні без фізичної перешкоди, знерухомлення ворога морозом, перемикання клітинок між порожнім і зайнятим станами чи встановлення перенесеної опори.
+
+### Ігри-носії
+
+- [`GAME-0986` — Eternal Strands](../games/a-f/eternal-strands.md)
+
+## SYS-2438
+
+- Назва: Пригасити вогонь на частині шляху
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Спрямований мороз пригашує полум’я на тій частині шляху, якої сягає. Далі персонаж проходить охолодженою ділянкою, а сусідні осередки вогню можуть лишатися активними.
+
+### Включає
+
+Спрямувати «Крижану стіну» вздовж проходу серед палаючих дерев у «Завісі», а тоді вийти на стежку за ними.
+
+### Виключає
+
+Переміщення переносних джерел вогню, гасіння смолоскипа водою заради темряви, вимкнення всіх небезпек одним перемикачем чи надання персонажу невразливості до вогню.
+
+### Ігри-носії
+
+- [`GAME-0986` — Eternal Strands](../games/a-f/eternal-strands.md)
+
+## SYS-2439
+
+- Назва: Спрямувати рух мотобайка дугою навколо магнітного стовпа
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Поки рухомий транспорт зачеплений за придатний нерухомий стовп, притягання викривляє його траєкторію в дугу. Коли зв’язок зникає, транспорт рухається далі за звичайними правилами.
+
+### Включає
+
+Обігнути правий стовп на Joyride й після відпускання зачепа продовжити рух прямою.
+
+### Виключає
+
+Зміна довжини підвісної мотузки, стикування через зіткнення, рух заданою напрямною зі сценарною швидкістю й звичайне тимчасове турбоприскорення.
+
+### Ігри-носії
+
+- [`GAME-0987` — Jet Moto](../games/g-l/jet-moto.md)
 
 ## SYS-244
 
@@ -33541,6 +36624,216 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0132` — Anno 1800](../games/a-f/anno-1800.md)
 
+## SYS-2440
+
+- Назва: Відкрити літери спогаду з назви впізнаного предмета
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли гравець впізнає прихований предмет, гра відкриває літери з правильної назви. Збіги заповнюють відповідні місця в поточних словах-спогадах, а решта місць лишається порожньою.
+
+### Включає
+
+Назвати шолом словом HELMET. У першій і третій клітинках трилітерного спогаду Джоро з’являться H і T, а середня лишиться порожньою.
+
+### Виключає
+
+Ручне перенесення плиток у другу головоломку, відкриття повної наступної відповіді, витрата універсальної валюти підказок і здобуття зброї зі скрині.
+
+### Ігри-носії
+
+- [`GAME-0988` — Cryptmaster](../games/a-f/cryptmaster.md)
+
+## SYS-2441
+
+- Назва: Відновити дієву навичку, назвавши слово-спогад
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли гравець подає повне слово поточного спогаду, герой запам’ятовує навичку. Наступне введення цього слова може виконати дію, якщо в сцені є придатна ціль.
+
+### Включає
+
+Відновити навичку Джоро словом HIT у коридорі. Повторити HIT у бою з Озом і прибрати одну літеру його імені.
+
+### Виключає
+
+Автоматичне вивчення названої в діалозі команди, отримання одноразової атаки, введення імені ворога як частини команди та удар у момент відкриття навички.
+
+### Ігри-носії
+
+- [`GAME-0988` — Cryptmaster](../games/a-f/cryptmaster.md)
+
+## SYS-2442
+
+- Назва: Після поразки скелет розсипається, а його рештки зникають
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли влучання добиває скелета, той припиняє напад і розпадається на частини, які падають на підлогу. Рештки лишаються ненадовго й зникають.
+
+### Включає
+
+Після зарахованого удару озброєний скелет біля арки розсипається. Кістки й спорядження падають, рештки зникають.
+
+### Виключає
+
+Похитування живого ворога, обов’язкове розчленування для кожного вбивства, завершення всієї хвилі ворогів і випадіння придатного до підбору спорядження.
+
+### Ігри-носії
+
+- [`GAME-0990` — Dungeons of Eternity](../games/a-f/dungeons-of-eternity.md)
+
+## SYS-2443
+
+- Назва: Перенести відстань між клітинками в початкову дистанцію бою
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Коли загін атакує доступного супротивника на тактичній мапі, відкривається окремий бій із керуванням у реальному часі. Взаємне положення клітинок задає початкову категорію дистанції. Під час бою її можна змінити рухом.
+
+### Включає
+
+Сусідні по стороні клітинки задають близьку початкову дистанцію в бою Рьоко із загоном Лояльної армії.
+
+### Виключає
+
+Повне розв’язання атаки на мапі, вибір дистанції окремо в меню бою й незмінна дистанція протягом усього бою.
+
+### Ігри-носії
+
+- [`GAME-0991` — Ring of Red](../games/m-r/ring-of-red.md)
+
+## SYS-2444
+
+- Назва: Підвищувати точність готового пострілу під час прицілювання
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Поки приціл бронемашини відкритий, із часом зростає точність поточного пострілу. Постріл використовує значення в мить підтвердження. Отримана до пострілу шкода може знизити показник.
+
+### Включає
+
+Після ворожого пострілу ціль на середній дистанції не змінюється, а точність у прицілі зростає з 70,11 до 80,85 відсотка.
+
+### Виключає
+
+Розкид за вільного наведення, точна формула шкоди, заряд лише для посилення снаряда й гарантоване влучання після зростання показника.
+
+### Ігри-носії
+
+- [`GAME-0991` — Ring of Red](../games/m-r/ring-of-red.md)
+
+## SYS-2445
+
+- Назва: Прийняти попередній висновок і відкрити наступний етап розслідування
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Коли гра приймає висновок щодо поточного запитання, відкривається наступний етап розслідування з переходом далі й новими діями. Прийнятий висновок залишається попереднім поясненням.
+
+### Включає
+
+Після прийняття версії про портрет відкривається продовження «Незавершена картина». Повернувшись до вежі, можна відкрити огляд оздобленого яйця.
+
+### Виключає
+
+Остаточний вирок щодо винуватця, автоматичне прийняття заповненої чернетки, автоматичне розв’язання наступної головоломки й висновок, що всі інші предмети раніше були недоступні.
+
+### Ігри-носії
+
+- [`GAME-0992` — Tangle Tower](../games/s-z/tangle-tower.md)
+
+## SYS-2446
+
+- Назва: Вести колісну машину з підлоги по стіні й стелі
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Похила ділянка дозволяє колісній машині заїхати з підлоги на стіну або стелю. На такому маршруті машина має опору й може з’їхати з нього до піднятої поверхні.
+
+### Включає
+
+Заїхати пікапом по пандусу на кухонну стіну й стелю, а тоді по іншому пандусу спуститися до шафки та стільниці.
+
+### Виключає
+
+Стрибок із трампліна без опори на стіні, поворот гравітації для всього світу або вільний політ до верхньої поверхні.
+
+### Ігри-носії
+
+- [`GAME-0993` — Toy Commander](../games/s-z/toy-commander.md)
+
+## SYS-2447
+
+- Назва: Обмінювати зайняті місця й ненадовго оглушувати переміщеного ворога
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Після вдалого обміну персонаж опиняється на колишньому місці ворога, а той переміщується туди, де стояв персонаж. Ворог залишається в ігровому світі й ненадовго оглушений, тож союзник має короткий час для окремої дії.
+
+### Включає
+
+Ізабелла опиняється біля верхнього парапету, а оглушений вартовий — на сходах поряд із Сідом, який тоді може діяти.
+
+### Виключає
+
+Переміститися в один бік і автоматично вдарити, обмінятися місцями з вільним предметом, лише замаскуватися або перемогти ворога самим обміном.
+
+### Ігри-носії
+
+- [`GAME-0994` — Sumerian Six](../games/s-z/sumerian-six.md)
+
+## SYS-2448
+
+- Назва: Отримати короткий заряд атаки, знищивши позначену ціль
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Знищення придатної цілі з аурою відповідною атакою одразу надає тимчасове посилення. Воно залишається у персонажа, тож його можна використати проти іншої цілі.
+
+### Включає
+
+Знищ мале тренувальне опудало з аурою клинком Кендзі й рушай ліворуч, поки гіперзаряд діє.
+
+### Виключає
+
+Поступове заповнення шкали звичайними влучаннями, постійне поліпшення зброї, самостійна витрата здоров’я або атака, бонус якої діє лише на джерело заряду.
+
+### Ігри-носії
+
+- [`GAME-0996` — "NINJA GAIDEN: Ragebound"](../games/m-r/ninja-gaiden-ragebound.md)
+
+## SYS-2449
+
+- Назва: Витратити заряд атаки, щоб розбити окрему перешкоду
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Накопичений заряд посилює удар по придатній цілій перешкоді й руйнує її. Коли прохід відкривається, витрачений заряд зникає.
+
+### Включає
+
+Перенеси гіперзаряд Кендзі від малого опудала до вертикальної колоди й розрубай її посиленим ударом.
+
+### Виключає
+
+Ключ зі спорядження, звичайний удар по простому предмету, відкриття проходу самим контактом із джерелом заряду або постійне збільшення шкоди.
+
+### Ігри-носії
+
+- [`GAME-0996` — "NINJA GAIDEN: Ragebound"](../games/m-r/ninja-gaiden-ragebound.md)
+
 ## SYS-245
 
 - Назва: Визначати продуктивність споруд за робочою силою кожної верстви населення острова
@@ -33562,6 +36855,69 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 
 - [`GAME-0525` — "Anno 117: Pax Romana"](../games/a-f/anno-117-pax-romana.md)
 - [`GAME-0132` — Anno 1800](../games/a-f/anno-1800.md)
+
+## SYS-2450
+
+- Назва: Переробляти доставлений вантаж на доступні кредити в межах місткості сховища
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Сумісна машина доставляє вантаж на діючий переробний завод. Поки машина стоїть біля приймача, завод переробляє прийнятий вантаж і додає кредити до спільного рахунку. Вільне місце обмежує приймання, а надлишок може втратитися.
+
+### Включає
+
+Розвантаж частково заповнений комбайн на заводі Атрідів. Під час розвантаження кількість кредитів зростає. Після наступної доставки сховище може переповнитися.
+
+### Виключає
+
+Негайне нарахування кредитів у місці збору, передавання вантажу між машинами, окремий ручний запуск переробки запасу або готовий виріб, який потрапляє до інвентарю.
+
+### Ігри-носії
+
+- [`GAME-0997` — "Dune II: The Building of a Dynasty"](../games/a-f/dune-ii-the-building-of-a-dynasty.md)
+
+## SYS-2451
+
+- Назва: Оцінювати ноту обертання за напрямком і часом повороту
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Коли наближається нота обертання, гра звіряє поворот за даними датчика з указаним напрямком і моментом досягнення кільця оцінювання. Зарахований рух дає оцінку й додає влучання. За промах лічильник влучань не змінюється.
+
+### Включає
+
+За вибрану синю ноту гра дає PERFECT+ і змінює лічильник із шести до семи. Промах по іншій синій ноті у вправі з чергуванням кольорів не змінює лічильник.
+
+### Виключає
+
+Установлення сталого кута до появи ноти, наведення аналогового сектора з окремим ударом по струнах, оцінювання жесту пальцем або припущення про точну межу в градусах чи мілісекундах.
+
+### Ігри-носії
+
+- [`GAME-0998` — Rotaeno](../games/m-r/rotaeno.md)
+
+## SYS-2452
+
+- Назва: Підхопити персонажа тим самим снарядом після відскоку
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Створений гравцем снаряд продовжує відскакувати від поверхонь. Якщо персонаж приземляється на нього згори, снаряд стає опорою й переносить персонажа. Його рух дає висоту та змінює місце наступного стрибка.
+
+### Включає
+
+Підхопи зірку після відскоку від дна заглиблення першого етапу й відштовхнися від неї до малого верхнього виступу.
+
+### Виключає
+
+Платформа із заздалегідь заданим маршрутом, телепортація після контакту, знищення снаряда заради миттєвого поштовху або припущення про точну кількість кадрів на опорі.
+
+### Ігри-носії
+
+- [`GAME-0999` — "Gimmick!"](../games/g-l/gimmick.md)
 
 ## SYS-246
 
@@ -34989,6 +38345,7 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 - [`GAME-0139` — Palworld](../games/m-r/palworld.md)
 - [`GAME-0305` — Sons Of The Forest](../games/s-z/sons-of-the-forest.md)
 - [`GAME-0604` — "The Alters"](../games/s-z/the-alters.md)
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
 - [`GAME-0292` — The Forest](../games/s-z/the-forest.md)
 
 ## SYS-313
@@ -35170,12 +38527,14 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
 - [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0357` — "Grand Theft Auto: San Andreas"](../games/g-l/grand-theft-auto-san-andreas.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
 - [`GAME-0462` — Metal Slug 3](../games/m-r/metal-slug-3.md)
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
 - [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
@@ -35415,6 +38774,7 @@ Acoustic Blast, Harmonic Guard і Bounding Impact виконуються піс�
 - [`GAME-0186` — "Don’t Starve Together"](../games/a-f/dont-starve-together.md)
 - [`GAME-0229` — "No Man’s Sky"](../games/m-r/no-mans-sky.md)
 - [`GAME-0141` — Rust](../games/m-r/rust.md)
+- [`GAME-0933` — "The Settlers II: Veni, Vidi, Vici"](../games/s-z/the-settlers-ii-veni-vidi-vici.md)
 
 ## SYS-330
 
@@ -35930,6 +39290,7 @@ Wasps, Snitches, Leapers, Bastions та інші машини ARC на Пове�
 ### Ігри-носії
 
 - [`GAME-0143` — ARC Raiders](../games/a-f/arc-raiders.md)
+- [`GAME-0904` — Dark Cloud 2](../games/a-f/dark-cloud-2.md)
 - [`GAME-0186` — "Don’t Starve Together"](../games/a-f/dont-starve-together.md)
 - [`GAME-0500` — Pacific Drive](../games/m-r/pacific-drive.md)
 - [`GAME-0518` — Pokémon Pokopia](../games/m-r/pokemon-pokopia.md)
@@ -36003,6 +39364,7 @@ Wasps, Snitches, Leapers, Bastions та інші машини ARC на Пове�
 - [`GAME-0144` — Clair Obscur: Expedition 33](../games/a-f/clair-obscur-expedition-33.md)
 - [`GAME-0301` — "Divinity: Original Sin 2 - Definitive Edition"](../games/a-f/divinity-original-sin-2-definitive-edition.md)
 - [`GAME-0626` — "Fuga: Melodies of Steel"](../games/a-f/fuga-melodies-of-steel.md)
+- [`GAME-0920` — "Songs of Conquest"](../games/s-z/songs-of-conquest.md)
 
 ## SYS-357
 
@@ -36350,6 +39712,7 @@ Overcharge персонажа Gustave, Stains персонажа Lune і сті�
 - [`GAME-0228` — A Way Out](../games/a-f/a-way-out.md)
 - [`GAME-0257` — "Alien: Isolation"](../games/a-f/alien-isolation.md)
 - [`GAME-0520` — Animal Well](../games/a-f/animal-well.md)
+- [`GAME-0918` — Assassin’s Creed Nexus VR](../games/a-f/assassins-creed-nexus-vr.md)
 - [`GAME-0312` — ASTRO BOT](../games/a-f/astro-bot.md)
 - [`GAME-0506` — Avowed](../games/a-f/avowed.md)
 - [`GAME-0255` — "Batman: Arkham Asylum Game of the Year Edition"](../games/a-f/batman-arkham-asylum-game-of-the-year-edition.md)
@@ -37124,6 +40487,7 @@ Silk від ударів Needle, Bind із повною котушкою та в
 - [`GAME-0678` — "Metroid Prime 4: Beyond"](../games/m-r/metroid-prime-4-beyond.md)
 - [`GAME-0883` — "Minishoot' Adventures"](../games/m-r/minishoot-adventures.md)
 - [`GAME-0800` — 'MIO: Memories in Orbit'](../games/m-r/mio-memories-in-orbit.md)
+- [`GAME-0939` — Mystical Ninja Starring Goemon](../games/m-r/mystical-ninja-starring-goemon.md)
 - [`GAME-0431` — Ori and the Blind Forest](../games/m-r/ori-and-the-blind-forest.md)
 - [`GAME-0293` — Ori and the Will of the Wisps](../games/m-r/ori-and-the-will-of-the-wisps.md)
 - [`GAME-0612` — "Pipistrello and the Cursed Yoyo"](../games/m-r/pipistrello-and-the-cursed-yoyo.md)
@@ -37353,6 +40717,7 @@ Silk від ударів Needle, Bind із повною котушкою та в
 - [`GAME-0305` — Sons Of The Forest](../games/s-z/sons-of-the-forest.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
 - [`GAME-0261` — The Last of Us Part I](../games/s-z/the-last-of-us-part-i.md)
+- [`GAME-0922` — "Towerborne"](../games/s-z/towerborne.md)
 
 ## SYS-408
 
@@ -39678,6 +43043,7 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0420` — Project Gotham Racing 2](../games/m-r/project-gotham-racing-2.md)
 - [`GAME-0710` — "Racing Destruction Set"](../games/m-r/racing-destruction-set.md)
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
 - [`GAME-0457` — Sega Rally Championship](../games/s-z/sega-rally-championship.md)
 - [`GAME-0826` — Uniracers](../games/s-z/uniracers.md)
 - [`GAME-0524` — Wave Race 64](../games/s-z/wave-race-64.md)
@@ -39801,6 +43167,8 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0199` — "Need for Speed Unbound"](../games/m-r/need-for-speed-unbound.md)
 - [`GAME-0217` — "Need for Speed Underground"](../games/m-r/need-for-speed-underground.md)
 - [`GAME-0420` — Project Gotham Racing 2](../games/m-r/project-gotham-racing-2.md)
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
 
 ## SYS-520
 
@@ -39866,6 +43234,7 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0494` — Dead or Alive 2](../games/a-f/dead-or-alive-2.md)
 - [`GAME-0393` — Mortal Kombat II](../games/m-r/mortal-kombat-ii.md)
 - [`GAME-0519` — Power Stone](../games/m-r/power-stone.md)
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
 - [`GAME-0455` — Soulcalibur](../games/s-z/soulcalibur.md)
 - [`GAME-0172` — Street Fighter 6](../games/s-z/street-fighter-6.md)
 - [`GAME-0351` — "Street Fighter II: The World Warrior"](../games/s-z/street-fighter-ii-the-world-warrior.md)
@@ -40124,6 +43493,7 @@ Rest State і десятигодинне обмеження керування, 
 
 - [`GAME-0864` — "Star Wars Zero Company"](../games/s-z/star-wars-zero-company.md)
 - [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## SYS-535
@@ -40190,6 +43560,7 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0416` — Advance Wars](../games/a-f/advance-wars.md)
 - [`GAME-0745` — "SteamWorld Heist II"](../games/s-z/steamworld-heist-ii.md)
 - [`GAME-0806` — The Hundred Line -Last Defense Academy-](../games/s-z/the-hundred-line-last-defense-academy.md)
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## SYS-538
@@ -40453,6 +43824,7 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0777` — "Age of Empires"](../games/a-f/age-of-empires.md)
 - [`GAME-0453` — Age of Mythology](../games/a-f/age-of-mythology.md)
 - [`GAME-0209` — Cossacks 3](../games/a-f/cossacks-3.md)
+- [`GAME-0997` — "Dune II: The Building of a Dynasty"](../games/a-f/dune-ii-the-building-of-a-dynasty.md)
 - [`GAME-0573` — Dungeon Keeper](../games/a-f/dungeon-keeper.md)
 - [`GAME-0517` — Homeworld](../games/g-l/homeworld.md)
 - [`GAME-0888` — SimAnt](../games/s-z/simant.md)
@@ -40512,6 +43884,7 @@ Rest State і десятигодинне обмеження керування, 
 - [`GAME-0275` — Command & Conquer Remastered Collection](../games/a-f/command-and-conquer-remastered-collection.md)
 - [`GAME-0209` — Cossacks 3](../games/a-f/cossacks-3.md)
 - [`GAME-0410` — Halo Wars](../games/g-l/halo-wars.md)
+- [`GAME-0963` — "Herzog Zwei"](../games/g-l/herzog-zwei.md)
 - [`GAME-0517` — Homeworld](../games/g-l/homeworld.md)
 - [`GAME-0469` — StarCraft](../games/s-z/starcraft.md)
 - [`GAME-0287` — Stellaris](../games/s-z/stellaris.md)
@@ -40636,6 +44009,7 @@ Rest State і десятигодинне обмеження керування, 
 
 - [`GAME-0180` — Microsoft Flight Simulator 2024](../games/m-r/microsoft-flight-simulator-2024.md)
 - [`GAME-0661` — "Pilotwings"](../games/m-r/pilotwings.md)
+- [`GAME-0967` — Sky Odyssey](../games/s-z/sky-odyssey.md)
 
 ## SYS-557
 
@@ -42286,6 +45660,7 @@ Red Tides після перемоги над Guangzhi у Black Myth: Wukong.
 ### Ігри-носії
 
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
 
 ## SYS-629
@@ -42798,6 +46173,8 @@ Easy Solo BOT Mode на одній вибраній мапі Wanchu з Viper Nin
 
 ### Ігри-носії
 
+- [`GAME-0978` — Echo Point Nova](../games/a-f/echo-point-nova.md)
+- [`GAME-0939` — Mystical Ninja Starring Goemon](../games/m-r/mystical-ninja-starring-goemon.md)
 - [`GAME-0202` — "NARAKA: BLADEPOINT"](../games/m-r/naraka-bladepoint.md)
 - [`GAME-0288` — "Sekiro™: Shadows Die Twice - GOTY Edition"](../games/s-z/sekiro-shadows-die-twice.md)
 
@@ -42974,6 +46351,7 @@ Shadow Corruption у визначеному Solo BOT Mode NARAKA: BLADEPOINT.
 - [`GAME-0646` — Cairn](../games/a-f/cairn.md)
 - [`GAME-0552` — Jusant](../games/g-l/jusant.md)
 - [`GAME-0203` — "PEAK"](../games/m-r/peak.md)
+- [`GAME-0895` — Sable](../games/s-z/sable.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 
 ## SYS-662
@@ -43385,8 +46763,10 @@ Flare, гелікоптер, Scouting Report і завершену експед�
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0563` — Lorelei and the Laser Eyes](../games/g-l/lorelei-and-the-laser-eyes.md)
+- [`GAME-0968` — Nobody Wants to Die](../games/m-r/nobody-wants-to-die.md)
 - [`GAME-0523` — Pentiment](../games/m-r/pentiment.md)
 - [`GAME-0824` — Snatcher](../games/s-z/snatcher.md)
+- [`GAME-0891` — The Operator](../games/s-z/the-operator.md)
 - [`GAME-0606` — "The Séance of Blake Manor"](../games/s-z/the-seance-of-blake-manor.md)
 - [`GAME-0205` — "The Witcher 3: Wild Hunt"](../games/s-z/the-witcher-3-wild-hunt.md)
 
@@ -44019,6 +47399,7 @@ Flare, гелікоптер, Scouting Report і завершену експед�
 ### Ігри-носії
 
 - [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0572` — Neon White](../games/m-r/neon-white.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
 - [`GAME-0644` — "WHAT THE CAR?"](../games/s-z/what-the-car.md)
@@ -44568,6 +47949,7 @@ Overshield у Fortnite Zero Build над звичайним щитом і здо
 - [`GAME-0865` — "Rhythm Heaven Fever"](../games/m-r/rhythm-heaven-fever.md)
 - [`GAME-0230` — "STAR WARS Battlefront II (2017)"](../games/s-z/star-wars-battlefront-ii-2017.md)
 - [`GAME-0331` — Starfield](../games/s-z/starfield.md)
+- [`GAME-0962` — "Tchia"](../games/s-z/tchia.md)
 - [`GAME-0498` — Transport Fever 2](../games/s-z/transport-fever-2.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
 - [`GAME-0496` — "Warhammer 40,000: Space Marine 2"](../games/s-z/warhammer-40000-space-marine-2.md)
@@ -45011,6 +48393,7 @@ Checkpoint Resets у межах дослідженого етапу Stage 1 гр
 - [`GAME-0249` — Resident Evil 4 (2023 remake)](../games/m-r/resident-evil-4-2023.md)
 - [`GAME-0492` — "Resistance: Fall of Man"](../games/m-r/resistance-fall-of-man.md)
 - [`GAME-0584` — Saturn Bomberman](../games/s-z/saturn-bomberman.md)
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
 - [`GAME-0330` — Silent Hill 2 (2024 remake)](../games/s-z/silent-hill-2-2024.md)
 - [`GAME-0417` — Sly Cooper and the Thievius Raccoonus](../games/s-z/sly-cooper-and-the-thievius-raccoonus.md)
 - [`GAME-0690` — "Sonic Advance"](../games/s-z/sonic-advance.md)
@@ -45712,6 +49095,7 @@ Checkpoint Resets у межах дослідженого етапу Stage 1 гр
 ### Ігри-носії
 
 - [`GAME-0254` — CONTROL Ultimate Edition](../games/a-f/control-ultimate-edition.md)
+- [`GAME-0987` — Jet Moto](../games/g-l/jet-moto.md)
 - [`GAME-0818` — Minecraft Dungeons II](../games/m-r/minecraft-dungeons-ii.md)
 - [`GAME-0548` — Space Station Silicon Valley](../games/s-z/space-station-silicon-valley.md)
 
@@ -45845,6 +49229,7 @@ Mimic, який копіює буденний предмет станції, а 
 - [`GAME-0286` — DOOM Eternal](../games/a-f/doom-eternal.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
 - [`GAME-0562` — Parasite Eve](../games/m-r/parasite-eve.md)
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
 
 ## SYS-795
 
@@ -46432,6 +49817,7 @@ Mimic, який копіює буденний предмет станції, а 
 
 ### Ігри-носії
 
+- [`GAME-0930` — "Bits & Bops"](../games/a-f/bits-and-bops.md)
 - [`GAME-0465` — Boom Blox](../games/a-f/boom-blox.md)
 - [`GAME-0434` — Cooking Mama](../games/a-f/cooking-mama.md)
 - [`GAME-0277` — Cuphead](../games/a-f/cuphead.md)
@@ -46446,6 +49832,7 @@ Mimic, який копіює буденний предмет станції, а 
 - [`GAME-0865` — "Rhythm Heaven Fever"](../games/m-r/rhythm-heaven-fever.md)
 - [`GAME-0454` — Rhythm Heaven](../games/m-r/rhythm-heaven.md)
 - [`GAME-0639` — "Rollerdrome"](../games/m-r/rollerdrome.md)
+- [`GAME-0967` — Sky Odyssey](../games/s-z/sky-odyssey.md)
 - [`GAME-0805` — The Typing of the Dead](../games/s-z/the-typing-of-the-dead.md)
 
 ## SYS-823
@@ -47068,6 +50455,7 @@ Rage і Rage Art у визначеному офлайновому матчі Ver
 - [`GAME-0346` — Chrono Trigger](../games/a-f/chrono-trigger.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0489` — Golden Sun](../games/g-l/golden-sun.md)
+- [`GAME-0959` — "Koudelka"](../games/g-l/koudelka.md)
 - [`GAME-0530` — Lost Odyssey](../games/g-l/lost-odyssey.md)
 - [`GAME-0291` — Persona 5 Royal](../games/m-r/persona-5-royal.md)
 - [`GAME-0463` — "Pokémon Gold Version"](../games/m-r/pokemon-gold-version.md)
@@ -47241,6 +50629,7 @@ Castle Heart, який заявляє вільний Build Location і дозв�
 ### Ігри-носії
 
 - [`GAME-0296` — Noita](../games/m-r/noita.md)
+- [`GAME-0970` — Nuclear Blaze](../games/m-r/nuclear-blaze.md)
 - [`GAME-0568` — Teardown](../games/s-z/teardown.md)
 
 ## SYS-863
@@ -48982,6 +52371,7 @@ Front Cover, Back Cover, Round Cover, Front Keep, Back Keep і Assist Cover із
 ### Ігри-носії
 
 - [`GAME-0331` — Starfield](../games/s-z/starfield.md)
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
 
 ## SYS-942
 
@@ -49066,6 +52456,7 @@ Front Cover, Back Cover, Round Cover, Front Keep, Back Keep і Assist Cover із
 ### Ігри-носії
 
 - [`GAME-0332` — "Heroes of Might and Magic III: Complete"](../games/g-l/heroes-of-might-and-magic-iii-complete.md)
+- [`GAME-0920` — "Songs of Conquest"](../games/s-z/songs-of-conquest.md)
 
 ## SYS-946
 

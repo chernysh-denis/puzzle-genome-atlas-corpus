@@ -52,6 +52,383 @@
 - Evidence: [First ordinary two-Id pull](../games/a-f/folklore.md), FLK-001–FLK-002.
 - Novelty: first isolated for `GAME-0868`. See [Taxonomy Change 607](../../research/taxonomy-changes/TAXONOMY_CHANGE_607.md). No external novelty claim.
 
+## ACT-1079 — Grip a reachable hinged door handle with a tracked hand
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Position one tracked hand on a reachable handle of a hinged barrier and use its grip channel to change the barrier’s state before moving the avatar through.
+- Includes: In Assassin’s Creed Nexus VR, use a virtual hand to grip the upper-gallery handle and open its door.
+- Excludes: An abstract door prompt with no hand placement, carrying a detached object, gripping a ledge to support body weight or a remotely opened barrier.
+- Parameters: Tracked hand, reachable handle, grip input, hinge state and allowed passage.
+- Evidence: [The library crossing](../games/a-f/assassins-creed-nexus-vr.md), ACN-002.
+- Novelty: first isolated for `GAME-0918`. See [Taxonomy Change 656](../../research/taxonomy-changes/TAXONOMY_CHANGE_656.md). No external novelty claim.
+
+## ACT-1078 — Choose a single deployed agent or the whole command group
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Switch the recipients of live positional orders between one designated deployed agent and all deployed controllable agents through a separate group control.
+- Includes: Choose one of the numbered slots in Syndicate or press the central group control to move the team together.
+- Excludes: Selecting a destination, rearranging positions within a formation, recruiting an independent follower or replacing the available roster.
+- Parameters: Numbered slot, group switch, deployed agents and subsequent command scope.
+- Evidence: [The Milk Run](../games/s-z/syndicate.md), SYN-002.
+- Novelty: first isolated for `GAME-0917`. See [Taxonomy Change 655](../../research/taxonomy-changes/TAXONOMY_CHANGE_655.md). No external novelty claim.
+
+## ACT-1077 — Drag an attached page edge to set or open a world fold
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Address one eligible edge of a scene sheet and drag it to create or reverse a fold. The paper stays attached at the hinge and changes which surface is exposed.
+- Includes: Pull the upper edge down on the Home bridge sheet, then open it with a reverse drag.
+- Excludes: Detaching or peeling off an image layer, swapping independent map fragments, rotating the camera, or directly moving Paige.
+- Parameters: Sheet edge, gesture direction, hinge position, release position and exposed face.
+- Evidence: [Home bridge](../games/m-r/paper-trail.md), PT-002 and PT-004.
+- Novelty: first isolated for `GAME-0916`. See [Taxonomy Change 654](../../research/taxonomy-changes/TAXONOMY_CHANGE_654.md). No external novelty claim.
+
+## ACT-1076 — Trigger one carried typed bomb during live flight
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Activate a separate bomb control to spend one currently available special item. Its saved type chooses the active pattern without separately aiming the item at a fixed target.
+- Includes: Press B with a red bomb available to start an advancing fire wall.
+- Excludes: Releasing an ordinary charged shot, placing a timed mine or a fixed one-pattern smart-bomb action.
+- Parameters: Bomb control, eligible item, stored type, deployment location and live input state.
+- Evidence: [First arcade stage](../games/s-z/viewpoint.md), VP-004.
+- Novelty: first isolated for `GAME-0915`. See [Taxonomy Change 653](../../research/taxonomy-changes/TAXONOMY_CHANGE_653.md). No external novelty claim.
+
+## ACT-1075 — Hold and release the ordinary fire input for a separate charged shot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Keep the main fire control held to prepare a discretionary shot while steering remains available. Release that same control at the chosen position to launch the charged projectile.
+- Includes: Carry the blue nose glow through a barrier gap and release A to send the wave forward.
+- Excludes: A charged lunge of the player body, switching a weapon slot, waiting for an automatic refill, or pressing a separate limited bomb control.
+- Parameters: Shared fire control, press duration, current craft position, readiness cue and release event.
+- Evidence: [First arcade stage](../games/s-z/viewpoint.md), VP-002 and VP-003.
+- Novelty: first isolated for `GAME-0915`. See [Taxonomy Change 653](../../research/taxonomy-changes/TAXONOMY_CHANGE_653.md). No external novelty claim.
+
+## ACT-1074 — Assign an offered gloss to one focused glyph group
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose a supplied meaning for the currently focused group of Ancient signs and retain it in that position as a proposal. Repeated choices build an ordered working reading.
+- Includes: Attach banished to the middle group and robots to the last group in the Annals passage.
+- Excludes: Typing a free gloss, moving illustrated meaning tiles into a proof page, speaking a whole authored line, or automatically confirming a word.
+- Parameters: Inscription, group index, offered meaning, provisional slot and review state.
+- Evidence: [Annals inscription](../games/g-l/heavens-vault.md), HV-002 and HV-003.
+- Novelty: first isolated for `GAME-0914`. See [Taxonomy Change 652](../../research/taxonomy-changes/TAXONOMY_CHANGE_652.md). No external novelty claim.
+
+## ACT-1073 — Pluck a rooted follower into the active squad
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Make the active leader interact with one reachable grounded recruit to pull it out of its planted state. The resulting embodied follower joins the squad and becomes available for orders.
+- Includes: Pluck the Purple sprouts after converting Red Pikmin in a Violet Candypop Bud.
+- Excludes: Whistling a follower that is already mobile, collecting a harvested item, or granting an available unit immediately when a source accepts its input.
+- Parameters: Leader, grounded recruit, reach, pluck action and squad destination.
+- Evidence: [First Park (Day) expedition](../games/m-r/pikmin-2.md), PK2-003.
+- Novelty: first isolated for `GAME-0913`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## ACT-1072 — Keep moving the wheel across a scratch span
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a marked scratch interval, keep the wheel moving, ordinarily by reversing it left and right, so motion continues to qualify as the interval advances.
+- Includes: Work the wheel back and forth through the gold scratch field in New Game on Normal.
+- Excludes: One directional spin at the entrance, holding a single fixed alignment through a ribbon, or repeatedly pressing a beat button without wheel motion.
+- Parameters: Scratch span, current movement, continued eligibility and exit.
+- Evidence: [First Park (Day) expedition](../games/s-z/spin-rhythm-xd.md), SRX-003.
+- Novelty: first isolated for `GAME-0912`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## ACT-1071 — Impulse the wheel into a prescribed spin direction
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Send a quick wheel movement along the indicated direction as an authored spin cue crosses its judgement region. The initial impulse is judged at arrival, and the following ordinary note can require a fresh wheel position.
+- Includes: Follow the left-pointing chevrons when their region reaches the rim in New Game.
+- Excludes: Passive colour alignment, alternating movement throughout a scratch span, or repeated stylus circuits to fill an isolated spinner.
+- Parameters: Direction cue, judgement region, movement impulse and next alignment.
+- Evidence: [First Park (Day) expedition](../games/s-z/spin-rhythm-xd.md), SRX-003.
+- Novelty: first isolated for `GAME-0912`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## ACT-1070 — Turn a colour sector under a small chart note without tapping
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Rotate a shared wheel made of alternating colour sectors until the matching sector covers the position of the approaching note at its judgement line. The small match is accepted by alignment without an additional press.
+- Includes: Bring the blue sector under the first small blue notes in New Game on Normal.
+- Excludes: Activating a fixed fret plus a strum, hitting a tap note with colour alone, or freely rotating through a timed spin zone.
+- Parameters: Wheel angle, sector colour, note position and scheduled arrival.
+- Evidence: [First Park (Day) expedition](../games/s-z/spin-rhythm-xd.md), SRX-002.
+- Novelty: first isolated for `GAME-0912`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## ACT-1069 — Equip the carried weapon and fire through a held targeting mode
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose a carried firearm as the active weapon in inventory. In the live room, hold the targeting command and commit a separate compatible fire input to spend a loaded round at the addressed target.
+- Includes: In SIGNALIS, equip the Type-75 pistol and aim at the approaching Replika in the corridor before firing.
+- Excludes: Automatic fire on enemy proximity, attack through body contact, or an unrestricted shot without the required targeting state.
+- Parameters: Carried weapon, active selection, targeting command, eligible fire request, addressed target and current rounds.
+- Evidence: [B1 Reeducation](../games/s-z/signalis.md), SIG-003 and SIG-004.
+- Novelty: first isolated for `GAME-0908`. See [Taxonomy Change 646](../../research/taxonomy-changes/TAXONOMY_CHANGE_646.md). No external novelty claim.
+
+## ACT-1068 — Control a race motorcycle while mounted and recover control by reaching it on foot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The mounted rider directly steers, brakes or accelerates the race motorcycle. When forcibly dismounted, the player can instead steer or halt the foot approach to the same still-operable machine, regaining mounted controls on reaching it.
+- Includes: In Road Rash II the direction pad steers the bike while riding, then redirects the on-foot return after a fall. A changes from brake to stop during the approach.
+- Excludes: Choosing a new free-world vehicle, a voluntary seat swap, a remote teleport to the bike and a fixed respawn input without an on-foot route.
+- Parameters: Actor mode, left-right steering, throttle, brake, on-foot direction, stop, operable bike and remount contact.
+- Evidence: [Level 1 Alaska](../games/m-r/road-rash-ii.md), RR-002 and RR-005.
+- Novelty: first isolated for `GAME-0907`. See [Taxonomy Change 645](../../research/taxonomy-changes/TAXONOMY_CHANGE_645.md). No external novelty claim.
+
+## ACT-1067 — Commit a mounted close strike against the nearest eligible rival
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During direct motorcycle control, a dedicated attack input chooses a strike or eligible weapon interception according to its combination and current held state. A nearby eligible rival is addressed without a separate aim mode.
+- Includes: In Road Rash II the ordinary C request punches, uses the held weapon or can take a suitably presented club or chain; a direction modifies the requested strike.
+- Excludes: A remote projectile, freely aiming the attacking hand, steering the chassis into traffic, and a shared command that falls back to a stunt when no rival is close.
+- Parameters: Mounted state, relative spacing, input combination, nearest eligible rival, held item and interception context.
+- Evidence: [Level 1 Alaska](../games/m-r/road-rash-ii.md), RR-003 and RR-004.
+- Novelty: first isolated for `GAME-0907`. See [Taxonomy Change 645](../../research/taxonomy-changes/TAXONOMY_CHANGE_645.md). No external novelty claim.
+
+## ACT-1066 — Request a choice between distinct evasions during an incoming attack
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A dedicated defensive input during an eligible opposing attack opens a choice of retreats and crossovers. The player selects one displacement or cancels, and each selected response resolves relative to the opponent.
+- Includes: In Princess Crown the Saturn B input can open the choice. Choose Back Step to give ground or Side Step to pass the opponent.
+- Excludes: A free dodge with the direction chosen before a threat, passively lifting a shield, or two unprompted moves with no shared response selection.
+- Parameters: Incoming attack phase, defensive input, current Power, offered displacement, cancel and facing.
+- Evidence: [Kwein practice duel](../games/m-r/princess-crown.md), PC-005.
+- Novelty: first isolated for `GAME-0906`. See [Taxonomy Change 644](../../research/taxonomy-changes/TAXONOMY_CHANGE_644.md). No external novelty claim.
+
+## ACT-1065 — Set the fuel allocation for one selected maneuver before launch
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose how many available fuel units to assign to the currently selected maneuver. The amount sets the planned energy and remains editable until the launch commitment.
+- Includes: Adjust Fuel with the arrows beside Portal Two’s engine and check the resulting Energy before starting the maneuver.
+- Excludes: Only loading a tank, paying a route’s fixed fare, spending more fuel after launch and choosing the destination itself.
+- Parameters: Selected route, available fuel, assigned amount, energy preview and launch commitment.
+- Evidence: [Construction tutorial, Portal Two to Water](../games/s-z/the-banished-vault.md), BV-002 and BV-003.
+- Novelty: first isolated for `GAME-0905`. See [Taxonomy Change 643](../../research/taxonomy-changes/TAXONOMY_CHANGE_643.md). No external novelty claim.
+
+## ACT-1064 — Trigger diagonal propulsion from a separately primed body
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With an independently prepared body charge, press the propulsion control to launch the current avatar diagonally upward in the chosen travel direction.
+- Includes: After building the Sparkling state, trigger Volteccer toward the city landing deck.
+- Excludes: Releasing the same held input that charged the move, an ordinary jump from an uncharged state, and being launched solely by a terrain fixture.
+- Parameters: Body charge, launch input, chosen horizontal direction, starting position and diagonal launch.
+- Evidence: [Raised walkway](../games/m-r/pulseman.md), PUL-003 and PUL-005.
+- Novelty: first isolated for `GAME-0902`. See [Taxonomy Change 640](../../research/taxonomy-changes/TAXONOMY_CHANGE_640.md). No external novelty claim.
+
+## ACT-1063 — Bind the current caster to an addressed piece of scenery
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select eligible scenery and commit a connection from the current caster as a separate command, leaving that actor in control and opening a later use of the connected object.
+- Includes: Use Interfuse to link the tutorial mystic with a nearby bookshelf and gain a subsequent choice to use the object.
+- Excludes: An attack that resolves together with acquiring the target, transferring control to a possessed body, and retrieving or carrying the scenery.
+- Parameters: Caster, addressed object, bind command, link identity, persisting caster control and separate follow-up action.
+- Evidence: [Lookout tutorial](../games/s-z/wildermyth-console-edition.md), WIL-002 to WIL-004.
+- Novelty: first isolated for `GAME-0901`. See [Taxonomy Change 639](../../research/taxonomy-changes/TAXONOMY_CHANGE_639.md). No external novelty claim.
+
+## ACT-1062 — Inspect an already opened shell to read its contents
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Address a previously opened container at close range and issue a separate inspection input to expose its local contents without repeating the opening action.
+- Includes: After fracturing a capsule in Zillion, approach its shell and press Up to read the command glyph.
+- Excludes: The shot or impact that opens the container, a passive reveal on pickup, and a held search that reads by completing progress over time.
+- Parameters: Opened shell, character proximity, local facing or address, inspection input and contents revealed.
+- Evidence: [Lower-left passage](../games/s-z/zillion.md), ZIL-002.
+- Novelty: first isolated for `GAME-0900`. See [Taxonomy Change 638](../../research/taxonomy-changes/TAXONOMY_CHANGE_638.md). No external novelty claim.
+
+## ACT-1061 — Select and submit an unordered group of learned symbols
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At an addressed interface, choose the required number of learned symbols from a displayed palette in any order and confirm the assembled group with a separate submission command.
+- Includes: Select the four revealed capsule glyphs and activate the submission control at a local Zillion computer.
+- Excludes: Entering a credential whose slots have mandatory positions, authoring a repeatable instruction tape, and carrying or consuming a unique object key.
+- Parameters: Addressed interface, palette, group size, pending buffer, delete action and explicit confirmation.
+- Evidence: [Lower-left passage](../games/s-z/zillion.md), ZIL-003 and ZIL-004.
+- Novelty: first isolated for `GAME-0900`. See [Taxonomy Change 638](../../research/taxonomy-changes/TAXONOMY_CHANGE_638.md). No external novelty claim.
+
+## ACT-1060 — Position and place a special room footprint in a layout draft
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose an available special room plan, position its fixed footprint at a legal attachment to the existing interior and confirm it as a new room in an editable layout.
+- Includes: Position and place the Bell Tower off the existing Day 2 room graph in Deck of Haunts.
+- Excludes: Buying a room upgrade which replaces the role of a footprint already occupied, laying an ordinary expansion tile, or painting an institutional zone on existing floor.
+- Parameters: Plan availability, anchor, footprint, attachment, preview and placement command.
+- Evidence: [Day 2 and Night 2](../games/a-f/deck-of-haunts.md), DOH-002 and DOH-003.
+- Novelty: first isolated for `GAME-0899`. See [Taxonomy Change 637](../../research/taxonomy-changes/TAXONOMY_CHANGE_637.md). No external novelty claim.
+
+## ACT-1059 — Request a speed change to alter relative boss position
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a live mounted flight encounter, the player commands a bounded acceleration or deceleration that can gain or give up a position relative to the same moving adversary. The command moves the controlled body along its encounter path independently of selecting the attack view.
+- Includes: Use a ready Glide speed action with Base or Glide Wing to advance beside Vermana or fall back along its hull.
+- Excludes: Rotating only the viewing sector, selecting an orbital quadrant directly, choosing a new route branch or driving freely along every axis.
+- Parameters: Allowed speed direction, active body, current boss-relative position, finite opportunity, resulting position and separate view command.
+- Evidence: [Vermana flight](../games/m-r/panzer-dragoon-orta.md), PDO-004, PDO-005.
+- Novelty: first isolated for `GAME-0898`. See [Taxonomy Change 636](../../research/taxonomy-changes/TAXONOMY_CHANGE_636.md). No external novelty claim.
+
+## ACT-1058 — Cycle retained flight forms during a live encounter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A discrete command cycles the controlled flying body to the next declared form while the encounter continues. Each form remains available for reselection and changes later movement and attack options.
+- Includes: Use Y to cycle Base Wing, Heavy Wing and Glide Wing in Panzer Dragoon Orta.
+- Excludes: Changing an equipped gun while the body and movement verbs stay the same, one-way evolution, selecting a permanent character class or activating a timed super attack.
+- Parameters: Controlled body, form order, issued command, current form, matched movement options and attacks.
+- Evidence: [Vermana flight](../games/m-r/panzer-dragoon-orta.md), PDO-002, PDO-005.
+- Novelty: first isolated for `GAME-0898`. See [Taxonomy Change 636](../../research/taxonomy-changes/TAXONOMY_CHANGE_636.md). No external novelty claim.
+
+## ACT-1057 — Stage the current actor with a recruited portrait card
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select a recruited character’s portrait card and place that character in the current scene as the actor for subsequent authored interactions. The choice sets who acts without directing their motion or assigning another character’s abilities.
+- Includes: Selecting Granny at the cottage before using the broom, after a different character has used the rope.
+- Excludes: Direct free movement of a switched avatar, a passive follower summoned to combat, early recruitment of a new companion or playing a card to attach a persistent terrain tile.
+- Parameters: Recruited roster, portrait card, active character, scene, subsequent interaction and retained shared objects.
+- Evidence: [Granny’s cottage](../games/m-r/pilgrims.md), PLG-001, PLG-002, PLG-004.
+- Novelty: first isolated for `GAME-0897`. See [Taxonomy Change 635](../../research/taxonomy-changes/TAXONOMY_CHANGE_635.md). No external novelty claim.
+
+## ACT-1056 — Cycle preset weapons directly during live control
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One discrete selection input advances to the next preset weapon without interrupting live control with a selector. The other slots remain available, and the next ordinary shot uses only the newly selected weapon.
+- Includes: Red’s L-button cycle through Force, Fire and Chaser in the Pinky Roader encounter.
+- Excludes: Cycling vehicle weapons, selecting within a blocking overlay, creating or picking up another weapon, or cycling to a simultaneous combination of retained components.
+- Parameters: Ordered preset slots, active slot, selection input, encounter state and subsequent shot.
+- Evidence: [Pinky Roader encounter](../games/g-l/gunstar-super-heroes.md), GSH-003, GSH-004.
+- Novelty: first isolated for `GAME-0896`. See [Taxonomy Change 634](../../research/taxonomy-changes/TAXONOMY_CHANGE_634.md). No external novelty claim.
+
+## ACT-1055 — Place a personal bearing marker by aiming at the visible world
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: From the avatar's current viewpoint, the player aims a navigation tool toward a visible place and explicitly sets a world-space marker. The marker preserves a bearing for later manual travel without drawing or following a solved route.
+- Includes: At Sizo's overlook, aim the Navigator toward an indicated landmark and place a pin before choosing how to approach it from below.
+- Excludes: Placing a waypoint by selecting coordinates on a map, following a quest-supplied marker alone, plotting a road route and ordering an agent to move.
+- Parameters: Viewpoint, navigation tool, visible target, marker placement, subsequent bearing and player-directed travel.
+- Evidence: [Power Supply approach](../games/s-z/sable.md), SBL-002.
+- Novelty: first isolated for `GAME-0895`. See [Taxonomy Change 633](../../research/taxonomy-changes/TAXONOMY_CHANGE_633.md). No external novelty claim.
+
+## ACT-1054 — Move into a surface to start a stamina-bounded climb
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player directs their avatar into reachable compatible surface geometry. Contact with the continued directional action enters an attached climbing state, and directional input steers progress while usable stamina remains. No separate continuously held grip control is required.
+- Includes: On the Power Supply approach, move into a low wall or rock face, steer up to the next shelf, and resume ordinary movement after topping out.
+- Excludes: Holding a separate stamina-priced grab control, selecting independent hand contacts, unlimited automatic climbing, and moving along a prescribed ladder animation.
+- Parameters: Avatar direction, surface reach and eligibility, contact, attached steering, usable stamina and top-out.
+- Evidence: [Power Supply approach](../games/s-z/sable.md), SBL-003.
+- Novelty: first isolated for `GAME-0895`. See [Taxonomy Change 633](../../research/taxonomy-changes/TAXONOMY_CHANGE_633.md). No external novelty claim.
+
+## ACT-1053 — Commit a shorter timed driving target before launch
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During a timed driving event's setup the player can reduce the offered completion allowance and commit the tighter target by starting the event.
+- Includes: Reduce the first Chapter 1 Timed Run from the offered 1:31 to 1:16 and take that allowance to the start.
+- Excludes: Selecting a preset difficulty or medal tier, choosing a quicker line in an already active run, changing the recorded time after the finish, and giving a rival a head start without setting a completion allowance.
+- Parameters: Offered duration, chosen target, eligible step adjustment and launch commitment.
+- Evidence: [The first Chapter 1 Timed Run](../games/m-r/metropolis-street-racer.md), MSR-002.
+- Novelty: first isolated for `GAME-0892`. See [Taxonomy Change 630](../../research/taxonomy-changes/TAXONOMY_CHANGE_630.md). No external novelty claim.
+
+## ACT-1052 — Bind a result field to a request and send the prepared reply
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Activate the current evidence request, select a value directly in its open source tool and send the resulting dialogue reply with a separate command.
+- Includes: Select the Bar name task, choose the CarDB Owner value and send its prepared statement to Agent Pendell.
+- Excludes: Typing an answer from memory, storing a token in a reusable word bank, merely viewing a database row or issuing a verdict on the case.
+- Parameters: Current request, source control, selected field, prepared reply and send command.
+- Evidence: [The first Bar name handoff](../games/s-z/the-operator.md), TOP-004, TOP-005.
+- Novelty: first isolated for `GAME-0891`. See [Taxonomy Change 629](../../research/taxonomy-changes/TAXONOMY_CHANGE_629.md). No external novelty claim.
+
+## ACT-1051 — Tear a bitten flap by sustaining a directional pull
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the controlled creature’s bite is attached to one eligible flap, hold the designated directional control until that flap is torn away and taken.
+- Includes: Hold the Control Stick downward after the ordinary Tirejack bite in Paw Dunes.
+- Excludes: The initial pounce or bite, instant ordinary eating, grabbing and relocating a block, and quick standing-prey harvest.
+- Parameters: Attached bite, flap, pull direction, hold and detachment.
+- Evidence: [First Colormeat hunt](../games/a-f/cubivore-survival-of-the-fittest.md), CUB-003.
+- Novelty: first isolated for `GAME-0890`. See [Taxonomy Change 628](../../research/taxonomy-changes/TAXONOMY_CHANGE_628.md). No external novelty claim.
+
 ## ACT-1050 — Call a preset cohort to follow, then release it to autonomous work
 
 - Lifecycle: `Active`
@@ -17645,3 +18022,963 @@
 - Parameters: launcher, occupancy, input instant and authored destination.
 - Evidence: [Donkey Kong Country Returns decomposition](../games/a-f/donkey-kong-country-returns.md), original USA Wii booklet pp. 9–22 and contemporary written first-stage routes and play testimony; retention limits are attributed separately there. No native execution.
 - Novelty: first isolated for `GAME-0495`; boundary counterexamples are reviewed in [`TAXONOMY_CHANGE_232`](../../research/taxonomy-changes/TAXONOMY_CHANGE_232.md). No external novelty claim.
+
+## ACT-1080 — Commit a targeted Wielder spell during a friendly troop turn
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: During an allied troop's active turn, choose a currently
+  affordable spell through the separate Wielder controls and commit its
+  eligible target. The accepted spell does not use up the active troop's
+  ordinary battlefield command.
+- Includes: Cast Clouded Vision on one ranged Rebel Militia stack while
+  the selected Footmen can still act in the Gold Mine fight.
+- Excludes: Spending the troop's ordinary action to use its own move,
+  attack or ability, playing a spell card from a hand, an automatic
+  status trigger, or merely inspecting a spell.
+- Parameters: Active allied troop, Wielder, spell cost, target class,
+  target, committed effect and remaining troop command.
+- Evidence: [Gold Mine deployment through Victory](../games/s-z/songs-of-conquest.md),
+  SOC-004–SOC-005.
+- Novelty: first isolated for `GAME-0920` in
+  [Taxonomy Change 657](../../research/taxonomy-changes/TAXONOMY_CHANGE_657.md).
+
+## ACT-1081 — Speak through a closed barrier without opening it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When an eligible visitor is on the other side of a closed
+  barrier, address the dialogue interaction through the barrier.
+  The exchange resolves with the barrier still shut.
+- Includes: Answer the conductor from inside Compartment 1 with
+  the speech cursor over the door.
+- Excludes: Opening a door to initiate conversation, inspecting a
+  visitor through a shutter, or speaking to a person in open reach.
+- Parameters: Visitor presence, targeted barrier, speech affordance, access state and response.
+- Evidence: [First appointment](../games/s-z/the-last-express.md),
+  TLE-003.
+- Novelty: first isolated for `GAME-0923` in
+  [Taxonomy Change 660](../../research/taxonomy-changes/TAXONOMY_CHANGE_660.md).
+
+## ACT-1082 — Send a remembered suit through a held wiping motion
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select the motion corresponding to a rememberable suit,
+  trace it while holding the cloth, then release to send the
+  resulting signal to a partner.
+- Includes: Use the learned wiping motion for the opponent's most
+  frequent suit in The Bottle of Cahors.
+- Excludes: Cleaning a surface as the task itself, selecting a suit from
+  a menu, guessing a hidden card or sending a rank or count.
+- Parameters: Suit, covered motion, mapping, held input, release and recipient.
+- Evidence: [The Bottle of Cahors](../games/a-f/card-shark.md), CS-003.
+- Novelty: first isolated for `GAME-0924` in
+  [Taxonomy Change 661](../../research/taxonomy-changes/TAXONOMY_CHANGE_661.md).
+
+## ACT-1083 — Choose the next parallel path by walking across a connector
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At a connector between two independently traversable lanes, direct the
+  avatar onto either lane before moving through the next local check.
+- Includes: Use the crosspieces in the first section of Wendell's Dream to change
+  which wooden path Alundra enters next.
+- Excludes: Selecting a category-labelled encounter node, entering directions without
+  moving, switching tracks during an aerial move or placing route pieces.
+- Parameters: Connector, current lane, next lane and local check.
+- Evidence: [Wendell's Dream bridge crossing](../games/a-f/alundra.md),
+  AL-002–AL-004.
+- Novelty: first isolated for `GAME-0925` in
+  [Taxonomy Change 662](../../research/taxonomy-changes/TAXONOMY_CHANGE_662.md).
+
+## ACT-1084 — Echo an ordered phrase with single buttons and simultaneous pairs
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Answer a demonstrated phrase with the mapped controls in group order.
+  At a paired position, actuate both controls together as one response group.
+- Includes: Echo the ordered single notes and paired cues in the Dancing with Tromms
+  guitar exchange.
+- Excludes: Only one control per position, an approaching obstacle that demands a
+  timed manoeuvre, free-form playing or two separate successive notes.
+- Parameters: Cue position, button vocabulary, group size, control mapping and co-activation.
+- Evidence: [Dancing with Tromms](../games/s-z/the-artful-escape.md), AE-002–AE-004.
+- Novelty: first isolated for `GAME-0926` in
+  [Taxonomy Change 663](../../research/taxonomy-changes/TAXONOMY_CHANGE_663.md).
+
+## ACT-1085 — Command the active troop to fire toward a pointed world position
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Aim the pointer at a field position and use the separate fire input
+  to make the active trooper or troop shoot toward that point.
+- Includes: Right-click at the crosshair's location while the intact opening
+  Cannon Fodder troop is active.
+- Excludes: Clicking to set a movement destination, selecting an enemy actor
+  for autonomous pursuit, selecting a fire stance or shooting
+  from a single directly steered avatar.
+- Parameters: Active troop, pointed position, separate fire input and firing origin.
+- Evidence: [The Sensible Initiation](../games/a-f/cannon-fodder.md),
+  CF-002–CF-005.
+- Novelty: first isolated for `GAME-0927` in
+  [Taxonomy Change 664](../../research/taxonomy-changes/TAXONOMY_CHANGE_664.md).
+
+## ACT-1086 — Commit a bite using the controlled creature’s jaws
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Face a reachable living target and press the bite command so the
+  controlled creature attacks with its currently active jaws.
+- Includes: Use Y to bite an ordinary jellyfish before and after replacing
+  the fish’s jaws in the Ocean of Origin.
+- Excludes: A carried weapon strike, continuous contact damage without a bite
+  command, attachment to already defeated prey, or swallowing its food.
+- Parameters: Creature, jaw, facing, reachable live target, input and hit acceptance.
+- Evidence: [The first jaw evolution](../games/a-f/evo-search-for-eden.md),
+  EVO-002–EVO-004.
+- Novelty: first isolated for `GAME-0929` in
+  [Taxonomy Change 666](../../research/taxonomy-changes/TAXONOMY_CHANGE_666.md).
+
+## ACT-1087 — Explicitly swallow reachable loose food
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Commit an eating input while an eligible loose food object is in
+  mouth reach. The creature takes it directly from the scene.
+- Includes: Use X to swallow the food left by a defeated jellyfish.
+- Excludes: Feeding on contact without an input, eating from carried stock,
+  using a food dispenser, or holding a living target in the mouth.
+- Parameters: Food position and eligibility, mouth reach, input and removal.
+- Evidence: [The first jaw evolution](../games/a-f/evo-search-for-eden.md),
+  EVO-002–EVO-004.
+- Novelty: first isolated for `GAME-0929` in
+  [Taxonomy Change 666](../../research/taxonomy-changes/TAXONOMY_CHANGE_666.md).
+
+## ACT-1088 — Press the same shutter at each expected rhythmic exposure
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use one discrete camera shutter input per expected exposure in an
+  authored rhythmic passage, reusing that input at each distinct
+  response instant in a cluster.
+- Includes: Use the same shutter for an ordinary single shot and for the
+  three fast shots of a Flipper Snapper cluster.
+- Excludes: Choosing a separately aimed subject, holding the shutter down for
+  several exposures, or merely pressing once at the end of every group.
+- Parameters: Shutter, input, number of opportunities in cue, due times and ordering.
+- Evidence: [Flipper Snapper](../games/a-f/bits-and-bops.md),
+  BB-002–BB-004.
+- Novelty: first isolated for `GAME-0930` in
+  [Taxonomy Change 667](../../research/taxonomy-changes/TAXONOMY_CHANGE_667.md).
+
+## ACT-1089 — Order a separate companion to intervene or return
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Issue a contextual intervention or recall command to an autonomous
+  companion while retaining direct control of a different body.
+- Includes: Send Hewie to attack the pursuing Debilitas while moving Fiona,
+  then call him off and back to Fiona.
+- Excludes: Transferring direct control to the companion, picking a world
+  destination for a selected unit, or a completely unsolicited rescue.
+- Parameters: Companion, player body, current context, intervention target and recall command.
+- Evidence: [The Sitting Room pursuit](../games/g-l/haunting-ground.md),
+  HG-002–HG-005.
+- Novelty: first isolated for `GAME-0931` in
+  [Taxonomy Change 668](../../research/taxonomy-changes/TAXONOMY_CHANGE_668.md).
+
+## ACT-1090 — Bend the chosen skill’s trajectory before committing it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: On the active actor’s turn, adjust the trajectory of a selected
+  curving skill within its aiming control, then commit the chosen line.
+- Includes: Bend Kina’s Holy path toward the Gold Fruit and Money-Money Tree
+  before committing the spell.
+- Excludes: Selecting a target without steering the trajectory, changing a
+  projectile in flight or adjusting a different actor’s command.
+- Parameters: Actor, skill, allowed curve, aiming input and commitment.
+- Evidence: [The Money-Money Tree cast](../games/a-f/fantasian.md),
+  FA-002–FA-005.
+- Novelty: first isolated for `GAME-0932` in
+  [Taxonomy Change 669](../../research/taxonomy-changes/TAXONOMY_CHANGE_669.md).
+
+## ACT-1091 — Toggle companion placement or aim with a fire-conditioned input
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Press one companion-control button to toggle either retention of the
+  support pair’s current offsets or retention of its firing direction.
+  The held or released state of the ordinary fire button routes the press.
+- Includes: In Wall Town, press I with II released to fix or free the stars’
+  placement, or press I with II held to fix or free their firing direction.
+- Excludes: Locking a hostile as a homing target, switching the player’s active
+  weapon, or fixing the player’s body in place to aim.
+- Parameters: Companion control, held fire, selected lock, current value and toggle.
+- Evidence: [Wall Town star controls](../games/m-r/magical-chase.md),
+  MC-002–MC-005.
+- Novelty: first isolated for `GAME-0935` in
+  [Taxonomy Change 672](../../research/taxonomy-changes/TAXONOMY_CHANGE_672.md).
+
+## ACT-1092 — Choose an equipped attack by its touch gesture and eligible surface
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While more than one attack is equipped, the player selects a ready attack by tracing the current gesture on its eligible screen surface. The shape and addressed surface distinguish the requested attacks without a separate weapon-selection input.
+- Includes: Drag from open pavement to draw a fire trail, or stroke through a visible enemy to request a slash. Both corresponding pins are equipped.
+- Excludes: A fixed slash with no alternate gesture-defined power, tapping a weapon button first, aiming a pending shot by drag, or tracing one gesture to equip a power.
+- Parameters: Equipped attack set, readiness, gesture class, addressed surface and resulting request.
+- Evidence: [One Noise battle on two screens](../games/s-z/the-world-ends-with-you.md),
+  TWEWY-002–TWEWY-006.
+- Novelty: first isolated for `GAME-0941` in
+  [Taxonomy Change 677](../../research/taxonomy-changes/TAXONOMY_CHANGE_677.md).
+
+## ACT-1093 — Follow displayed directions along an attack branch to a finisher
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose the opening combat side with a directional input. Read the displayed continuation choices and enter matching directions to advance the current attack branch to its terminal strike.
+- Includes: Start Shiki’s attack toward a Noise and enter the directions of a route visible on the upper-screen combo chart.
+- Excludes: Automatic partner control, a single-direction strike, an unprompted memorised move string, or matching a separate card set for a special attack.
+- Parameters: Combat side, visible branch, admissible follow-ups, current step and terminal strike.
+- Evidence: [One Noise battle on two screens](../games/s-z/the-world-ends-with-you.md),
+  TWEWY-002–TWEWY-006.
+- Novelty: first isolated for `GAME-0941` in
+  [Taxonomy Change 677](../../research/taxonomy-changes/TAXONOMY_CHANGE_677.md).
+
+## ACT-1094 — Listen at an authored site to learn a clue from other speakers
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Move the controlled character into a designated listening position outside an exchange between other actors. Complete the listening interaction there to register information usable in a later decision.
+- Includes: Lean against the cracked wall above the closed flower shop and listen to Flora and Rosa to learn where to look for the garden key.
+- Excludes: Initiating one’s own interview, automatically reading a subtitle anywhere, a sound that gives no operational clue, or taking the item discussed.
+- Parameters: Listening site, spatial contact, current speakers, eligible scene, completed exchange and registered clue.
+- Evidence: [A night clue for the next morning](../games/g-l/kulebra-and-the-souls-of-limbo.md),
+  KSL-002–KSL-006.
+- Novelty: first isolated for `GAME-0942` in
+  [Taxonomy Change 678](../../research/taxonomy-changes/TAXONOMY_CHANGE_678.md).
+
+## ACT-1095 — Choose one of two vertical gravity directions with a directional chord
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player combines the gravity control with one of two opposed vertical directions to set the corresponding direction of fall. The plain control remains an ordinary jump and the gravity choice can be committed while airborne.
+- Includes: On the original North American NES release, press Up and A to fall toward the ceiling, or Down and A to fall toward the floor again.
+- Excludes: A jump by itself, selecting a visible surface normal, continuous free aiming, a fixed forced gravity switch, or using a reverse chord to claim a supported landing immediately.
+- Parameters: Current gravity, opposed direction inputs, shared command button, airborne state and requested fall direction.
+- Evidence: [Cross the Stage 1 spikes by landing on the ceiling](../games/m-r/metal-storm.md),
+  MS-002–MS-005.
+- Novelty: first isolated for `GAME-0943` in
+  [Taxonomy Change 679](../../research/taxonomy-changes/TAXONOMY_CHANGE_679.md).
+
+## ACT-1096 — Choose stocking quantities by category instead of individual title
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player adjusts the quantity to take from each available category into a shared display before service. The allocation sets the category mix while individual titles are supplied by the game.
+- Includes: Set how many copies from the available genres go on the one fitted shelf for the coming day.
+- Excludes: Selecting individually named goods from a wholesale catalogue, restocking an unbounded area, or recommending one book already on display.
+- Parameters: Available category stock, per-category placed quantity, shared display capacity and generated assortment.
+- Evidence: [Recommend one book from the remaining stock](../games/s-z/tiny-bookshop.md),
+  TB-002–TB-004.
+- Novelty: first isolated for `GAME-0944` in
+  [Taxonomy Change 680](../../research/taxonomy-changes/TAXONOMY_CHANGE_680.md).
+
+## ACT-1097 — Recommend one stocked title to the reader making an active request
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player selects one individually identified title from the current sale stock and submits it as a recommendation to the reader who asked. An offer is distinct from previewing the title and remains subject to the reader’s response.
+- Includes: Read an open request, inspect current books and offer one named book from the shelf to that reader.
+- Excludes: Restocking a genre, transferring an exact requested owned item outright, an automatic purchase or a dialogue reply without a proposed stock item.
+- Parameters: Addressed reader, active request, live stock, selected title and commitment to the offer.
+- Evidence: [Recommend one book from the remaining stock](../games/s-z/tiny-bookshop.md),
+  TB-002–TB-004.
+- Novelty: first isolated for `GAME-0944` in
+  [Taxonomy Change 680](../../research/taxonomy-changes/TAXONOMY_CHANGE_680.md).
+
+## ACT-1098 — Choose a deployment template that assigns troop command and guard roles
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Before the round, choose one available deployment pattern for the selected general’s company. That pattern splits the company into defined cohorts and determines which soldiers follow live orders and which remain assigned to protection.
+- Includes: Select the basic offensive formation, with nominal seven-to-three allocation between the commanded front and protecting rear groups.
+- Excludes: Free placement of individual troops, visually repositioning a single undivided group, applying a stance to a selected squad or issuing an order during live combat.
+- Parameters: Selected company, template, initial geometry, subgroup allocation and declared rear assignment.
+- Evidence: [Send the front group and read the round result](../games/a-f/dragon-force.md),
+  DF-002–DF-006.
+- Novelty: first isolated for `GAME-0945` in
+  [Taxonomy Change 681](../../research/taxonomy-changes/TAXONOMY_CHANGE_681.md).
+
+## ACT-1099 — Issue an advance to a formation’s command group while its guard stays assigned
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Commit an available approach command to the implicitly addressed group defined by the current formation. The selected front cohort moves toward the rival general while the separate guard retains its standing assignment.
+- Includes: Use Advance with the basic offensive template. The front contingent advances and the protective contingent keeps guarding its general.
+- Excludes: Selecting a new group with a cursor, moving the commander directly, specifying target positions for every soldier or replacing the opening formation.
+- Parameters: Current formation, implicitly addressed group, command, rival general and retained rear assignment.
+- Evidence: [Send the front group and read the round result](../games/a-f/dragon-force.md),
+  DF-002–DF-006.
+- Novelty: first isolated for `GAME-0945` in
+  [Taxonomy Change 681](../../research/taxonomy-changes/TAXONOMY_CHANGE_681.md).
+
+## ACT-1100 — Select a learned animal fold that changes available actions
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After learning a distinct body form, the player can reselect that form for the same avatar. The form remains active and changes the available movement and interaction actions until the player changes form again.
+- Includes: Fold into the learned armadillo body to make its roll available. Return to Hiro’s ordinary form to use the fan again.
+- Excludes: Switching between separate avatars, a cosmetic fold, one-way evolution, changing flight wings in a fixed cycle or a brief pose that leaves the same actions available.
+- Parameters: Learned form, form selection, current body, movement and available interaction actions.
+- Evidence: [Free the ramp with an armadillo roll](../games/g-l/hirogami.md),
+  HIRO-002–HIRO-004.
+- Novelty: first isolated for `GAME-0946` in
+  [Taxonomy Change 682](../../research/taxonomy-changes/TAXONOMY_CHANGE_682.md).
+
+## ACT-1101 — Initiate and direct an active roll in the selected body form
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player deliberately starts a ground-travelling roll in a compatible body and directs the rolling path toward an intended contact or exit. Selecting the form alone does not move the body along that path.
+- Includes: In armadillo form, roll along the approach into the wooden prop at Rolling Reckoning’s first supported ramp.
+- Excludes: Stationary spin charge and release, an automatic roll during transformation, ordinary running or a short unfocused dodge.
+- Parameters: Compatible body, deliberate start, active roll, heading and intended contact.
+- Evidence: [Free the ramp with an armadillo roll](../games/g-l/hirogami.md),
+  HIRO-002–HIRO-004.
+- Novelty: first isolated for `GAME-0946` in
+  [Taxonomy Change 682](../../research/taxonomy-changes/TAXONOMY_CHANGE_682.md).
+
+## ACT-1102 — Select a club and independently set an ordinary shot’s intended ball contact
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player chooses one reusable club and separately moves a pre-swing cursor to the intended point of contact on the same ball. The club and contact remain selected when the player proceeds to aim and time the shot.
+- Includes: Select a club in CLUB, then use FACE to choose a centred or offset contact before entering the shot screen.
+- Excludes: A different projectile class, moving the ball’s lie, a second timed accuracy stop or choosing a powered move.
+- Parameters: Selected club, retained ball, contact cursor, current lie and pre-swing state.
+- Evidence: [Prepare ordinary shots and settle one hole](../games/a-f/battle-golfer-yui.md),
+  BGY-002–BGY-006.
+- Novelty: first isolated for `GAME-0947` in
+  [Taxonomy Change 683](../../research/taxonomy-changes/TAXONOMY_CHANGE_683.md).
+
+## ACT-1103 — Commit an ordinary full swing with one timed power stop
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After setting the bearing of a non-putting club shot, the player starts a moving power meter and chooses one timed stop that commits the swing. There is no separate timed impact stop in this input sequence.
+- Includes: At the ordinary shot screen, set aim, press A or C once to show the power meter, and press A or C again at the intended meter position.
+- Excludes: Separate power and impact stops, a putting-only pace meter, selecting the static contact point, or keeping the power button held as a strength input.
+- Parameters: Non-putting shot, accepted bearing, activated gauge, singular timed stop and committed full swing.
+- Evidence: [Prepare ordinary shots and settle one hole](../games/a-f/battle-golfer-yui.md),
+  BGY-002–BGY-006.
+- Novelty: first isolated for `GAME-0947` in
+  [Taxonomy Change 683](../../research/taxonomy-changes/TAXONOMY_CHANGE_683.md).
+
+## ACT-1104 — Release primary fire to charge and re-press to commit a strong shot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player lets go of the primary fire control and keeps it released long enough to build charge while steering. Once charged the player can stay off the button for aura contact or re-press and hold the same input for strong fire.
+- Includes: Let A up before the street-car group. Either approach with the ready aura or press and hold A again for the stronger shot.
+- Excludes: Holding to build a projectile on the release edge, firing by a second weapon control or using a separate bomb.
+- Parameters: Primary fire button, released interval, steering, ready aura, re-press and held strong fire.
+- Evidence: [First Manhattan City street cars](../games/a-f/armed-police-batrider.md),
+  APB-002–APB-005.
+- Novelty: first isolated as a local boundary for `GAME-0949`.
+  See [Taxonomy Change 685](../../research/taxonomy-changes/TAXONOMY_CHANGE_685.md).
+
+## ACT-1105 — Assign a discovered clue to a specimen research slot
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select one previously discovered clue and place it in an evidence slot of a particular specimen’s record before any automatic validation of the complete set.
+- Includes: Open the Windmill Wort page and choose the found postcard for an empty clue slot.
+- Excludes: Picking up a clue, submitting a full answer at once, using the clue as a physical object, or setting the environmental control.
+- Parameters: Found clue identity, specimen record, slot capacity, current assignments and completed-set validation.
+- Evidence: [Windmill Wort preparation and bloom](../games/a-f/botany-manor.md),
+  BTM-002–BTM-005.
+- Novelty: first isolated as a local boundary for `GAME-0950`.
+  See [Taxonomy Change 686](../../research/taxonomy-changes/TAXONOMY_CHANGE_686.md).
+
+## ACT-1106 — Aim and release an addressed Independent card deployment
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Hold the button corresponding to a playable Independent card, aim its entry point with directional input and release to place the creature there for autonomous action.
+- Includes: Aim and release the Man Trap card from its current hand slot before moving Katia away.
+- Excludes: Issuing a series of creature commands, using a Weapon card for one directed attack, or activating a fixed equipped summon with no chosen landing point.
+- Parameters: Card identity, slot binding, held input, placement domain, release and spawned body.
+- Evidence: [Alanjeh Castle's opening battle](../games/g-l/lost-kingdoms.md),
+  LK-002–LK-006.
+- Novelty: first isolated as a local boundary for `GAME-0951`.
+  See [Taxonomy Change 687](../../research/taxonomy-changes/TAXONOMY_CHANGE_687.md).
+
+## ACT-1107 — Discard an addressed live card until the end of the fight
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Hold the discard modifier while pressing an occupied hand button to remove that card without activating its effect. The designated discarded card returns to the deck at the end of the fight.
+- Includes: Use R and the face button for an unwanted starting card to open its hand slot during battle.
+- Excludes: Spending a card on a different attack, discarding permanently, or changing the deck before entering combat.
+- Parameters: Discard modifier, hand slot, card identity, current battle and its return boundary.
+- Evidence: [Alanjeh Castle's opening battle](../games/g-l/lost-kingdoms.md),
+  LK-002–LK-006.
+- Novelty: first isolated as a local boundary for `GAME-0951`.
+  See [Taxonomy Change 687](../../research/taxonomy-changes/TAXONOMY_CHANGE_687.md).
+
+## ACT-1108 — Translate a tracked instrument slide while bracing the horn
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Brace the virtual instrument near the face with one hand and grip and translate the slide toward or away from the body with the other tracked hand.
+- Includes: Draw the slide toward the body to line up with a higher Warm-Up cue.
+- Excludes: Moving a cursor with a mouse, rotating a sector with a stick, playing a fixed fret, or pressing the sound button without a slide input.
+- Parameters: Support grip, moving hand, slide axis, extension and controller pose.
+- Evidence: [Warm-Up's first pitch change](../games/s-z/trombone-champ-unflattened.md),
+  TCU-002–TCU-005.
+- Novelty: first isolated as a local boundary for `GAME-0952`.
+  See [Taxonomy Change 688](../../research/taxonomy-changes/TAXONOMY_CHANGE_688.md).
+
+## ACT-1109 — Gate a played note with a separate hold and release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use an input separate from pitch selection to start one instrumental sound, keep the input held to continue the sound and release it to end the sounded span.
+- Includes: Align the slide, press the trigger when the cue arrives, hold through its bar and let go at the end.
+- Excludes: Moving the pitch marker alone, toggling playback of a prerecorded note or tapping a target with no player-controlled sustain.
+- Parameters: Sound trigger, onset, held time, release and current pitch.
+- Evidence: [Warm-Up's first pitch change](../games/s-z/trombone-champ-unflattened.md),
+  TCU-002–TCU-005.
+- Novelty: first isolated as a local boundary for `GAME-0952`.
+  See [Taxonomy Change 688](../../research/taxonomy-changes/TAXONOMY_CHANGE_688.md).
+
+## ACT-1110 — Route an existing project into an addressed operation room
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Drag the persistent project icon into a named room to request that room’s operation on the same project. The selected destination determines the requested stage or preview.
+- Includes: Place the first script into Begin Casting, later move its rehearsed icon into Shoot It and use Movie Player with the finished film.
+- Excludes: Queuing a newly produced unit, relocating a physical actor, editing the script’s contents, or changing the film’s state solely by waiting.
+- Parameters: Project identity, current stage, addressed room, accepted drop, readiness and operation.
+- Evidence: [The first tutorial shoot](../games/s-z/the-movies.md),
+  TMO-002–TMO-006.
+- Novelty: first isolated as a local boundary for `GAME-0953`.
+  See [Taxonomy Change 689](../../research/taxonomy-changes/TAXONOMY_CHANGE_689.md).
+
+## ACT-1111 — Call a coordinated party strike during a target-specific opening
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Press the context input while the target offers a Link Chance to initiate a group strike on that foe.
+- Includes: Press Circle for the Quakadile Link Chance during solo party combat.
+- Excludes: An ordinary attack, a solo finishing move, an ally rescue or activation of an art using a personal charge gauge.
+- Parameters: Target, currently exposed opportunity, context input and party participants.
+- Evidence: [The Quakadile encounter](../games/g-l/granblue-fantasy-relink.md),
+  GBR-002–GBR-005.
+- Novelty: first isolated as a local boundary for `GAME-0954`.
+  See [Taxonomy Change 690](../../research/taxonomy-changes/TAXONOMY_CHANGE_690.md).
+
+## ACT-1112 — Withdraw and reapply colour with the same local transfer tool
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Aim the avatar’s suction tool at an eligible colour source to take its colour, then expel that carried colour into a reachable compatible object. A coloured block can become the next source.
+- Includes: Take red from the active block and inject it into a transparent block or return it to the stopped block at its new height.
+- Excludes: An inventory dye applied from a menu, swallowing a body to copy its power, sending a projectile at an enemy, or moving the entire platform instead of transferring colour.
+- Parameters: Source, reachable target, carried colour and context input.
+- Evidence: [The red lift puzzle](../games/s-z/sutte-hakkun.md),
+  SH-002–SH-006.
+- Novelty: first isolated as a local boundary for `GAME-0955`.
+  See [Taxonomy Change 691](../../research/taxonomy-changes/TAXONOMY_CHANGE_691.md).
+
+## ACT-1113 — Launch a ready squadron into a legal home deployment hex
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select a ready, docked squadron and commit one eligible cell of the battleship’s deployment region. The squadron enters the field from that cell as the paused simulation advances.
+- Includes: Place the Fighter in an eligible hex near the Excelsior and resume before issuing its field order.
+- Excludes: Placing a prearranged army formation only before the battle, respawning a directly piloted avatar or moving a squadron already on the field.
+- Parameters: Ready squadron, available dock, home deployment region, selected cell and resume.
+- Evidence: [An early ship engagement](../games/a-f/crying-suns.md),
+  CS-002–CS-006.
+- Novelty: first isolated as a local boundary for `GAME-0956`.
+  See [Taxonomy Change 692](../../research/taxonomy-changes/TAXONOMY_CHANGE_692.md).
+
+## ACT-1114 — Capture the controlled body’s movement as a finite reusable path
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Hold a capture command during a bounded segment of the current body’s motion. End capture to retain the travelled path for later application to that same body.
+- Includes: Record Rec rolling right on the training strip, then release capture before climbing to the departure ledge.
+- Excludes: Placing a separate replay actor, authoring discrete commands in a menu, retrieving a spectator playback or restoring earlier simulation state.
+- Parameters: Controlled body, start, finite capture interval, recorded displacement sequence and capture end.
+- Evidence: [The first PLAY gap](../games/m-r/motionrec.md),
+  MREC-002–MREC-004.
+- Novelty: first isolated as a local boundary for `GAME-0958`.
+  See [Taxonomy Change 694](../../research/taxonomy-changes/TAXONOMY_CHANGE_694.md).
+
+## ACT-1115 — Tip the ridden cube into an adjacent vacancy
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With the controlled rider standing on a cubic piece, the player chooses an open orthogonal cell. The piece tips across the shared edge into that vacancy and the rider moves with it, leaving a different face on top.
+- Includes: In Devil Dice Stage 001, ride the die showing one and tip it left into the vacancy so that three becomes its top face.
+- Excludes: Walking across settled dice without moving them, sliding a piece from the floor, rotating an object in place, and throwing a die to sample a random face.
+- Parameters: Rider, supporting piece, chosen cardinal direction, destination vacancy and orientation.
+- Evidence: [Two tips in Stage 001](../games/a-f/devil-dice.md),
+  DDI-002–DDI-005.
+- Novelty: first isolated as a local boundary for `GAME-0961`.
+  See [Taxonomy Change 697](../../research/taxonomy-changes/TAXONOMY_CHANGE_697.md).
+
+## ACT-1116 — Warp from the avatar into an aimed existing host
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player enters a targeting mode from the avatar’s ordinary body, addresses an eligible existing object or creature and confirms occupation. The avatar relocates into that target and takes its direct controls without leaving a parked avatar available at the departure point.
+- Includes: At the Aëmoon beach lesson, pick out a nearby coconut in Soul-Jump mode and take control of that particular coconut.
+- Excludes: Switching among party actors that remain separately present, an unchanged avatar teleport, summoning a new selectable body, and equipping or picking up the target.
+- Parameters: Avatar position, targeting mode, eligible host, aimed identity, transfer and adopted controls.
+- Evidence: [Aëmoon campfire lesson](../games/s-z/tchia.md),
+  TCH-002–TCH-006.
+- Novelty: first isolated as a local boundary for `GAME-0962`.
+  See [Taxonomy Change 698](../../research/taxonomy-changes/TAXONOMY_CHANGE_698.md).
+
+## ACT-1117 — Launch the occupied prop while restoring the avatar at release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: From inside a launchable prop, the player chooses an aim direction and commits a release that simultaneously ends occupation. The prop continues independently on the selected flight path, while the ordinary avatar reappears at the release position.
+- Includes: Aim from inside the lesson coconut and execute Soul-Throw. The coconut flies ahead and Tchia reappears where it was released.
+- Excludes: Throwing an object held by the ordinary avatar, throwing a body part that returns, a passive timeout, and continuing to steer the projectile after release.
+- Parameters: Occupied prop, current position, aim direction, launch, separation and recovered direct control.
+- Evidence: [Aëmoon campfire lesson](../games/s-z/tchia.md),
+  TCH-002–TCH-006.
+- Novelty: first isolated as a local boundary for `GAME-0962`.
+  See [Taxonomy Change 698](../../research/taxonomy-changes/TAXONOMY_CHANGE_698.md).
+
+## ACT-1118 — Buy a unit with a separately priced behaviour order
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Choose a unit type and a compatible behaviour order with independent prices. Commit them together as the production purchase for one unit.
+- Includes: Order INFANTRY for 500 G with AT-101 for 1,500 G from the strategy window, and pay their combined 2,000 G.
+- Excludes: Buying a unit with an inherent fixed role, buying unrelated unit and research orders, or giving a free positional command after deployment.
+- Parameters: unit type, behaviour order, compatibility, unit price, order price, total, available funds and production activation.
+- Evidence: [Abgrund A infantry relay](../games/g-l/herzog-zwei.md),
+  HZ-002–HZ-006.
+- Novelty: first isolated as a local boundary for `GAME-0963`.
+  See [Taxonomy Change 699](../../research/taxonomy-changes/TAXONOMY_CHANGE_699.md).
+
+## ACT-1119 — Choose one extra tile with an earned blackout effect
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the effect earned by a completed word is pending, select one separate still-light tile. The input darkens that tile and uses the effect.
+- Includes: After the first LOK in Fire 1-5, select the unlettered light tile immediately above the centre row to darken it.
+- Excludes: Selecting an additional letter in the triggering word, an unconditional toggle, or a blackout that automatically chooses its target.
+- Parameters: pending effect, eligible light tile, chosen address and exhausted effect.
+- Evidence: [Fire world 1-5](../games/g-l/lok-digital.md),
+  LKD-002–LKD-006.
+- Novelty: first isolated as a local boundary for `GAME-0964`.
+  See [Taxonomy Change 700](../../research/taxonomy-changes/TAXONOMY_CHANGE_700.md).
+
+## ACT-1120 — Choose a preset flattening direction and commit it with a separate toggle
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the world is volumetric, choose one of its discrete projection directions. A separate toggle collapses the route along that direction into a traversable plane and can request a return to the volumetric world after movement.
+- Includes: Choose the side-on orientation in the first Crush tutorial, press L to flatten the depth-separated slabs, and press L again after crossing.
+- Excludes: A freely oriented camera which immediately governs traversal, a quarter-turn between already planar route frames, and placing a captured image to instantiate geometry.
+- Parameters: permitted directions, current view, flatten command, active representation and restore command.
+- Evidence: [First side-on slab crossing](../games/a-f/crush.md),
+  CRH-002–CRH-005.
+- Novelty: first isolated as a local boundary for `GAME-0971`.
+  See [Taxonomy Change 707](../../research/taxonomy-changes/TAXONOMY_CHANGE_707.md).
+
+## ACT-1121 — Stage quantities on two trade lists before committing one bundled exchange
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Edit the desired quantities on both parties’ item lists while the original inventories remain intact. Submit the staged bundle as one exchange, and explicitly accept its stated balance before the transfer.
+- Includes: At Tam’s tent, mark several goods on his side without offering items on the buyer’s side. Invoke Trade and confirm the freshwater payment to receive the selected lots together.
+- Excludes: An immediate one-item buy, a recurring cargo route, separate confirmed transactions per row, giving a gift and a scheduled autonomous collection.
+- Parameters: available rows, parties, requested quantities, staging, current quote, submission and confirmation.
+- Evidence: [First recorded purchase from Tam](../games/a-f/caves-of-qud.md),
+  CQ-002–CQ-005.
+- Novelty: first isolated as a local boundary for `GAME-0972`.
+  See [Taxonomy Change 708](../../research/taxonomy-changes/TAXONOMY_CHANGE_708.md).
+
+## ACT-1122 — Submit the editable preview of the newly exposed frame
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: After taking a photograph, use a separate confirmation to submit the current preview for evaluation. Optional edits can be made before that confirmation.
+- Includes: Finish the newly exposed Union Jack frame in Umurangi Generation VR, with exposure, colour balance and tint controls available in the preview.
+- Excludes: The shutter action itself, picking a photograph from an archive for a recipient, and editing an image after it has already been evaluated.
+- Parameters: current preview, optional adjustments, confirmation control and evaluation handoff.
+- Evidence: [The first photo bounties and parcel delivery](../games/s-z/umurangi-generation-vr.md),
+  UGV-002–UGV-005.
+- Novelty: first isolated as a local boundary for `GAME-0976`.
+  See [Taxonomy Change 712](../../research/taxonomy-changes/TAXONOMY_CHANGE_712.md).
+
+## ACT-1123 — Hold a board-surf input while the active weapon remains usable
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: With the board unlocked, hold the surf input to request a separate fast traversal mode on compatible geometry. The avatar retains an independently aimed weapon while riding or departing a surface.
+- Includes: Surf along the approach and across the arena in Echo Point Nova while the active firearm remains in view and available.
+- Excludes: Toggling ordinary sprint alone, a separately armed vehicle, a board trick performed for a judged score, and replacing the weapon with the traversal tool.
+- Parameters: available board, held surf input, surface contact or airborne departure, steering and weapon availability.
+- Evidence: [The first Mushroom Garden scan](../games/a-f/echo-point-nova.md),
+  EPN-002, EPN-004.
+- Novelty: first isolated as a local boundary for `GAME-0978`.
+  See [Taxonomy Change 714](../../research/taxonomy-changes/TAXONOMY_CHANGE_714.md).
+
+## ACT-1124 — Trigger a scene fixture through a live camera feed while keeping direct avatar movement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: From a live camera interface, address the marked control attached to a scene fixture and commit its operation. The character in the scene remains directly steerable while the feed is active.
+- Includes: In American Arcadia, select and operate the window-cleaning lift through Angela’s camera interface. Trevor can still move along the ledge to board.
+- Excludes: Viewing a feed without actuator controls, using only a physical switch at the avatar, steering the fixture as the active avatar, and transferring movement control to the camera carrier.
+- Parameters: live feed, marked fixture control, accepted operation, remote operator, retained avatar movement and resulting fixture state.
+- Evidence: [The exterior window-cleaning lift](../games/a-f/american-arcadia.md),
+  ARC-002–ARC-005.
+- Novelty: first isolated as a local boundary for `GAME-0980`.
+  See [Taxonomy Change 716](../../research/taxonomy-changes/TAXONOMY_CHANGE_716.md).
+
+## ACT-1125 — Commit an offered team play under an eligible formation
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player selects a formation group for a pending play and commits one offered authored call from it, which places the assigned roles for that attempt.
+- Includes: Pick the Field Goal group on a post-touchdown try, then choose its ordinary place kick from the offered calls.
+- Excludes: Editing a roster or persistent playbook, issuing live individual movement, or selecting a visible card as a resource paid into a rule.
+- Parameters: Play phase, formation group, offered call, assigned roles and prepared play.
+- Evidence: [One post-touchdown kick](../games/a-f/espn-nfl-2k5.md),
+  NFL-002.
+- Novelty: first isolated as a local boundary for `GAME-0983`.
+  See [Taxonomy Change 719](../../research/taxonomy-changes/TAXONOMY_CHANGE_719.md).
+
+## ACT-1126 — Aim a place kick and commit power with one meter stop
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player can adjust a stationary kick bearing, start a moving power meter, and stop the meter once to set the power and launch the selected kick.
+- Includes: Use directional aim on the extra-point place kick, start the meter with A and confirm the current power with A again.
+- Excludes: A separate return-pass accuracy stop, a continuous button charge that fires on release, or direct movement of the kicker toward the ball.
+- Parameters: Kick setup, bearing control, power meter, start input, single stop and kick commitment.
+- Evidence: [One post-touchdown kick](../games/a-f/espn-nfl-2k5.md),
+  NFL-003.
+- Novelty: first isolated as a local boundary for `GAME-0983`.
+  See [Taxonomy Change 719](../../research/taxonomy-changes/TAXONOMY_CHANGE_719.md).
+
+## ACT-1127 — Build and take over a vehicle layout from an offered blueprint
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: In the vehicle editor the player chooses an available saved blueprint and explicitly commits its build, making that functional assembly the live vehicle on return to driving.
+- Includes: Build Watering Can Lifter from the offered blueprints and return to control the four-wheel rover with the fitted servo arm.
+- Excludes: Merely viewing the preview, picking a stock vehicle from an unrelated list, issuing a decorative edit, or manually placing each part as part of this command.
+- Parameters: Blueprint, parts availability, build confirmation, resulting assembly and return to direct control.
+- Evidence: [First watering-can delivery](../games/m-r/mars-first-logistics.md),
+  MFL-002.
+- Novelty: first isolated as a local boundary for `GAME-0984`.
+  See [Taxonomy Change 720](../../research/taxonomy-changes/TAXONOMY_CHANGE_720.md).
+
+## ACT-1128 — Command a fitted servo forward or reverse independently of driving
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use an addressed bidirectional input to rotate one fitted servo and its linked tool independently of propulsion and steering of the active vehicle.
+- Includes: With the lifter active, use the forward and reverse commands on the fitted joint to adjust the rigid finger relative to the watering-can handle.
+- Excludes: A fixed scoop, selecting a different build in the editor, translating the whole rover, or a joint activated only by automated signals.
+- Parameters: Current channel, input direction, fitted servo, linked tool and local rotation.
+- Evidence: [First watering-can delivery](../games/m-r/mars-first-logistics.md),
+  MFL-003.
+- Novelty: first isolated as a local boundary for `GAME-0984`.
+  See [Taxonomy Change 720](../../research/taxonomy-changes/TAXONOMY_CHANGE_720.md).
+
+## ACT-1129 — Select and perform a learned expression at a local target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player explicitly chooses one known expression from a local command menu. Its selected meaning dispatches the matching embodied action at the addressed nearby world target.
+- Includes: Choose the learned biting expression beside the boat’s mooring so the hamster acts on the rope.
+- Excludes: Typing unrestricted dialogue, submitting a word guess, assembling a multi-word command, a menu that only reports a definition, or cutting directly across a line with a gesture.
+- Parameters: Known command, local menu, addressed world target, action meaning and execution.
+- Evidence: [The learned bite and the moored boat](../games/g-l/hamtaro-ham-ham-heartbreak.md),
+  HHH-003.
+- Novelty: first isolated as a local boundary for `GAME-0985`.
+  See [Taxonomy Change 721](../../research/taxonomy-changes/TAXONOMY_CHANGE_721.md).
+
+## ACT-1130 — Prepare and aim a spatial material-depositing cast
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player readies an equipped material-forming power, aims at a point on the visible scene, then applies the cast at the aimed location. Redirecting aim addresses a different part of the scene.
+- Includes: Prepare Ice Wall with LT, aim at the burning path and cast with RT, then apply the frost farther along the route.
+- Excludes: Dropping a previously carried object, toggling a self-buff, supplying ordinary damage to a target, or editing a tile selected by a fixed relative offset.
+- Parameters: Active power, preparation input, aim position, cast input and local receiving surface.
+- Evidence: [The Veil frost crossing](../games/a-f/eternal-strands.md), ES-002.
+- Novelty: first isolated as a local boundary for `GAME-0986`.
+  See [Taxonomy Change 722](../../research/taxonomy-changes/TAXONOMY_CHANGE_722.md).
+
+## ACT-1131 — Hold and release a proximity-based magnetic grapple
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player holds a grapple command while driving toward an eligible nearby pole to request and keep attachment, then releases the command to end the link at a chosen point in the turn.
+- Includes: Hold Circle near the first red pole on Joyride and release when leaving the right turn.
+- Excludes: A targeted rope shot with reeling, a steering-only drift, an automatic rail snap or a single impulse propelling the bike toward the marker.
+- Parameters: Control, current vehicle, attachment phase, current heading and release point.
+- Evidence: [First Joyride magnetic corner](../games/g-l/jet-moto.md), JM-002.
+- Novelty: first isolated as a local boundary for `GAME-0987`.
+  See [Taxonomy Change 723](../../research/taxonomy-changes/TAXONOMY_CHANGE_723.md).
+
+## ACT-1132 — Compose and submit a single word to the current scene
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player composes a single word with an editable letter input and submits it. The active interaction supplies the subject and determines whether the word is a probe, a guess or a request to act.
+- Includes: On the PlayStation 5 keyboard overlay, enter FEEL in the chest scene, HELMET as an object guess or HIT in the corridor.
+- Excludes: Selecting a fully specified verb and target phrase, exploring help without submitting a word, dragging an existing word tile or resolving automatically as each character is entered.
+- Parameters: Pending word, active scene, submit control and available word suggestions.
+- Evidence: [First chest and learned skill](../games/a-f/cryptmaster.md), CRY-001–CRY-004.
+- Novelty: first isolated as a local boundary for `GAME-0988`.
+  See [Taxonomy Change 724](../../research/taxonomy-changes/TAXONOMY_CHANGE_724.md).
+
+## ACT-1133 — Resize an installed elevator shaft by dragging its end
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player grabs the machinery at one end of an installed elevator shaft and drags it to change the contiguous span in whole floors. The existing shaft and car are retained.
+- Includes: Use the Finger tool to raise the machinery above the lobby by one story, exposing a new landing at Floor 2.
+- Excludes: Placing a second whole lift, steering the cab, holding a timed command to advance a route or toggling a stop within the present span.
+- Parameters: Selected shaft, upper or lower machinery, destination story and resulting span.
+- Evidence: [First office elevator access](../games/s-z/simtower-the-vertical-empire.md), STW-002.
+- Novelty: first isolated as a local boundary for `GAME-0989`.
+  See [Taxonomy Change 725](../../research/taxonomy-changes/TAXONOMY_CHANGE_725.md).
+
+## ACT-1134 — Enable or disable a landing in an existing elevator shaft
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player flips the service setting for one landing covered by the selected shaft. The setting applies to the whole shaft, independently of its endpoints.
+- Includes: Choose Floor 2 in the passenger elevator panel, confirm its removal from service and select the crossed-out row to restore it.
+- Excludes: Demolishing a floor or shaft, physically moving an endpoint, setting the idle floor of one car or manually calling a cab.
+- Parameters: Shaft, covered floor, service setting, applicable confirmation and resulting enabled state.
+- Evidence: [First office elevator access](../games/s-z/simtower-the-vertical-empire.md), STW-004–STW-005.
+- Novelty: first isolated as a local boundary for `GAME-0989`.
+  See [Taxonomy Change 725](../../research/taxonomy-changes/TAXONOMY_CHANGE_725.md).
+
+## ACT-1135 — Swing a held blade along a tracked hand path
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player moves a tracked controller while holding an equipped blade. The blade follows the hand path through a continuous motion that can intersect a hostile within reach.
+- Includes: Carry the readied sword across the doorway toward the approaching skeleton in Dungeons of Eternity.
+- Excludes: A melee button that plays a fixed swing, a bare-hand punch, an assisted launch of the entire avatar, putting the blade away, and throwing it.
+- Parameters: Ready blade, controlling hand, motion path, blade orientation and target position.
+- Evidence: [Held sword at the statue-room arch](../games/a-f/dungeons-of-eternity.md), DOE-002–DOE-003.
+- Novelty: first isolated as a local boundary for `GAME-0990`.
+  See [Taxonomy Change 726](../../research/taxonomy-changes/TAXONOMY_CHANGE_726.md).
+
+## ACT-1136 — Enter a loaded vehicle’s target sight and choose when to fire
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Select an eligible armored opponent for a ready vehicle gun, then separately commit the current shot while the sight is active. The player chooses when to fire during a changing accuracy display.
+- Includes: Open VS AFW in the selected Ring of Red exchange and commit an ordinary shot during the Medium-range sight.
+- Excludes: Free aiming by aligning a crosshair, automatic firing when a meter fills, selecting a special shell, and a second button tap that reloads the weapon.
+- Parameters: Loaded gun, eligible target, sight mode, displayed accuracy and commit moment.
+- Evidence: [The river approach and live aiming exchange](../games/m-r/ring-of-red.md), ROR-004–ROR-006.
+- Novelty: first isolated as a local boundary for `GAME-0991`.
+  See [Taxonomy Change 727](../../research/taxonomy-changes/TAXONOMY_CHANGE_727.md).
+
+## ACT-1137 — Cycle the relation and reason independently within the deduction draft
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player changes the wording of one connector in a structured deduction using its own selector. The relation and reason have independent choices, and changing either can retain the selected evidence cards.
+- Includes: Keep the portrait and blood cards while choosing the knife-tip relation and then changing the explanation of how the portrait relates to Freya.
+- Excludes: Picking a different clue card, typing free prose, cycling every field together, and confirming the completed proposition.
+- Parameters: Draft, connector role, authored alternatives, current choice and retained cards.
+- Evidence: [The opening portrait deduction](../games/s-z/tangle-tower.md), TAN-003–TAN-004.
+- Novelty: first isolated as a local boundary for `GAME-0992`.
+  See [Taxonomy Change 728](../../research/taxonomy-changes/TAXONOMY_CHANGE_728.md).
+
+## ACT-1138 — Address one remote hostile as an exchange partner
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While controlling an actor with a position-exchange ability, select one eligible hostile at its current world position and issue the exchange directly to that actor. The target supplies the destination instead of an empty coordinate.
+- Includes: Select the marked soldier on the upper walkway with Isabella’s Swap Places ability, from the stair below.
+- Excludes: Exchanging adjacent units through a movement command, swapping two arbitrary pieces, and shifting direct control into the targeted actor.
+- Parameters: Casting actor, eligible target, range, vertical separation, positional cue and commitment input.
+- Evidence: [The castle-stair swap](../games/s-z/sumerian-six.md), SUM-002–SUM-003.
+- Novelty: first isolated as a local boundary for `GAME-0994`.
+  See [Taxonomy Change 730](../../research/taxonomy-changes/TAXONOMY_CHANGE_730.md).
+
+## ACT-1139 — Re-press the fire input to swing the close blade
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player re-presses the same attack input used for sustained ranged fire, producing a close blade swing when a suitable nearby target or incoming object is at hand. The close action uses the current encounter context without a separate equipment change.
+- Includes: Release and re-press Z in the Type 1 layout as an eligible Near Zero missile reaches the character.
+- Excludes: Holding a guard, using a separate dedicated melee input, firing continuously until it happens, or selecting a separate equipped weapon in a menu.
+- Parameters: Shared input, fresh press versus hold, eligible nearby contact, reach and current steering.
+- Evidence: [The Near Zero missile return](../games/s-z/sin-and-punishment.md), SNP-002–SNP-004.
+- Novelty: first isolated as a local boundary for `GAME-0995`.
+  See [Taxonomy Change 731](../../research/taxonomy-changes/TAXONOMY_CHANGE_731.md).
+
+## ACT-1140 — Turn the held device quickly in the cued direction
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player gives the handheld device a short physical turn in the direction specified by an incoming note. The orientation changes through the sensor input without a separate tap for that note.
+- Includes: Turn an iPhone counterclockwise as the blue Rotate Note reaches the judgement ring in the Rotaeno tutorial.
+- Excludes: Holding a static angle, moving a finger around a stationary touchscreen, continuous directional tilt steering and pressing a timed button.
+- Parameters: Held device, displayed turn direction, rotational motion and relation to the arriving note.
+- Evidence: [The blue Rotate Note](../games/m-r/rotaeno.md), ROT-002–ROT-003, ROT-005.
+- Novelty: first isolated as a local boundary for `GAME-0998`.
+  See [Taxonomy Change 734](../../research/taxonomy-changes/TAXONOMY_CHANGE_734.md).
+
+## ACT-1141 — Form a star by holding its control and launch it on release
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player holds the star control until a new star gathers above the controlled character. Releasing that same control allows the formed star to travel as a separate world body.
+- Includes: Hold B on the left striped step in the first Gimmick! stage, then release the readied white star toward the recess.
+- Excludes: Throwing an object already carried from the world, launching the avatar itself, repeating an immediate tap attack, and stating an unmeasured charge duration or velocity formula.
+- Parameters: Hold input, visible star formation, release, avatar position and separate launched body.
+- Evidence: [The rebounding star](../games/g-l/gimmick.md), GIM-002–GIM-003.
+- Novelty: first isolated as a local boundary for `GAME-0999`.
+  See [Taxonomy Change 735](../../research/taxonomy-changes/TAXONOMY_CHANGE_735.md).

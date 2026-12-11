@@ -134,6 +134,17 @@
       "infoUrl": "https://en.wikipedia.org/wiki/Atari_2600"
     },
     {
+      "id": "PLAT-ATARI-JAGUAR",
+      "slug": "atari-jaguar",
+      "nameEn": "Atari Jaguar",
+      "kind": "console",
+      "ecosystem": "atari",
+      "generation": "fifth generation",
+      "legacy": true,
+      "iconPath": "/platform-icons/atari-jaguar.svg",
+      "infoUrl": "https://en.wikipedia.org/wiki/Atari_Jaguar"
+    },
+    {
       "id": "PLAT-ATARI-JAGUAR-CD",
       "slug": "atari-jaguar-cd",
       "nameEn": "Atari Jaguar CD",
@@ -869,6 +880,17 @@
       "legacy": true,
       "iconPath": "/platform-icons/sega-genesis.svg",
       "infoUrl": "https://en.wikipedia.org/wiki/Sega_Genesis"
+    },
+    {
+      "id": "PLAT-SEGA-MARK-III",
+      "slug": "sega-mark-iii",
+      "nameEn": "Sega Mark III",
+      "kind": "console",
+      "ecosystem": "sega",
+      "generation": "third generation",
+      "legacy": true,
+      "iconPath": "/platform-icons/sega-mark-iii.svg",
+      "infoUrl": "https://www.sega.jp/history/hard/segamark3/"
     },
     {
       "id": "PLAT-SEGA-MASTER-SYSTEM",

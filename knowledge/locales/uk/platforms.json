@@ -49,6 +49,10 @@
       "name": "Atari 2600",
       "shortName": "Atari 2600"
     },
+    "PLAT-ATARI-JAGUAR": {
+      "name": "Atari Jaguar",
+      "shortName": "Jaguar"
+    },
     "PLAT-ATARI-JAGUAR-CD": {
       "name": "Atari Jaguar CD",
       "shortName": "Jaguar CD"
@@ -316,6 +320,10 @@
     "PLAT-SEGA-GENESIS": {
       "name": "Sega Genesis / Mega Drive",
       "shortName": "Genesis"
+    },
+    "PLAT-SEGA-MARK-III": {
+      "name": "Sega Mark III",
+      "shortName": "Mark III"
     },
     "PLAT-SEGA-MASTER-SYSTEM": {
       "name": "Sega Master System",

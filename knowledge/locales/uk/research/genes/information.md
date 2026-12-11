@@ -52,6 +52,7 @@
 - [`GAME-0021` — Cut the Rope](../games/a-f/cut-the-rope.md)
 - [`GAME-0088` — Day of the Tentacle](../games/a-f/day-of-the-tentacle.md)
 - [`GAME-0816` — Demonschool](../games/a-f/demonschool.md)
+- [`GAME-0961` — "Devil Dice"](../games/a-f/devil-dice.md)
 - [`GAME-0754` — "Dig Dug"](../games/a-f/dig-dug.md)
 - [`GAME-0515` — Dino Crisis](../games/a-f/dino-crisis.md)
 - [`GAME-0073` — Dominosa](../games/a-f/dominosa.md)
@@ -91,6 +92,7 @@
 - [`GAME-0025` — Lemmings](../games/g-l/lemmings.md)
 - [`GAME-0075` — Light Up](../games/g-l/light-up.md)
 - [`GAME-0069` — Lights Out](../games/g-l/lights-out.md)
+- [`GAME-0964` — "LOK Digital"](../games/g-l/lok-digital.md)
 - [`GAME-0028` — Loop Hero](../games/g-l/loop-hero.md)
 - [`GAME-0076` — Loopy](../games/g-l/loopy.md)
 - [`GAME-0442` — 'Lumines: Puzzle Fusion'](../games/g-l/lumines-puzzle-fusion.md)
@@ -125,6 +127,7 @@
 - [`GAME-0113` — Portal 2 — Cooperative Campaign](../games/m-r/portal-2-co-op.md)
 - [`GAME-0033` — Portal](../games/m-r/portal.md)
 - [`GAME-0715` — "Pushover"](../games/m-r/pushover.md)
+- [`GAME-0893` — Puzzling Places](../games/m-r/puzzling-places.md)
 - [`GAME-0438` — Q*bert](../games/m-r/qbert.md)
 - [`GAME-0056` — Railbound](../games/m-r/railbound.md)
 - [`GAME-0127` — RimWorld](../games/m-r/rimworld.md)
@@ -263,6 +266,7 @@
 - [`GAME-0066` — Black Box](../games/a-f/black-box.md)
 - [`GAME-0377` — CATAN](../games/a-f/catan.md)
 - [`GAME-0869` — Cobalt Core](../games/a-f/cobalt-core.md)
+- [`GAME-0988` — Cryptmaster](../games/a-f/cryptmaster.md)
 - [`GAME-0281` — Darkest Dungeon](../games/a-f/darkest-dungeon.md)
 - [`GAME-0126` — Dwarf Fortress](../games/a-f/dwarf-fortress.md)
 - [`GAME-0047` — Fights in Tight Spaces](../games/a-f/fights-in-tight-spaces.md)
@@ -688,6 +692,7 @@ Pikmin 4 показує потрібну для перенесення скар�
 
 ### Ігри-носії
 
+- [`GAME-0913` — Pikmin 2](../games/m-r/pikmin-2.md)
 - [`GAME-0035` — Pikmin 4](../games/m-r/pikmin-4.md)
 
 ## INF-022
@@ -946,6 +951,7 @@ Simon послідовно показує поточну світлову пос
 ### Ігри-носії
 
 - [`GAME-0067` — Simon](../games/s-z/simon.md)
+- [`GAME-0926` — "The Artful Escape"](../games/s-z/the-artful-escape.md)
 
 ## INF-034
 
@@ -1157,6 +1163,7 @@ Echochrome показує, коли віддалені кінці доріжки
 
 ### Ігри-носії
 
+- [`GAME-0959` — "Koudelka"](../games/g-l/koudelka.md)
 - [`GAME-0514` — Mewgenics](../games/m-r/mewgenics.md)
 - [`GAME-0093` — Monument Valley](../games/m-r/monument-valley.md)
 - [`GAME-0877` — NORCO](../games/m-r/norco.md)
@@ -1416,6 +1423,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 
 ### Ігри-носії
 
+- [`GAME-0942` — "Kulebra and the Souls of Limbo"](../games/g-l/kulebra-and-the-souls-of-limbo.md)
 - [`GAME-0105` — Outer Wilds](../games/m-r/outer-wilds.md)
 - [`GAME-0576` — The Forgotten City](../games/s-z/the-forgotten-city.md)
 
@@ -2507,6 +2515,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 
 ### Ігри-носії
 
+- [`GAME-0989` — "SimTower: The Vertical Empire"](../games/s-z/simtower-the-vertical-empire.md)
 - [`GAME-0134` — "Workers & Resources: Soviet Republic"](../games/s-z/workers-resources-soviet-republic.md)
 
 ## INF-099
@@ -2917,6 +2926,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0510` — Indiana Jones and the Great Circle](../games/g-l/indiana-jones-and-the-great-circle.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
 - [`GAME-0219` — Lineage II](../games/g-l/lineage-ii.md)
+- [`GAME-0935` — Magical Chase](../games/m-r/magical-chase.md)
 - [`GAME-0147` — Marvel Rivals](../games/m-r/marvel-rivals.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0367` — Mass Effect 2 (Legendary Edition)](../games/m-r/mass-effect-2-legendary-edition.md)
@@ -3011,6 +3021,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0193` — Destiny 2](../games/a-f/destiny-2.md)
 - [`GAME-0138` — Dota 2](../games/a-f/dota-2.md)
 - [`GAME-0163` — EA SPORTS FC 26](../games/a-f/ea-sports-fc-26.md)
+- [`GAME-0983` — ESPN NFL 2K5](../games/a-f/espn-nfl-2k5.md)
 - [`GAME-0175` — Football Manager 26](../games/a-f/football-manager-26.md)
 - [`GAME-0159` — Helldivers 2](../games/g-l/helldivers-2.md)
 - [`GAME-0192` — Left 4 Dead 2](../games/g-l/left-4-dead-2.md)
@@ -3048,6 +3059,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 ### Ігри-носії
 
 - [`GAME-0511` — Animal Crossing: New Leaf](../games/a-f/animal-crossing-new-leaf.md)
+- [`GAME-0972` — Caves of Qud](../games/a-f/caves-of-qud.md)
 - [`GAME-0137` — Counter-Strike 2](../games/a-f/counter-strike-2.md)
 - [`GAME-0218` — Counter-Strike](../games/a-f/counter-strike.md)
 - [`GAME-0278` — DAVE THE DIVER](../games/a-f/dave-the-diver.md)
@@ -3058,6 +3070,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0405` — Fable II](../games/a-f/fable-ii.md)
 - [`GAME-0327` — Fable](../games/a-f/fable.md)
 - [`GAME-0145` — Grand Theft Auto V](../games/g-l/grand-theft-auto-v.md)
+- [`GAME-0963` — "Herzog Zwei"](../games/g-l/herzog-zwei.md)
 - [`GAME-0165` — Red Dead Redemption 2](../games/m-r/red-dead-redemption-2.md)
 - [`GAME-0307` — Slime Rancher](../games/s-z/slime-rancher.md)
 - [`GAME-0502` — South of Midnight](../games/s-z/south-of-midnight.md)
@@ -3130,6 +3143,7 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0346` — Chrono Trigger](../games/a-f/chrono-trigger.md)
 - [`GAME-0144` — Clair Obscur: Expedition 33](../games/a-f/clair-obscur-expedition-33.md)
 - [`GAME-0490` — Comix Zone](../games/a-f/comix-zone.md)
+- [`GAME-0938` — Consume Me](../games/a-f/consume-me.md)
 - [`GAME-0254` — CONTROL Ultimate Edition](../games/a-f/control-ultimate-edition.md)
 - [`GAME-0246` — Crysis Remastered](../games/a-f/crysis-remastered.md)
 - [`GAME-0277` — Cuphead](../games/a-f/cuphead.md)
@@ -3156,12 +3170,15 @@ Outer Wilds і далі показує позначки кодів запуск�
 - [`GAME-0435` — EarthBound](../games/a-f/earthbound.md)
 - [`GAME-0152` — Elden Ring](../games/a-f/elden-ring.md)
 - [`GAME-0473` — "Eternal Darkness: Sanity's Requiem"](../games/a-f/eternal-darkness-sanitys-requiem.md)
+- [`GAME-0986` — Eternal Strands](../games/a-f/eternal-strands.md)
+- [`GAME-0929` — "E.V.O.: Search for Eden"](../games/a-f/evo-search-for-eden.md)
 - [`GAME-0327` — Fable](../games/a-f/fable.md)
 - [`GAME-0231` — Fallout 4](../games/a-f/fallout-4.md)
 - [`GAME-0361` — Fallout: New Vegas](../games/a-f/fallout-new-vegas.md)
 - [`GAME-0236` — Far Cry 3](../games/a-f/far-cry-3.md)
 - [`GAME-0271` — Far Cry 5](../games/a-f/far-cry-5.md)
 - [`GAME-0501` — F.E.A.R.](../games/a-f/fear.md)
+- [`GAME-0937` — Final Fantasy Tactics Advance](../games/a-f/final-fantasy-tactics-advance.md)
 - [`GAME-0486` — Final Fantasy Tactics](../games/a-f/final-fantasy-tactics.md)
 - [`GAME-0338` — Final Fantasy VII](../games/a-f/final-fantasy-vii.md)
 - [`GAME-0188` — FINAL FANTASY XIV Online](../games/a-f/final-fantasy-xiv-online.md)
@@ -3694,8 +3711,10 @@ Palbox, Monitoring Stand, сховища й екрани стану бази в 
 - [`GAME-0314` — Grounded](../games/g-l/grounded.md)
 - [`GAME-0710` — "Racing Destruction Set"](../games/m-r/racing-destruction-set.md)
 - [`GAME-0141` — Rust](../games/m-r/rust.md)
+- [`GAME-0966` — "Rusty's Retirement"](../games/m-r/rustys-retirement.md)
 - [`GAME-0305` — Sons Of The Forest](../games/s-z/sons-of-the-forest.md)
 - [`GAME-0292` — The Forest](../games/s-z/the-forest.md)
+- [`GAME-0933` — "The Settlers II: Veni, Vidi, Vici"](../games/s-z/the-settlers-ii-veni-vidi-vici.md)
 - [`GAME-0798` — Two Point Museum](../games/s-z/two-point-museum.md)
 - [`GAME-0294` — V Rising](../games/s-z/v-rising.md)
 - [`GAME-0197` — Valheim](../games/s-z/valheim.md)
@@ -4764,6 +4783,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 ### Ігри-носії
 
 - [`GAME-0163` — EA SPORTS FC 26](../games/a-f/ea-sports-fc-26.md)
+- [`GAME-0983` — ESPN NFL 2K5](../games/a-f/espn-nfl-2k5.md)
 - [`GAME-0241` — NBA 2K26](../games/m-r/nba-2k26.md)
 - [`GAME-0600` — "NBA Street Vol. 2"](../games/m-r/nba-street-vol-2.md)
 - [`GAME-0665` — "Sega Worldwide Soccer '97"](../games/s-z/sega-worldwide-soccer-97.md)
@@ -4795,9 +4815,12 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0623` — "Blue Lightning"](../games/a-f/blue-lightning.md)
 - [`GAME-0557` — "Boktai: The Sun Is in Your Hand"](../games/a-f/boktai-the-sun-is-in-your-hand.md)
 - [`GAME-0736` — "Bomb Rush Cyberfunk"](../games/a-f/bomb-rush-cyberfunk.md)
+- [`GAME-0927` — "Cannon Fodder"](../games/a-f/cannon-fodder.md)
 - [`GAME-0347` — "Castlevania: Symphony of the Night"](../games/a-f/castlevania-symphony-of-the-night.md)
 - [`GAME-0555` — Chibi-Robo!](../games/a-f/chibi-robo.md)
 - [`GAME-0346` — Chrono Trigger](../games/a-f/chrono-trigger.md)
+- [`GAME-0928` — "Crow Country"](../games/a-f/crow-country.md)
+- [`GAME-0890` — "Cubivore: Survival of the Fittest"](../games/a-f/cubivore-survival-of-the-fittest.md)
 - [`GAME-0596` — "Custom Robo"](../games/a-f/custom-robo.md)
 - [`GAME-0738` — "Dandara: Trials of Fear Edition"](../games/a-f/dandara-trials-of-fear-edition.md)
 - [`GAME-0459` — Daxter](../games/a-f/daxter.md)
@@ -4817,6 +4840,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0484` — Impossible Mission](../games/g-l/impossible-mission.md)
 - [`GAME-0585` — Into the Radius](../games/g-l/into-the-radius.md)
 - [`GAME-0741` — "Isles of Sea and Sky"](../games/g-l/isles-of-sea-and-sky.md)
+- [`GAME-0921` — "Jet Force Gemini"](../games/g-l/jet-force-gemini.md)
 - [`GAME-0627` — "Killer7"](../games/g-l/killer7.md)
 - [`GAME-0872` — Lady Sia](../games/g-l/lady-sia.md)
 - [`GAME-0394` — LittleBigPlanet 2](../games/g-l/littlebigplanet-2.md)
@@ -4837,23 +4861,30 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0612` — "Pipistrello and the Cursed Yoyo"](../games/m-r/pipistrello-and-the-cursed-yoyo.md)
 - [`GAME-0884` — Popful Mail](../games/m-r/popful-mail.md)
 - [`GAME-0737` — "Pullblox"](../games/m-r/pullblox.md)
+- [`GAME-0902` — Pulseman](../games/m-r/pulseman.md)
 - [`GAME-0584` — Saturn Bomberman](../games/s-z/saturn-bomberman.md)
 - [`GAME-0556` — Sayonara Wild Hearts](../games/s-z/sayonara-wild-hearts.md)
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
 - [`GAME-0853` — Shenmue II](../games/s-z/shenmue-ii.md)
 - [`GAME-0485` — Shenmue](../games/s-z/shenmue.md)
+- [`GAME-0908` — SIGNALIS](../games/s-z/signalis.md)
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
 - [`GAME-0888` — SimAnt](../games/s-z/simant.md)
 - [`GAME-0615` — "Skate Story"](../games/s-z/skate-story.md)
 - [`GAME-0810` — Skin Deep](../games/s-z/skin-deep.md)
 - [`GAME-0733` — "Solomon's Key"](../games/s-z/solomons-key.md)
+- [`GAME-0965` — "Soul Blazer"](../games/s-z/soul-blazer.md)
+- [`GAME-0960` — "StarVaders"](../games/s-z/starvaders.md)
 - [`GAME-0743` — "Still Wakes the Deep"](../games/s-z/still-wakes-the-deep.md)
 - [`GAME-0387` — Super Bomberman](../games/s-z/super-bomberman.md)
 - [`GAME-0460` — Super Mario 64](../games/s-z/super-mario-64.md)
 - [`GAME-0599` — "Sword of the Sea"](../games/s-z/sword-of-the-sea.md)
+- [`GAME-0962` — "Tchia"](../games/s-z/tchia.md)
 - [`GAME-0695` — "Terranigma"](../games/s-z/terranigma.md)
 - [`GAME-0164` — "The Binding of Isaac: Rebirth"](../games/s-z/the-binding-of-isaac-rebirth.md)
 - [`GAME-0613` — "The Drifter"](../games/s-z/the-drifter.md)
 - [`GAME-0475` — The House of the Dead](../games/s-z/the-house-of-the-dead.md)
+- [`GAME-0923` — "The Last Express"](../games/s-z/the-last-express.md)
 - [`GAME-0458` — The Legend of Zelda: Link's Awakening](../games/s-z/the-legend-of-zelda-links-awakening.md)
 - [`GAME-0395` — "The Legend of Zelda: Majora’s Mask"](../games/s-z/the-legend-of-zelda-majoras-mask.md)
 - [`GAME-0363` — "The Legend of Zelda: Ocarina of Time"](../games/s-z/the-legend-of-zelda-ocarina-of-time.md)
@@ -4865,7 +4896,9 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0443` — Time Crisis](../games/s-z/time-crisis.md)
 - [`GAME-0735` — "Toki Tori"](../games/s-z/toki-tori.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
+- [`GAME-0922` — "Towerborne"](../games/s-z/towerborne.md)
 - [`GAME-0499` — Vagrant Story](../games/s-z/vagrant-story.md)
+- [`GAME-0900` — Zillion](../games/s-z/zillion.md)
 
 ## INF-180
 
@@ -5162,6 +5195,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0785` — "Kid Icarus: Of Myths and Monsters"](../games/g-l/kid-icarus-of-myths-and-monsters.md)
 - [`GAME-0408` — Kirby's Adventure](../games/g-l/kirbys-adventure.md)
 - [`GAME-0692` — "Klonoa 2: Lunatea's Veil"](../games/g-l/klonoa-2-lunateas-veil.md)
+- [`GAME-0919` — "Klonoa: Door to Phantomile"](../games/g-l/klonoa-door-to-phantomile.md)
 - [`GAME-0717` — "LocoRoco 2"](../games/g-l/locoroco-2.md)
 - [`GAME-0482` — LocoRoco](../games/g-l/locoroco.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
@@ -5444,9 +5478,11 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
 - [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0214` — "Mafia (2002)"](../games/m-r/mafia-2002.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
 - [`GAME-0226` — "Need for Speed: Most Wanted (2005)"](../games/m-r/need-for-speed-most-wanted-2005.md)
 - [`GAME-0208` — 'Need for Speed Payback'](../games/m-r/need-for-speed-payback.md)
@@ -5458,6 +5494,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0420` — Project Gotham Racing 2](../games/m-r/project-gotham-racing-2.md)
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
 - [`GAME-0457` — Sega Rally Championship](../games/s-z/sega-rally-championship.md)
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
 - [`GAME-0590` — Tokyo Xtreme Racer](../games/s-z/tokyo-xtreme-racer.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
 - [`GAME-0851` — "Virtua Racing"](../games/s-z/virtua-racing.md)
@@ -5491,10 +5528,13 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0276` — Forza Horizon 5](../games/a-f/forza-horizon-5.md)
 - [`GAME-0171` — Forza Horizon 6](../games/a-f/forza-horizon-6.md)
 - [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0804` — "Hot Wheels Unleashed 2: Turbocharged"](../games/g-l/hot-wheels-unleashed-2-turbocharged.md)
+- [`GAME-0987` — Jet Moto](../games/g-l/jet-moto.md)
 - [`GAME-0655` — "Kirby Air Riders"](../games/g-l/kirby-air-riders.md)
 - [`GAME-0309` — "Mario Kart 8 Deluxe"](../games/m-r/mario-kart-8-deluxe.md)
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
 - [`GAME-0874` — "MotorStorm: Arctic Edge"](../games/m-r/motorstorm-arctic-edge.md)
 - [`GAME-0507` — MotorStorm](../games/m-r/motorstorm.md)
 - [`GAME-0244` — "Need for Speed Heat"](../games/m-r/need-for-speed-heat.md)
@@ -5504,6 +5544,7 @@ Today's Theme («Сьогоднішня тема»), збережені шлях
 - [`GAME-0217` — "Need for Speed Underground"](../games/m-r/need-for-speed-underground.md)
 - [`GAME-0420` — Project Gotham Racing 2](../games/m-r/project-gotham-racing-2.md)
 - [`GAME-0551` — "R4: Ridge Racer Type 4"](../games/m-r/ridge-racer-type-4.md)
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
 - [`GAME-0457` — Sega Rally Championship](../games/s-z/sega-rally-championship.md)
 - [`GAME-0621` — "Sonic Racing: CrossWorlds"](../games/s-z/sonic-racing-crossworlds.md)
 - [`GAME-0632` — "Star Wars Episode I: Racer"](../games/s-z/star-wars-episode-i-racer.md)
@@ -5640,6 +5681,8 @@ Ryu і Luke на арені дослідженого Versus Street Fighter 6.
 - [`GAME-0198` — Brawlhalla](../games/a-f/brawlhalla.md)
 - [`GAME-0494` — Dead or Alive 2](../games/a-f/dead-or-alive-2.md)
 - [`GAME-0393` — Mortal Kombat II](../games/m-r/mortal-kombat-ii.md)
+- [`GAME-0906` — Princess Crown](../games/m-r/princess-crown.md)
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
 - [`GAME-0455` — Soulcalibur](../games/s-z/soulcalibur.md)
 - [`GAME-0172` — Street Fighter 6](../games/s-z/street-fighter-6.md)
 - [`GAME-0351` — "Street Fighter II: The World Warrior"](../games/s-z/street-fighter-ii-the-world-warrior.md)
@@ -5668,6 +5711,7 @@ Ryu і Luke на арені дослідженого Versus Street Fighter 6.
 - [`GAME-0494` — Dead or Alive 2](../games/a-f/dead-or-alive-2.md)
 - [`GAME-0393` — Mortal Kombat II](../games/m-r/mortal-kombat-ii.md)
 - [`GAME-0519` — Power Stone](../games/m-r/power-stone.md)
+- [`GAME-0979` — Samurai Shodown](../games/s-z/samurai-shodown.md)
 - [`GAME-0455` — Soulcalibur](../games/s-z/soulcalibur.md)
 - [`GAME-0172` — Street Fighter 6](../games/s-z/street-fighter-6.md)
 - [`GAME-0351` — "Street Fighter II: The World Warrior"](../games/s-z/street-fighter-ii-the-world-warrior.md)
@@ -5884,6 +5928,7 @@ Match Overview, xG і поради тренерського штабу у Footba
 
 ### Ігри-носії
 
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
 - [`GAME-0176` — XCOM 2](../games/s-z/xcom-2.md)
 
 ## INF-221
@@ -6442,6 +6487,7 @@ PFD, екран параметрів двигуна й сигналізацію 
 
 ### Ігри-носії
 
+- [`GAME-0894` — "Ogre Battle 64: Person of Lordly Caliber"](../games/m-r/ogre-battle-64.md)
 - [`GAME-0191` — "Total War: WARHAMMER III"](../games/s-z/total-war-warhammer-iii.md)
 
 ## INF-246
@@ -6572,6 +6618,7 @@ Tevea, три позначені загони нападників і підго
 
 - [`GAME-0195` — BeamNG.drive](../games/a-f/beamng-drive.md)
 - [`GAME-0740` — "Gran Turismo 2"](../games/g-l/gran-turismo-2.md)
+- [`GAME-0889` — Gran Turismo 7](../games/g-l/gran-turismo-7.md)
 - [`GAME-0316` — Gran Turismo](../games/g-l/gran-turismo.md)
 - [`GAME-0609` — "Kuru Kuru Kururin"](../games/g-l/kuru-kuru-kururin.md)
 - [`GAME-0216` — Trackmania](../games/s-z/trackmania.md)
@@ -6728,9 +6775,11 @@ Burst Nitrous, рівень уваги, погоня, пошук і стан г�
 - [`GAME-0646` — Cairn](../games/a-f/cairn.md)
 - [`GAME-0310` — "DEATH STRANDING DIRECTOR’S CUT"](../games/a-f/death-stranding-directors-cut.md)
 - [`GAME-0760` — "Heart of Darkness"](../games/g-l/heart-of-darkness.md)
+- [`GAME-0934` — "Horizon Call of the Mountain"](../games/g-l/horizon-call-of-the-mountain.md)
 - [`GAME-0552` — Jusant](../games/g-l/jusant.md)
 - [`GAME-0203` — "PEAK"](../games/m-r/peak.md)
 - [`GAME-0764` — "Prince of Persia"](../games/m-r/prince-of-persia.md)
+- [`GAME-0895` — Sable](../games/s-z/sable.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 - [`GAME-0559` — The Last Guardian](../games/s-z/the-last-guardian.md)
 
@@ -7657,6 +7706,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 - [`GAME-0846` — Jazz Jackrabbit 2](../games/g-l/jazz-jackrabbit-2.md)
 - [`GAME-0388` — L.A. Noire](../games/g-l/la-noire.md)
 - [`GAME-0306` — METAL GEAR SOLID V: THE PHANTOM PAIN](../games/m-r/metal-gear-solid-v-the-phantom-pain.md)
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0587` — Panzer Dragoon II Zwei](../games/m-r/panzer-dragoon-ii-zwei.md)
 - [`GAME-0371` — Pokémon Snap](../games/m-r/pokemon-snap.md)
@@ -8035,6 +8085,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 - [`GAME-0274` — Hollow Knight](../games/g-l/hollow-knight.md)
 - [`GAME-0712` — "JellyCar Worlds"](../games/g-l/jellycar-worlds.md)
 - [`GAME-0537` — Kirby Tilt 'n' Tumble](../games/g-l/kirby-tilt-n-tumble.md)
+- [`GAME-0939` — Mystical Ninja Starring Goemon](../games/m-r/mystical-ninja-starring-goemon.md)
 - [`GAME-0622` — "Pepper Grinder"](../games/m-r/pepper-grinder.md)
 - [`GAME-0458` — The Legend of Zelda: Link's Awakening](../games/s-z/the-legend-of-zelda-links-awakening.md)
 - [`GAME-0553` — The Lost Vikings](../games/s-z/the-lost-vikings.md)
@@ -8065,11 +8116,13 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 - [`GAME-0295` — DARK SOULS™: REMASTERED](../games/a-f/dark-souls-remastered.md)
 - [`GAME-0550` — Ghost of Yōtei](../games/g-l/ghost-of-yotei.md)
 - [`GAME-0560` — Gunstar Heroes](../games/g-l/gunstar-heroes.md)
+- [`GAME-0896` — Gunstar Super Heroes](../games/g-l/gunstar-super-heroes.md)
 - [`GAME-0290` — Lies of P](../games/g-l/lies-of-p.md)
 - [`GAME-0323` — "Marvel’s Spider-Man 2"](../games/m-r/marvels-spider-man-2.md)
 - [`GAME-0389` — Mega Man 2](../games/m-r/mega-man-2.md)
 - [`GAME-0341` — "Ninja Gaiden Black"](../games/m-r/ninja-gaiden-black.md)
 - [`GAME-0299` — Nioh 2](../games/m-r/nioh-2.md)
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
 - [`GAME-0536` — PRAGMATA](../games/m-r/pragmata.md)
 - [`GAME-0356` — Shadow of the Colossus](../games/s-z/shadow-of-the-colossus.md)
 - [`GAME-0616` — Silent Bomber](../games/s-z/silent-bomber.md)
@@ -8185,6 +8238,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 ### Ігри-носії
 
 - [`GAME-0265` — Bloons TD 6](../games/a-f/bloons-td-6.md)
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
 
 ## INF-324
 
@@ -8981,6 +9035,7 @@ Checkpoint Resets, ціль гонки та поступ від 211-го до 19
 ### Ігри-носії
 
 - [`GAME-0332` — "Heroes of Might and Magic III: Complete"](../games/g-l/heroes-of-might-and-magic-iii-complete.md)
+- [`GAME-0920` — "Songs of Conquest"](../games/s-z/songs-of-conquest.md)
 
 ## INF-362
 
@@ -9352,6 +9407,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 
 ### Ігри-носії
 
+- [`GAME-0910` — New Pokémon Snap](../games/m-r/new-pokemon-snap.md)
 - [`GAME-0371` — Pokémon Snap](../games/m-r/pokemon-snap.md)
 
 ## INF-379
@@ -10250,6 +10306,7 @@ Scan Visor протягом обмеженого вступу на Frigate Orphe
 ### Ігри-носії
 
 - [`GAME-0429` — Commandos: Behind Enemy Lines](../games/a-f/commandos-behind-enemy-lines.md)
+- [`GAME-0994` — Sumerian Six](../games/s-z/sumerian-six.md)
 
 ## INF-421
 
@@ -11712,9 +11769,11 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 
 ### Ігри-носії
 
+- [`GAME-0940` — "Ace Combat 7: Skies Unknown"](../games/a-f/ace-combat-7-skies-unknown.md)
 - [`GAME-0858` — "Ace Combat 8: Wings of Theve"](../games/a-f/ace-combat-8-wings-of-theve.md)
 - [`GAME-0787` — Omega Boost](../games/m-r/omega-boost.md)
 - [`GAME-0587` — Panzer Dragoon II Zwei](../games/m-r/panzer-dragoon-ii-zwei.md)
+- [`GAME-0898` — Panzer Dragoon Orta](../games/m-r/panzer-dragoon-orta.md)
 - [`GAME-0505` — Panzer Dragoon](../games/m-r/panzer-dragoon.md)
 
 ## INF-490
@@ -11800,6 +11859,7 @@ Status із ORG/EQP, DP/PP і показниками класу, типу та �
 
 ### Ігри-носії
 
+- [`GAME-0980` — American Arcadia](../games/a-f/american-arcadia.md)
 - [`GAME-0508` — Ready or Not](../games/m-r/ready-or-not.md)
 
 ## INF-494
@@ -15529,6 +15589,7 @@ Dome Keeper розкриває близькі ознаки твердості п
 ### Ігри-носії
 
 - [`GAME-0759` — "Shadow Gambit: The Cursed Crew"](../games/s-z/shadow-gambit-the-cursed-crew.md)
+- [`GAME-0994` — Sumerian Six](../games/s-z/sumerian-six.md)
 
 ## INF-671
 
@@ -17524,3 +17585,1536 @@ Dome Keeper розкриває близькі ознаки твердості п
 ### Ігри-носії
 
 - [`GAME-0888` — SimAnt](../games/s-z/simant.md)
+
+## INF-766
+
+- Назва: Показувати сили здобичі, форму й кольори пластин мисливця
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Гра показує залишок сил вибраної здобичі окремо від форми й поєднання кольорів керованого мисливця. Щойно перетворення завершується, гра повідомляє про нову форму.
+
+### Включає
+
+Запас сил здобичі падає до нуля, поки керована істота має форму Mighty Mite No Color. Після відривання пластини з’являються назва Tirejack Pale і повідомлення про перетворення.
+
+### Виключає
+
+Саму лише позначку цілі, окремі смуги здоров’я без даних про форму й декоративну зміну кольору без повідомлення про нову форму.
+
+### Ігри-носії
+
+- [`GAME-0890` — "Cubivore: Survival of the Fittest"](../games/a-f/cubivore-survival-of-the-fittest.md)
+
+## INF-767
+
+- Назва: Показувати фрагмент джерела, знайдений запис і прийнятий зв’язок із полем
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Інтерфейс показує збільшений фрагмент, знайдений за його ключем запис і поточний запит. Після вибору поля позначка з’єднує запит із прийнятим значенням у джерелі.
+
+### Включає
+
+На збільшеному номері зі справи в барі й у CarDB видно той самий ідентифікатор. Позначка з’єднує завдання про ім’я з полем «Власник».
+
+### Виключає
+
+Список результатів за ключовим словом без походження даних, нерухоме зображення без стану запиту чи результату й підсумкове рішення, що приховує вибраний доказ.
+
+### Ігри-носії
+
+- [`GAME-0891` — The Operator](../games/s-z/the-operator.md)
+
+## INF-768
+
+- Назва: Показувати здобуті та втрачені бали й складові підсумку заїзду
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+Підказка під час їзди показує, чи гравець здобуває, чи втрачає бали. Після заїзду гра окремо показує бали за майстерність, стиль, штрафи й остаточний результат етапу.
+
+### Включає
+
+Описана в посібнику позначка K із супровідним повідомленням, а після фінішу — зафіксовані рядки за майстерність, стиль, штраф і підсумок.
+
+### Виключає
+
+Один загальний рахунок, лише час кола або місце, а також розрізнення тимчасових і збережених балів під час заїзду без пояснення складових підсумку.
+
+### Ігри-носії
+
+- [`GAME-0892` — Metropolis Street Racer](../games/m-r/metropolis-street-racer.md)
+
+## INF-769
+
+- Назва: Показувати окремі ракурси цілої моделі поруч із деталями
+- Переглянуто: `2026-12-06`
+
+### Операційне визначення
+
+У робочому просторі є підготовлені зображення готової тривимірної моделі з кількох ракурсів. Вони допомагають зіставити вільні деталі й зібрані частини, а придатність кожного стику гравець визначає за самими деталями.
+
+### Включає
+
+Зображення зовнішніх і внутрішніх частин Гегарда розташовані під робочою зоною. Їх видно поруч із деталями, поки гравець складає модель.
+
+### Виключає
+
+Поточну проєкцію утримуваної деталі в належному місці, схему всіх стиків, відгук лише після завершення та зображення, яке саме слугує обов’язковою підкладкою для розміщення.
+
+### Ігри-носії
+
+- [`GAME-0893` — Puzzling Places](../games/m-r/puzzling-places.md)
+
+## INF-770
+
+- Назва: Показувати належність і мораль поселення до входу
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Карта розрізняє поселення за тим, кому вони підконтрольні. Під час огляду поселення видно також його мораль і населення. Перед наказом увійти гравець може порівняти кілька поселень.
+
+### Включає
+
+Вибери Хоу або Джад, щоб переглянути картку з населенням і мораллю на карті рівнини Тенні.
+
+### Виключає
+
+Показ здоров’я супротивників у бою, точний прогноз шкоди та маршрут із зовнішнього посібника.
+
+### Ігри-носії
+
+- [`GAME-0894` — "Ogre Battle 64: Person of Lordly Caliber"](../games/m-r/ogre-battle-64.md)
+
+## INF-771
+
+- Назва: Показувати окремий заряд і готовність вибраної зброї
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Індикатор під час гри показує вибрану зброю, її окремий запас заряду та готовність до посиленої атаки. Після перемикання на шкалі видно запас нової вибраної зброї.
+
+### Включає
+
+Підсвічування вибраної зброї, одна шкала заряду та її блимання в момент готовності в Gunstar Super Heroes.
+
+### Виключає
+
+Спільна шкала для всього спорядження, звичайні набої поточної зброї, сигнал готовності без накопиченого запасу або одночасний показ окремих запасів усієї зброї.
+
+### Ігри-носії
+
+- [`GAME-0896` — Gunstar Super Heroes](../games/g-l/gunstar-super-heroes.md)
+
+## INF-772
+
+- Назва: Показувати місцеву проблему персонажа малюнками в розмові
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+У розмові один чи кілька малюнків пояснюють зв’язок персонажа з певним місцем або його мешканцем і невирішену там проблему. Гравець сам визначає, які предмети застосувати й у якій послідовності.
+
+### Включає
+
+Ілюстрована розповідь Бабці про будинок і його мешканку перед протистоянням.
+
+### Виключає
+
+Малюнок із запитом на конкретний предмет з інвентарю, текстовий журнал замовлень або повний ілюстрований рецепт із заданою послідовністю дій.
+
+### Ігри-носії
+
+- [`GAME-0897` — Pilgrims](../games/m-r/pilgrims.md)
+
+## INF-773
+
+- Назва: Показати, скільки ходів залишилося до втечі відвідувача
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Коли відвідувач намагається втекти, інтерфейс показує, скільки ходів залишилося до його втечі. Гравець бачить це число до наступної дії або передавання ходу.
+
+### Включає
+
+Попередження другої ночі показує спершу два ходи, а потім один до втечі відвідувача в паніці.
+
+### Виключає
+
+Строк для всієї сутички, позначка втечі без лічильника або точна мапа всього майбутнього шляху втечі.
+
+### Ігри-носії
+
+- [`GAME-0899` — Deck of Haunts](../games/a-f/deck-of-haunts.md)
+
+## INF-774
+
+- Назва: Показати одну тимчасову підказку біля оглянутої ємності
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Огляд обраної ємності показує один символ біля його джерела, поки відкрито вікно огляду. Це вікно не збирає інші фрагменти й не передає їх до окремого пристрою.
+
+### Включає
+
+Кожна оглянута розкрита капсула показує один символ команди, перш ніж гравець підійде до іншої оболонки чи комп’ютера в Zillion.
+
+### Виключає
+
+Повна підказка, яку можна носити із собою, постійний запис усіх символів у журналі, автоматичне введення до пристрою та вже підтверджений код.
+
+### Ігри-носії
+
+- [`GAME-0900` — Zillion](../games/s-z/zillion.md)
+
+## INF-775
+
+- Назва: Показувати доступні предмети, їхні закляття й установлені зв’язки
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Під час вибору джерела позначай доступні предмети й показуй закляття для кожного вибраного предмета. У звичайному вигляді бою окремо позначай уже зв’язані предмети.
+
+### Включає
+
+На спостережному пункті гра підсвічує доступні предмети й показує відповідне закляття для дерева чи металу. Після підтвердження фіолетова позначка й видима лінія вказують на чинний зв’язок.
+
+### Виключає
+
+Звичайний показ імовірності влучання, нерозкритий автоматичний ефект і підсвічування цілі без показу дії, яку дає її предмет-джерело.
+
+### Ігри-носії
+
+- [`GAME-0901` — "Wildermyth: Console Edition"](../games/s-z/wildermyth-console-edition.md)
+
+## INF-776
+
+- Назва: Розрізняти зарядженого персонажа й активну форму польоту
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Ефект довкола персонажа показує готовність, поки він має звичайну форму. Інший силует і слід руху показують, що персонаж уже летить.
+
+### Включає
+
+Розряди довкола Пульсмена під час бігу показують готовність. Яскрава куля зі слідом над розривом показує активний Вольтекер.
+
+### Виключає
+
+Окрема шкала здоров’я, числовий відлік часу польоту й незмінний силует без окремої ознаки готовності.
+
+### Ігри-носії
+
+- [`GAME-0902` — Pulseman](../games/m-r/pulseman.md)
+
+## INF-777
+
+- Назва: Показувати залишок сповільнення часу біля прицілу
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Індикатор біля прицілу показує, скільки ресурсу для тимчасового сповільнення ще доступно. Він змінюється, коли гравець витрачає або відновлює запас.
+
+### Включає
+
+Дуга біля прицілу в Severed Steel змінюється разом із запасом сповільнення часу.
+
+### Виключає
+
+Ознака точності зброї, шкала здоров’я, індикатор самого ввімкнення й відлік, що не залежить від запасу гравця.
+
+### Ігри-носії
+
+- [`GAME-0903` — Severed Steel](../games/s-z/severed-steel.md)
+
+## INF-778
+
+- Назва: Окремо показувати приховані, відкриті та виконані умови відбудови
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Панель аналізу поселення відрізняє ще приховані вимоги від відкритих. Для відомих цілей і показаних підпунктів вона окремо позначає виконання за фактичним станом забудови.
+
+### Включає
+
+В Аналізі Dark Cloud 2 видно невідомі рядки, відкриті вимоги до відновлення лісу, підсвічені виконані пункти й загальний відсоток завершення.
+
+### Виключає
+
+Список доступних схем, загальний перелік нагород і зарахування відкритої умови як уже виконаної.
+
+### Ігри-носії
+
+- [`GAME-0904` — Dark Cloud 2](../games/a-f/dark-cloud-2.md)
+
+## INF-779
+
+- Назва: Окремо показувати, чи вистачає енергії й тяги для маневру
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Панель планування окремо показує наявні й потрібні енергію та тягу для обраного маршруту. До старту вона позначає, якої величини бракує, і блокує запуск.
+
+### Включає
+
+Панель корабля показує 18,8 енергії за вимоги 19 й тягу 2 за вимоги 2. Брак енергії зникає після збільшення витрати пального.
+
+### Виключає
+
+Статична мапа без показників корабля, один спільний індикатор досяжності, місткість трюму й попередження лише після старту.
+
+### Ігри-носії
+
+- [`GAME-0905` — The Banished Vault](../games/s-z/the-banished-vault.md)
+
+## INF-780
+
+- Назва: Окремо показувати здоров’я обох бійців і запас сил керованого бійця
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Панель двобою показує поточне й максимальне здоров’я обох бійців та окрему шкалу сил керованого бійця. Явна позначка повідомляє про відновлення після виснаження, коли обидва ще в двобої.
+
+### Включає
+
+У Princess Crown ліворуч видно здоров’я та фіолетову шкалу сил Ґрадріель, а праворуч — здоров’я Квейна. Під час відновлення з’являється позначка POWER CHARGE.
+
+### Виключає
+
+Припущення про запас сил суперника за шкалою гравця, спільний показник здоров’я й сил, приховані точні пороги або загальне попередження про малий запас здоров’я.
+
+### Ігри-носії
+
+- [`GAME-0906` — Princess Crown](../games/m-r/princess-crown.md)
+
+## INF-781
+
+- Назва: Окремо показувати стан гонщика, мотоцикла й найближчого суперника
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Панель їзди окремо показує фізичний стан керованого гонщика, стан його мотоцикла й фізичний стан найближчого суперника з іменем. Поле суперника змінюється, коли найближчим стає інший гонщик, або лишається порожнім, якщо нікого не показано.
+
+### Включає
+
+У Road Rash II панель показує гонщика й мотоцикл окремо. Коли суперники поруч змінюються, поле послідовно показує, зокрема, Вайпера, P.E. No. 1 і Наташу.
+
+### Виключає
+
+Одна спільна шкала здоров’я, перелік далеких суперників, лише місце в гонці або прихований точний поріг влучання.
+
+### Ігри-носії
+
+- [`GAME-0907` — Road Rash II](../games/m-r/road-rash-ii.md)
+
+## INF-782
+
+- Назва: Зчитати код для пристрою з носія в сумісному зчитувачі
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Сумісний зчитувач показує документ, записаний на знайденому предметі. Документ містить код для іншого пристрою. Зчитувач сам не вводить код до замка.
+
+### Включає
+
+Прочитай картку з мікрофільмом у бібліотеці, щоб дізнатися заводський код сейфа в класі 4B.
+
+### Виключає
+
+Підбирання записки з відкритим кодом, використання носія як фізичного ключа безпосередньо біля замка або автоматичне відкривання віддаленого замка під час читання.
+
+### Ігри-носії
+
+- [`GAME-0908` — SIGNALIS](../games/s-z/signalis.md)
+
+## INF-783
+
+- Назва: Окремо показувати зайняті місця та кількість заряджених набоїв
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Показуй зайняті місця в спільному інвентарі, а для вибраної зброї окремо показуй заряджені набої. Їхня кількість не визначає місткість інвентарю чи запас окремих предметів.
+
+### Включає
+
+На смузі предметів SIGNALIS видно пістолет із десятьма зарядженими набоями та картку з мікрофільмом в іншому місці. Під час пізнішої знахідки також видно зайняті місця й кількість набоїв у пропонованій пачці.
+
+### Виключає
+
+Одна загальна кількість набоїв без поділу на заряджені й запасні або окреме місце в інвентарі для кожного зарядженого набою.
+
+### Ігри-носії
+
+- [`GAME-0908` — SIGNALIS](../games/s-z/signalis.md)
+
+## INF-784
+
+- Назва: Показувати час на відповідь без числових змін довіри
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Запитання показує доступні репліки й відлік часу до вибору. Про наслідки можна судити за ситуацією й реакцією персонажів, а точні зміни довіри кожного з них приховані.
+
+### Включає
+
+Перед виходом у бій у Sakura Wars видно дві репліки й годинник. Посібник для Saturn описує різні зміни довіри після наказу, жартівливої відповіді й завершення відліку.
+
+### Виключає
+
+Меню відповідей без активного відліку, числова зміна довіри поруч із кожною реплікою або завершення відліку без переходу до наслідку.
+
+### Ігри-носії
+
+- [`GAME-0909` — Sakura Wars](../games/s-z/sakura-wars.md)
+
+## INF-785
+
+- Назва: Окремо показувати клітинки руху, дальність атаки й клітинки під ударом
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Вибрана команда підсвічує допустимі клітинки руху активного бійця або клітинки, куди дістає його поточна атака. Підтвердження цілі може окремо показувати зону ураження. Панель визначає бійця та показує його міцність і бойовий дух.
+
+### Включає
+
+У бою в парку Уено під час переміщення видно досяжні клітинки, а під час вибору атаки підсвічуються інші. Портрет і дві шкали показують стан відповідного бійця.
+
+### Виключає
+
+Спільне підсвічення, яке обіцяє атаку з будь-якої досяжної клітинки, прогноз точних пошкоджень або показ наказів ворога на наступний хід.
+
+### Ігри-носії
+
+- [`GAME-0909` — Sakura Wars](../games/s-z/sakura-wars.md)
+
+## INF-786
+
+- Назва: Виділяти ключові слова в репліках і показувати доступні теми
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+У репліках виділено слова, які поповнюють словник. Меню запитань показує вже відомі теми. З нього видно, про що можна запитати, але не те, як відповість конкретний співрозмовник.
+
+### Включає
+
+У репліках свідка виділено теми «найманці» й «вогнепальна зброя». Керівник клубу виділяє у відповіді тему «шедоуранери». Вона з’являється в меню «Запитати про» поряд із попередніми темами.
+
+### Виключає
+
+Стенограма без виділених слів, список усіх ще не відкритих тем або попередній показ відповіді співрозмовника.
+
+### Ігри-носії
+
+- [`GAME-0911` — Shadowrun](../games/s-z/shadowrun.md)
+
+## INF-787
+
+- Назва: Показувати типи знаків біля колеса та наслідки їх виконання
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+На доріжці заздалегідь видно колір, положення, форму й тривалість знаків відносно секторів колеса. Під час наближення наступного знака гра окремо показує оцінку виконаної ноти, очки, довжину серії та множник.
+
+### Включає
+
+Розрізнити малу ноту на збіг, квадратну ноту з натисканням, довгу кольорову ноту, стрілки напрямку та зону скретчу. Після помилки перевірити обрив серії окремо від залишкового множника.
+
+### Виключає
+
+Повний попередній показ усієї партії нот, приховані коефіцієнти оцінки, відомості лише на екрані підсумку або ототожнення довжини серії з множником.
+
+### Ігри-носії
+
+- [`GAME-0912` — Spin Rhythm XD](../games/s-z/spin-rhythm-xd.md)
+
+## INF-788
+
+- Назва: Показувати споріднені слова й позначати непевні значення
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Гра показує виділену групу знаків, варіанти її значення та, де є підказки, споріднені слова. Під час перегляду припущення лишаються позначеними як непевні.
+
+### Включає
+
+Для деяких варіантів останньої групи видно споріднені слова. Перед продовженням біля робочого перекладу уривка залишаються знаки питання.
+
+### Виключає
+
+Прихований показник упевненості, перевірена сторінка словника з оцінкою правильності, прихована гілка діалогу або суто декоративне письмо.
+
+### Ігри-носії
+
+- [`GAME-0914` — Heaven's Vault](../games/g-l/heavens-vault.md)
+
+## INF-789
+
+- Назва: Зчитувати стан заряду за сяйвом біля гармати
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Поки готовий заряд утримують, його видно біля гармати, і сяйво рухається разом із кораблем. Випущений снаряд відривається від цього місця й летить окремо.
+
+### Включає
+
+Біло-синя куля лишається біля носа під час проходу між перегородками. Після відпускання кнопки окрема хвиля летить уперед.
+
+### Виключає
+
+Лічильник боєприпасів на панелі, спалах готовності вибраної зброї або світло снаряда, що вже летить.
+
+### Ігри-носії
+
+- [`GAME-0915` — Viewpoint](../games/s-z/viewpoint.md)
+
+## INF-790
+
+- Назва: Послідовно підказувати згин, місце переходу й розгортання
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Підказка в самій сцені спершу показує, який край перетягнути. Потім вона вказує доступне місце для переходу й окремий жест розгортання. Підказки змінюються зі станом навчальної сцени.
+
+### Включає
+
+Біля мосту пунктир і рука показують верхній згин, далі позначено західний берег, а після переходу показано жест розгортання.
+
+### Виключає
+
+Автоматичний показ повного розв’язку, постійну мапу всіх згинів, підказку лише про мету або виконання дії замість гравця.
+
+### Ігри-носії
+
+- [`GAME-0916` — Paper Trail](../games/m-r/paper-trail.md)
+
+## INF-791
+
+- Назва: Розрізняти на сканері поточну ціль і підпорядкованих персонажів
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Сканер показує, де зараз перебуває ціль місії, та окремо позначає підпорядкованих персонажів. Коли настає час евакуації, джерелом імпульсу стає місце виходу.
+
+### Включає
+
+У Syndicate поточна ціль подає імпульс, підпорядковані цілі мають окремі позначки, а згодом такий самий імпульс вказує на вихід.
+
+### Виключає
+
+Статичний інструктаж, повна карта майбутніх цілей або однакові позначки без розрізнення підпорядкованої цілі й поточного пункту маршруту.
+
+### Ігри-носії
+
+- [`GAME-0917` — Syndicate](../games/s-z/syndicate.md)
+
+## INF-792
+
+- Назва: Показувати послідовні підказки біля відповідних предметів і проходів
+- Переглянуто: `2026-12-07`
+
+### Операційне визначення
+
+Гра розміщує кожну підказку для взаємодії чи переміщення біля відповідного предмета або проходу й окремо показує поточне місце призначення. Так можна розрізнити потрібну дію й місце, де гра її зарахує.
+
+### Включає
+
+Біля входу до верхньої галереї підказка вказує на ручку дверей. Біля входу до бібліотеки окремо пояснюються присідання й виявлення. Позначка цілі показує поточний етап і куди йти.
+
+### Виключає
+
+Постійні розвідувальні позначки на вартових, повна карта майбутніх маршрутів, навчальне меню за межами кімнати або позначка маршруту без підказки на місці.
+
+### Ігри-носії
+
+- [`GAME-0918` — Assassin’s Creed Nexus VR](../games/a-f/assassins-creed-nexus-vr.md)
+
+## INF-793
+
+- Назва: Окремо показувати врятованих, загиблих і тих, хто залишився
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Порятунок або загибель відкривають три окремі лічильники області: скількох врятовано, скільки загинуло й скільки ще залишилося. Після зникнення цього повідомлення наслідки можна переглянути у звіті області або в обліку в меню паузи.
+
+### Включає
+
+Повідомлення під час проходження Голдвуда, підсумок початкової області й документований облік найкращих результатів за областями в меню трайблів.
+
+### Виключає
+
+Єдиний показник поступу, шкала здоров’я чи набоїв, точне місце кожного неврятованого або панель, що обов’язково показує запас умінь і відлік часу.
+
+### Ігри-носії
+
+- [`GAME-0921` — "Jet Force Gemini"](../games/g-l/jet-force-gemini.md)
+
+## INF-794
+
+- Назва: Показувати поточний або вибраний час історії на годиннику паузи
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Окремий годинник призупиняє гру й показує поточний час історії. Коли гравець вибирає збережену ранішу точку, показаний час змінюється ще до відновлення гри з того стану.
+
+### Включає
+
+Циферблат у вигляді яйця та точки перемотування в оригінальній грі «Останній експрес».
+
+### Виключає
+
+Таймер зворотного відліку, повний розклад усіх майбутніх подій, годинник лише з поточним часом або сама команда перемотування.
+
+### Ігри-носії
+
+- [`GAME-0923` — "The Last Express"](../games/s-z/the-last-express.md)
+
+## INF-795
+
+- Назва: Одночасно показувати рівень вина й приховані карти під час наливання
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Під час наливання одночасно видно рівень рідини й зазвичай приховані карти суперника. Можна порівняти їхні масті до припинення наливання, після чого спільний огляд зникає.
+
+### Включає
+
+Роздивися карти суперника й стеж, як вино піднімається до краю келиха в трюку «Пляшка каору».
+
+### Виключає
+
+Постійний огляд обох рук, текстова підказка з відповіддю або окрема пауза для безперешкодного огляду прихованих карт.
+
+### Ігри-носії
+
+- [`GAME-0924` — "Card Shark"](../games/a-f/card-shark.md)
+
+## INF-796
+
+- Назва: Окремо показувати розпізнаний сигнал, підозру й підсумок раунду
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Попередня підказка показує, який сигнал зараз відповідає рухові. Окрема шкала показує, як змінюється підозра суперника. Підсумок раунду показується окремо від них обох.
+
+### Включає
+
+Масть, яку гра розпізнає під час навчального руху, показник підозри за столом і окремий напис про виграний раунд.
+
+### Виключає
+
+Єдина шкала успіху, точний зворотний відлік для невидимого суперника, одинична оцінка або автоматичний вибір масті з видимих карт.
+
+### Ігри-носії
+
+- [`GAME-0924` — "Card Shark"](../games/a-f/card-shark.md)
+
+## INF-797
+
+- Назва: Розпізнати хибний шлях за новою фізичною перешкодою
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Після вибору доріжки сама перешкода показує гравцеві, що продовжити цим шляхом не можна. Вільний прохід на поточній ділянці не підказує правильного вибору на наступній.
+
+### Включає
+
+Побачити, як плити перекривають шлях після кроку на хибну доріжку уві сні Венделла.
+
+### Виключає
+
+Постійні позначки всіх спроб на мапі, підказка з усією послідовністю наперед, нерухома декорація або сама лише зміна здоров’я.
+
+### Ігри-носії
+
+- [`GAME-0925` — "Alundra"](../games/a-f/alundra.md)
+
+## INF-798
+
+- Назва: Помітити ціль у відображенні після очищення води
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Коли поверхня стає прозорою й відбиває оточення, у відображенні видно положення цілі для наступної дії у світі гри.
+
+### Включає
+
+Побачити ціль у відображенні ставу фей після запуску фільтра.
+
+### Виключає
+
+Поява звичайної екранної позначки, скеровування променів дзеркалами або пошук цілі за кодом чи текстовою вказівкою.
+
+### Ігри-носії
+
+- [`GAME-0928` — "Crow Country"](../games/a-f/crow-country.md)
+
+## INF-799
+
+- Назва: Розпізнати сигнал для знімків і побачити результат у кадрі
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Звук і події на екрані допомагають відрізнити один знімок від швидкої серії. Знімок або супровідний ефект показує результат окремого натискання, а пісня отримує свою оцінку наприкінці.
+
+### Включає
+
+Розпізнати появу тюленя і сигнал для одного знімка або швидкої серії, а потім оглянути зроблений кадр.
+
+### Виключає
+
+Видима смуга з переліком усіх потрібних натискань, ручне наведення на об’єкт або зображення, яке показує числовий поріг оцінки.
+
+### Ігри-носії
+
+- [`GAME-0930` — "Bits & Bops"](../games/a-f/bits-and-bops.md)
+
+## INF-800
+
+- Назва: За звуком і камерою визначити, коли скінчився пошук
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Звук і камера допомагають відрізнити погоню, пошук поблизу й повернення до звичайного стану кімнати. Якщо камера показує переслідувача, звір його поведінку, перш ніж виходити.
+
+### Включає
+
+Не виходь із шафи лише тому, що стихла музика погоні. Стеж за пошуком і дочекайся звичайної музики кімнати.
+
+### Виключає
+
+Виявлення раніше невідомого ворога, видимий таймер схованки або гарантована безпека одразу після стихання музики.
+
+### Ігри-носії
+
+- [`GAME-0931` — "Haunting Ground"](../games/g-l/haunting-ground.md)
+
+## INF-801
+
+- Назва: Перевірити вигнуту траєкторію відносно поточних цілей
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Перед підтвердженням гра показує лінію наведення поруч із можливими цілями. Скоригуй вигин і перевір, які цілі опиняться на траєкторії.
+
+### Включає
+
+За лінією закляття визначити, чи зачепить воно саме дерево, чи також його плід.
+
+### Виключає
+
+Слід після влучання, пряма лінія за снарядом у польоті, числовий прогноз шкоди або відбиття від межі.
+
+### Ігри-носії
+
+- [`GAME-0932` — "FANTASIAN"](../games/a-f/fantasian.md)
+
+## INF-802
+
+- Назва: Знаходити значення за підказкою в іншому записі
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Один доступний запис у грі називає об’єкт і поле, яке треба знайти. Інший запис подає значення цього поля для того самого об’єкта. Гравець зіставляє їх, щоб підготувати відповідь для окремої перевірки.
+
+### Включає
+
+У повідомленні сказано, що пароль мережі — поштовий індекс Мелрена. Цифри можна прочитати в записі про Мелрен у застосунку погоди.
+
+### Виключає
+
+Повна підказка з паролем в одному записі, автоматичне зарахування знання, вибір суперечності у спеціальному інтерфейсі або підказка, заради якої треба вийти за межі звичайного інтерфейсу гри.
+
+### Ігри-носії
+
+- [`GAME-0936` — A Normal Lost Phone](../games/a-f/a-normal-lost-phone.md)
+
+## INF-803
+
+- Назва: Показувати чинні заборони й рекомендації перед дією
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Перелік законів показує, які категорії дій заборонені та які рекомендовані, ще до підтвердження команди. Окремий перегляд маршруту може показати, які закони діятимуть у вибраному місці.
+
+### Включає
+
+Перевірити, чи влучання мечами заборонені на рівнинах Ґізи, перш ніж обирати між ударом і першою допомогою.
+
+### Виключає
+
+Дізнатися про закон лише після покарання, змінити закон, передбачити точне влучання або показати лише геометричну досяжність цілі.
+
+### Ігри-носії
+
+- [`GAME-0937` — Final Fantasy Tactics Advance](../games/a-f/final-fantasy-tactics-advance.md)
+
+## INF-804
+
+- Назва: Показувати позначені клітинки й окрему вартість фігурки
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+На полі видно, які клітинки треба накрити. Біля запропонованої фігурки показано, скільки вона додасть до окремого лічильника. Перед розміщенням можна оцінити і клітинки, які накриє фігурка, і її вартість.
+
+### Включає
+
+Перед розміщенням їжі перевірити позначки голоду й значення Bites для запропонованої фігурки.
+
+### Виключає
+
+Правила з прихованими клітинками, визначення накритих позначок лише після розміщення, показ самої площі або обчислення вартості лише за розміром фігурки.
+
+### Ігри-носії
+
+- [`GAME-0938` — Consume Me](../games/a-f/consume-me.md)
+
+## INF-805
+
+- Назва: Розрізняти обов’язкову ціль, вибір контакту й захоплення
+- Переглянуто: `2026-12-08`
+
+### Операційне визначення
+
+Інтерфейс позначає видиму обов’язкову ціль місії незалежно від того, який контакт вибрав гравець і чи захопила його активна зброя. Інших противників теж можна вибирати. До завершення місії така позначка може одночасно бути в кількох цілей.
+
+### Включає
+
+Позначка TGT вказує на обов’язковий бомбардувальник, навіть якщо винищувач супроводу можна вибрати, а рамка вибраного контакту ще не змінила колір на колір захоплення.
+
+### Виключає
+
+Сам ідентифікатор цілі, позначка захоплення без належності до завдання, показ лише останньої обов’язкової цілі або обов’язковий лічильник усіх цілей.
+
+### Ігри-носії
+
+- [`GAME-0940` — "Ace Combat 7: Skies Unknown"](../games/a-f/ace-combat-7-skies-unknown.md)
+
+## INF-806
+
+- Назва: Показувати вподобання читача й відомості про наявні книжки
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+У запиті читач описує свої вподобання. Гравець може відкрити відомості про наявну книжку, прочитати ім’я автора, жанр, кількість сторінок і короткий опис, а тоді вирішити, чи радити її.
+
+### Включає
+
+Зістав запит щодо теми чи довжини з відомостями та короткими описами книжок на полиці.
+
+### Виключає
+
+Точна назва потрібного примірника в запиті, каталог поза наявним запасом, позначка з готовою відповіддю або відгук лише після пропозиції.
+
+### Ігри-носії
+
+- [`GAME-0944` — "Tiny Bookshop"](../games/s-z/tiny-bookshop.md)
+
+## INF-807
+
+- Назва: Окремо показувати війська, здоров’я генералів і час раунду
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час бою інтерфейс показує позиції й кількість уцілілих бійців обох сторін, окремі шкали здоров’я генералів і час до кінця раунду. Зміни в строю можна відрізнити від подій, які визначають результат.
+
+### Включає
+
+Звіряй радар і чисельність військ з окремими шкалами здоров’я двох генералів та таймером.
+
+### Виключає
+
+Лише звіт про втрати після бою, прогноз втрат, спорядження окремого персонажа або точне передбачення результату раунду.
+
+### Ігри-носії
+
+- [`GAME-0945` — "Dragon Force"](../games/a-f/dragon-force.md)
+
+## INF-808
+
+- Назва: Показувати поле, орієнтовну дальність ключок і рухому шкалу сили
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Перед ударом видно схему лунки, її пар, відстань до цілі, орієнтовну дальність ключок, напрямок і силу вітру. Рухома шкала допомагає вибрати момент удару, але не показує точку приземлення.
+
+### Включає
+
+Перевір напрямок і силу вітру, переглянь орієнтовні відстані в переліку ключок, а після прицілювання стеж за шкалою сили.
+
+### Виключає
+
+Точний прогноз польоту, окрема фаза для вибору точності удару або числовий діапазон перенесення сили для поточної поверхні.
+
+### Ігри-носії
+
+- [`GAME-0947` — "Battle Golfer Yui"](../games/a-f/battle-golfer-yui.md)
+
+## INF-809
+
+- Назва: Знаходити значення в таблиці за двома окремими підказками
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Два різні записи в ігровому світі вказують незалежні ознаки одного предмета дослідження. В окремій таблиці гравець знаходить значення на перетині цих ознак і застосовує його у світі.
+
+### Включає
+
+Знайди Сицилію в листівці, а категорію вулканічних квітів — на плакаті. У таблиці температур прочитай значення на перетині.
+
+### Виключає
+
+Готовий код з одного джерела, пошук за однією ознакою, обов’язкове підтвердження знання в гербарії або подання документів замість виконання дії.
+
+### Ігри-носії
+
+- [`GAME-0950` — "Botany Manor"](../games/a-f/botany-manor.md)
+
+## INF-810
+
+- Назва: Показувати поточні карти, наступну карту й запас під час бою
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Інтерфейс окремо показує чотири карти, прив’язані до кнопок, і наступну карту. Поруч видно запас для застосування карт, здоров’я персонажа, здоров’я та стихію ворога.
+
+### Включає
+
+Звір комірку Man Trap, наступну карту й шкалу магічних каменів та поглянь на показники скелета стихії землі.
+
+### Виключає
+
+Редактор колоди, перегляд усього прихованого порядку карт, індикатор очікування як єдина ознака вартості або застосування показаної наперед карти.
+
+### Ігри-носії
+
+- [`GAME-0951` — "Lost Kingdoms"](../games/g-l/lost-kingdoms.md)
+
+## INF-811
+
+- Назва: Показувати рухомі ноти й окрему позначку поточної висоти
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Рухома нотна доріжка показує висоту й тривалість наступних нот відносно лінії оцінювання. Окрема позначка показує поточну висоту гравця, а відгук про окрему ноту й очки показують результат.
+
+### Включає
+
+Зістав рухому позначку з нотною смугою, утримуй звук по її довжині й перевір оцінку.
+
+### Виключає
+
+Нерухомі ноти без позначки поточної висоти, визначення висоти лише на слух або піктограма натискання без висоти.
+
+### Ігри-носії
+
+- [`GAME-0952` — "Trombone Champ: Unflattened!"](../games/s-z/trombone-champ-unflattened.md)
+
+## INF-812
+
+- Назва: Показувати вимоги фільму до персоналу й знімальних майданчиків
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Відомості про вибраний сценарій або фільм показують, хто й які майданчики потрібні. Червоний запис позначає недоступний майданчик. Причину треба перевірити окремо.
+
+### Включає
+
+Перевір потрібних людей і майданчики. Якщо запис червоний, з’ясуй, чи майданчика немає, він потребує ремонту або там уже знімають.
+
+### Виключає
+
+Загальна оцінка студії, фіксований рецепт без показу поточного стану або автоматичний ремонт.
+
+### Ігри-носії
+
+- [`GAME-0953` — "The Movies"](../games/s-z/the-movies.md)
+
+## INF-813
+
+- Назва: Показувати окремі шкали режиму й оглушення та підказку атаки
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під здоров’ям боса видно шкалу режиму, а ціль має окрему синю шкалу оглушення. Коли відкривається нагода, підказка показує, як почати спільну атаку.
+
+### Включає
+
+Визначай посилення і злам стійкості за шкалою режиму, а для спільної атаки стеж за оглушенням і підказкою.
+
+### Виключає
+
+Підміна оглушення ворога рівнем зв’язку загону, виведення підказки лише зі здоров’я або показ точних прихованих коефіцієнтів шкоди.
+
+### Ігри-носії
+
+- [`GAME-0954` — "Granblue Fantasy: Relink"](../games/g-l/granblue-fantasy-relink.md)
+
+## INF-814
+
+- Назва: Показувати колір блока та кількість незбираних уламків
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+На полі видно колір рухомого блока, а окремий лічильник показує, скільки потрібних уламків залишилося. Колір підказує правило руху, лічильник — поступ у кімнаті.
+
+### Включає
+
+Впізнай вертикальний підйомник за червоним кольором і звір залишок уламків після першого виступу.
+
+### Виключає
+
+Показ готового маршруту, підміна лічильника уламків очками або припущення, що прозорий блок і далі рухається тим самим циклом.
+
+### Ігри-носії
+
+- [`GAME-0955` — "Sutte Hakkun"](../games/s-z/sutte-hakkun.md)
+
+## INF-815
+
+- Назва: Показувати поле, доступність розгортання й стан кораблів окремо
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Тактичний екран показує поле гексів, а поруч — панелі корпусу, ескадрилей і зброї обох сторін. Перевіряй доступні сили та можливість розгортання окремо від стану корпусу.
+
+### Включає
+
+Знайди дрон на полі, перевір свій винищувач і стан ворожого корпусу, перш ніж продовжити бій.
+
+### Виключає
+
+Спільний рахунок втрат ескадрилей і корабля, точний прогноз подальших розгортань противника або прилади ручного пілотування.
+
+### Ігри-носії
+
+- [`GAME-0956` — "Crying Suns"](../games/a-f/crying-suns.md)
+
+## INF-816
+
+- Назва: Показувати окремі підписані запаси двох суперників
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час заїзду інтерфейс показує запас гравця та дві окремі смуги з іменами суперників. Одна смуга може вичерпатися, поки інша ще показує ненульовий запас.
+
+### Включає
+
+Після другого відліку перевір смуги з іменами Rolling Guy No. 1 і No. 2.
+
+### Виключає
+
+Спільна смуга без імен, таблиця місць на фініші або дві смуги учасників дуелі з одним суперником.
+
+### Ігри-носії
+
+- [`GAME-0957` — "Tokyo Xtreme Racer 3"](../games/s-z/tokyo-xtreme-racer-3.md)
+
+## INF-817
+
+- Назва: Показувати записаний маршрут і його кінець від поточної позиції
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+До відтворення покажи записаний маршрут та його кінець від поточної позиції персонажа. Коли персонаж рухається, підказка зміщується разом із ним, а запис лишається той самий.
+
+### Включає
+
+Підведи Река до краю й перевір, чи зелена позначка кінця опинилася над протилежним виступом.
+
+### Виключає
+
+Позначки у фіксованих точках первісного запису, гарантований результат зіткнення або повтор минулої спроби для глядача.
+
+### Ігри-носії
+
+- [`GAME-0958` — "MotionRec"](../games/m-r/motionrec.md)
+
+## INF-818
+
+- Назва: Показувати окремо висоту над рівнем моря й над землею
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Під час польоту прилади показують два різні значення: висоту над рівнем моря й висоту над землею під літаком. Пілот може тримати задану висоту й окремо перевіряти, скільки місця лишилося під літаком.
+
+### Включає
+
+У Sky Odyssey висотоміри над рівнем моря та над землею показують різні значення в ущелині й на заході на посадку в Едені.
+
+### Виключає
+
+Один висотомір над рівнем моря, попередження лише про надто низький політ, посадковий промінь або автоматичне огинання рельєфу.
+
+### Ігри-носії
+
+- [`GAME-0967` — Sky Odyssey](../games/s-z/sky-odyssey.md)
+
+## INF-819
+
+- Назва: Показувати прихований слід у полі ручного сканера
+- Переглянуто: `2026-12-09`
+
+### Операційне визначення
+
+Коли гравець наводить ручний сканер, у полі приладу видно прихований безперервний слід крізь поверхню. За цим слідом можна дійти до прихованого джерела й просканувати його як доказ.
+
+### Включає
+
+У вежі Ґріна рентген показує кабель у синьому полі приладу. Завершене сканування допомагає виявити генератор.
+
+### Виключає
+
+Підсвічування всієї кімнати, сигнал лише про близькість, автоматична позначка маршруту або кабель, який і так видно на підлозі.
+
+### Ігри-носії
+
+- [`GAME-0968` — Nobody Wants to Die](../games/m-r/nobody-wants-to-die.md)
+
+## INF-820
+
+- Назва: Оновлювати список команд за напрямком погляду й підготовленим предметом
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Показуй доступні об’єкти сцени в рядках команд, які можна вибрати. Коли персонаж готує тимчасовий предмет, заміни команди огляду діями з предметом і ціллю. Поворот змінює список цілей ще до виконання дії.
+
+### Включає
+
+У Escape from Monkey Island поворот біля щогли змінює список цілей. Після підбирання вуглинки замість огляду з’являються команди удару, що називають вуглинку та відповідну ціль.
+
+### Виключає
+
+Загальний список дієслів, предмет біля курсора, нерухома підказка або гарантія, що кожна доступна дія просуває сюжет.
+
+### Ігри-носії
+
+- [`GAME-0977` — Escape from Monkey Island](../games/a-f/escape-from-monkey-island.md)
+
+## INF-821
+
+- Назва: Показувати кількість до старту, решту противників і напрямок до винагороди
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Перед запуском сканування термінал показує потрібну кількість противників. Під час бою гра показує, скільки їх залишилося. Після завершення бойову підказку замінює вказівка, де забрати винагороду.
+
+### Включає
+
+У Грибному саду Echo Point Nova перед стартом видно число 20, у бою — решту противників, а після бою — підказку забрати «Адреналін» зі скрині.
+
+### Виключає
+
+Лічильник, який з’являється лише наприкінці, таймер виживання, мапа з усіма противниками або підтвердження здобуття винагороди в момент її появи.
+
+### Ігри-носії
+
+- [`GAME-0978` — Echo Point Nova](../games/a-f/echo-point-nova.md)
+
+## INF-822
+
+- Назва: Передавати напрямок тоном, а наближення — частотою сигналів
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Споряджений детектор подає повторювані сигнали про приховану ціль. Висота тону вказує напрямок відносно погляду, а паузи між сигналами коротшають із наближенням. Поворот голови може змінити тон без переміщення.
+
+### Включає
+
+В Enemy Zero високий тон детектора VPS означає ціль попереду, середній — збоку, низький — позаду. Що ближче невидимий ворог, то коротші паузи.
+
+### Виключає
+
+Разове попередження про присутність, позначка на радарі, визначення точної позиції або розрізнення лівого й правого боків за спільним тоном і детектор, який передає лише відстань.
+
+### Ігри-носії
+
+- [`GAME-0981` — Enemy Zero](../games/a-f/enemy-zero.md)
+
+## INF-823
+
+- Назва: Показувати дві вибрані картки й назву наступного варіанта
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Після вибору обох суперників гра показує їхні картки та назву варіанта до початку нового раунду. Так видно, які правила діятимуть далі.
+
+### Включає
+
+У WHAT THE CLASH? гра відкриває LONG та ICE й показує «Керлінг» поруч із двома значками, перш ніж завантажити доріжку.
+
+### Виключає
+
+Перегляд лише власних невикористаних карток, розкриття поєднання вже після старту раунду, пошук правила лише в зовнішньому описі й сам показ рахунку.
+
+### Ігри-носії
+
+- [`GAME-0982` — "WHAT THE CLASH?"](../games/s-z/what-the-clash.md)
+
+## INF-824
+
+- Назва: Окремо показувати напрямок удару, вітер і поточну силу
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+До підтвердження удару з місця інтерфейс окремо показує вибраний напрямок, напрямок і швидкість вітру та поточну силу удару на рухомій шкалі.
+
+### Включає
+
+Перед снепом на спробі здобути додаткове очко звір стрілку на полі, покажчик вітру й дугу шкали сили, що заповнюється.
+
+### Виключає
+
+Рахунок і фаза гри, огляд поля й позначка керування, гарантована точка падіння м’яча або гарантоване влучання.
+
+### Ігри-носії
+
+- [`GAME-0983` — ESPN NFL 2K5](../games/a-f/espn-nfl-2k5.md)
+
+## INF-825
+
+- Назва: Показувати активний привід, напрямки команд і канал керування
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Підказка на полі підсвічує деталь, якій надходить команда, називає доступні напрямки руху й показує поточний канал керування.
+
+### Включає
+
+Підказка позначає сервопривід на ровері, показує прямий і зворотний хід та номер каналу 1.
+
+### Виключає
+
+Лише перелік деталей, числовий прогноз сили, загальні команди руху ровера або позначка пункту доставки.
+
+### Ігри-носії
+
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
+
+## INF-826
+
+- Назва: Позначати потрібний вантаж і окрему зону приймання
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Під час доставки позначки вказують, який предмет забрати, і відрізняють зону, у яку треба доправити саме цей предмет.
+
+### Включає
+
+Термінал біля житлового модуля показує лійку, а теплиця позначає місце приймання смугастою рамкою.
+
+### Виключає
+
+Лише загальна точка на мапі, показники перенесеного вантажу чи місткості, точні фізичні пороги або пізні повідомлення про винагороду й новий контракт.
+
+### Ігри-носії
+
+- [`GAME-0984` — Mars First Logistics](../games/m-r/mars-first-logistics.md)
+
+## INF-827
+
+- Назва: Показувати вивчений вислів, значення дії та доступність у меню
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Словник показує вивчений вислів і пояснює відповідну дію. Коли вислів можна застосувати, він з’являється в меню дій.
+
+### Включає
+
+Словник пояснює новий вислів як гризіння. Той самий пункт доступний у меню біля причалу.
+
+### Виключає
+
+Показ майбутнього маршруту, перелік усіх іще невідомих слів, передбачення відповіді співрозмовника або саме отримання дії.
+
+### Ігри-носії
+
+- [`GAME-0985` — "Hamtaro: Ham-Ham Heartbreak"](../games/g-l/hamtaro-ham-ham-heartbreak.md)
+
+## INF-828
+
+- Назва: Розрізняти запас заряду й активний магнітний зв’язок
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Окрема шкала показує запас енергії, а видимий зв’язок у сцені вказує, до якого стовпа прикріплено мотобайк. Самого заряду недостатньо, щоб зробити висновок про зачеплення.
+
+### Включає
+
+Перевірити червону шкалу зачепа й шукати фіолетову дугу від мотобайка до стовпа на початку правого повороту.
+
+### Виключає
+
+Загальний показ місця в перегонах, прогноз траєкторії зачепа й індикатори запасу турбоприскорень.
+
+### Ігри-носії
+
+- [`GAME-0987` — Jet Moto](../games/g-l/jet-moto.md)
+
+## INF-829
+
+- Назва: Розрізняти неповний спогад і вивчену навичку
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Інтерфейс показує довжину поточного слова-спогаду й відкриті літери на своїх місцях. Окреме повідомлення підтверджує вивчення навички після правильної відповіді й пояснює її дію.
+
+### Включає
+
+Після розгадки скрині прочитати H, порожню клітинку й T під іменем Джоро. Пізніше повідомлення про відкриття показує HIT і одну одиницю шкоди.
+
+### Виключає
+
+Пропозиція автодоповнення, повністю видима заблокована навичка, ім’я ворога як показник здоров’я та сама подія завдання шкоди.
+
+### Ігри-носії
+
+- [`GAME-0988` — Cryptmaster](../games/a-f/cryptmaster.md)
+
+## INF-830
+
+- Назва: Попередити про втрату важливого маршруту перед вимкненням зупинки
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Якщо запропонована зміна забере важливий чинний маршрут, інтерфейс повідомляє про наслідок і просить підтвердження перед вимкненням зупинки.
+
+### Включає
+
+Спробувати вимкнути зупинку на другому поверсі без збудованих сходів. Повідомлення попереджає про втрату маршруту, поки зупинка ще діє.
+
+### Виключає
+
+Стан, що з’являється лише після перекриття маршруту, попередження для будь-якої зміни, оцінка вартості й повний прогноз заповнення офісу.
+
+### Ігри-носії
+
+- [`GAME-0989` — "SimTower: The Vertical Empire"](../games/s-z/simtower-the-vertical-empire.md)
+
+## INF-831
+
+- Назва: Розпізнати влучання й поразку ворога за спалахом і рештками
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+Короткий ефект у місці контакту показує, де зараховано удар. Подальший розпад тіла й припинення нападу свідчать про поразку ворога в цьому епізоді.
+
+### Включає
+
+Під час удару скелет підсвічується, після чого кістки й спорядження падають, а рештки невдовзі зникають.
+
+### Виключає
+
+Числові показники шкоди чи здоров’я, загальний колірний код захисту зброєю й висновок про поразку лише за спалахом.
+
+### Ігри-носії
+
+- [`GAME-0990` — Dungeons of Eternity](../games/a-f/dungeons-of-eternity.md)
+
+## INF-832
+
+- Назва: Розрізняти дистанцію, готовність гармати й шанс влучання
+- Переглянуто: `2026-12-10`
+
+### Операційне визначення
+
+У бою окремо показано поточну дистанцію, стан заряджання й залишок часу. У прицілі видно відсоток точності пострілу. Це окремий показник від готовності гармати та фактичного влучання.
+
+### Включає
+
+Зістав близьку й середню дистанцію, готовність гармати, вищий відсоток у прицілі та зміну здоров’я супротивника після пострілу.
+
+### Виключає
+
+Точний прогноз шкоди, приціл без показника точності, спільний відсоток для заряджання й точності та гарантія результату пострілу.
+
+### Ігри-носії
+
+- [`GAME-0991` — Ring of Red](../games/m-r/ring-of-red.md)
+
+## INF-833
+
+- Назва: Показати запитання, картки й змінні фрази дедукції разом
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+На екрані дедукції видно поточне запитання, ілюстровані варіанти й рядок речення з окремими елементами для доказів, зв’язку та пояснення. Перед перевіркою видно, які поля вже заповнені та які варіанти ще є.
+
+### Включає
+
+Розглянути портрет, кров і червону фарбу над двома полями для карток та двома перемикачами фраз.
+
+### Виключає
+
+Спільний словник справи зі зібраних слів, готова відповідь від інтерфейсу й повідомлення з переліком усіх помилкових полів.
+
+### Ігри-носії
+
+- [`GAME-0992` — Tangle Tower](../games/s-z/tangle-tower.md)
+
+## INF-834
+
+- Назва: Окремо показувати поточну ціль і вантаж на борту
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Гра позначає поточну ціль безпосередньо в кімнаті, а в окремих комірках показує предмети на борту. Позначка цілі може змінитися після доставки потрібних предметів.
+
+### Включає
+
+Стрілка вказує на смугу або чашку. Комірки вантажу гелікоптера показують, які кубики цукру ще на борту.
+
+### Виключає
+
+Статична мапа можливих цілей, лічильник вантажу без позначки цілі або позначка, яка сама засвідчує доставку.
+
+### Ігри-носії
+
+- [`GAME-0993` — Toy Commander](../games/s-z/toy-commander.md)
+
+## INF-835
+
+- Назва: Розрізняти відбитий снаряд і ворожий вогонь за зміною вигляду
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Після вдалого відбиття снаряд одразу змінює вигляд. Його можна простежити на новій траєкторії серед інших снарядів ще до відображення завданої шкоди.
+
+### Включає
+
+Біля клинка світла гранована ракета Near Zero стає яскраво-помаранчевою. Її видно на шляху в напрямку прицілу, поки ворожий вогонь триває.
+
+### Виключає
+
+Короткий спалах без видимого снаряда після зіткнення, прогноз траєкторії до удару або лише число завданої шкоди.
+
+### Ігри-носії
+
+- [`GAME-0995` — Sin and Punishment](../games/s-z/sin-and-punishment.md)
+
+## INF-836
+
+- Назва: Розпізнати джерело заряду та готовність посиленої атаки
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Видима аура позначає джерело заряду до його знищення. Окремий ефект на персонажі показує, що посилену атаку вже можна використати.
+
+### Включає
+
+Знайди мале опудало з аурою, а після удару клинком зверни увагу на сяйво навколо Кендзі.
+
+### Виключає
+
+Позначка цілі без ознаки готовності заряду, ефект лише у мить влучання, сам відлік часу або постійне забарвлення стану.
+
+### Ігри-носії
+
+- [`GAME-0996` — "NINJA GAIDEN: Ragebound"](../games/m-r/ninja-gaiden-ragebound.md)
+
+## INF-837
+
+- Назва: Окремо читати вантаж, запас у приймачі та доступні кошти
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Інтерфейс окремо показує завантаження вибраної машини, запас і місткість приймальної споруди та спільний грошовий рахунок. Показники змінюються за різних подій і можуть відрізнятися в межах однієї доставки.
+
+### Включає
+
+У першій місії Атрідів порівняй заповнення комбайна, запас і місткість заводу та загальний рахунок кредитів.
+
+### Виключає
+
+Один загальний лічильник предметів або грошей, оцінка врожайності маршруту без видимого вантажу або підсумковий показник за всю місію.
+
+### Ігри-носії
+
+- [`GAME-0997` — "Dune II: The Building of a Dynasty"](../games/a-f/dune-ii-the-building-of-a-dynasty.md)
+
+## INF-838
+
+- Назва: Показувати напрямок повороту й наближення до кільця оцінювання
+- Переглянуто: `2026-12-11`
+
+### Операційне визначення
+
+Стрілки, що розходяться від центра, та їхній колір показують, куди повернути пристрій. За наближенням до зовнішнього кільця можна визначити мить повороту. Спалах і оцінка дають змогу відрізнити вже оцінену ноту від наступної.
+
+### Включає
+
+Розпізнай сині стрілки, спрямовані проти годинникової стрілки, і підказку з телефоном. Після вибраного повороту простеж синій спалах кільця та оцінку PERFECT+.
+
+### Виключає
+
+Нерухома інструкція без ноти, що наближається, лише звукова підказка, окремі нерухомі цілі на різній висоті або тільки підсумковий рахунок без оцінки окремої ноти.
+
+### Ігри-носії
+
+- [`GAME-0998` — Rotaeno](../games/m-r/rotaeno.md)

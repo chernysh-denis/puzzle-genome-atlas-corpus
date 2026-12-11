@@ -1,5 +1,229 @@
 # Objective Genes
 
+## OBJ-448 — Cross a designated guarded room without full detection
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Credit a bounded room crossing only when the avatar reaches its designated far passage without being fully detected during the attempt. Detection fails the attempt independently of arrival.
+- Includes: The Auditore Blade library requires reaching the far side undetected, after which the rest of the memory continues.
+- Excludes: Reaching an ordinary waypoint after any state of alert, finishing a whole mission, avoiding all suspicion as a stricter condition or clearing the room’s guards.
+- Parameters: Guarded region, credited boundary, detection state, failure checkpoint and next route.
+- Evidence: [The library crossing](../games/a-f/assassins-creed-nexus-vr.md), ACN-005–ACN-006.
+- Novelty: first isolated for `GAME-0918`. See [Taxonomy Change 656](../../research/taxonomy-changes/TAXONOMY_CHANGE_656.md). No external novelty claim.
+
+## OBJ-447 — Evacuate all designated converted subjects with the departing agents
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the personnel-acquisition mission by bringing every specifically designated living subject, now an autonomous follower, into the common evacuation area with the departing agents.
+- Includes: The two scientists in The Milk Run must reach the drop-off with the team after persuasion.
+- Excludes: Only converting or locating the subjects, reaching an exit with no subjects, counting interchangeable civilians, or directly controlling every required actor.
+- Parameters: Named subject set, living follower state, surviving deployed agents, shared area and debrief.
+- Evidence: [The Milk Run](../games/s-z/syndicate.md), SYN-001, SYN-004–SYN-005.
+- Novelty: first isolated for `GAME-0917`. See [Taxonomy Change 655](../../research/taxonomy-changes/TAXONOMY_CHANGE_655.md). No external novelty claim.
+
+## OBJ-446 — Take one recorded inscription reading into a contextual inquiry
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Close the bounded inquiry after a proposed reading of one named inscription supplies a contextual question and the passage is added to the investigation record. The reading can remain provisional.
+- Includes: Huang discusses what the Annals might say and the discovery enters the timeline while the spoken interpretation remains in doubt.
+- Excludes: Completing a dictionary, reaching a final case verdict, proving the exact meaning of every word, or merely collecting a readable object.
+- Parameters: Named inscription, working reading, contextual question, discovery record and stopping condition.
+- Evidence: [Annals inscription](../games/g-l/heavens-vault.md), HV-004 and HV-005.
+- Novelty: first isolated for `GAME-0914`. See [Taxonomy Change 652](../../research/taxonomy-changes/TAXONOMY_CHANGE_652.md). No external novelty claim.
+
+## OBJ-445 — Clear one authored wheel chart and retain its scored letter result
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Play a selected wheel chart to its authored end with sufficient performance reserve. The clearing attempt supplies points, a score percentage and a letter rank, and an improved result is retained for this chart.
+- Includes: New Game on Normal completes with B and 9,279 points at 84.38%, replacing the displayed D+ record.
+- Excludes: Requiring a full combo, clearing several charts in an account, a star grade with a separate longest-streak report, or finishing only a practice segment.
+- Parameters: Selected chart, performance reserve, endpoint, score, percentage, rank and retained best.
+- Evidence: [First Park (Day) expedition](../games/s-z/spin-rhythm-xd.md), SRX-005 and SRX-006.
+- Novelty: first isolated for `GAME-0912`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## OBJ-444 — Carry a witness topic to another speaker and test its successor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a bounded inquiry by reusing a term from a first speaker with a second speaker, obtaining a new actionable topic, and choosing it to receive the follow-up.
+- Includes: Ask the Grim Reaper Club manager about the hitmen mentioned by the witness. Then ask the manager about the newly learned Shadowrunners.
+- Excludes: Merely observing an optional line, delivering a physical key, resolving the whole case, and retaining a topic without using the successor question.
+- Parameters: First source, retained topic, second contact, successor topic and follow-up reply.
+- Evidence: [First Park (Day) expedition](../games/s-z/shadowrun.md), SRN-004 and SRN-005.
+- Novelty: first isolated for `GAME-0911`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## OBJ-443 — Clear the opening force and defeat its commander in the continuing battle
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A bounded encounter settles after the initial enemies are cleared and the commander who joins in response is forced out by combat. The player’s commander must remain in action through both stages.
+- Includes: Defeat the Wakiji in Ueno Park, then force Aoi Satan’s Kamui to retreat while Ogami survives. The battle proceeds to the Flower Division victory sequence.
+- Excludes: Ending the encounter upon the initial clearance, killing a commander present from the opening while ignoring supporting units, or surviving a fixed clock.
+- Parameters: Initial force, second-stage commander, friendly commander survival, retreat trigger and settled encounter.
+- Evidence: [Episode 1 sortie and Ueno Park](../games/s-z/sakura-wars.md), SW-006 and SW-007.
+- Novelty: first isolated for `GAME-0909`. See [Taxonomy Change 647](../../research/taxonomy-changes/TAXONOMY_CHANGE_647.md). No external novelty claim.
+
+## OBJ-442 — Read the remote code, recover the stored key and cross its door
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Use a recovered carrier to learn a lock credential. Open the secured container with the credential, collect the separate physical key and pass through the door it unlocks.
+- Includes: In B1 of SIGNALIS, read the aperture card, open the 4B safe and use its Classroom Key to reach 4C.
+- Excludes: Stopping at a compromised container with its key still inside, carrying a key without crossing the addressed door, or automatically opening the exit by defeating a hostile.
+- Parameters: Read carrier, credential, secured container, physical key, addressed door and crossing.
+- Evidence: [B1 Reeducation](../games/s-z/signalis.md), SIG-005 through SIG-007.
+- Novelty: first isolated for `GAME-0908`. See [Taxonomy Change 646](../../research/taxonomy-changes/TAXONOMY_CHANGE_646.md). No external novelty claim.
+
+## OBJ-441 — Finish an authored practice duel and return to the same opponent’s dialogue
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Defeat the named practice opponent by exhausting their displayed vitality in the one real-time bout. The bout settles into the opponent’s authored acknowledgement and ordinary story control in the same location.
+- Includes: In Princess Crown the final hit defeats Kwein, the combat overlay disappears and the same knight rises to recognise Gradriel’s improvement.
+- Excludes: A style grade permitting advancement before the opponent is defeated, a lethal story outcome, match point across repeated rounds, and an unverified loss or retry sequence.
+- Parameters: Practice opponent, live HP, finishing strike, combat overlay, acknowledgement and local story state.
+- Evidence: [Kwein practice duel](../games/m-r/princess-crown.md), PC-001 and PC-007.
+- Novelty: first isolated for `GAME-0906`. See [Taxonomy Change 644](../../research/taxonomy-changes/TAXONOMY_CHANGE_644.md). No external novelty claim.
+
+## OBJ-440 — Settle a fuel-gated outpost trip with the first new resource batch on site
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Deliver an eligible worker by a successfully committed fuel-constrained trip, construct a compatible extraction facility at the destination and produce its first new resource batch in the local cache.
+- Includes: Tutorial Scenario 2 reaches the surface, builds its Water Harvester and confirms the first two additionally harvested Water in the site’s cache.
+- Excludes: A landing alone, construction with no operation, taking pre-stocked cargo and returning the output to a different destination as a requirement of this objective.
+- Parameters: Departure, legal journey, arrived worker, compatible site, built facility, first batch and local cache.
+- Evidence: [Construction tutorial, Portal Two to Water](../games/s-z/the-banished-vault.md), BV-004 to BV-007.
+- Novelty: first isolated for `GAME-0905`. See [Taxonomy Change 643](../../research/taxonomy-changes/TAXONOMY_CHANGE_643.md). No external novelty claim.
+
+## OBJ-439 — Credit restoration after enough eligible copies occupy the settlement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A named settlement restoration checkpoint becomes satisfied after the actual field contains the required count of the designated placeable part. Fabricated but unplaced stock does not count.
+- Includes: Sindain reports Forest Lake restored when its fifteen-River-part placement requirement is marked satisfied.
+- Excludes: Delivering loose parts to inventory, attaching one component to one named structure, unshared visual tallies and assuming every separate settlement checkpoint is resolved.
+- Parameters: District, named checkpoint, designated part type, eligible placed count, required threshold and recorded satisfaction.
+- Evidence: [First Geostone and Sindain Forest Lake](../games/a-f/dark-cloud-2.md), DC2-005 and DC2-006.
+- Novelty: first isolated for `GAME-0904`. See [Taxonomy Change 642](../../research/taxonomy-changes/TAXONOMY_CHANGE_642.md). No external novelty claim.
+
+## OBJ-438 — Destroy the designated fixture, then enter the separate exit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: One encounter requires the destruction of a designated object before the new exit objective. The actor must then reach and enter the separate exit to settle the encounter.
+- Includes: In Severed Steel Waste Management, breaking the marked terminal changes the objective to entering the hatch. The following screen transition occurs after moving to the opening.
+- Excludes: An encounter settled by the break itself, a door broken to leave through that same doorway, a roster of required hostile defeats and an exit reached without any designated destruction objective.
+- Parameters: Designated fixture, destruction predicate, next objective, distinct exit, entry and encounter transition.
+- Evidence: [Waste Management terminal and hatch](../games/s-z/severed-steel.md), SS-005 and SS-006.
+- Novelty: first isolated for `GAME-0903`. See [Taxonomy Change 641](../../research/taxonomy-changes/TAXONOMY_CHANGE_641.md). No external novelty claim.
+
+## OBJ-437 — Restore a companion to their occupied home through its resolved encounter
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Resolve an authored encounter at a home occupied by another character, and let the associated companion take up residence there. Acquiring a tool or temporarily drawing the occupant away leaves the objective open.
+- Includes: Granny reclaims her cottage from the witch after using the broom and then the pot of water.
+- Excludes: A temporary opportunity to pick up an object, a territory flag settled by entering an empty stronghold, or earning a final departure item after other companions’ stories.
+- Parameters: Home location, current occupant, eligible companion, required confrontation actions and restored occupant.
+- Evidence: [Granny’s cottage](../games/m-r/pilgrims.md), PLG-003, PLG-004.
+- Novelty: first isolated for `GAME-0897`. See [Taxonomy Change 635](../../research/taxonomy-changes/TAXONOMY_CHANGE_635.md). No external novelty claim.
+
+## OBJ-436 — Secure a designated stronghold separately from winning nearby combat
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A local territorial objective requires an eligible group to enter the specified stronghold and change its allegiance. A nearby engagement can open the route while leaving the territorial objective incomplete.
+- Includes: Send Magnus to neutral Billney during Tenne Plains. The territorial objective resolves when his formation arrives and the settlement becomes friendly.
+- Excludes: Keeping the highest damage total as the territorial success condition, contesting an area only to score time, and defeating the final mission adversary.
+- Parameters: Designated stronghold, previous allegiance, eligible entering group and territorial result.
+- Evidence: [Tenne Plains decomposition](../games/m-r/ogre-battle-64.md), OB64-005.
+- Novelty: first isolated for `GAME-0894`. See [Taxonomy Change 632](../../research/taxonomy-changes/TAXONOMY_CHANGE_632.md). No external novelty claim.
+
+## OBJ-435 — Finish the declared laps under a chosen time target and credit the result
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete every required circuit lap before the selected overall countdown expires and reach the accepted stage settlement. A deduction for driving does not by itself invalidate timely completion.
+- Includes: Finish all three Great George Street East II laps with time left after tightening the allowance, then reach the scored completed event.
+- Excludes: A best individual lap before a later lap starts, a reward for classified finish position, a fixed medal time, and tallying style points without a timely full-stage finish.
+- Parameters: Event identity, circuit, required laps, committed allowance, remaining time, success and settled stage score.
+- Evidence: [The first Chapter 1 Timed Run](../games/m-r/metropolis-street-racer.md), MSR-002 and MSR-005.
+- Novelty: first isolated for `GAME-0892`. See [Taxonomy Change 630](../../research/taxonomy-changes/TAXONOMY_CHANGE_630.md). No external novelty claim.
+
+## OBJ-434 — Deliver one accepted evidence-field reply to a requesting agent
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle a bounded investigative request by linking one accepted source value and delivering its prepared answer to the requester, who acknowledges it or advances to a separate inquiry.
+- Includes: Report the CarDB owner in the Bar name request and receive Pendell's next question about the address.
+- Excludes: Reading or bookmarking the record, learning an isolated fact without a handoff, and closing the entire case.
+- Parameters: Requested fact, accepted source value, prepared reply, recipient and acknowledgement.
+- Evidence: [The first Bar name handoff](../games/s-z/the-operator.md), TOP-004, TOP-005.
+- Novelty: first isolated for `GAME-0891`. See [Taxonomy Change 629](../../research/taxonomy-changes/TAXONOMY_CHANGE_629.md). No external novelty claim.
+
+## OBJ-433 — Register a first playable form obtained by eating a prey flap
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the bounded hunt by taking an eligible prey flap, adopting the matching distinct body form and receiving credit for the first mutation while retaining control in the field.
+- Includes: In the Paw Dunes tutorial, acquire Tirejack Pale from the first yellow prey and see the first credited mutation.
+- Excludes: Reducing prey vitality to zero, discovering a mere species fact, buying a separate upgrade or clearing the entire level.
+- Parameters: Starting form, eligible prey flap, resulting form, mutation credit and encounter boundary.
+- Evidence: [First Colormeat hunt](../games/a-f/cubivore-survival-of-the-fittest.md), CUB-003–CUB-005.
+- Novelty: first isolated for `GAME-0890`. See [Taxonomy Change 628](../../research/taxonomy-changes/TAXONOMY_CHANGE_628.md). No external novelty claim.
+
+## OBJ-432 — Qualify in one supplied-car cornering licence exercise
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: drive the assigned vehicle through one prescribed turn and
+  cross the marked finish with an elapsed time that earns licence credit.
+- Includes: ordinary National B-3 in Gran Turismo 7, with the moving
+  Copen crossing the line and a qualifying medal recorded for the test.
+- Excludes: stopping inside a timed goal area; recording a valid map time
+  without a qualifying grade; winning a rival race; earning the full licence.
+- Parameters: test, assigned car, turn, finish, elapsed time and qualifying medal.
+- Evidence: [National B-3 cornering](../games/g-l/gran-turismo-7.md), GT7-001–GT7-005.
+- Novelty: first isolated for `GAME-0889`. See [Taxonomy Change 627](../../research/taxonomy-changes/TAXONOMY_CHANGE_627.md). No external novelty claim.
+
 ## OBJ-431 — Land an acquired food unit inside the live colony supply
 
 - Lifecycle: `Active`
@@ -7419,3 +7643,300 @@
 - Parameters: stage, exit closeout, route reveal, independent sets and credits.
 - Evidence: [Donkey Kong Country Returns decomposition](../games/a-f/donkey-kong-country-returns.md), original USA Wii booklet pp. 9–22 and contemporary written first-stage routes and play testimony; retention limits are attributed separately there. No native execution.
 - Novelty: first isolated for `GAME-0495`; boundary counterexamples are reviewed in [`TAXONOMY_CHANGE_232`](../../research/taxonomy-changes/TAXONOMY_CHANGE_232.md). No external novelty claim.
+
+## OBJ-449 — Settle an entirely rescued living roster at a separate regional exit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Obtain rescue credit for every living subject in the
+  authored regional roster, then take the separate region exit
+  and receive a report with no casualties and no unresolved subjects.
+  Ordinary exit eligibility remains distinct from completing this
+  optional full-rescue result.
+- Includes: The complete Outset return with 7 rescued, 0 killed
+  and 0 remaining on its region report.
+- Excludes: Only keeping one vulnerable subject alive while
+  clearing enemies, requiring a minimum substitutable quota,
+  taking an ordinary exit without the roster result, or banking
+  a collectible reward immediately upon last contact.
+- Parameters: Bounded region, authored roster, completeness,
+  uncredited subjects, casualty count, exit and recorded result.
+- Evidence: [Goldwood: Outset](../games/g-l/jet-force-gemini.md),
+  JFG-005 and JFG-006.
+- Novelty: first isolated for `GAME-0921` in
+  [Taxonomy Change 658](../../research/taxonomy-changes/TAXONOMY_CHANGE_658.md).
+
+## OBJ-450 — Settle a cleared encounter through its required on-site exchange
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Defeat the required hostiles of a bounded encounter
+  and advance the scripted exchange that follows on the same field.
+  The exchange leads to the settled mission result while the combat
+  field is already cleared.
+- Includes: Towerborne's 1.0 shrine encounter. Clearing the
+  creatures and spectral opponents returns control to the shrine
+  exchange with Ryx, whose completion is followed by Victory.
+- Excludes: Victory on the final blow with no required follow-up,
+  departure through a separate exit, conversation as the entire
+  encounter, or an optional talk after the result.
+- Parameters: Authored arena, required enemy set, post-clear
+  exchange, settlement and end-of-attempt signal.
+- Evidence: [Towerborne scope](../games/s-z/towerborne.md), TB-005
+  and TB-006.
+- Novelty: first isolated for `GAME-0922` in
+  [Taxonomy Change 659](../../research/taxonomy-changes/TAXONOMY_CHANGE_659.md).
+
+## OBJ-451 — Settle a scheduled meeting under a prepared borrowed identity
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Prepare the prior location and the controlled actor's
+  currently presented role, then enter the scheduled contact
+  window of the requester. Resolve the first conversation
+  under the expected identity. A premature presentation can
+  redirect the requester toward discovery instead.
+- Includes: Cath handles the compartment scene and changes into
+  Tyler's jacket before meeting Schmidt as Tyler.
+- Excludes: Arrival alone, an arbitrary optional chat, a disguise
+  used solely for passive access, or an appointment where
+  approaching with unprepared evidence has the same outcome.
+- Parameters: Origin scene, presented role, early branch, contact window, interlocutor and succession.
+- Evidence: [First appointment](../games/s-z/the-last-express.md),
+  TLE-002 and TLE-004–TLE-005.
+- Novelty: first isolated for `GAME-0923` in
+  [Taxonomy Change 660](../../research/taxonomy-changes/TAXONOMY_CHANGE_660.md).
+
+## OBJ-452 — Settle a covert plurality signal before the opponent exposes it
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Observe the most frequent suit in a temporarily exposed
+  hand, then convey it through a cover action to the partner.
+  The sampled round succeeds when the partner settles the
+  round before the opponent's suspicion exposes the trick.
+- Includes: Read, signal and obtain Round Won at the first live table
+  in The Bottle of Cahors.
+- Excludes: Practising the gesture without an opponent, winning by
+  directly playing cards, merely surviving until a clock,
+  or answering with a specific rank or number of cards.
+- Parameters: Observed hand, dominant suit, covert motion, partner, exposure limit and round result.
+- Evidence: [The Bottle of Cahors](../games/a-f/card-shark.md), CS-002–CS-005.
+- Novelty: first isolated for `GAME-0924` in
+  [Taxonomy Change 661](../../research/taxonomy-changes/TAXONOMY_CHANGE_661.md).
+
+## OBJ-453 — Settle one live round by defeat or withdrawal of the opposing general
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Victory in the current pair requires the opposing general to be defeated or concede by withdrawing. Remaining soldiers do not overwrite that result. If the timed window closes with both leaders still active, the round can end in a draw. Other generals can still take part in the wider encounter.
+- Includes: Read the result of one battle in the Highland opening. Depleting the opponent’s general HP can win the round with opposing soldiers alive; surviving expiry alone does not win it.
+- Excludes: Wiping an opening wave to spawn a commander, winning by a higher troop count alone, survival until time expires as a victory condition or automatic capture of the entire enemy army.
+- Parameters: Current generals, independent health, withdrawal state, cutoff and local round result.
+- Evidence: [Send the front group and read the round result](../games/a-f/dragon-force.md),
+  DF-002–DF-006.
+- Novelty: first isolated for `GAME-0945` in
+  [Taxonomy Change 681](../../research/taxonomy-changes/TAXONOMY_CHANGE_681.md).
+
+## OBJ-454 — Prove a refitted mechanism by taking its released output
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a local repair by removing an impaired part, making that part usable at a separate fixture, reinstalling it and operating the original mechanism to acquire its authored output.
+- Includes: Remove and straighten the bent corridor rail, refit it, turn the winch and take the two released parts.
+- Excludes: Collecting the repaired part without refitting it, opening an enclosure as the terminal action, or testing a fixture by visible light alone.
+- Parameters: Failed mechanism, original impaired part, separate repair, refitting, renewed operation and output acquisition.
+- Evidence: [Catacombs rail repair](../games/s-z/the-house-of-da-vinci-3.md),
+  HDV3-002–HDV3-005.
+- Novelty: first isolated as a local boundary for `GAME-0948`.
+  See [Taxonomy Change 684](../../research/taxonomy-changes/TAXONOMY_CHANGE_684.md).
+
+## OBJ-455 — Bloom one named plant and obtain the resulting local environmental change
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle the selected cultivation puzzle by bringing the addressed specimen to an observed bloom. The resulting world change enables onward movement inside the scoped area.
+- Includes: Bloom the first Windmill Wort, see the conservatory clear of smog and verify the exit is available.
+- Excludes: Stopping at evidence validation or a sprout, completing the herbarium or planting and harvesting crops for yield.
+- Parameters: Named specimen, accepted bloom, changed area state and onward route.
+- Evidence: [Windmill Wort preparation and bloom](../games/a-f/botany-manor.md),
+  BTM-002–BTM-005.
+- Novelty: first isolated as a local boundary for `GAME-0950`.
+  See [Taxonomy Change 686](../../research/taxonomy-changes/TAXONOMY_CHANGE_686.md).
+
+## OBJ-456 — Settle a local card battle on the final required defeat
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Remove the last live hostile through card combat to obtain the battle result. The enclosing mission can still require a separate later action for its settlement.
+- Includes: Defeat the one controllable encounter’s remaining Skeleton, read the combat result and stop before approaching Gurd.
+- Excludes: The scripted removal before player control, a required exit visit to settle the fight, or a conversation that settles the enclosing mission.
+- Parameters: Playable hostile set, last card-caused defeat, battle result and separate mission boundary.
+- Evidence: [Alanjeh Castle's opening battle](../games/g-l/lost-kingdoms.md),
+  LK-002–LK-006.
+- Novelty: first isolated as a local boundary for `GAME-0951`.
+  See [Taxonomy Change 687](../../research/taxonomy-changes/TAXONOMY_CHANGE_687.md).
+
+## OBJ-457 — Complete an identified film and verify private playback
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Move one chosen film project through its staffed shoot until the resulting film is available, then play that finished film before any public release.
+- Includes: Shoot the first tutorial script and check it in the production office’s Movie Player before opening the Release room.
+- Excludes: Finishing rehearsal, writing a script, external video export, publicity or releasing the film to settle proceeds.
+- Parameters: Chosen script, completed shoot, finished project, personal preview and unreleased state.
+- Evidence: [The first tutorial shoot](../games/s-z/the-movies.md),
+  TMO-002–TMO-006.
+- Novelty: first isolated as a local boundary for `GAME-0953`.
+  See [Taxonomy Change 689](../../research/taxonomy-changes/TAXONOMY_CHANGE_689.md).
+
+## OBJ-458 — Clear an untimed room on its last required pickup
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Each member of a fixed local pickup set must be contacted and credited. Crediting the final item clears the room directly without a separate endpoint or an expiring allowance.
+- Includes: Take both Rainbow Shards in Stage 1-2. The first leaves one outstanding and the second clears the room.
+- Excludes: Optional score pickups, repeated scoring from the same object, timed collection before expiry, or a separate exit after the collection is complete.
+- Parameters: Finite required set, local contact, credited pickups, terminal count and room clear.
+- Evidence: [The red lift puzzle](../games/s-z/sutte-hakkun.md),
+  SH-002–SH-006.
+- Novelty: first isolated as a local boundary for `GAME-0955`.
+  See [Taxonomy Change 691](../../research/taxonomy-changes/TAXONOMY_CHANGE_691.md).
+
+## OBJ-459 — Win a combined road challenge by exhausting both rival reserves
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Settle a three-vehicle road challenge as a win when each of the two rivals has exhausted its independent reserve and the player still has a positive reserve.
+- Includes: Continue leading after the first Rolling Guy has run out of SP. Win when the second reserve also runs out.
+- Excludes: Winning a one-rival reserve duel, placing first at a fixed finish, defeating a combined reserve or winning two independently settled races.
+- Parameters: Two required rival identities, reserve for each rival, player reserve and the joint terminal.
+- Evidence: [Rolling Guy rematch](../games/s-z/tokyo-xtreme-racer-3.md),
+  TXR3-003–TXR3-006.
+- Novelty: first isolated as a local boundary for `GAME-0957`.
+  See [Taxonomy Change 693](../../research/taxonomy-changes/TAXONOMY_CHANGE_693.md).
+
+## OBJ-460 — Clear a transit flight by landing in its designated area
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An authored transit mission reaches its clear result after the aircraft makes an accepted landing in the marked destination area. En-route scoring markers are evaluated separately and need not all be passed.
+- Includes: In The Adventure Begins, a successful Eden landing produces Mission Clear with fewer than all 24 checkpoint rings credited.
+- Excludes: Flying over the destination, touchdown outside the accepted area, a full mandatory ring route, a runway braking trial judged at full stop, or a separately logged parking and shutdown chain.
+- Parameters: mission, required destination, accepted touchdown, optional route credit, aircraft condition and clear state.
+- Evidence: [The Adventure Begins](../games/s-z/sky-odyssey.md),
+  SKO-004–SKO-006.
+- Novelty: first isolated as a local boundary for `GAME-0967`.
+  See [Taxonomy Change 703](../../research/taxonomy-changes/TAXONOMY_CHANGE_703.md).
+
+## OBJ-461 — Clear the moving timed swarm for a separate progression award
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Remove every required target present in a temporary moving swarm before its local clock expires. Additional targets may arrive while the attempt remains open. The clear condition grants a progression award independently of the points earned for individual hits.
+- Includes: Finish Parasite Purge before its countdown expires to earn the Multi Mission artifact. Points from earlier contacts do not complete the swarm objective.
+- Excludes: A score threshold, survival until time runs out, a fixed set of hostiles governed only by player defeat, and partial damage without settling the swarm.
+- Parameters: active targets, arriving targets, expiration boundary, clear event and progression award.
+- Evidence: [First Pirate Frigate Parasite Purge attempt](../games/m-r/metroid-prime-pinball.md),
+  MPP-002–MPP-005.
+- Novelty: first isolated as a local boundary for `GAME-0969`.
+  See [Taxonomy Change 705](../../research/taxonomy-changes/TAXONOMY_CHANGE_705.md).
+
+## OBJ-462 — Clear a sector of its spreading hazard and take the released exit
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Remove all live instances of a spreading hazard within the sector governed by an exit. A hazard-free sector releases that passage, and the player must cross it to advance.
+- Includes: At Storage Site 16, suppress the last required flames, then follow the green exit cue through the released shutter.
+- Excludes: Leaving a safe local patch while the rest of the sector burns, crossing an open route while the required hazard remains, defeating a fixed enemy roster, and an exit opened by a switch or key alone.
+- Parameters: governed sector, live hazard state, clearance predicate, exit cue and traversal.
+- Evidence: [Storage Site 16 supply and lower corridor exit](../games/m-r/nuclear-blaze.md),
+  NBL-002–NBL-005.
+- Novelty: first isolated as a local boundary for `GAME-0970`.
+  See [Taxonomy Change 706](../../research/taxonomy-changes/TAXONOMY_CHANGE_706.md).
+
+## OBJ-463 — Destroy the full set of designated installations to reveal the boss
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Destroy every eligible member of a finite set of designated stationary targets. The final credited destruction opens a distinct boss encounter in the same active mission instead of completing the mission.
+- Includes: In Stage 1 of Bulk Slash, marked installations are destroyed around Grün. After the last one falls, the large combat machine enters and gets its own health bar.
+- Excludes: Shooting incidental combatants with no objective credit, a boss gated only by elapsed time, finishing a whole enemy room, and resolving targets to reach a terminal mission report.
+- Parameters: mission, designated station set, destruction credit, outstanding targets, boss appearance and continued mission.
+- Evidence: [Stage 1 designated targets](../games/a-f/bulk-slash.md),
+  BS-002–BS-005.
+- Novelty: first isolated as a local boundary for `GAME-0973`.
+  See [Taxonomy Change 709](../../research/taxonomy-changes/TAXONOMY_CHANGE_709.md).
+
+## OBJ-464 — Deliver the parcel at the destination enabled by all required photo bounties
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete the mandatory photo checklist to enable the delivery destination. Then bring the designated physical parcel to that destination to finish the stage.
+- Includes: When the Mauao View bounty list is cleared in Umurangi Generation VR, the delivery marker appears. Bringing the parcel there triggers delivery completion.
+- Excludes: Finishing immediately when the last photo is evaluated, reaching an ordinary exit without a parcel, and completing bonus collections as a required step.
+- Parameters: mandatory bounty set, cleared task state, delivery marker, parcel and stage completion.
+- Evidence: [The first photo bounties and parcel delivery](../games/s-z/umurangi-generation-vr.md),
+  UGV-002–UGV-005.
+- Novelty: first isolated as a local boundary for `GAME-0976`.
+  See [Taxonomy Change 712](../../research/taxonomy-changes/TAXONOMY_CHANGE_712.md).
+
+## OBJ-465 — Complete distinct tasks with successive vehicles in one attempt
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Complete a finite authored sequence of distinct tasks using separately controllable vehicles in one mission. Settlement requires the earlier credited tasks and the final addressed contact.
+- Includes: Stop an airplane on the runway, put two sugar lumps into the cup with the helicopter, and reach the chocolate bar with the pickup truck on the same kitchen timer.
+- Excludes: Selecting one vehicle for the whole mission, delivering one payload as the whole win condition, passing a tool between cooperating avatars, or finishing separate vehicle-specific attempts.
+- Parameters: Ordered tasks, eligible vehicle per task, required payload count, terminal contact and elapsed-time record.
+- Evidence: [The kitchen Training mission](../games/s-z/toy-commander.md), TOY-002–TOY-005.
+- Novelty: first isolated as a local boundary for `GAME-0993`.
+  See [Taxonomy Change 729](../../research/taxonomy-changes/TAXONOMY_CHANGE_729.md).
+
+## OBJ-466 — Advance a production objective framed as a spendable credit target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A scenario names a credit target and accepts processed production as progress toward it. A delivery can increase the available balance while the scenario stays active; meeting the goal can lead to a separate success assessment.
+- Includes: The first Atreides mission declares a 1,000-credit objective. The 731-credit result is nonterminal. After a later return the balance is 1,005 and the mission acknowledges success.
+- Excludes: A physical item count at one receiving bin, optional income recorded only after the match, and paying the target sum as a fee to open the next stage.
+- Parameters: Scenario briefing, initial working balance, production proceeds, credit goal and success assessment.
+- Evidence: [The first nonempty spice return](../games/a-f/dune-ii-the-building-of-a-dynasty.md), D2-002–D2-006.
+- Novelty: first isolated as a local boundary for `GAME-0997`.
+  See [Taxonomy Change 733](../../research/taxonomy-changes/TAXONOMY_CHANGE_733.md).

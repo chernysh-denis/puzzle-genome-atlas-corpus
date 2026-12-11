@@ -1,5 +1,57 @@
 # Time Genes
 
+## TIM-058 — Suspend the outer day while a nested expedition runs in real time
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Entering the separate expedition stops the enclosing day clock while movement and autonomous tasks inside the expedition continue on their own live clock. Returning settles the expedition and hands day scheduling back to the outer state, which may advance the day by a separate event.
+- Includes: On the final floor of Emergence Cave, Pikmin grow and carry while the surface clock is suspended. This first safe exit then triggers a scripted day closure.
+- Excludes: Pausing the whole simulation, continuing to advance the surface clock at a slower rate, or ending the day through time spent on an outdoor task.
+- Parameters: Outer day counter, expedition entry, local live time, exit settlement and outer event.
+- Evidence: [First Park (Day) expedition](../games/m-r/pikmin-2.md), PK2-004 and PK2-006.
+- Novelty: first isolated for `GAME-0913`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## TIM-057 — Hold one incoming attack while a reactive displacement choice is open
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An accepted defensive request suspends the live exchange at its incoming attack while the player selects or cancels a reactive displacement. The same encounter resumes with the response before ordinary real-time attacks advance.
+- Includes: The Princess Crown Back Step choice momentarily holds Kwein’s swing, then play returns to the same exchange and the evasion settles.
+- Excludes: Pausing from any state to plan, a global turn-combat clock, retiming every attack or a command that rewinds the fight.
+- Parameters: Incoming attack, eligible response request, suspended opponent action, option or cancellation and resumption.
+- Evidence: [Kwein practice duel](../games/m-r/princess-crown.md), PC-005.
+- Novelty: first isolated for `GAME-0906`. See [Taxonomy Change 644](../../research/taxonomy-changes/TAXONOMY_CHANGE_644.md). No external novelty claim.
+
+## TIM-056 — Suspend a committed route at its turn marker and resume it next turn
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: When a committed move reaches its declared turn-stop marker, it preserves the pending remainder without a new route decision. The following turn resumes the same move and its retained destination.
+- Includes: In The Banished Vault, the surface maneuver stops midway and proceeds after End Turn with the original destination and allocation.
+- Excludes: Cancelling the route, selecting each leg as a separate maneuver, losing one action in place without retained movement and a hazard that must be resolved first.
+- Parameters: Committed route, turn marker, suspended remainder, turn advancement, unchanged destination and resumed move.
+- Evidence: [Construction tutorial, Portal Two to Water](../games/s-z/the-banished-vault.md), BV-003 and BV-004.
+- Novelty: first isolated for `GAME-0905`. See [Taxonomy Change 643](../../research/taxonomy-changes/TAXONOMY_CHANGE_643.md). No external novelty claim.
+
+## TIM-055 — Allow one swift command before later swift commands cost a point
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Reset a single swift allowance at the start of the actor’s turn. The first eligible swift command uses the allowance without spending a normal Action Point. Subsequent swift commands require a normal point.
+- Includes: The lookout mystic links a bookshelf with the remaining ordinary Action Point intact, then spends the point when adding a second link in the same turn.
+- Excludes: A command that is always free, a free extra player phase and action refresh on hostile defeat.
+- Parameters: Actor, turn boundary, swift tag, unused allowance and ordinary action points.
+- Evidence: [Lookout tutorial](../games/s-z/wildermyth-console-edition.md), WIL-004 and WIL-007.
+- Novelty: first isolated for `GAME-0901`. See [Taxonomy Change 639](../../research/taxonomy-changes/TAXONOMY_CHANGE_639.md). No external novelty claim.
+
 ## TIM-054 — Hold the live field while drafting independently targeted slot actions
 
 - Lifecycle: `Active`
@@ -1211,3 +1263,48 @@
 - Evidence: [Harvest Moon: Back to Nature decomposition](../games/g-l/harvest-moon-back-to-nature.md), original PlayStation manual's Game Screens and farm-building guidance.
 - Novelty: first isolated for `GAME-0444`; the location itself changes
   whether ordinary decision time is charged, unlike an optional pause key.
+
+## TIM-059 — Advance to a selected future day period at a rest point
+
+- Lifecycle: `Active`
+- Claim status: `Confirmed`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At an eligible rest point the player chooses one offered future period, and the clock advances to that window. A next-day choice crosses the recurring day boundary and restores the ordinary period schedule.
+- Includes: Rest on a bench at night and choose tomorrow to reach the next daytime flower-shop visit.
+- Excludes: Waiting with no time-selection command, rewinding to an arbitrary moment, teleporting without changing time, or returning after a mandatory narrative failure.
+- Parameters: Rest point, present period, offered future periods, chosen period, rollover and resumed control.
+- Evidence: [A night clue for the next morning](../games/g-l/kulebra-and-the-souls-of-limbo.md),
+  KSL-002–KSL-006.
+- Novelty: first isolated for `GAME-0942` in
+  [Taxonomy Change 678](../../research/taxonomy-changes/TAXONOMY_CHANGE_678.md).
+
+## TIM-060 — Seek a fixed past while retaining movement to time-gated inspection points
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player seeks within a fixed local past without changing the present avatar’s position or rewriting the event. Reaching an authored time can expose a local anomaly that must be entered with present movement before its evidence can be inspected.
+- Includes: Rewind the Green Tower tree event to its marked moment. Then walk into the visible anomaly to examine the residue while the past record holds at that time.
+- Excludes: Rewinding the live world, editing past actor commands, a cutscene without present avatar movement, and time selection that by itself registers a spatial clue.
+- Parameters: recording interval, cursor direction, eligible moments, present actor position, anomaly volume, evidence interaction and retained investigation state.
+- Evidence: [Green Tower first generator reconstruction](../games/m-r/nobody-wants-to-die.md),
+  NWD-002–NWD-005.
+- Novelty: first isolated as a local boundary for `GAME-0968`.
+  See [Taxonomy Change 704](../../research/taxonomy-changes/TAXONOMY_CHANGE_704.md).
+
+## TIM-061 — Expire a temporary scene-object hold if its addressed use is delayed
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `Medium`
+- Definition: A temporary hold begins when the actor readies a scene object. Its addressed uses remain available only until the hold expires. If the player delays too long, the actor releases the object without committing the selected use.
+- Includes: Escape from Monkey Island guides report that holding the hot coal with the feet for too long ends the attempt before it can be kicked at the required target.
+- Excludes: A whole-scene deadline, a cooldown after successful use, a countdown that merely changes a score or decay of a constituent inside an assembled tool.
+- Parameters: hold start, elapsed interval, handling animation, pending use and expiry-driven release.
+- Evidence: [The mast and the first chapter transition](../games/a-f/escape-from-monkey-island.md),
+  EMI-005.
+- Novelty: first isolated as a local boundary for `GAME-0977`.
+  See [Taxonomy Change 713](../../research/taxonomy-changes/TAXONOMY_CHANGE_713.md).

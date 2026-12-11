@@ -1,5 +1,291 @@
 # Constraint Genes
 
+## CON-977 — Require an active carried device within effective range of a susceptible body
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Permit a proximity-triggered conversion only when the carrier has the device selected, the approached character is within its effective range and their resistance allows the conversion.
+- Includes: Selecting the Persuadertron prepares it, but the scientist must come close enough for its effect. Other character classes can require more prior followers.
+- Excludes: A scanner mark alone, a remote command, switching amongst existing team members or requiring every civilian to be converted.
+- Parameters: Carrier, selected equipment, target class, effective radius and applicable resistance.
+- Evidence: [The Milk Run](../games/s-z/syndicate.md), SYN-003–SYN-004.
+- Novelty: first isolated for `GAME-0917`. See [Taxonomy Change 655](../../research/taxonomy-changes/TAXONOMY_CHANGE_655.md). No external novelty claim.
+
+## CON-976 — Keep the traveller clear of the area being folded or reopened
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A fold cannot cover or fold the controlled traveller. The player must move the traveller off a supporting folded part before opening that part out.
+- Includes: After crossing to Jimmy, stop on the stationary west-bank surface below the folded edge, then reopen.
+- Excludes: Permitting a standing rider to move with a platform, losing a life from being covered, or choosing a fold solely by the length of a path.
+- Parameters: Current avatar position, supported face, mutable region, fold direction and opening eligibility.
+- Evidence: [Home bridge](../games/m-r/paper-trail.md), PT-003 and PT-004.
+- Novelty: first isolated for `GAME-0916`. See [Taxonomy Change 654](../../research/taxonomy-changes/TAXONOMY_CHANGE_654.md). No external novelty claim.
+
+## CON-975 — Align a forward-only attack by displacing its source body
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The basic gun and its charged form emit along one fixed forward course direction. The player changes the origin of the firing line by moving the craft, without a separate aim angle.
+- Includes: Move the ship sideways across the isometric deck before releasing its blue wave down the aligned lane.
+- Excludes: A free-aim cursor, a homing projectile, turning an independent turret, a directional bodily lunge or a rotating ship.
+- Parameters: Fixed heading, craft location, projectile origin, target line and separate aiming availability.
+- Evidence: [First arcade stage](../games/s-z/viewpoint.md), VP-001 to VP-003.
+- Novelty: first isolated for `GAME-0915`. See [Taxonomy Change 653](../../research/taxonomy-changes/TAXONOMY_CHANGE_653.md). No external novelty claim.
+
+## CON-974 — Use a current opening around moving non-damaging walls
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A moving solid section obstructs the craft across its occupied span. A route remains traversable where the section leaves a gap. Wall contact itself is not a damage event under the scoped rule.
+- Includes: Navigate around the end of the first stage’s ribbed crossbars while keeping the stored wave charge.
+- Excludes: A damage beam, an immovable boundary with no time-varying gap, a route unlock that requires clearing enemies, or a claim of general terrain immunity.
+- Parameters: Obstacle span, open edge, local movement, scroll, timing and wall-contact rule.
+- Evidence: [First arcade stage](../games/s-z/viewpoint.md), VP-003.
+- Novelty: first isolated for `GAME-0915`. See [Taxonomy Change 653](../../research/taxonomy-changes/TAXONOMY_CHANGE_653.md). No external novelty claim.
+
+## CON-973 — Restrict the current glyph group to supplied alternative meanings
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Each focusable part of an inscription accepts only a currently offered gloss for that position. Alternatives for another part and words typed freely are outside the legal inputs.
+- Includes: The middle group has two alternatives and the final group has four in the observed Annals reading.
+- Excludes: Free-text notes, a single shared set of illustrated meanings that must each be used exactly once, or a final answer judged strictly right or wrong.
+- Parameters: Inscription, group index, offered set and input method.
+- Evidence: [Annals inscription](../games/g-l/heavens-vault.md), HV-002 and HV-003.
+- Novelty: first isolated for `GAME-0914`. See [Taxonomy Change 652](../../research/taxonomy-changes/TAXONOMY_CHANGE_652.md). No external novelty claim.
+
+## CON-972 — Cap active follower bodies independently of their carrying strength
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Each present follower occupies one place in a finite field roster, including a planted recruit where the rules count it. A stronger type can contribute extra work without occupying extra places, so the body count and the strength needed for a load remain separate.
+- Includes: The cave accepts up to 100 bodies. Purple followers use the same roster places as Reds, so switching types can lift the 101-weight Atlas under the cap.
+- Excludes: A limit on the number of distinct participating types, a total roster budget measured in carrying strength, or a per-object requirement that every eligible follower be unique.
+- Parameters: Individual body cap, sprout accounting, strength by type, candidate load and weight.
+- Evidence: [First Park (Day) expedition](../games/m-r/pikmin-2.md), PK2-002 through PK2-004.
+- Novelty: first isolated for `GAME-0913`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## CON-971 — Apply the input condition of the arriving wheel cue
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: At the shared judgement rim, the authored symbol determines the qualifying input. A small match needs alignment alone, a tap also needs a timed press, a hold continues with press and steering, a spin tests a directional impulse and a scratch tests motion across a span.
+- Includes: An aligned magenta wheel sector cannot alone credit a large tap, and one quick turn at the start cannot replace continued scratch motion.
+- Excludes: Identical acceptance for all symbols, fretting separate lanes, or requiring a separate beat-button or release marker on the scoped Normal chart.
+- Parameters: Note type, arrival, alignment, press timing, hold, direction and movement span.
+- Evidence: [First Park (Day) expedition](../games/s-z/spin-rhythm-xd.md), SRX-002 and SRX-003.
+- Novelty: first isolated for `GAME-0912`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## CON-970 — Restrict subject questions to already learned vocabulary
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The player must choose a previously acquired entry when asking a subject question. Knowing or guessing the literal word outside the game does not make it available in this menu.
+- Includes: Jake can choose HitMen when talking to the manager but cannot select Shadowrunners until the game has added that entry.
+- Excludes: Free-text questioning, a fixed set of all possible questions, filling evidence answer slots, and a reply restriction based solely on available money.
+- Parameters: Available vocabulary, prior acquisition, active speaker and selected entry.
+- Evidence: [First Park (Day) expedition](../games/s-z/shadowrun.md), SRN-003 through SRN-005.
+- Novelty: first isolated for `GAME-0911`. See [Taxonomy Change 648](../../research/taxonomy-changes/TAXONOMY_CHANGE_648.md). No external novelty claim.
+
+## CON-969 — Require a full spirit gauge for a unit’s special and spend it to zero
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A declared special attack requires the acting unit’s own spirit gauge to reach its cap. Resolve the command against an eligible target, reducing the spent gauge to zero. An ordinary attack does not require the same full-gauge test.
+- Includes: Maria explains in Ueno Park that a special attack is available at full spirit and leaves the gauge empty after use. Building up spirit is a separate defence-category command.
+- Excludes: A partial payment from a team-wide pool, a special always available at turn start, or a consumable repair quota used as the special-attack resource.
+- Parameters: Actor, spirit gauge, cap, target eligibility, special command and post-use zero.
+- Evidence: [Episode 1 sortie and Ueno Park](../games/s-z/sakura-wars.md), SW-005.
+- Novelty: first isolated for `GAME-0909`. See [Taxonomy Change 647](../../research/taxonomy-changes/TAXONOMY_CHANGE_647.md). No external novelty claim.
+
+## CON-968 — Limit a unit turn to two commitments in different command categories
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An active unit can commit up to two actions in an eligible order, using each action category at most once. Normal and special attacks share the attack category. Defending, building up spirit and repair share the defence category.
+- Includes: In Ueno Park, movement and an attack fit one turn. An ordinary strike and a special strike cannot both be committed in that turn.
+- Excludes: One movement and exactly one non-movement action, pooled action points that can purchase duplicates, or a mandatory move before attacking.
+- Parameters: Active unit, eligible category, used categories, two-action cap, action sequence and early end.
+- Evidence: [Episode 1 sortie and Ueno Park](../games/s-z/sakura-wars.md), SW-004 and SW-005.
+- Novelty: first isolated for `GAME-0909`. See [Taxonomy Change 647](../../research/taxonomy-changes/TAXONOMY_CHANGE_647.md). No external novelty claim.
+
+## CON-967 — Share one carried-slot limit between gear, ammunition and puzzle objects
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A fixed set of carried positions is shared by weapons, separate ammunition stacks and typed progression objects. Loaded rounds belong to the weapon state. A new distinct stack or object needs an available position; using a consumed item frees its position.
+- Includes: The six launch-rule slots of SIGNALIS hold both the pistol and the aperture card on the same route. A separate reserve pickup competes for another position.
+- Excludes: Weight-only encumbrance, a reserved key ring free of the common limit, or an edition with a separate equipment position outside the shared cap.
+- Parameters: Carried capacity, shared categories, item stacking, loaded rounds, pickup eligibility and consumption.
+- Evidence: [B1 Reeducation](../games/s-z/signalis.md), SIG-002, SIG-003 and SIG-007.
+- Novelty: first isolated for `GAME-0908`. See [Taxonomy Change 646](../../research/taxonomy-changes/TAXONOMY_CHANGE_646.md). No external novelty claim.
+
+## CON-966 — Require an operable original motorcycle to resume mounted racing after a spill
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A separated rider can regain driving control only by reaching the still-usable assigned motorcycle. The wreck branch denies this recovery and ends the current race with its own settlement.
+- Includes: An Alaska fall with the motorcycle still operable allows a local return. The Road Rash II rules end an attempt when the motorcycle is wrecked and require repair payment.
+- Excludes: An automatic new motorcycle on any crash, teleporting to a checkpoint, starting a fresh race after every spill, or a generic time-out.
+- Parameters: Assigned motorcycle, residual viability, reach, remount eligibility and wreck settlement.
+- Evidence: [Level 1 Alaska](../games/m-r/road-rash-ii.md), RR-005 and RR-006.
+- Novelty: first isolated for `GAME-0907`. See [Taxonomy Change 645](../../research/taxonomy-changes/TAXONOMY_CHANGE_645.md). No external novelty claim.
+
+## CON-965 — Require an available navigator and independent Energy and Thrust margins
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A committed maneuver requires an eligible navigator with actions, an installed engine, Energy covering the route and Thrust meeting every applicable segment requirement. Extra Energy cannot substitute for missing Thrust.
+- Includes: Portal Two meets the route’s Thrust requirement while launch remains blocked at 13 Fuel because the resulting Energy is still short.
+- Excludes: A fixed fuel gate without a second propulsion condition, exhausting Thrust as consumable stock and an unrestricted menu warp.
+- Parameters: Navigator, action availability, installed engine, summed energy demand, per-segment thrust target and launch eligibility.
+- Evidence: [Construction tutorial, Portal Two to Water](../games/s-z/the-banished-vault.md), BV-002 and BV-003.
+- Novelty: first isolated for `GAME-0905`. See [Taxonomy Change 643](../../research/taxonomy-changes/TAXONOMY_CHANGE_643.md). No external novelty claim.
+
+## CON-964 — Require a stocked terrain part, a compatible footprint and remaining field capacity
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Committing one manufactured terrain part to a settlement requires a copy in the placeable stock, a compatible unoccupied footprint and enough shared remaining field capacity for its placement cost.
+- Includes: A River piece in Sindain can be placed from the Placeable list on valid terrain and then occupies 40 Polyn.
+- Excludes: Crafting ingredients or recipe unlocks, a fixed number of possible slots counted regardless of part, and allocating editor capacity to a preview that has yet to be committed.
+- Parameters: Manufactured stock, field bounds, footprint occupancy, terrain compatibility, cost and shared field capacity.
+- Evidence: [First Geostone and Sindain Forest Lake](../games/a-f/dark-cloud-2.md), DC2-004 and DC2-005.
+- Novelty: first isolated for `GAME-0904`. See [Taxonomy Change 642](../../research/taxonomy-changes/TAXONOMY_CHANGE_642.md). No external novelty claim.
+
+## CON-963 — Spend the move-primed body charge at a separate launch
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Sustained powered launch requires a ready charge previously granted through movement. Committing that launch spends the ready state so another launch requires a fresh charge.
+- Includes: The Pulseman runway primes Sparkling. The later Volteccer uses the state and cannot be chained from the returned ordinary body without gaining readiness again.
+- Excludes: A launch powered by a single held-button release, a multi-use carried stock and an exterior launcher that works without a prepared body.
+- Parameters: Readiness source, stored state, launch command, consumption and fresh readiness requirement.
+- Evidence: [Raised walkway](../games/m-r/pulseman.md), PUL-002 and PUL-003.
+- Novelty: first isolated for `GAME-0902`. See [Taxonomy Change 640](../../research/taxonomy-changes/TAXONOMY_CHANGE_640.md). No external novelty claim.
+
+## CON-962 — Gate scene-source linking and casting by two spatial checks
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Establish a scene link only to an eligible object within the caster’s linking reach. A later source cast requires a still-active link and a target legal for the selected object’s effect.
+- Includes: A mystic must reach a position that allows linking with the cupboard, then use its Splinterblast only on a reachable target placement from that source.
+- Excludes: A single uninterrupted actor-to-foe range check, carrying a remote tool, and automatic injury to whatever is next to a newly linked object.
+- Parameters: Caster position, eligible source, connection reach, live link, cast range and target mask.
+- Evidence: [Lookout tutorial](../games/s-z/wildermyth-console-edition.md), WIL-002 to WIL-004.
+- Novelty: first isolated for `GAME-0901`. See [Taxonomy Change 639](../../research/taxonomy-changes/TAXONOMY_CHANGE_639.md). No external novelty claim.
+
+## CON-961 — Require a carried terminal credential that a qualifying operation returns
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Starting a local terminal operation requires presenting an eligible carried credential. The addressed operation determines whether the terminal returns it after acceptance or charges it as payment.
+- Includes: The ordinary ID activates the local Zillion computer and is returned by a successful Door Open command. Auxiliary use spends it under the game’s briefing.
+- Excludes: An inventory key consumed by every eligible lock, a permanent identity entitlement with no carried credential, and an unauthenticated numeric password.
+- Parameters: Credential kind, presence at activation, selected operation, return condition and spent use.
+- Evidence: [Lower-left passage](../games/s-z/zillion.md), ZIL-003, ZIL-005 and ZIL-006.
+- Novelty: first isolated for `GAME-0900`. See [Taxonomy Change 638](../../research/taxonomy-changes/TAXONOMY_CHANGE_638.md). No external novelty claim.
+
+## CON-960 — Require a connected affordable room draft at the live handoff
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Individual proposals may remain in an editable room layout while its aggregate cost exceeds the current budget. Committing that layout into the live phase requires both a connected retained interior and enough shared resources to settle the aggregate quote.
+- Includes: End building requires a connected and affordable Deck of Haunts plan. The over-budget Day 2 draft temporarily remains editable.
+- Excludes: Immediate rejection on each unaffordable placement, paying ongoing building upkeep, or solving a navigation objective by connecting terminals without a construction payment.
+- Parameters: Draft connection root, legal retained graph, aggregate cost, available stock and handoff control.
+- Evidence: [Day 2 and Night 2](../games/a-f/deck-of-haunts.md), DOH-002 and DOH-003.
+- Novelty: first isolated for `GAME-0899`. See [Taxonomy Change 637](../../research/taxonomy-changes/TAXONOMY_CHANGE_637.md). No external novelty claim.
+
+## CON-959 — Limit a slot formation by member count and large-member footprint
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A nine-slot unit formation allows up to five members including its leader. A large member uses the space of two small members and prohibits placement on the slots blocked by its footprint.
+- Includes: A Tenne Plains formation can field four figures when one of them is large. Unoccupied-looking slots are not all legal placement choices.
+- Excludes: A limit on the number of squads deployed on a map, a flat roster with no spatial cost, and a ban on rearranging every deployed member.
+- Parameters: Grid, leader, member count, small or large size and blocked cells.
+- Evidence: [Tenne Plains decomposition](../games/m-r/ogre-battle-64.md), OB64-002, OB64-004.
+- Novelty: first isolated for `GAME-0894`. See [Taxonomy Change 632](../../research/taxonomy-changes/TAXONOMY_CHANGE_632.md). No external novelty claim.
+
+## CON-958 — Require authored spatial neighbours in their compatible relative pose
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A join between rigid fragments of a target three-dimensional mesh requires true authored neighbours and a compatible relative translation and rotation at the cut seam. The partial assembly's absolute position in the workspace does not designate its legal sockets.
+- Includes: Manipulate floating Geghard fragments until the actual neighbouring cut faces align in space. A piece near the wrong face remains separate.
+- Excludes: Matching flat image tiles by planar offset alone, inserting into a fixed whole-model tray, joining solely on material or colour and merely grouping pieces to move or sort them.
+- Parameters: Fragment identities, target seam, relative translation and rotation, completed group transform and acceptance tolerance.
+- Evidence: [Geghard Monastery in 25 pieces](../games/m-r/puzzling-places.md), PPL-004.
+- Novelty: first isolated for `GAME-0893`. See [Taxonomy Change 631](../../research/taxonomy-changes/TAXONOMY_CHANGE_631.md). No external novelty claim.
+
+## CON-957 — Require an active request and accepted source before reporting
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A value read from a source can prepare the evidence report only when its current request is active in field-selection mode and the source field is accepted for it. The prepared report still requires delivery before the inquiry advances.
+- Includes: The CarDB Owner row becomes the answer to the active name task. Pendell receives it after the separate reply is sent.
+- Excludes: Opening the database alone, sending free-form notes as a resolution, and a claim about every rejected value or wrong-source response.
+- Parameters: Request state, field-selection mode, accepted source field, prepared report and delivery.
+- Evidence: [The first Bar name handoff](../games/s-z/the-operator.md), TOP-004, TOP-005.
+- Novelty: first isolated for `GAME-0891`. See [Taxonomy Change 629](../../research/taxonomy-changes/TAXONOMY_CHANGE_629.md). No external novelty claim.
+
+## CON-956 — Gate an ordinary prey bite on a reachable depleted target
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The ordinary bite can attach to prey only when its vitality is depleted, its downed body remains in reach, and the player acquires that target; pulling additionally requires an attached bite.
+- Includes: Reacquire the downed Tirejack at Stomach 0/2 before taking its intact yellow flap.
+- Excludes: Ordinary pouncing against a moving opponent, optional recovery from a defeated corpse, and the advanced quick bite against standing prey.
+- Parameters: Prey vitality, downed state, reach, target acquisition and bite state.
+- Evidence: [First Colormeat hunt](../games/a-f/cubivore-survival-of-the-fittest.md), CUB-002, CUB-003.
+- Novelty: first isolated for `GAME-0890`. See [Taxonomy Change 628](../../research/taxonomy-changes/TAXONOMY_CHANGE_628.md). No external novelty claim.
+
 ## CON-955 — Require a completed aim lock on an eligible port before connecting
 
 - Lifecycle: `Active`
@@ -16697,3 +16983,240 @@
 - Parameters: current tier, floor geometry, walls, relative axis, lateral displacement, permitted edge and compatible attack.
 - Evidence: [Dead or Alive 2 decomposition](../games/a-f/dead-or-alive-2.md), original USA Dreamcast booklet pp. 6, 11 and 15–16; source-derived, not native execution.
 - Novelty: first isolated for `GAME-0494`; boundary counterexamples are reviewed in [`TAXONOMY_CHANGE_231`](../../research/taxonomy-changes/TAXONOMY_CHANGE_231.md). No external novelty claim.
+
+## CON-978 — Require a reachable hold and one maintained anchor while hanging
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A free hand can attach only at a compatible climbing hold in reach.
+  With fall prevention off and no ground support, the body remains
+  suspended only while at least one effective grip persists.
+- Includes: On a bare-hand Brightdawn climb, keep the lower hand fixed until
+  the upper hand grips. Releasing both off the ground can cause a fall.
+- Excludes: Support from a nonexistent or unreachable hold, a stamina cost for
+  every sustained grip, or fall prevention that permits floating release.
+- Parameters: Eligible hold, current reach, hand contact, effective grip count, footing and assistance.
+- Evidence: [The Brightdawn handhold transfer](../games/g-l/horizon-call-of-the-mountain.md),
+  HC-002–HC-005.
+- Novelty: first isolated for `GAME-0934` in
+  [Taxonomy Change 671](../../research/taxonomy-changes/TAXONOMY_CHANGE_671.md).
+
+## CON-979 — Spend the attack opportunity on an in-turn weapon replacement
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Confirming a compatible replacement weapon during a tactical actor’s turn uses the same action opportunity as an ordinary attack. It neither spends nor refreshes the separately tracked movement opportunity.
+- Includes: Choose Weapon instead of Attack for Edward in the Herb Garden. If he has not moved yet, he can still use the Move command, but cannot attack that turn.
+- Excludes: Changing equipment between encounters, a free weapon toggle, choosing the attack’s target or spending a single shared budget for both movement and attacks.
+- Parameters: Active actor, compatible carried weapon, ordinary action opportunity, movement-used flag and turn boundary.
+- Evidence: [The Herb Garden turn](../games/g-l/koudelka.md),
+  KOU-002, KOU-003.
+- Novelty: first isolated as a local boundary for `GAME-0959`.
+  See [Taxonomy Change 695](../../research/taxonomy-changes/TAXONOMY_CHANGE_695.md).
+
+## CON-980 — Read one straight line through already spent tiles
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An ordered word follows one fixed horizontal or vertical direction. Already spent tiles are skipped. The next unspent tile in that direction supplies the next symbol or blocks the word if it cannot supply it.
+- Includes: The centre row of Fire 1-5 can supply L–O–K only after its first O is dark. The spent tile is crossed but its symbol is not read.
+- Excludes: Turning a traced path, skipping an active mismatched symbol, using a spent tile as a letter or placing a wildcard.
+- Parameters: axis, direction, spent state, unspent tile order and symbol eligibility.
+- Evidence: [Fire world 1-5](../games/g-l/lok-digital.md),
+  LKD-002–LKD-006.
+- Novelty: first isolated as a local boundary for `GAME-0964`.
+  See [Taxonomy Change 700](../../research/taxonomy-changes/TAXONOMY_CHANGE_700.md).
+
+## CON-981 — Gate restoration from flattened traversal on an admissible 3D location
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: An acceptable position in the flattened plane does not alone guarantee that dimensional restoration will be admitted. The return can be refused at a location supported only by projection. A persistent receiving surface can provide a valid supported return.
+- Includes: In the first Crush tutorial, step onto the receiving slab before pressing L again. Its physical surface still supports the actor after depth returns.
+- Excludes: A visual-only camera change, a fall after an accepted transition, a level-exit collection quota, and a general rule that every airborne return must be refused.
+- Parameters: flattened position, support in the restored layout, admission, retained actor position and conversion direction.
+- Evidence: [First side-on slab crossing](../games/a-f/crush.md),
+  CRH-002–CRH-005.
+- Novelty: first isolated as a local boundary for `GAME-0971`.
+  See [Taxonomy Change 707](../../research/taxonomy-changes/TAXONOMY_CHANGE_707.md).
+
+## CON-982 — Cover the entire contrasting radial target with rotated sectors
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A fixed circular target has contrasting rays. Turn the available overlays independently around the common centre. The configuration becomes eligible only when their combined coverage conceals every contrasting ray. The overlays may cover parts of the same area.
+- Includes: In the red-door puzzle in Lost in Play, drag the two arrow tabs to swing the warm-coloured overlays around the keyhole. Any blue ray left visible means the sun pattern is incomplete.
+- Excludes: An exact-cover packing with forbidden overlap, changing the colour of isolated rays by tapping them, following a hidden turn sequence, and rotating an object just to view another face.
+- Parameters: fixed radial target, rays, rotating overlays, relative angles, covered union and visible completion feedback.
+- Evidence: [The first dream’s red door](../games/g-l/lost-in-play.md),
+  LIP-002–LIP-004.
+- Novelty: first isolated as a local boundary for `GAME-0974`.
+  See [Taxonomy Change 710](../../research/taxonomy-changes/TAXONOMY_CHANGE_710.md).
+
+## CON-983 — Bind ordinary inward fire to the occupied rim corridor
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: While the controlled defender is on a segmented rim, its ordinary shots travel inward along the currently addressed corridor. Aligning a different corridor requires moving the defender to its rim segment. Broad emergency attacks and off-rim states have their own rules.
+- Includes: Steer the Blaster around the opening web in Tempest 2000 so its shot shares the corridor of an approaching Flipper.
+- Excludes: Independent twin-stick aim, an abstract edge probe that reveals a hidden board, and moving a flying avatar through the depth of the lane during ordinary aim.
+- Parameters: rim topology, occupied segment, connected radial corridor, muzzle direction, eligible intersection and ordinary firing state.
+- Evidence: [The first circular web and its transition](../games/s-z/tempest-2000.md),
+  T2K-002–T2K-005.
+- Novelty: first isolated as a local boundary for `GAME-0975`.
+  See [Taxonomy Change 711](../../research/taxonomy-changes/TAXONOMY_CHANGE_711.md).
+
+## CON-984 — Match the required subject and conditions in one submitted exposure
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A photograph satisfies a named bounty when the submitted exposure contains the required kind and number of subjects under that bounty’s framing conditions.
+- Includes: Frame the Union Jack design nearby, and include two boomboxes together for the separate two-boombox task in Umurangi Generation VR.
+- Excludes: Accumulating the subject count across several exposures, accepting any highly paid image for the task, and matching an image carried to an NPC after evaluation.
+- Parameters: bounty identity, required subject, minimum count, framing conditions and submitted frame.
+- Evidence: [The first photo bounties and parcel delivery](../games/s-z/umurangi-generation-vr.md),
+  UGV-002–UGV-005.
+- Novelty: first isolated as a local boundary for `GAME-0976`.
+  See [Taxonomy Change 712](../../research/taxonomy-changes/TAXONOMY_CHANGE_712.md).
+
+## CON-985 — Require the loaded state of a receiving fixture for the chapter-closing interaction
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A scene offers several addresses for the readied object. The authored closing interaction requires addressing the designated fixture while it is in the named ready state.
+- Includes: Choose the loaded cannon rather than another address in the prologue of Escape from Monkey Island.
+- Excludes: Choosing an address solely because it is in reach, abstract inventory combination, free projectile aiming and choosing the next chapter from a menu.
+- Parameters: readied object, available address, target identity, target state and required transition.
+- Evidence: [The mast and the first chapter transition](../games/a-f/escape-from-monkey-island.md),
+  EMI-002–EMI-004.
+- Novelty: first isolated as a local boundary for `GAME-0977`.
+  See [Taxonomy Change 713](../../research/taxonomy-changes/TAXONOMY_CHANGE_713.md).
+
+## CON-986 — Require a learned verb and a matching reachable fixture
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A physical expression must already be registered as an executable entry, and its external effect requires a nearby fixture that accepts that action.
+- Includes: Learn the bite first, approach the tether, and use it there. Knowledge alone cannot make the large boulder the same target.
+- Excludes: Selecting question topics from learned words alone, a global switch with no target, obtaining a key item, or memorising a solution outside the game.
+- Parameters: Acquired expression, available command menu, target relation, reach and allowed fixture effect.
+- Evidence: [The learned bite and the moored boat](../games/g-l/hamtaro-ham-ham-heartbreak.md),
+  HHH-002–HHH-004.
+- Novelty: first isolated as a local boundary for `GAME-0985`.
+  See [Taxonomy Change 721](../../research/taxonomy-changes/TAXONOMY_CHANGE_721.md).
+
+## CON-987 — Require available power and a reachable compatible magnetic pole
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A magnetic grapple can connect only if the equipment is enabled, its own energy reserve permits use and a compatible track pole is within reach. Ordinary scenery lacks this eligibility.
+- Includes: At the first right bend on Joyride, attach to the energy pole by its checkpoint while grapple energy remains.
+- Excludes: Eye-line targeting of arbitrary objects, finding one compulsory race checkpoint to unlock the next and carrying expendable grappling ammunition.
+- Parameters: Equipment setting, fixture class, distance, remaining energy and valid link.
+- Evidence: [First Joyride magnetic corner](../games/g-l/jet-moto.md), JM-002, JM-005.
+- Novelty: first isolated as a local boundary for `GAME-0987`.
+  See [Taxonomy Change 723](../../research/taxonomy-changes/TAXONOMY_CHANGE_723.md).
+
+## CON-988 — Limit the inspection clues available before an object guess
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The concealed-object interaction has a bounded allowance of descriptive clues before the player must identify the object. The remaining opportunities are attached to that object interaction.
+- Includes: As descriptive responses are given for the helmet chest, the clue cards beside the six answer slots dwindle.
+- Excludes: A timer instead of an allowance, universal hint currency, treating every unrecognised word as a guaranteed charge or limiting the separate combat word submission.
+- Parameters: Current object, displayed clue allowance, recognised clue request and remaining opportunities.
+- Evidence: [First chest and learned skill](../games/a-f/cryptmaster.md), CRY-002.
+- Novelty: first isolated as a local boundary for `GAME-0988`.
+  See [Taxonomy Change 724](../../research/taxonomy-changes/TAXONOMY_CHANGE_724.md).
+
+## CON-989 — Require both shaft coverage and an enabled elevator landing
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: Passenger service to a floor requires that it be within the selected shaft’s physical span and enabled as a stop. Turning a landing off removes its service without removing the physical span.
+- Includes: An office above the lobby-only shaft is outside coverage. After extension, Floor 2 stops receiving service if its row is crossed out.
+- Excludes: Assuming a placed office automatically gains access, a wait caused solely by cab capacity, or direct manual movement between floors.
+- Parameters: Shaft span, selected landing, stop flag and passenger-service eligibility.
+- Evidence: [First office elevator access](../games/s-z/simtower-the-vertical-empire.md), STW-002, STW-004–STW-005.
+- Novelty: first isolated as a local boundary for `GAME-0989`.
+  See [Taxonomy Change 725](../../research/taxonomy-changes/TAXONOMY_CHANGE_725.md).
+
+## CON-990 — Require a held blade sweeping into a reachable hostile
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The scoped sword strike requires the readied blade to move into reachable contact with the hostile. Merely carrying the sword while the hostile approaches does not resolve the strike.
+- Includes: The skeleton closes the gap while the sword is already held. The registered strike occurs when the moving blade reaches it at the arch.
+- Excludes: Selecting a target from a distance, a timing-button hit detached from blade motion, or a claim about a measured speed threshold, damage formula or hitbox size.
+- Parameters: Held sword, blade movement, reachable contact and target state.
+- Evidence: [Held sword at the statue-room arch](../games/a-f/dungeons-of-eternity.md), DOE-002–DOE-003.
+- Novelty: first isolated as a local boundary for `GAME-0990`.
+  See [Taxonomy Change 726](../../research/taxonomy-changes/TAXONOMY_CHANGE_726.md).
+
+## CON-991 — Require a full load gauge before ordinary vehicle sighting
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: The ordinary fire command can open the target sight only when the vehicle gun’s Load Gauge is full. Reloading restores eligibility before a separate period of aiming can improve the next shot.
+- Includes: VS AFW becomes eligible for Ryoko after loading. After firing, the load timer resumes and the improved accuracy is gone.
+- Excludes: A physical line-of-fire test, selecting a different ammunition type, an active-reload timing input, and waiting in the sight as a substitute for loading.
+- Parameters: Gun, load gauge, target category, readiness, reload and aiming phase.
+- Evidence: [The river approach and live aiming exchange](../games/m-r/ring-of-red.md), ROR-004, ROR-006.
+- Novelty: first isolated as a local boundary for `GAME-0991`.
+  See [Taxonomy Change 727](../../research/taxonomy-changes/TAXONOMY_CHANGE_727.md).
+
+## CON-992 — Limit a deduction to its illustrated card pool and separate clause choices
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A deduction draft takes subjects and objects from the current illustrated candidate pool. Its relation and reason are selected from their own authored sequences. A freely written or rearranged sentence cannot substitute for these fields.
+- Includes: Use the painted portrait and blood cards in the two card slots while setting the relation and explanation in their own controls.
+- Excludes: A bank assembled entirely by collecting vocabulary words, open prose, any card used as a connector, and treating a filled draft as already correct.
+- Parameters: Question, permitted card pool, card fields, relation sequence, reason sequence and confirmation.
+- Evidence: [The opening portrait deduction](../games/s-z/tangle-tower.md), TAN-003.
+- Novelty: first isolated as a local boundary for `GAME-0992`.
+  See [Taxonomy Change 728](../../research/taxonomy-changes/TAXONOMY_CHANGE_728.md).
+
+## CON-993 — Land or stop the current vehicle before remote control transfer
+
+- Lifecycle: `Active`
+- Claim status: `Observation`
+- Evidence quality: `Corroborated`
+- Confidence: `High`
+- Definition: A command to transfer direct control among separately positioned vehicles requires the current vehicle to be stationary. An airborne vehicle must land before control can leave it.
+- Includes: Brake the training plane to a stop before taking control of the separate helicopter. Land the helicopter before switching to the pickup truck.
+- Excludes: Walking between vehicle seats after dismounting; remote transfers while moving; changing a movement mode of the same body.
+- Parameters: Current vehicle, ground contact, rest predicate, eligible substitute vehicle and handoff input.
+- Evidence: [The kitchen Training mission](../games/s-z/toy-commander.md), TOY-002.
+- Novelty: first isolated as a local boundary for `GAME-0993`.
+  See [Taxonomy Change 729](../../research/taxonomy-changes/TAXONOMY_CHANGE_729.md).
